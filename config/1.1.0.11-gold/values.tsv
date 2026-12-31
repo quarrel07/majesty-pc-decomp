@@ -1,0 +1,36 @@
+# address in src/	address in 1.1.0.11-gold	evidence  (variables whose values tools/gen_data.py reads and which no row of addresses.tsv places; tools/veraddr.py --values)
+006144dc	0064c45c	1.1.0.11 has it at 0064d45c: as far as its neighbors moved, and the same bytes but for pointers
+006144e0	0064c460	1.1.0.11 has it at 0064d460: as far as its neighbors moved, and the same bytes but for pointers
+006144e4	0064c464	1.1.0.11 has it at 0064d464: as far as its neighbors moved, and the same bytes but for pointers
+00617890	0064fe60	1.1.0.11 has it at 00650e60: data
+0061cda4	00655914	1.1.0.11 has it at 00656904: data
+006417bc	006830f4	1.1.0.11 has it at 006840e4: data
+0064829c	0068ac54	1.1.0.11 has it at 0068bc3c: data
+006482a4	0068ac5c	1.1.0.11 has it at 0068bc44: data
+00648f3c	0068b9f4	1.1.0.11 has it at 0068c9dc: data
+0064a69c	0068cfa4	1.1.0.11 has it at 0068df8c: data
+0064d574	006901b4	1.1.0.11 has it at 0069119c: data
+0064d668	006902ac	1.1.0.11 has it at 00691294: data
+0064d884	006904c8	1.1.0.11 has it at 006914b0: data
+0064f720	00693110	1.1.0.11 has it at 00694070: data
+0064f750	00693140	1.1.0.11 has it at 006940a0: data
+0064f788	00693178	1.1.0.11 has it at 006940d8: data
+0064f7b0	006931a0	1.1.0.11 has it at 00694100: data
+0064fce0	006937e8	1.1.0.11 has it at 00694748: data
+0064fd10	00693818	1.1.0.11 has it at 00694778: data
+0064fd58	00693740	1.1.0.11 has it at 006946a0: data
+0064fd88	00693770	1.1.0.11 has it at 006946d0: data
+0064fdb0	006936a0	1.1.0.11 has it at 00694600: data
+0064fde0	006936d0	1.1.0.11 has it at 00694630: data
+006509cc	00694b70	1.1.0.11 has it at 00695ad0: data
+00651124	00691bd0	1.1.0.11 has it at 00692b80: data
+00651134	00691bd0	1.1.0.11 has it at 00692b80: data
+00651144	00691bd0	1.1.0.11 has it at 00692b80: data
+v26_0063db48	0064fe70	1.1.0.11 has it at 00650e70: data
+v26_006755d0	0068e720	1.1.0.11 has it at 0068f708: data
+v26_006755e8	0068e738	1.1.0.11 has it at 0068f720: data
+v26_006792f8	006927f0	1.1.0.11 has it at 00693750: data
+0061db80	006569a0	1.1.0.11 has it at 00657990: data
+0061db84	006569a4	1.1.0.11 has it at 00657994: data
+v26_00671ad0	0068ac20	1.1.0.11 has it at 0068bc08: data
+0064f1e4	006922cc	1.1.0.11 has it at 0069322c: between

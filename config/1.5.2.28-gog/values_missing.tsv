@@ -1,0 +1,5 @@
+# address in src/	why it is zeros in 1.5.2.28-gog: a variable whose place in the program is not known, or that the program does not have  (by hand; tools/gen_data.py stops at every one without a row)
+v1512_006c5540	src/tls/in_game/cstring.cpp LIKELY has no function in this program, as in 1.5.2.24
+v1512_006c5544	src/tls/in_game/cstring.cpp LIKELY has no function in this program, as in 1.5.2.24
+v1512_006c5548	src/tls/in_game/cstring.cpp LIKELY has no function in this program, as in 1.5.2.24
+v1512_00685bb4	src/tls/in_game/regexp.cpp LIKELY has no function in this program, as in 1.5.2.24

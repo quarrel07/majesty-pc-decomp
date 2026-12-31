@@ -1,0 +1,5 @@
+# address	source file	name  (tools/genplaces.py writes this: functions the compiler makes on its own whose place nothing else in this program leads to; it was found through the version before)
+00403440	src/cglib/CYLibManager.cpp	??1?$RWTPtrOrderedVector@VEntry_004c97a0@@@@QAE@XZ
+004034a0	src/engine/ChunkReaders.cpp	?_Buynode@?$list@PAUEntry_0053ee40@@V?$allocator@PAUEntry_0053ee40@@@std@@@std@@IAEPAU_Node@12@PAU312@0@Z
+0040ce50	src/cglib/CYLibDebugWindow.cpp	?end@?$_Tree@IU?$pair@$$CBIPAVCYLibDebugWindowEntry@@@std@@U_Kfn@?$map@IPAVCYLibDebugWindowEntry@@U?$less@I@std@@V?$allocator@PAVCYLibDebugWindowEntry@@@3@@2@U?$less@I@2@V?$allocator@PAVCYLibDebugWindowEntry@@@2@@std@@QBE?AVconst_iterator@12@XZ
+0040d250	src/engine/GameDescList.cpp	?_Construct@std@@YAXPAU?$pair@$$CBIPAVGameDescData@@@1@ABU21@@Z

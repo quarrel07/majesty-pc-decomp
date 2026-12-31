@@ -1,0 +1,5 @@
+# Function starts of sp3's C1.DLL that only pointers reach (hex): config/extra_funcs_c1.txt's starts (build 8168),
+# found here by the bytes around them; the passes find the rest
+10609e84  # 106099f4 in build 8168
+1062aa12  # 1062a9f3 in build 8168
+1064bde1  # 1064bce2 in build 8168

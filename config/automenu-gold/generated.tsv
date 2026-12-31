@@ -1,0 +1,12 @@
+# address	source file	name  (tools/genplaces.py writes this: functions the compiler makes on its own whose place nothing else in this program leads to; it was found through the version before)
+00405730	src/cglib/RecordList.cpp	?insert@?$vector@PAURec_00505bc0@@V?$allocator@PAURec_00505bc0@@@std@@@std@@QAEXPAPAURec_00505bc0@@IABQAU3@@Z
+00405d30	src/cglib/TextBlock.cpp	?copy@std@@YAPAPAURec_00505bc0@@PAPAU2@00@Z
+0040bfe0	src/cglib/CYLibManager.cpp	??0?$RWTPtrOrderedVector@VEntry_004c97a0@@@@QAE@XZ
+0040c450	src/cglib/KeyNames.cpp	??0?$vector@JV?$allocator@J@std@@@std@@QAE@ABV?$allocator@J@1@@Z
+00421c60	src/cglib/CYDialogListboxItem.cpp	??1?$RWTPtrDlist@VClass_004f9380@@@@QAE@XZ
+00434040	src/cglib/CYLibManager.cpp	??1?$RWTPtrOrderedVector@VEntry_004c97a0@@@@QAE@XZ
+00434d10	src/cglib/CYDialogListboxItem.cpp	?begin@?$RW_PBase@V?$list@PAVClass_004f9380@@V?$allocator@PAVClass_004f9380@@@std@@@std@@V?$RWTPtrDlist@VClass_004f9380@@@@@@QAE?AViterator@?$list@PAVClass_004f9380@@V?$allocator@PAVClass_004f9380@@@std@@@std@@XZ
+004439e0	src/cglib/CYFont.cpp	?V30@Class_00522b70@@UAEHXZ
+004439e0	src/cglib/CYOffport.cpp	?V16@Class_004da910@@UAEHXZ
+00444fc0	src/cglib/CYLibManager.cpp	?_Construct@std@@YAXPAU?$pair@$$CBIPAVClass_00502f10@@@1@ABU21@@Z
+00444fc0	src/cglib/KeyNames.cpp	?_Construct@std@@YAXPAU?$pair@$$CBKPAV?$RWTValOrderedVector@J@@@1@ABU21@@Z

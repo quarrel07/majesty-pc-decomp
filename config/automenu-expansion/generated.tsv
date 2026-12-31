@@ -1,0 +1,7 @@
+# address	source file	name  (tools/genplaces.py writes this: functions the compiler makes on its own whose place nothing else in this program leads to; it was found through the version before)
+004056a0	src/cglib/RecordList.cpp	?insert@?$vector@PAURec_00505bc0@@V?$allocator@PAURec_00505bc0@@@std@@@std@@QAEXPAPAURec_00505bc0@@IABQAU3@@Z
+00405c90	src/cglib/KeyNames.cpp	?_Construct@std@@YAXPAU?$pair@$$CBKPAV?$RWTValOrderedVector@J@@@1@ABU21@@Z
+0040c270	src/cglib/KeyNames.cpp	??0?$vector@JV?$allocator@J@std@@@std@@QAE@ABV?$allocator@J@1@@Z
+00434dd0	src/cglib/TextBlock.cpp	?size@?$vector@PAURec_00505bc0@@V?$allocator@PAURec_00505bc0@@@std@@@std@@QBEIXZ
+00435880	src/cglib/TextBlock.cpp	?_Ucopy@?$vector@PAURec_00505bc0@@V?$allocator@PAURec_00505bc0@@@std@@@std@@IAEPAPAURec_00505bc0@@PBQAU3@0PAPAU3@@Z
+004358b0	src/cglib/TextBlock.cpp	?_Ufill@?$vector@PAURec_00505bc0@@V?$allocator@PAURec_00505bc0@@@std@@@std@@IAEXPAPAURec_00505bc0@@IABQAU3@@Z

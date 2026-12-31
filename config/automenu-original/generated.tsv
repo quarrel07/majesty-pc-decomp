@@ -1,0 +1,7 @@
+# address	source file	name  (tools/genplaces.py writes this: functions the compiler makes on its own whose place nothing else in this program leads to; it was found through the version before)
+00405d40	src/cglib/TextBlock.cpp	?copy@std@@YAPAPAURec_00505bc0@@PAPAU2@00@Z
+00405d70	src/cglib/KeyNames.cpp	?_Construct@std@@YAXPAU?$pair@$$CBKPAV?$RWTValOrderedVector@J@@@1@ABU21@@Z
+00409bc0	src/cglib/CYOffport.cpp	?V16@Class_004da910@@UAEHXZ
+004103a0	src/cglib/CYDialogListboxItem.cpp	??Eiterator@?$list@PAVClass_004f9380@@V?$allocator@PAVClass_004f9380@@@std@@@std@@QAE?AV012@H@Z
+0042e0b0	src/cglib/TextBlock.cpp	?size@?$vector@PAURec_00505bc0@@V?$allocator@PAURec_00505bc0@@@std@@@std@@QBEIXZ
+0042e0d0	src/cglib/TextBlock.cpp	?_Destroy@?$vector@PAURec_00505bc0@@V?$allocator@PAURec_00505bc0@@@std@@@std@@IAEXPAPAURec_00505bc0@@0@Z

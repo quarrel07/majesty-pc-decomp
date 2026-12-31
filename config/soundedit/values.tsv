@@ -1,0 +1,12 @@
+# address in src/	address in soundedit	evidence  (variables whose values tools/gen_data.py reads and which no row of addresses.tsv places)
+006144dc	00436258	the first of the 105 equal copies
+006144e0	0043625c	the first of the 105 equal copies
+006144e4	00436260	the first of the 105 equal copies
+00648e68	0043ed7c	the only four bytes between obj020's text and obj022's (READ: the same value as in 1.0.0.4)
+006482bc	0043f518	the only bytes between obj046's and obj050's data, the same value as in 1.0.0.4
+0064aa00	00441bf0	the four ints between obj074's and obj094's data: in link order, the same values as in 1.0.0.4
+0064932c	00441bf4	as 0064aa00
+0064bca0	00441bf8	as 0064aa00
+00648f30	0043dad0	the bytes of 1.0.0.4 at 00648f30 stand there, 16 in a row, at obj011's place
+00648f34	0043dad4	as 00648f30
+00648f3c	0043dadc	as 00648f30

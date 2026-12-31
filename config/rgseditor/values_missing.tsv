@@ -1,0 +1,8 @@
+# address in src/	why it is zeros in rgseditor: a variable whose place in the program is not known, or that the program does not have  (by hand; tools/gen_data.py stops at every one without a row)
+006417c0	read by BuildingRec::V3 alone, which has no place here
+00617890	read by the constructor of Class_0049fb90 alone, which has no place here
+v26_0063db48	read by the constructor of Class_0049fb90 alone, which has no place here
+v1522_00767f10	NOT KNOWN: nothing refers to it, and its bytes with the next two stand in 64 places
+v1522_00767f18	NOT KNOWN: as v1522_00767f10
+v1522_00767f1c	NOT KNOWN: as v1522_00767f10
+00617898	read by the constructor of Class_0049fb90 alone, which has no place here

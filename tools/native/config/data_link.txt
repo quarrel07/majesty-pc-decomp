@@ -1,0 +1,4 @@
+# Parts of LINK.EXE's .text that are data, not code (hex, start and end): it is linked with its read-only data in .text.
+# Function starts found in them (a pushed or loaded string address looks like a code address) are not functions.
+401000 409150   # import address table and strings
+467cf8 468b02   # exception tables, delay-load and import descriptors, names

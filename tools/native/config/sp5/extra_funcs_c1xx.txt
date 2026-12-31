@@ -1,0 +1,24 @@
+# Function starts of sp5's C1XX.DLL that only pointers reach (hex): config/extra_funcs_c1xx.txt's starts (build 8168),
+# found here by the bytes around them; the passes find the rest
+1040d353  # 104120b7 in build 8168
+104103da  # 10413727 in build 8168
+10434fd8  # 10418143 in build 8168
+1041f364  # 1041b69a in build 8168
+1041fb55  # 1041be45 in build 8168
+10423f79  # 1041fa38 in build 8168
+1041a92d  # 1042d56d in build 8168
+1042eaf3  # 10438b0c in build 8168
+1043eada  # 1044188e in build 8168
+1043eb41  # 104418f5 in build 8168
+10454b84  # 104549d4 in build 8168
+1046f2a5  # 1047000b in build 8168
+1046f671  # 104703d7 in build 8168
+10491134  # 10491574 in build 8168
+10493e5b  # 10494394 in build 8168
+10495142  # 10495663 in build 8168
+1049694d  # 10496e6d in build 8168
+10497682  # 10497ba2 in build 8168
+104979e8  # 10497f08 in build 8168
+1049923f  # 1049975f in build 8168
+104ab777  # 104ab4a8 in build 8168
+104ae304  # 104ae026 in build 8168

@@ -1,0 +1,94 @@
+# address in src/	address in 1.5.2.28-gog	evidence  (variables whose values tools/gen_data.py reads and which no row of addresses.tsv places)
+006144dc	0075b39c	by reading: the four constants of the common header stand together there (and at 00767f10)
+006144e0	0075b3a4	by reading: the four constants of the common header stand together there (and at 00767f10)
+006144e4	0075b3a8	by reading: the four constants of the common header stand together there (and at 00767f10)
+00617890	00758648	by reading: the constructor 004eb8e0 reads the three sizes there
+00617898	00758650	by reading: the constructor 004eb8e0 reads the three sizes there
+0061cda4	007637ac	by reading: the same place
+0061db80	007637a0	by reading: the particles' constants stand together there
+0061db84	007637a4	by reading: the same place
+00642474	007d3428	the same 88 bytes, at this place only
+006424bc	007d34c8	the same 36 bytes, at this place only
+006424e0	007d3524	the same 36 bytes, at this place only
+0064258c	007d35d0	the same 16 bytes, at this place only
+0064259c	007d35e0	the same 16 bytes, at this place only
+006425ac	007d35f0	the same 16 bytes, at this place only
+006425bc	007d3600	as far from 007d35f0 as in 1.5.1.2, the same bytes
+00644af4	007d449c	as far from 007d44a8 as in 1.5.1.2, the same bytes
+00644af8	007d44a0	as far from 007d44a8 as in 1.5.1.2, the same bytes
+00644afc	007d44a4	as far from 007d44a8 as in 1.5.1.2, the same bytes
+00644b04	007d44ac	as far from 007d44a8 as in 1.5.1.2, the same bytes
+00644b08	007d44b0	as far from 007d44a8 as in 1.5.1.2, the same bytes
+00644b10	007d44b8	as far from 007d44a8 as in 1.5.1.2, the same bytes
+00646310	007d49d0	the same table (352 bytes: numbers and texts), at this place only
+00646428	007d4b68	by reading: 004ecbd0 reads it
+00646e18	007d50cc	by reading: 0050cde0 reads it
+00646e1c	007d50cd	by reading: 0050e610 reads it
+00647298	007d9190	the same table (216 bytes: numbers and texts), at this place only
+00647370	007d9268	the same table (888 bytes: numbers and texts), at this place only
+006493c0	007db270	the same 76 bytes, at this place only
+00649648	007dbf30	the same 1024 bytes, at this place only
+00649aa8	007dc350	by reading: the same tables twice; those of the first object, before 00649ae8
+00649ab8	007dc360	by reading: the same tables twice; those of the first object, before 00649ae8
+00649ac8	007dc370	by reading: the same tables twice; those of the first object, before 00649ae8
+00649ad8	007dc380	by reading: the same tables twice; those of the first object, before 00649ae8
+00649ae8	007dc390	the same table (16 bytes: numbers and texts), at this place only
+00649af8	007dc3a0	the same table (16 bytes: numbers and texts), at this place only
+0064aa08	007db310	by reading: the same tables twice; the other object's
+0064aa18	007db320	by reading: the same tables twice; the other object's
+0064aa28	007db330	by reading: the same tables twice; the other object's
+0064aa38	007db340	by reading: the same tables twice; the other object's
+0064aa48	007db350	as far from 007db340 as in 1.5.1.2, the same bytes
+0064ab60	007de870	the same table (192 bytes: numbers and texts), at this place only
+0064ac20	007de930	as far from 007de870 and 007de948 as in 1.5.1.2, on both sides
+0064ac38	007de948	the same table (56 bytes: numbers and texts), at this place only
+0064ac70	007de980	the same table (136 bytes: numbers and texts), at this place only
+0064acf8	007dea08	the same table (40 bytes: numbers and texts), at this place only
+0064ad20	007dea30	the same table (56 bytes: numbers and texts), at this place only
+0064ad58	007dea68	the same table (88 bytes: numbers and texts), at this place only
+0064adb0	007deac0	the same table (120 bytes: numbers and texts), at this place only
+0064ae28	007deb38	the same table (512 bytes: numbers and texts), at this place only
+0064b018	007ded38	the same table (56 bytes: numbers and texts), at this place only
+0064b050	007ded70	the same table (72 bytes: numbers and texts), at this place only
+0064b098	007dedb8	by reading: between 0064b050 and 0064b0e8, two texts changed
+0064b0e8	007dee08	the same table (272 bytes: numbers and texts), at this place only
+0064b1f8	007def18	the same table (80 bytes: numbers and texts), at this place only
+0064b248	007def68	the same table (48 bytes: numbers and texts), at this place only
+0064db28	007d7b4c	as far from 007d7b50 as in 1.5.1.2, the same bytes
+0064db34	007d7b58	as far from 007d7b54 and 007d7b5c as in 1.5.1.2, the same bytes
+0064db54	007d7b74	as far from 007d7b80 as in 1.5.1.2, the same bytes
+0064db58	007d7b78	as far from 007d7b80 as in 1.5.1.2, the same bytes
+0064db5c	007d7b7c	as far from 007d7b80 as in 1.5.1.2, the same bytes
+0064db60	007d7b80	the same 20 bytes, at this place only
+0064db74	007d7b94	as far from 007d7b80 as in 1.5.1.2, the same bytes
+0064db78	007d7b98	as far from 007d7b80 as in 1.5.1.2, the same bytes
+0064db7c	007d7b9c	as far from 007d7b80 as in 1.5.1.2, the same bytes
+0064ddf8	007dc4a4	as far from 007dc4a4 as in 1.5.1.2, the same bytes
+0064f5f8	007d85b8	the same table (320 bytes: numbers and texts), at this place only
+0064f720	007d86f8	the same table (48 bytes: numbers and texts), at this place only
+0064f750	007d8728	the same table (56 bytes: numbers and texts), at this place only
+0064f788	007d8760	by reading: between 0064f750 and 0064f7b0, one text changed
+0064f7b0	007d8788	the same table (24 bytes: numbers and texts), at this place only
+006509cc	0075de54	the first text of the table, 1.000000; the initializer at 00749b10 names all 102, each in front of the one before
+v1512_0067f450	0075b3a0	by reading: the four constants of the common header stand together there (and at 00767f10)
+v1512_006be018	007d3480	the same 72 bytes, at this place only
+v1512_006c04ec	007d3218	the same 160 bytes, at this place only
+v1512_006c3648	007d4f48	the same table (108 bytes: numbers and texts), at this place only
+v1512_006c3a3c	007d5018	as far from 007d5018 as in 1.5.1.2, the same bytes
+v1512_006c5524	007d9188	as far from 007d9184 as in 1.5.1.2, the same bytes
+v1512_006cbeb0	007de7c0	the same 72 bytes, at this place only
+v1512_006cbef8	007de808	the same 72 bytes, at this place only
+v26_0066debc	007d44b4	as far from 007d44a8 as in 1.5.1.2, the same bytes
+v26_006741d0	007db1e4	as far from 007db1e0 and 007db1f4 as in 1.5.1.2, on both sides
+v26_006741d4	007db1e8	as far from 007db1e0 and 007db1f4 as in 1.5.1.2, on both sides
+v26_006741d8	007db1ec	as far from 007db1e0 and 007db1f4 as in 1.5.1.2, on both sides
+v26_006741dc	007db1f0	as far from 007db1e0 and 007db1f4 as in 1.5.1.2, on both sides
+v26_006741e4	007db1f8	as far from 007db1f4 and 007db1fc as in 1.5.1.2, on both sides
+v26_006792cc	007d8354	as far from 007d8350 as in 1.5.1.2, the same bytes
+v26_006792f8	007d8288	by reading: the table the constructor 006076b0 hands on; the numbers are the same
+00648f30	007d9694	by reading: 00646450 reads it
+00648f34	007e77ec	by reading: 00646450 reads it
+v26_006724b4	007dbe60	by reading: 005af1a0 writes it
+v26_00642284	0075f2dc	by its value, which the code has as a number, right in front of the first table of its object
+v26_0063db48	00758658	by reading: the constructor 004eb8e0 reads the three sizes there
+v1522_007523c8	007523c8	the constant of a class, in front of the first text of its object

@@ -1,0 +1,3 @@
+# Parts of c1xx.dll's .text that are data
+50201000 502428c0   # import address table, strings, tables, handlers
+5040e1f0 50412bb5   # exception tables, import descriptors and names, exports

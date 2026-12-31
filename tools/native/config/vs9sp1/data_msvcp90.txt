@@ -1,0 +1,3 @@
+# Parts of msvcp90.dll's .text that are data
+78481000 78484c35   # import address table, strings, tables, handlers
+784be860 785042bc   # exception tables, import descriptors and names, exports

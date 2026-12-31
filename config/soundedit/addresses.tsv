@@ -1,0 +1,701 @@
+# 1.0.0.4 address	address in soundedit	kind	evidence  (tools/veraddr.py; functions are in pairs.txt)
+00425f20	00401f30	through	over 1.0.0.26, uncertain
+004a8c00	00402ff0	through	over 1.0.0.26, certain
+004a8c20	00403010	through	over 1.0.0.26, certain
+004a8c30	00403020	through	over 1.0.0.26, certain
+004a8c50	00403040	through	over 1.0.0.26, certain
+004ae620	00403800	through	over 1.0.0.26, certain
+004aea60	00403be0	through	over 1.0.0.26, certain
+004b0140	00404460	through	over 1.0.0.26, likely
+004b0350	00405630	through	over 1.0.0.26, certain
+004b0370	00405650	through	over 1.0.0.26, certain
+004b0380	00405660	through	over 1.0.0.26, certain
+004b03a0	00405680	through	over 1.0.0.26, certain
+004b04e0	00405700	through	over 1.0.0.26, certain
+004b0500	00405720	through	over 1.0.0.26, certain
+004b0510	00405730	through	over 1.0.0.26, certain
+004b0530	00405750	through	over 1.0.0.26, certain
+004b1ed0	00405780	through	over 1.0.0.26, certain
+004b1ef0	004057a0	through	over 1.0.0.26, certain
+004b1f00	004057b0	through	over 1.0.0.26, certain
+004b1f20	004057d0	through	over 1.0.0.26, certain
+004b2430	00405830	through	over 1.0.0.26, certain
+004b2450	00405850	through	over 1.0.0.26, certain
+004b2460	00405860	through	over 1.0.0.26, certain
+004b2480	00405880	through	over 1.0.0.26, certain
+004b38f0	004058e0	through	over 1.0.0.26, certain
+004b3910	00405900	through	over 1.0.0.26, certain
+004b4e00	00405cd0	through	over 1.0.0.26, certain
+004b4e20	00405cf0	through	over 1.0.0.26, certain
+004b4e30	00405d00	through	over 1.0.0.26, certain
+004b4e50	00405d20	through	over 1.0.0.26, certain
+004b5d20	00405d60	through	over 1.0.0.26, certain
+004b5d40	00405d80	through	over 1.0.0.26, certain
+004b5d50	00405d90	through	over 1.0.0.26, certain
+004b5d70	00405db0	through	over 1.0.0.26, certain
+004b6190	00405de0	through	over 1.0.0.26, certain
+004b61b0	00405e00	through	over 1.0.0.26, certain
+004bb410	00408570	through	over 1.0.0.26, certain
+004c0210	00408fc0	through	over 1.0.0.26, uncertain
+004c0610	00409e50	compiled	1 functions
+004c0750	00409c00	through	over 1.0.0.26, uncertain
+004c0c70	00409db0	hand	it writes the end of a line
+004c0cc0	00409e00	hand	it writes a comma
+004c0e00	00409ee0	compiled	3 functions
+004c1010	00409f30	through	over 1.0.0.26, certain
+004c1030	00409f50	through	over 1.0.0.26, certain
+004c1040	00409f60	through	over 1.0.0.26, certain
+004c1060	00409f80	through	over 1.0.0.26, certain
+004c87a0	0040a350	through	over 1.0.0.26, certain
+004c87c0	0040a370	through	over 1.0.0.26, certain
+004c87d0	0040a380	through	over 1.0.0.26, certain
+004c87f0	0040a3a0	through	over 1.0.0.26, certain
+004c8870	0040a8c0	through	over 1.0.0.26, certain
+004c8890	0040a8e0	through	over 1.0.0.26, certain
+004c88a0	0040a8f0	through	over 1.0.0.26, certain
+004c88c0	0040a910	through	over 1.0.0.26, certain
+004c8a20	0040a9f0	through	over 1.0.0.26, certain
+004c8a40	0040aa10	through	over 1.0.0.26, certain
+004c8a50	0040aa20	through	over 1.0.0.26, certain
+004c8a70	0040aa40	through	over 1.0.0.26, certain
+004c8c60	0040aa50	through	over 1.0.0.26, certain
+004c8c80	0040aa70	through	over 1.0.0.26, certain
+004c8c90	0040aa80	through	over 1.0.0.26, certain
+004c8cb0	0040aaa0	through	over 1.0.0.26, certain
+004c8da0	00417390	told	an empty function: LINK folded it with 004db140
+004c9180	0040aab0	through	over 1.0.0.26, uncertain
+004c9200	0040aad0	through	over 1.0.0.26, certain
+004c9220	0040aaf0	through	over 1.0.0.26, certain
+004c9310	0040abe0	through	over 1.0.0.26, certain
+004c9330	0040ac00	through	over 1.0.0.26, certain
+004c9340	00403440	through	over 1.0.0.26, uncertain
+004c9370	0040ac10	through	over 1.0.0.26, certain
+004c9390	0040ac30	through	over 1.0.0.26, certain
+004c9630	0040aed0	through	over 1.0.0.26, uncertain
+004ca1f0	0040ba90	through	over 1.0.0.26, certain
+004ca730	0040c000	through	over 1.0.0.26, likely
+004ca9e0	0040c2b0	through	over 1.0.0.26, certain
+004caa10	0040c2e0	through	over 1.0.0.26, certain
+004caab0	0040c370	through	over 1.0.0.26, certain
+004caad0	0040c390	through	over 1.0.0.26, certain
+004caaf0	0040c3b0	through	over 1.0.0.26, certain
+004cab00	0040c3c0	through	over 1.0.0.26, certain
+004cab20	0040c3e0	through	over 1.0.0.26, certain
+004cac40	0040c4f0	through	over 1.0.0.26, likely
+004cb620	0040ce50	through	over 1.0.0.26, certain
+004cba40	0040d250	through	over 1.0.0.26, certain
+004cba60	0040d270	through	over 1.0.0.26, uncertain
+004cdbd0	0040d290	through	over 1.0.0.26, certain
+004cdbf0	0040d2b0	through	over 1.0.0.26, certain
+004cdc00	0040d2c0	through	over 1.0.0.26, certain
+004cdc20	0040d2e0	through	over 1.0.0.26, certain
+004cdc30	0040d2f0	through	over 1.0.0.26, uncertain
+004ceb10	0040d4c0	through	over 1.0.0.26, likely
+004cecd0	0040d4e0	through	over 1.0.0.26, certain
+004cecf0	0040d500	through	over 1.0.0.26, certain
+004ced00	0040d510	through	over 1.0.0.26, certain
+004ced20	0040d530	through	over 1.0.0.26, certain
+004d4da0	0040fc30	through	over 1.0.0.26, certain
+004d4dc0	0040fc50	through	over 1.0.0.26, certain
+004d4dd0	0040fc60	through	over 1.0.0.26, certain
+004d4df0	0040fc80	through	over 1.0.0.26, certain
+004d4e10	004100b0	through	over 1.0.0.26, uncertain
+004d6250	004100d0	through	over 1.0.0.26, certain
+004d6270	004100f0	through	over 1.0.0.26, certain
+004d6280	00410100	through	over 1.0.0.26, certain
+004d62a0	00410120	through	over 1.0.0.26, certain
+004d62b0	00410130	through	over 1.0.0.26, uncertain
+004d65e0	004105f0	through	over 1.0.0.26, uncertain
+004d6600	00410610	through	over 1.0.0.26, certain
+004d6620	00410630	through	over 1.0.0.26, certain
+004d6630	00410640	through	over 1.0.0.26, certain
+004d6650	00410660	through	over 1.0.0.26, certain
+004d76c0	004106b0	through	over 1.0.0.26, certain
+004d76e0	004106d0	through	over 1.0.0.26, certain
+004d76f0	004106e0	through	over 1.0.0.26, certain
+004d7710	00410700	through	over 1.0.0.26, certain
+004d7720	00410f20	through	over 1.0.0.26, uncertain
+004d7a30	004112c0	through	over 1.0.0.26, uncertain
+004d7a50	004112e0	through	over 1.0.0.26, certain
+004d7a70	00411300	through	over 1.0.0.26, certain
+004d7a80	00411310	through	over 1.0.0.26, certain
+004d7aa0	00411330	through	over 1.0.0.26, certain
+004d88c0	004117b0	through	over 1.0.0.26, certain
+004d88e0	004117d0	through	over 1.0.0.26, certain
+004d88f0	004117e0	through	over 1.0.0.26, certain
+004d8910	00411800	through	over 1.0.0.26, certain
+004d8950	00411dd0	through	over 1.0.0.26, likely
+004d89b0	00411e30	through	over 1.0.0.26, likely
+004d8ad0	004121c0	through	over 1.0.0.26, uncertain
+004d9250	00416620	through	over 1.0.0.26, certain
+004d9270	00416640	through	over 1.0.0.26, certain
+004d9280	00416650	through	over 1.0.0.26, certain
+004d92a0	00416670	through	over 1.0.0.26, certain
+004da7c0	-	gone	LINK dropped it: 00408570 returns another variable, 004bb410's
+004da880	00416a90	through	over 1.0.0.26, certain
+004da8a0	00416ab0	through	over 1.0.0.26, certain
+004da8b0	00416ac0	through	over 1.0.0.26, certain
+004da8d0	00416ae0	through	over 1.0.0.26, certain
+004da900	00416b10	through	over 1.0.0.26, certain
+004db140	00417390	through	over 1.0.0.26, certain
+004db860	00417a90	through	over 1.0.0.26, certain
+004db920	00417b50	through	over 1.0.0.26, likely
+004de020	00417ef0	through	over 1.0.0.26, certain
+004de040	00417f10	through	over 1.0.0.26, certain
+004de050	00417f20	through	over 1.0.0.26, certain
+004de070	00417f40	through	over 1.0.0.26, certain
+004e5730	004193b0	through	over 1.0.0.26, certain
+004e5750	004193d0	through	over 1.0.0.26, certain
+004e5760	004193e0	through	over 1.0.0.26, certain
+004e5780	00419400	through	over 1.0.0.26, certain
+004e5840	00419b80	through	over 1.0.0.26, certain
+004e5860	00419ba0	through	over 1.0.0.26, certain
+004e5870	00419bb0	through	over 1.0.0.26, certain
+004e5890	00419bd0	through	over 1.0.0.26, certain
+004e70b0	0041a220	through	over 1.0.0.26, certain
+004e70d0	0041a240	through	over 1.0.0.26, certain
+004e70e0	0041a250	through	over 1.0.0.26, certain
+004e7100	0041a270	through	over 1.0.0.26, certain
+004e7d30	0041a2a0	through	over 1.0.0.26, certain
+004e7f30	0041a2d0	through	over 1.0.0.26, certain
+004e8270	0041a320	through	over 1.0.0.26, certain
+005035f0	00410de0	through	over 1.0.0.26, certain
+0050cf90	00418240	through	over 1.0.0.26, certain
+005126f0	00412af0	through	over 1.0.0.26, certain
+00512700	00412b00	through	over 1.0.0.26, certain
+00512f80	00413380	through	over 1.0.0.26, certain
+00523cd0	00420610	through	over 1.0.0.26, certain
+00523cf0	00420630	through	over 1.0.0.26, certain
+005244a0	004167b0	through	over 1.0.0.26, certain
+005244f0	004167f0	through	over 1.0.0.26, likely
+00524500	00416800	through	over 1.0.0.26, certain
+00524540	00416840	through	over 1.0.0.26, certain
+005245b0	004168b0	through	over 1.0.0.26, certain
+005245e0	00402a60	through	over 1.0.0.26, likely
+005245f0	004168e0	through	over 1.0.0.26, likely
+00524600	004168f0	through	over 1.0.0.26, certain
+00524630	00416920	through	over 1.0.0.26, certain
+005246e0	004169d0	through	over 1.0.0.26, certain
+00524740	00416a30	through	over 1.0.0.26, likely
+00524770	00416a60	through	over 1.0.0.26, likely
+00533230	00421d90	through	over 1.0.0.26, uncertain
+00533b70	00421e10	through	over 1.0.0.26, certain
+00533b90	00421e30	through	over 1.0.0.26, certain
+0053e8f0	00424440	through	over 1.0.0.26, uncertain
+0053e910	00424460	through	over 1.0.0.26, certain
+0053ea60	004245b0	through	over 1.0.0.26, likely
+0053ea80	004245d0	through	over 1.0.0.26, certain
+0053eaa0	004245f0	through	over 1.0.0.26, certain
+0053eab0	00424600	through	over 1.0.0.26, certain
+0053ead0	00424620	through	over 1.0.0.26, certain
+0053eae0	00424630	through	over 1.0.0.26, uncertain
+0053f2a0	00424ca0	through	over 1.0.0.26, uncertain
+0053f2c0	004253b0	through	over 1.0.0.26, uncertain
+0053f340	004253c0	through	over 1.0.0.26, likely
+0053fd10	00425600	through	over 1.0.0.26, certain
+0053fd30	00425620	through	over 1.0.0.26, uncertain
+0053fe50	00425790	through	over 1.0.0.26, likely
+00577390	00402f70	through	over 1.0.0.26, certain
+005864b0	00424e50	through	over 1.0.0.26, likely
+00592e00	004248f0	through	over 1.0.0.26, uncertain
+005980a0	00426940	through	over 1.0.0.26, likely
+005a0400	00403c40	through	over 1.0.0.26, likely
+005a0430	00403c70	through	over 1.0.0.26, likely
+005ca070	004031f0	through	over 1.0.0.26, likely
+005ea630	00431c50	library	the one row of its name
+005ea704	0042c548	library	the one row of its name
+005eaa65	0042c9de	library	the one row of its name
+005eaab0	0042ca19	library	the one row of its name
+005eaad9	0042ca42	library	the one row of its name
+005eab47	0042cab0	library	the one row of its name
+005eab83	0042cae1	library	the one row of its name
+005eaba5	0042cb03	library	the one row of its name
+005eabbd	0042cb1b	library	the one row of its name
+005eac70	0042cd30	library	the one row of its name
+005eb010	0042cd90	library	the one row of its name
+005eb0b5	0042ce35	library	the one row of its name
+005eb1e8	0042cf58	library	the one row of its name
+005eb2d5	0042d045	library	the one row of its name
+005eb2f8	0042d068	library	the one row of its name
+005eb400	0042d220	library	the one row of its name
+005eb4ac	0042d2cc	library	the one row of its name
+005eb541	0042d2f5	library	the one row of its name
+005eb5a2	0042d356	library	the one row of its name
+005ebc48	0042d36b	library	the one row of its name
+005ebccd	0042d3f0	library	the one row of its name
+005ebd2a	0042d44d	library	the one row of its name
+005ebe12	0042d535	library	the one row of its name
+005ec002	0042d725	library	the one row of its name
+005ec240	0042d963	library	the one row of its name
+005ec2b3	0042d9d6	library	the one row of its name
+005ec4da	0042db92	library	the one row of its name
+005ec802	0042de61	library	the one row of its name
+005ec863	0042dec2	library	the one row of its name
+005ec8fe	0042df5d	library	the one row of its name
+005ecab1	0042e110	library	the one row of its name
+005ecb5b	0042e1ba	library	the one row of its name
+005ecbb8	0042e217	library	the one row of its name
+005ecc6c	0042e2b5	library	the one row of its name
+005ece02	0042e44b	library	the one row of its name
+005ece2c	0042e475	library	the one row of its name
+005ed057	0042e6a0	library	the one row of its name
+005ed080	0042e6d0	library	the one row of its name
+005ed0cc	0042e71c	library	the one row of its name
+005ed13e	0042e770	library	the one row of its name
+005ed151	0042e783	library	the one row of its name
+005ed264	0042e7ea	library	the one row of its name
+005ed2dd	0042e84b	library	the one row of its name
+005ed340	004312d0	library	the one row of its name
+005ed3c4	00430029	library	the one row of its name
+005ed4dc	0042e8a1	library	the one row of its name
+005edc1d	0042efe2	library	the one row of its name
+005edc52	0042f017	library	the one row of its name
+005edc83	0042f048	library	the one row of its name
+005edcc8	0042f08d	library	the one row of its name
+005edce6	00430141	library	the one row of its name
+005edcf8	00430153	library	the one row of its name
+005edd36	00430191	library	the one row of its name
+005edd5f	004301ba	library	the one row of its name
+005eddb9	00430214	library	the one row of its name
+005ede07	00430262	library	the one row of its name
+005ede1f	0043027a	library	the one row of its name
+005ede5d	004302b8	library	the one row of its name
+005edebe	00430319	library	the one row of its name
+005edf80	004303db	library	the one row of its name
+005edfd5	00430430	library	the one row of its name
+005ee07c	004304d7	library	the one row of its name
+005ee10f	0043056a	library	the one row of its name
+005ee160	004305bb	library	the one row of its name
+005ee185	0042f0ab	library	the one row of its name
+005ee1fa	004310a3	library	the one row of its name
+005ee240	004310e9	library	the one row of its name
+005ee25e	0042f493	library	the one row of its name
+005ee32c	0042f4cf	library	the one row of its name
+005ee36a	0042f50d	library	the one row of its name
+005ee395	0042f538	library	the one row of its name
+005ee6c0	0042f863	library	the one row of its name
+005ee9c9	0042fb6c	library	the one row of its name
+005eea7a	0042fc1d	library	the one row of its name
+005eeb75	0042fd18	library	the one row of its name
+005ef26b	00430e54	library	the one row of its name
+005eff6b	0042f154	library	the one row of its name
+005eff96	0042f17f	library	the one row of its name
+005f0072	0042f25b	library	the one row of its name
+005f01e2	0042f3cb	library	the one row of its name
+005f04aa	0043000e	library	the one row of its name
+005f04c5	004305e0	library	the one row of its name
+005f0603	0043071e	library	the one row of its name
+005f063d	00430758	library	the one row of its name
+005f0695	004307b0	library	the one row of its name
+005f074e	00430869	library	the one row of its name
+005f07e7	00430902	library	the one row of its name
+005f099b	00430ab6	library	the one row of its name
+005f0acd	00430cc8	library	the one row of its name
+005f0b06	00430d01	library	the one row of its name
+005f0c8a	00431107	library	the one row of its name
+005f0d20	0042f120	library	the one row of its name
+005f0d5c	00431194	library	the one row of its name
+005f0dcb	00431203	library	the one row of its name
+005f0e96	00431691	library	the one row of its name
+005f0fe0	00431354	library	the one row of its name
+005fe030	00434320	through	over 1.0.0.26, certain
+005fe050	00434340	through	over 1.0.0.26, certain
+005fe060	00434350	through	over 1.0.0.26, certain
+005fe080	00434370	through	over 1.0.0.26, certain
+005fe6a0	00434440	through	over 1.0.0.26, certain
+005fe6c0	00434460	through	over 1.0.0.26, certain
+005fe6d0	00434470	through	over 1.0.0.26, certain
+005fe6f0	00434490	through	over 1.0.0.26, certain
+00614098	00436120	through	over 1.0.0.26, votes 4/4
+0061409c	004360f0	through	over 1.0.0.26, votes 4/4
+006140cc	004360d8	through	over 1.0.0.26, votes 1/1
+00614794	004370cc	through	over 1.0.0.26, votes 2/2
+006147a8	00437120	through	over 1.0.0.26, votes 8/8
+00615168	00436d38	through	over 1.0.0.26, votes 3/3
+00615170	004365e0	through	over 1.0.0.26, votes 5/5
+00615ad0	00437130	through	over 1.0.0.26, votes 3/3
+0061757c	00436818	through	over 1.0.0.26, votes 2/2
+00617df0	004380a0	through	over 1.0.0.26, votes 1/1
+006185a0	00438850	between	00617df0 and 00618770
+006185b0	00438860	between	00617df0 and 00618770
+006185d0	00438880	between	00617df0 and 00618770
+006185e0	00438890	between	00617df0 and 00618770
+006185f0	004388a0	between	00617df0 and 00618770
+00618660	00438910	between	00617df0 and 00618770
+00618670	00438920	between	00617df0 and 00618770
+006186d0	00438980	between	00617df0 and 00618770
+00618730	004389e0	between	00617df0 and 00618770
+00618770	00438a20	through	over 1.0.0.26, votes 1/1
+00618790	00438a40	through	over 1.0.0.26, votes 1/1
+00619858	00436b28	through	over 1.0.0.26, votes 3/3
+0061989c	00436b6c	through	over 1.0.0.26, votes 3/3
+00619fbc	0043660c	through	over 1.0.0.26, votes 2/2
+0061a1b8	004366dc	through	over 1.0.0.26, votes 1/1
+0061b328	00436d6c	through	over 1.0.0.26, votes 2/2
+0061b3ac	00436e08	through	over 1.0.0.26, votes 2/2
+0061b508	00436cd4	through	over 1.0.0.26, votes 2/2
+0061b600	00436ce8	through	over 1.0.0.26, votes 3/3
+0061b684	00436874	through	over 1.0.0.26, votes 2/2
+0061c1d0	00437164	through	over 1.0.0.26, votes 2/2
+0061c274	0043726c	through	over 1.0.0.26, votes 2/2
+0061c298	00437290	through	over 1.0.0.26, votes 2/2
+0061d60c	004371a4	through	over 1.0.0.26, votes 2/2
+0061d61c	004371b4	through	over 1.0.0.26, votes 1/1
+0061e66c	004372d8	through	over 1.0.0.26, votes 3/3
+0061e674	004372e0	through	over 1.0.0.26, votes 3/3
+0061e67c	004372e8	through	over 1.0.0.26, votes 5/5
+0061e694	00437300	through	over 1.0.0.26, votes 3/3
+0061e6cc	00437338	through	over 1.0.0.26, votes 3/3
+0061e708	00437374	through	over 1.0.0.26, votes 3/3
+0061e710	0043737c	through	over 1.0.0.26, votes 3/3
+0061e718	00437384	through	over 1.0.0.26, votes 5/5
+0061e730	0043739c	through	over 1.0.0.26, votes 3/3
+0061e768	004373d4	through	over 1.0.0.26, votes 3/3
+0061e7ac	00437414	through	over 1.0.0.26, votes 2/2
+0061e7f0	00437458	through	over 1.0.0.26, votes 4/4
+0061e804	0043746c	through	over 1.0.0.26, votes 1/1
+0061e838	00437480	through	over 1.0.0.26, votes 2/2
+0061e840	00437488	through	over 1.0.0.26, votes 4/4
+0061e848	00437490	through	over 1.0.0.26, votes 2/2
+0061e868	004374b0	through	over 1.0.0.26, votes 5/5
+0061e878	004374c0	through	over 1.0.0.26, votes 2/2
+0061e8d0	00437508	through	over 1.0.0.26, votes 2/2
+0061e8d8	00437510	through	over 1.0.0.26, votes 2/2
+0061e8e4	0043751c	through	over 1.0.0.26, votes 3/3
+0061e900	00437538	through	over 1.0.0.26, votes 2/2
+0061e934	004375a8	through	over 1.0.0.26, votes 1/1
+0061e958	004374ec	through	over 1.0.0.26, votes 2/2
+0061e968	00437568	through	over 1.0.0.26, votes 2/2
+0061e998	00437598	through	over 1.0.0.26, votes 2/2
+0061e9a8	004375a8	through	over 1.0.0.26, votes 1/1
+0061e9d0	004375b8	through	over 1.0.0.26, votes 2/2
+0061e9f0	004375c8	through	over 1.0.0.26, votes 2/2
+0061ea38	0043765c	through	over 1.0.0.26, votes 1/1
+0061ea90	00437664	through	over 1.0.0.26, votes 3/3
+00641bb0	0043d798	through	over 1.0.0.26, votes 2/2
+006442e4	0043d66c	through	over 1.0.0.26, votes 2/2
+00647298	0043dd38	through	over 1.0.0.26, votes 2/2
+00647370	0043de10	through	over 1.0.0.26, votes 2/2
+00648f40	0043daec	through	over 1.0.0.26, votes 6/6
+006492b8	0043f5ac	data	hand: four numbers in a row, 006492b8 to 006492c4
+006492bc	0043f5b0	data	hand: four numbers in a row, 006492b8 to 006492c4
+006492c0	0043f5b4	through	over 1.0.0.26, votes 1/1
+006492c4	0043f5b8	through	over 1.0.0.26, votes 1/1
+00649648	00444580	through	over 1.0.0.26, votes 1/1
+00649ccc	0043f4a8	data	votes 1/1
+00649d08	0043f4e4	through	over 1.0.0.26, votes 1/1
+00649f3c	0043ee70	through	over 1.0.0.26, votes 1/1
+0064a048	0043f64c	data	votes 1/1
+0064a264	0043f868	through	over 1.0.0.26, votes 2/2
+0064a480	0043fa84	data	votes 2/2
+0064a69c	0043fca0	between	0064a480 and 0064a8c0
+0064a8b8	0043febc	between	0064a480 and 0064a8c0
+0064a8c0	0043fec4	data	votes 1/1
+0064a8d0	0043fed4	through	over 1.0.0.26, votes 1/1
+0064bca4	00440000	through	over 1.0.0.26, votes 3/3
+0064bca8	00440004	through	over 1.0.0.26, votes 2/2
+0064bcac	00440008	through	over 1.0.0.26, votes 2/2
+0064bcb0	0044000c	through	over 1.0.0.26, votes 2/2
+0064bcb4	00440010	through	over 1.0.0.26, votes 2/2
+0064bcb8	00440014	through	over 1.0.0.26, votes 3/3
+0064bcbc	00440018	through	over 1.0.0.26, votes 1/1
+0064bcc0	0044001c	through	over 1.0.0.26, votes 1/1
+0064ccc0	0044101c	through	over 1.0.0.26, votes 2/2
+0064cdc0	0044111c	through	over 1.0.0.26, votes 2/2
+0064cec0	0044121c	through	over 1.0.0.26, votes 2/2
+0064cfc0	0044131c	through	over 1.0.0.26, votes 1/1
+0064cfc4	00441320	through	over 1.0.0.26, votes 10/10
+0064dfd8	00442ed8	through	over 1.0.0.26, votes 1/1
+0064e008	00442f08	through	over 1.0.0.26, votes 1/1
+0064fa30	00442fa8	through	over 1.0.0.26, votes 1/1
+0064fb48	004430c0	through	over 1.0.0.26, votes 2/2
+0064fb78	004430f0	through	over 1.0.0.26, votes 1/1
+0064fc10	00442ed8	compiled	1 functions
+0064fc40	00442f08	compiled	1 functions
+0064fc68	00442f30	through	over 1.0.0.26, votes 1/1
+0064fc98	00442f60	through	over 1.0.0.26, votes 1/1
+00652500	00443608	data	votes 5/5
+006544d4	00445618	through	over 1.0.0.26, votes 4/4
+00654540	00445610	data	votes 3/3
+00654858	00444981	through	over 1.0.0.26, votes 2/2
+006548f0	0044561c	through	over 1.0.0.26, votes 47/47
+00655204	00445610	data	votes 4/4
+00656478	00445614	data	votes 2/2
+00656498	00444988	through	over 1.0.0.26, votes 2/2
+006564e0	00445610	through	over 1.0.0.26, votes 1/1
+006564e8	00445610	through	over 1.0.0.26, votes 6/6
+006564ec	00445614	through	over 1.0.0.26, votes 2/2
+00656508	00445610	through	over 1.0.0.26, votes 11/11
+00656510	00445610	through	over 1.0.0.26, votes 13/13
+0065657c	00445a41	through	over 1.0.0.26, votes 2/2
+00656781	00445a48	through	over 1.0.0.26, votes 2/2
+006567b0	00445a78	through	over 1.0.0.26, votes 2/2
+00656888	0044561c	through	over 1.0.0.26, votes 1/1
+006568a8	00445e88	data	votes 2/2
+006568c4	00445a4c	data	votes 2/2
+006568d8	00445bc8	through	over 1.0.0.26, votes 4/4
+006569d8	00445cc8	through	over 1.0.0.26, votes 2/2
+006569dc	00445ccc	through	over 1.0.0.26, votes 64/64
+006569e0	00445cd0	through	over 1.0.0.26, votes 2/2
+006569e4	00445cd4	through	over 1.0.0.26, votes 3/3
+00656d14	00445e88	through	over 1.0.0.26, votes 13/13
+00656d18	00487ec0	through	over 1.0.0.26, votes 2/2
+00656d20	00487ec8	through	over 1.0.0.26, votes 2/2
+00656d54	00445dec	through	over 1.0.0.26, votes 3/3
+00656d68	00445e18	through	over 1.0.0.26, votes 19/19
+00656d80	00445e30	through	over 1.0.0.26, votes 5/5
+00656d84	00445e34	through	over 1.0.0.26, votes 31/31
+00656d90	00445e40	through	over 1.0.0.26, votes 19/19
+00656da0	00445e50	through	over 1.0.0.26, votes 2/2
+00656da4	00445e54	through	over 1.0.0.26, votes 23/23
+00656da8	00445e58	through	over 1.0.0.26, votes 8/8
+00656dac	00445e5c	through	over 1.0.0.26, votes 4/4
+00656db0	00445e60	through	over 1.0.0.26, votes 39/39
+00656df8	00486b38	through	over 1.0.0.26, votes 8/8
+00656e00	00486b40	through	over 1.0.0.26, votes 7/7
+00656e04	00486b44	through	over 1.0.0.26, votes 7/7
+00656e08	00486b48	through	over 1.0.0.26, votes 5/5
+00656e18	00486b58	through	over 1.0.0.26, votes 7/7
+00656e1c	00486b5c	between	00656e18 and 00656e20
+00656e20	00486b60	through	over 1.0.0.26, votes 8/8
+00656e24	00446264	through	over 1.0.0.26, votes 8/8
+0066d730	0045cb70	between	00656e24 and 00676e28
+0066d734	0045cb74	between	00656e24 and 00676e28
+0066d738	0045cb78	between	00656e24 and 00676e28
+0066debc	0045d2fc	between	00656e24 and 00676e28
+00670424	0045f864	between	00656e24 and 00676e28
+00670434	0045f874	between	00656e24 and 00676e28
+00671ad0	00460f10	between	00656e24 and 00676e28
+00671ad4	00460f14	between	00656e24 and 00676e28
+00671ad8	00460f18	between	00656e24 and 00676e28
+00671b58	00460f98	between	00656e24 and 00676e28
+006724b4	004618f4	between	00656e24 and 00676e28
+00674088	004634c8	between	00656e24 and 00676e28
+006741cc	0046360c	between	00656e24 and 00676e28
+006741d0	00463610	between	00656e24 and 00676e28
+006741d4	00463614	between	00656e24 and 00676e28
+006741d8	00463618	between	00656e24 and 00676e28
+006741dc	0046361c	between	00656e24 and 00676e28
+006741e0	00463620	between	00656e24 and 00676e28
+006741e4	00463624	between	00656e24 and 00676e28
+006741e8	00463628	between	00656e24 and 00676e28
+006741ec	0046362c	between	00656e24 and 00676e28
+006741f0	00463630	between	00656e24 and 00676e28
+006741f4	00463634	between	00656e24 and 00676e28
+006755d0	00464a10	between	00656e24 and 00676e28
+006755e8	00464a28	between	00656e24 and 00676e28
+006756e8	00464b28	between	00656e24 and 00676e28
+00676e28	00466268	through	over 1.0.0.26, votes 8/8
+00696e34	00446194	through	over 1.0.0.26, votes 10/10
+00696e38	00446174	through	over 1.0.0.26, votes 2/2
+00696e44	0044624c	through	over 1.0.0.26, votes 1/1
+00696e48	00446250	through	over 1.0.0.26, votes 5/5
+00696e54	00487004	told	its file's other variables stand around it there
+00696e68	00487018	through	over 1.0.0.26, votes 1/1
+00696e6c	0048701c	told	its file's other variables stand around it there
+00696e74	00446218	through	over 1.0.0.26, votes 1/1
+00696e78	0044621c	through	over 1.0.0.26, votes 1/1
+00696e7c	00446220	through	over 1.0.0.26, votes 1/1
+00696e84	00446228	between	00696e7c and 00696e8c
+00696e88	0044622c	between	00696e7c and 00696e8c
+00696e8c	00446230	through	over 1.0.0.26, votes 1/1
+00696e90	00446234	through	over 1.0.0.26, votes 13/13
+00696e94	00446238	through	over 1.0.0.26, votes 4/4
+00696fd0	00445fc8	through	over 1.0.0.26, votes 2/2
+00696fe8	00445fe0	between	00696fd0 and 00697138
+006970e8	004460e0	between	00696fd0 and 00697138
+006970ec	004460e4	between	00696fd0 and 00697138
+00697138	00446130	through	over 1.0.0.26, votes 3/3
+0069713c	00446134	through	over 1.0.0.26, votes 2/2
+00697140	00446138	through	over 1.0.0.26, votes 2/2
+00697174	004461b4	through	over 1.0.0.26, votes 1/1
+0069717c	004461bc	between	00697174 and 00697184
+00697180	004461c0	between	00697174 and 00697184
+00697184	004461c4	through	over 1.0.0.26, votes 3/3
+00697188	004461c8	through	over 1.0.0.26, votes 2/2
+0069718c	004461cc	through	over 1.0.0.26, votes 1/1
+00697190	004461d0	between	0069718c and 00697194
+00697194	004461d4	through	over 1.0.0.26, votes 1/1
+006971bc	0044617c	through	over 1.0.0.26, votes 1/1
+006971c0	00446180	through	over 1.0.0.26, votes 6/6
+006971c4	00446184	between	006971c0 and 006971c8
+006971c8	00446188	through	over 1.0.0.26, votes 3/3
+006971cc	0044618c	through	over 1.0.0.26, votes 4/4
+006971d0	00446190	through	over 1.0.0.26, votes 2/2
+006971d4	00446194	through	over 1.0.0.26, votes 10/10
+006971ee	004461f2	between	006971ed and 006971f0
+00697250	00445e90	through	over 1.0.0.26, votes 19/19
+00697254	00445e94	through	over 1.0.0.26, votes 14/14
+00697268	00486d80	through	over 1.0.0.26, votes 2/2
+0069726c	00486d84	through	over 1.0.0.26, votes 4/4
+00697280	00486270	through	over 1.0.0.26, votes 1/1
+00697284	00486274	through	over 1.0.0.26, votes 1/1
+00697288	00486278	between	00697284 and 00697290
+0069728c	0048627c	between	00697284 and 00697290
+00697290	00486280	through	over 1.0.0.26, votes 3/3
+006972a0	00486290	between	00697290 and 006972b0
+006972b0	004862a0	data	votes 2/2
+006972cc	004862bc	between	006972c9 and 006972ec
+006972ec	004862dc	through	over 1.0.0.26, votes 4/4
+0069730c	004862fc	between	006972f8 and 00697b10
+00697b0c	00486afc	between	006972f8 and 00697b10
+00697b10	00486b00	through	over 1.0.0.26, votes 2/2
+00697b14	00486b04	through	over 1.0.0.26, votes 6/6
+00697b18	00486b08	between	00697b14 and 00697b2c
+00697b1c	00486b0c	between	00697b14 and 00697b2c
+00697b20	00486b10	between	00697b14 and 00697b2c
+00697b24	00486b14	between	00697b14 and 00697b2c
+00697b28	00486b18	between	00697b14 and 00697b2c
+00697b2c	00486b1c	through	over 1.0.0.26, votes 2/2
+00697b5c	00486fe4	through	over 1.0.0.26, votes 1/1
+00697b7c	00445e70	through	over 1.0.0.26, votes 1/1
+00697b80	00445e74	through	over 1.0.0.26, votes 7/7
+00697b84	00445e78	through	over 1.0.0.26, votes 6/6
+00697b88	00445e7c	through	over 1.0.0.26, votes 9/9
+00697c24	0044616c	through	over 1.0.0.26, votes 1/1
+00697f84	004461a0	through	over 1.0.0.26, votes 5/5
+00697f9c	00486dac	between	00697f99 and 006981b8
+006989fc	00486fd4	through	over 1.0.0.26, votes 1/1
+00698a14	00486d98	through	over 1.0.0.26, votes 2/2
+00698a6c	00487460	through	over 1.0.0.26, votes 1/1
+00698c84	00442dd0	through	over 1.0.0.26, votes 1/1
+00698d98	00487305	through	over 1.0.0.26, votes 2/3
+00698dac	00487338	through	over 1.0.0.26, votes 1/1
+00698db0	00441d10	through	over 1.0.0.26, votes 1/1
+00698db4	00487314	through	over 1.0.0.26, votes 1/1
+00698db8	00487304	through	over 1.0.0.26, votes 2/3
+00698dbc	00487328	through	over 1.0.0.26, votes 1/1
+006fa874	00487304	data	votes 2/2
+006fa898	00487348	through	over 1.0.0.26, votes 6/6
+006fa8a0	00487350	through	over 1.0.0.26, votes 6/6
+006fa8a8	0048766c	through	over 1.0.0.26, votes 5/5
+006fa8b4	0048767c	through	over 1.0.0.26, votes 2/2
+006fa8bc	00487684	through	over 1.0.0.26, votes 2/2
+006fab44	00445610	through	over 1.0.0.26, votes 4/4
+006fab48	00445614	through	over 1.0.0.26, votes 2/2
+006fac48	0048767c	through	over 1.0.0.26, votes 9/9
+006fac60	0048766c	through	over 1.0.0.26, votes 2/2
+006fac68	00487674	through	over 1.0.0.26, votes 10/10
+006ffc04	00445e5c	data	votes 2/2
+006ffc08	00445e60	data	votes 4/4
+0070193e	00487ed0	through	over 1.0.0.26, votes 162/162
+004011b0	-	gone	another function stands there
+004b8940	-	gone	the program has its own
+004b9120	-	gone	the program has its own
+004c0c20	-	gone	its text is not in the program
+004c7310	-	gone	a class of the program stands there
+004c7380	-	gone	the program does not have it
+00524780	-	gone	the program does not have it
+v26_004247a0	00401330	later	paired, certain
+v26_004ccf10	00408fe0	later	paired, certain
+v26_004cd6b0	00409ca0	later	paired, certain
+v26_004cdb20	00409e50	later	paired, uncertain
+v26_004cdb40	00409e70	later	paired, certain
+v26_004cdbc0	00409ee0	later	paired, certain
+v26_004cdd00	00409ee0	hand	reads a number, one copy for all
+v26_004d15f0	004142a0	later	paired, uncertain
+v26_004d6570	0040be40	later	paired, certain
+v26_004df850	00407c30	later	paired, certain
+v26_004e0090	004081d0	later	paired, certain
+v26_004e0ef0	004078a0	later	paired, likely
+v26_004e2ab0	0040e7f0	later	paired, certain
+v26_004e2bb0	0040e8f0	later	paired, certain
+v26_004e2f20	0040ebc0	later	paired, certain
+v26_004e2f40	0040ebf0	later	paired, certain
+v26_004e2f70	0040ec20	later	paired, certain
+v26_004e8b40	004165c0	later	paired, uncertain
+v26_004f9250	0041aae0	hand	its caller calls it
+v26_00517bb0	0041be20	later	paired, certain
+v26_0051a270	00411000	later	paired, certain
+v26_0051a3a0	00411120	later	paired, certain
+v26_0051a3f0	00411170	later	paired, certain
+v26_0051a5a0	00411270	later	paired, likely
+v26_0051b1b0	0040feb0	later	paired, certain
+v26_0051b560	00412070	later	paired, certain
+v26_00539b50	004204c0	later	paired, certain
+v26_00539d00	004205c0	later	paired, uncertain
+v26_00548e20	004220a4	later	paired, certain
+v26_00548e26	004220aa	later	paired, certain
+v26_00548e2c	004220b0	later	paired, certain
+v26_00548e32	004220b6	later	paired, certain
+v26_00548e38	004220bc	later	paired, certain
+v26_00548e3e	004220c8	later	paired, certain
+v26_005bbf50	004056b0	later	paired, certain
+v26_005f4420	00403050	later	paired, likely
+v26_00601110	00426a70	later	paired, certain
+v26_00604781	004298ad	later	paired, certain
+v26_0060493d	00429951	later	paired, certain
+v26_00604b0c	00429a08	later	paired, certain
+v26_006050f2	0042a446	later	paired, certain
+v26_0060591c	004297a7	later	paired, certain
+v26_00606106	0042a81d	later	paired, certain
+v26_00606111	0042a828	later	paired, certain
+v26_00607af1	0042b15a	later	paired, certain
+v26_0060806d	0042bae1	later	paired, certain
+v26_00608170	0042c028	later	paired, certain
+v26_0061dfc0	00434410	later	paired, uncertain
+v26_0063f984	00436514	later	votes 4/4
+v26_006451c0	0043751c	later	votes 3/3
+v26_0067c260	00443608	later	votes 5/5
+v26_0067e230	00445618	later	votes 4/4
+v26_0067f9dc	00445abc	later	votes 1/1
+v26_006bfd40	00446138	later	votes 1/1
+v26_006bfd80	00446238	later	votes 4/4
+v26_006c013c	00486d98	later	votes 2/2
+v26_006c5b24	00445630	later	votes 2/2
+v26_004e2f60	0040ec10	later	by hand: the order of its object, the same bytes
+v26_004e2f00	0040eba0	later	by hand: the order of its object, the same bytes
+00503620	00410e10	through	by hand: the order of its object, the same bytes
+00524780	00416a70	through	by hand: the order of its object, the same bytes
+0064ab60	00441c00	through	by hand: the tables of names, in the order of the initializers
+00697bf4	00487330	through	by hand: the tables of names, in the order of the initializers
+0064ac20	00441cc0	through	by hand: the tables of names, in the order of the initializers
+00697bd8	00487314	through	by hand: the tables of names, in the order of the initializers
+0064ac38	00441cd8	through	by hand: the tables of names, in the order of the initializers
+00697bec	00487328	through	by hand: the tables of names, in the order of the initializers
+0064ac70	00441d10	through	by hand: the tables of names, in the order of the initializers
+00697bfc	00487338	through	by hand: the tables of names, in the order of the initializers
+0064acf8	00441d98	through	by hand: the tables of names, in the order of the initializers
+00697bdc	00487318	through	by hand: the tables of names, in the order of the initializers
+0064ad20	00441dc0	through	by hand: the tables of names, in the order of the initializers
+00697bf8	00487334	through	by hand: the tables of names, in the order of the initializers
+0064ad58	00441df8	through	by hand: the tables of names, in the order of the initializers
+00697bd0	0048730c	through	by hand: the tables of names, in the order of the initializers
+0064adb0	00441e50	through	by hand: the tables of names, in the order of the initializers
+00697bcc	00487308	through	by hand: the tables of names, in the order of the initializers
+0064ae28	00441ec8	through	by hand: the tables of names, in the order of the initializers
+00697c04	00487340	through	by hand: the tables of names, in the order of the initializers
+0064b018	004420b8	through	by hand: the tables of names, in the order of the initializers
+00697c00	0048733c	through	by hand: the tables of names, in the order of the initializers
+0064b050	004420f0	through	by hand: the tables of names, in the order of the initializers
+00697bd4	00487310	through	by hand: the tables of names, in the order of the initializers
+0064b098	00442138	through	by hand: the tables of names, in the order of the initializers
+00697be8	00487324	through	by hand: the tables of names, in the order of the initializers
+0064b0e8	00442188	through	by hand: the tables of names, in the order of the initializers
+00697c08	00487344	through	by hand: the tables of names, in the order of the initializers
+0064b1f8	00442298	through	by hand: the tables of names, in the order of the initializers
+00697bf0	0048732c	through	by hand: the tables of names, in the order of the initializers
+0064b248	004422e8	through	by hand: the tables of names, in the order of the initializers
+00697be4	00487320	through	by hand: the tables of names, in the order of the initializers
+004c3d20	00413c50	through	by hand: the order of its object, the same bytes
+004d2f61	00408e71	through	by hand: the order of its object, the same bytes
+v26_005922d0	00424380	later	by hand: the order of its object, the same bytes
+00698b70	00487564	through	by hand: read by src/soundedit/CommandLine.cpp
+0064d668	004417b8	through	by hand: 15 rows of 9, the functions of its rows
+0064d884	004419d4	through	by hand: 15 rows of 9, the functions of its rows
+00696ea0	00445e98	through	by hand: the variables of src/cglib/CYWinApp.cpp stand as in 1.0.0.4
+00696ec8	00445ec0	through	by hand: the variables of src/cglib/CYWinApp.cpp stand as in 1.0.0.4
+00696ed0	00445ec8	through	by hand: the variables of src/cglib/CYWinApp.cpp stand as in 1.0.0.4
+006493c0	0043f22c	through	by hand: the tables of src/cglib/CYWinApp.cpp
+0064940c	0043f278	through	by hand: the tables of src/cglib/CYWinApp.cpp
+00649458	0043f2c4	through	by hand: the tables of src/cglib/CYWinApp.cpp
+00648290	0043f47c	through	by hand: the data of src/cglib/CYStrTbl.cpp stand as in 1.0.0.4
+00648294	0043f480	through	by hand: the data of src/cglib/CYStrTbl.cpp stand as in 1.0.0.4
+0064829c	0043f488	through	by hand: the data of src/cglib/CYStrTbl.cpp stand as in 1.0.0.4
+006482a4	0043f490	through	by hand: the data of src/cglib/CYStrTbl.cpp stand as in 1.0.0.4
+00649aa8	0043f328	through	by hand: the data of src/cglib/CYLibDebugWindow.cpp stand as in 1.0.0.4
+00649ab8	0043f338	through	by hand: the data of src/cglib/CYLibDebugWindow.cpp stand as in 1.0.0.4
+00649ac8	0043f348	through	by hand: the data of src/cglib/CYLibDebugWindow.cpp stand as in 1.0.0.4
+00649ad8	0043f358	through	by hand: the data of src/cglib/CYLibDebugWindow.cpp stand as in 1.0.0.4
+00649ae8	0043f368	through	by hand: the data of src/cglib/CYLibDebugWindow.cpp stand as in 1.0.0.4
+00649af8	0043f378	through	by hand: the data of src/cglib/CYLibDebugWindow.cpp stand as in 1.0.0.4

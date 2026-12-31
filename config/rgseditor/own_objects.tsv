@@ -1,0 +1,77 @@
+# object (numbered in the order of the command line)	code start	the class whose tables of functions lie there, or the game's object whose file of src/ gives its functions (/EHsc)	file of src/  (INFERRED by reading: a border is the first function behind the last one of the class before; the border can be some small functions off)
+obj001_own	00401000	DialogEditSpecialSpawn	
+obj002_own	004021f0	DialogSteamWorkshopUpload	
+obj003_own	00405ea0	DialogSteamWorkshopUploadConfirm	
+obj004_own	00406190	DialogSteamWorkshopUploadProgress	
+obj005_own	004067e0	DialogUnsavedChanges	
+obj006_own	00406890	CErrorLogPane	
+obj007_own	004077a0	CCompiler	
+obj007_own_2	0040bfc0	CMainFrame	
+obj008_own	0040ece0	CMyMFCPropertyGridFileProperty	
+obj009_own	0040ee90	CProjectView	
+obj010_own	004149b0	RGSCommandLine	
+obj011_own	00414ba0	CRGSeditorApp	
+obj012_own	00416450	CRGSeditorDoc	
+obj013_own	00416580	CRGSeditorModDoc	
+obj014_own	00416f20	CRGSeditorQuestDoc	
+obj015_own	00418a00	CRGSeditorView	
+obj016_own	00419080	CCallResult@VCallbacks@RGSSteam@@USubmitItemUpdateResult_t@@	
+obj017_own	00419700	Thank_you@Define_the_symbol__ATL_MIXED	
+obj018_own	00419730	WorkshopItem	
+obj018_own_2	0041c790	DialogAddUnit	
+obj019_own	0041cf80	DialogAddUnitPattern	
+obj020_own	0041d320	DialogCannotDelete	
+obj021_own	0041e2d0	DialogCreateNew	
+obj022_own	0041ecb0	DialogDelete	
+obj023_own	0041ee50	DialogEditConstantValues	
+obj024_own	0041f580	DialogEditFeature	
+obj025_own	00420380	DialogEditForcePattern	
+obj026_own	004260d0	DialogEditLairs	
+obj027_own	00428f00	DialogEditLandscape	
+obj028_own	0042ad80	DialogEditMobject	
+obj029_own	0042c480	DialogEditPatch	
+obj030_own	0042d310	DialogEditPlayers	
+obj031_own	0042e020	CDialogEditQuestName	
+obj032_own	0042eaa0	DialogEditRegion	
+obj033_own	00430440	DialogEditSurface	
+obj034_own	00431840	DialogEditTerrain	
+obj035_own	00433870	DialogEditUnitPattern	
+obj036_own	00436cb0	DialogGetName	
+obj037_own	00436e70	DialogLoad	
+obj038_own	00436f20	DialogMessage	
+obj039_own	004370c0	DialogRegenerateQuestID	
+obj040_own	004371a0	DialogSaveOrNot	
+obj041_own	00437340	DialogSelectForce	
+obj042_own	004377a0	CProgressDlg	
+obj043_own	00437de0	1.5.2.24's obj021	BuildingRec
+obj043_2_own	0043a370	no code: the headers' data of one more file (a second set of numbers 005d6df0 and a second pointer 006147f8: MEASURED; which file: NOT KNOWN, the name is ours)	HeadersOnly_editor
+obj044_own	0043a370	1.5.2.24's obj182_2	ModFiles
+obj045_own	00440310	1.5.2.24's obj011	GS_ActionDescList
+obj046_own	00441720	1.5.2.24's obj012	BuildingDesc
+obj047_own	004441d0	1.5.2.24's obj039	game_io
+obj048_own	00444d40	1.5.2.24's obj146	GS_Level
+obj049_own	00446890	1.5.2.24's obj012_2	GS_OverlayDesc
+obj050_own	00446c40	1.5.2.24's obj179	game_setup
+obj050_own_2	00448a20	the three palettes	EditorPalettes
+obj051_own	00448c40	1.5.2.24's obj024	game_unit
+obj052_own	004492c0	1.5.2.24's obj012_3	GS_UnitDescList
+obj053_own	00449720	1.5.2.24's obj015	VehicleDesc
+obj054_own	0044c5a0	1.5.2.24's obj025	TerrainFeatureRec
+obj055_own	0044c870	1.5.2.24's obj179_2	GS_GlobalData
+obj056_own	0044ede0	1.5.2.24's obj019	ScriptAttributeNames
+obj057_own	0044ede0	1.5.2.24's obj026	GS_Player
+obj058_own	0044fa50	1.5.2.24's obj028	GSUnitDraw
+obj059_own	00450320	1.5.2.24's obj029	GSUnit
+obj060_own	00450540	1.5.2.24's obj030	GSUnitBounds
+obj061_own	00450820	1.5.2.24's obj031	gs_unitimg
+obj061_2_own	00450ba0	1.5.2.24's obj031_2	UnitManager
+obj062_own	00450c40	1.5.2.24's obj032	GSUnitActions
+obj063_own	00450ff0	1.5.2.24's obj187_2	UnitKinds
+obj064_own	004510d0	1.5.2.24's obj048	ScaleNumber
+obj065_own	004511d0	1.5.2.24's obj188_2	ModDefinition
+obj066_own	00453e20	1.5.2.24's obj188_4	ModsActive
+obj067_own	00456bf0	1.5.2.24's obj197	QuestData
+obj068_own	00462610	1.5.2.24's obj036	RewardFlagRec
+obj069_own	004628f0	1.5.2.24's obj178	MapSetup
+obj070_own	004695c0	1.5.2.24's obj041	SaveGameDescription
+obj071_own	0046a070	1.5.2.24's obj037	vehicles

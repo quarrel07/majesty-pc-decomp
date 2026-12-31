@@ -1,0 +1,1839 @@
+# 1.0.0.4 address	address in 1.0.0.26	kind	evidence  (tools/veraddr.py; functions are in pairs.txt)
+00426600	00425bb0	hand	rewritten function: the same slot of its class's vtable
+00431570	00432ca0	hand	rewritten function
+00431ee0	00432ca0	hand	rewritten function
+004333d0	0057c3a0	hand	rewritten function: the same slot of its class's vtable
+004333f0	0057c3c0	hand	rewritten function: the same slot of its class's vtable
+00472e40	00474750	hand	rewritten: the number is shown by a function of its own
+00494c30	00498340	hand	rewritten function: the same slot of its class's vtable
+00494c40	00498350	hand	rewritten function: the same slot of its class's vtable
+00499460	0049ce50	hand	rewritten; same place in the object, same strings
+00499640	0049cf90	hand	rewritten; same place in the object, same strings
+00499860	0049d150	hand	rewritten; same place in the object, same strings
+00499a40	0049d290	hand	rewritten; same place in the object, same strings
+004c5700	004e89c0	hand	rewritten function
+004c5fc0	004e1c80	hand	rewritten function: the same slot of its class's vtable
+004c5fd0	004e1c90	hand	rewritten function: the same slot of its class's vtable
+004c5fe0	004e1ca0	hand	rewritten function: the same slot of its class's vtable
+004c6030	004e1cf0	hand	rewritten function: the same slot of its class's vtable
+004c6170	004e1e30	hand	rewritten function: the same slot of its class's vtable
+004c65b0	004e2280	hand	rewritten function: the same slot of its class's vtable
+004c6b60	004e2750	hand	rewritten function: the same slot of its class's vtable
+004c6bf0	004e27e0	hand	rewritten function: the same slot of its class's vtable
+004c6c00	004e27f0	hand	rewritten function: the same slot of its class's vtable
+004c6ec0	004e2ab0	hand	rewritten function: the same slot of its class's vtable
+004c6f40	004e2b30	hand	rewritten function: the same slot of its class's vtable
+004d4290	004c3cc0	hand	first function of its object
+004d42b0	004c3ce0	hand	rewritten function
+004d4680	004c40b0	hand	rewritten function
+004d4c10	004c49b0	hand	rewritten function
+004d4d90	004c4b30	hand	rewritten function
+0054c6f0	005514b0	hand	the pairing had its twin elsewhere
+0054c700	005514c0	hand	the pairing had its twin elsewhere
+0054c730	005514f0	hand	the pairing had its twin elsewhere
+0054c760	00551520	hand	the pairing had its twin elsewhere
+00586f10	005a3e10	hand	the same bytes
+00587000	005a3f00	hand	the same bytes
+005873e0	005a3800	hand	the same bytes
+005874d0	005a38f0	hand	the same bytes
+005879b0	005a3330	hand	the same bytes
+00587aa0	005a3420	hand	the same bytes
+005a4c90	005c17d0	hand	gives the member itself
+005a4cd0	005c1800	hand	gives the member itself
+005ab4f0	005c7b20	hand	gives the member itself
+005ab510	005c7b30	hand	stands behind the getter
+005b12e0	005cf7e0	hand	rewritten function: the same class's vtable
+005b1570	005cf9e0	hand	rewritten function: the same place in its file
+005b19a0	005cfda0	hand	rewritten function: the same class's vtable
+005b1b50	005cff30	hand	rewritten function: the same place in its file
+005b6610	005d2b40	hand	gives the member itself
+005b6630	005d2b50	hand	stands behind the getter
+00591b50	005ad370	hand	rewritten; the pairing had its twin in the object after
+004622a0	004636d0	hand	rewritten: the number is shown by a function of its own
+004622f0	00463700	hand	the same but for the function before it
+0046e3c0	0046fcc0	hand	rewritten function (the vtable's slot 1)
+004dc900	004e0bb0	hand	rewritten function
+004de100	004e1430	hand	rewritten function
+004de2b0	004e15e0	hand	rewritten function
+004de2c0	004e15f0	hand	rewritten function
+004de2d0	004e1600	hand	rewritten function
+004de2e0	004e1610	hand	rewritten function
+004de2f0	004e1620	hand	rewritten function
+004de300	004e1630	hand	rewritten function
+004de310	004e1640	hand	rewritten function
+004de320	004e1650	hand	rewritten function
+004de330	004e1660	hand	rewritten function
+004de340	004e1670	hand	rewritten function
+004de360	004e1690	hand	rewritten function
+004de3b0	004e16e0	hand	rewritten function
+004de3d0	004e1700	hand	rewritten function
+004de3e0	004e1710	hand	rewritten function
+004de3f0	004e1720	hand	rewritten function
+004de400	004e1730	hand	rewritten function
+004de450	004e17a0	hand	rewritten function
+004de480	004e17d0	hand	rewritten function
+004de7b0	004edb30	hand	rewritten function
+004debe0	004edfa0	hand	rewritten function
+004e0d50	004f0210	hand	rewritten function: the same slot of the window's vtable
+004e0db0	004f0390	hand	rewritten function: the same slot of the window's vtable
+004e0e90	004f05b0	hand	rewritten function: the same slot of the window's vtable
+004e0f00	004f0670	hand	rewritten function: the same slot of the window's vtable
+004e8500	004f8bf0	hand	rewritten function
+004e8730	004f8e10	hand	rewritten function
+004e8960	004f9030	hand	rewritten function
+004f75f0	00509710	hand	rewritten function
+004f9ec0	0050c250	hand	rewritten function
+004fcff0	0050f370	hand	rewritten function
+004fd4d0	0050f830	hand	rewritten function
+00500d50	00514110	hand	rewritten function
+00500db0	00514170	hand	rewritten function
+00500f60	005144e0	hand	rewritten function
+00500fa0	00514530	hand	rewritten function
+00501000	00514590	hand	rewritten function
+00502850	004f4e60	hand	rewritten function
+00502870	004f4e80	hand	rewritten function
+00502880	004f4e90	hand	rewritten function
+005028a0	004f4eb0	hand	rewritten function
+005028b0	004f4ec0	hand	rewritten function
+00502a50	005156b0	hand	rewritten function
+00502a70	005156d0	hand	rewritten function
+00502a80	005156e0	hand	rewritten function
+00502aa0	00515700	hand	rewritten function
+00502ab0	00515710	hand	rewritten function
+00503ab0	0051a4f0	hand	rewritten function
+00503bd0	0051a650	hand	rewritten function
+00503d20	0051a8f0	hand	rewritten function
+00503d40	0051a810	hand	rewritten function
+00503d60	0051aa00	hand	rewritten function
+0050ab40	0051e5b0	hand	rewritten function
+0050abb0	0051e680	hand	rewritten function
+0050ac20	0051e750	hand	rewritten function
+0050aca0	0051e850	hand	rewritten function
+0050ad20	0051e950	hand	rewritten function
+0050ad80	0051e9f0	hand	rewritten function
+0050b2b0	0051efe0	hand	rewritten function
+0050b480	0051f1e0	hand	rewritten function
+00512c10	00527960	hand	rewritten function
+00512c50	005279a0	hand	rewritten function
+00522300	00537a40	hand	rewritten function
+00522360	00537ac0	hand	rewritten function
+005223a0	00537b30	hand	rewritten function
+00522420	00537bd0	hand	rewritten function
+005224c0	00537c70	hand	rewritten function
+00524750	0053a760	hand	rewritten function
+0053b3c0	005547b0	hand	rewritten function
+0053b3e0	005548b0	hand	rewritten function
+0053b440	005548e0	hand	rewritten function
+00541760	0055ae30	hand	rewritten function
+0054b0d0	00564b20	hand	rewritten function
+0054fa10	005a5e60	hand	rewritten function
+0054fb70	005a6000	hand	rewritten function
+0054fc10	005a6070	hand	rewritten function
+0054fcf0	005a60d0	hand	rewritten function
+00550200	005a6760	hand	rewritten function
+00550290	005a6800	hand	rewritten function
+005503c0	005a6950	hand	rewritten function
+00550420	005a6af0	hand	rewritten function
+005526e0	005698f0	hand	rewritten function
+00553c80	0056b0d0	hand	rewritten function
+00554470	0059f200	hand	rewritten function: the same slot of its class's vtable
+00554510	0059f290	hand	rewritten function: the same slot of its class's vtable
+00554f00	0056c2a0	hand	rewritten function
+005569d0	0056dbd0	hand	rewritten function
+00556a00	0056dc00	hand	rewritten function
+00556a20	0056dc20	hand	rewritten function
+0055a880	0059b650	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005817b0	0059cf50	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+00581a40	00598840	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005844e0	0059d6b0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+00584b80	00549030	hand	same function of the same source file, matches; the pairing had it as gone
+00586fb0	005a3eb0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005871a0	005a35c0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005871f0	005a3610	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+00587480	005a38a0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+00587a50	005a33d0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+00589be0	0059ca90	hand	by its class's vtable; the pairing had its twin of another object
+00589c00	0059cab0	hand	by its class's vtable; the pairing had its twin of another object
+00589c10	0059cac0	hand	by its class's vtable; the pairing had its twin of another object
+00589c60	0059cb00	hand	by its class's vtable; the pairing had its twin of another object
+00589d20	0059cbb0	hand	by its class's vtable; the pairing had its twin of another object
+00589fd0	0059bb30	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+00589fe0	0059bb90	hand	rewritten function
+0058a070	0059bc10	hand	rewritten function
+0058a370	0059c3c0	hand	rewritten function
+0058a3c0	0059c440	hand	rewritten function
+0058a3d0	0059c460	hand	rewritten function
+0058a460	0059c4e0	hand	rewritten function
+0058bfb0	005aaef0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+0058c140	005ab090	hand	rewritten function
+0058cfe0	0056b860	hand	rewritten function
+0058d040	0056b8c0	hand	rewritten function
+0058d0b0	0056b920	hand	rewritten function
+0058d3f0	0059d970	hand	rewritten function: the same slot of its class's vtable
+0058dde0	005a9a60	hand	rewritten function
+00599140	005b4a70	hand	same function of the same source file, matches; the pairing had it as gone
+0059b480	005b77c0	hand	by its class's vtable; the pairing had its twin of another object
+0059b4a0	005b77e0	hand	by its class's vtable; the pairing had its twin of another object
+0059b5d0	005b7900	hand	by its class's vtable; the pairing had its twin of another object
+005a0ae0	005be490	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005a0b80	005be540	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005a7740	005c3ab0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5580	005c9730	hand	same function of the same source file, matches; the pairing had it as gone
+005b5590	005c9740	hand	same function of the same source file, matches; the pairing had it as gone
+005b55b0	005c9760	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b55c0	005c9770	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b57d0	005c9800	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b57e0	005c9810	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b57f0	005c9820	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5800	005c9830	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5a90	005c9ab0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5ab0	005c9ad0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5ae0	005c9b00	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5b00	005c9b20	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5b20	005c9b40	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5d70	005c9d90	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5db0	005c9dd0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5de0	005c9e00	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5e00	005c9e20	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5e10	005c9e30	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b5e30	005c9e50	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b6030	005c9ed0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b6040	005c9ee0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b6050	005c9ef0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b6060	005c9f00	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b6070	005c9f10	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b6080	005c9f20	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b60e0	005c9f80	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b60f0	005c9f90	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b6920	005d4ee0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005b7770	005d5990	hand	the same constructor, rewritten a little
+005b7a80	005d5c70	hand	the same setter, rewritten a little
+005c8400	005e5bb0	hand	same function of the same source file, matches; the pairing had it as gone
+005d2ec0	005f50a0	hand	rewritten function: the same slot of its class's vtable
+005c8820	005e5f90	hand	rewritten; same place in the object
+005c89d0	005e6010	hand	rewritten; same place in the object
+005c8d20	005e6360	hand	rewritten; same place in the object
+005d6710	005e7be0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005d6720	005e7bf0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005d6a10	005e83c0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005d6d90	005e8800	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005d6da0	005e8810	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005d6fa0	005e8a20	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005d6fb0	005e8a30	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005d6fd0	005e8a50	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dc400	005f61b0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dc440	005f61f0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dc480	005f6230	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dc4c0	005f6270	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dc500	005f62b0	hand	the same constructor, now taking the other string class
+005dc5a0	005f6350	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dc5c0	005f6370	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dc5d0	005f6380	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dc5e0	005f6390	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dc5f0	005f63a0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dcda0	005f6b50	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dcdb0	005f6b60	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dcdc0	005f6b70	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dcde0	005f6b90	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005dce10	005f6bc0	hand	same function of the same source file, matches; the pairing had it as gone and new (a repeated shape)
+005ea630	006131c0	library	the one row of its name
+005e0740	005fffa0	hand	rewritten function
+005ea668	0060a45b	hand	rewritten function
+005f0d5c	00609118	library	the one row of its name
+005f0dcb	00609187	library	the one row of its name
+006422c0	0066b668	hand	the one pointer to its text, straight in front of it
+00649aa8	006732f8	hand	in front of 00649ae8, as in 1.0.0.4, and the same text
+00649ab8	00673308	hand	in front of 00649ae8, as in 1.0.0.4, and the same text
+00649ac8	00673318	hand	in front of 00649ae8, as in 1.0.0.4, and the same text
+00649ad8	00673328	hand	in front of 00649ae8, as in 1.0.0.4, and the same text
+00649ae8	00673338	hand	the one place with the same values, texts and functions
+00649af8	00673348	hand	the one place with the same values, texts and functions
+0064fce0	00679be8	data	the chunk table its constructor gives
+0064fd10	00679c18	data	the chunk table its constructor gives
+0064fd58	00679b90	data	the chunk table its constructor gives
+0064fd88	00679bc0	data	the chunk table its constructor gives
+0064fdb0	00679b38	data	the chunk table its constructor gives
+0064fde0	00679b68	data	the chunk table its constructor gives
+00645aa0	0066ee70	data	the order handlers' table, by its bytes
+00614098	0063a084	data	votes 204/204
+0061409c	0063a088	data	votes 126/126
+006140cc	0063a0c4	data	votes 4/4
+006144ec	0063a45c	data	votes 12/12
+006144f4	0063a464	data	votes 3/3
+006144fc	0063a46c	data	votes 1/1
+00614504	0063a474	data	votes 2/2
+0061450c	0063a47c	data	votes 3/3
+00614514	0063a484	data	votes 3/3
+0061451c	0063a48c	data	votes 1/1
+00614530	0063a4a0	data	votes 2/2
+00614548	0063a4b8	data	votes 2/2
+00614560	0063a4d0	data	votes 2/2
+00614584	0063a4f4	data	votes 3/3
+006145a0	0063a510	data	votes 3/3
+006145b0	0063a520	data	votes 3/3
+006145c0	0063a530	data	votes 26/26
+00614630	0063a5a0	data	votes 3/3
+00614640	0063a5b0	data	votes 3/3
+00614650	0063a5c0	data	votes 3/3
+0061466c	0063a5dc	data	votes 3/3
+00614688	0063a5f8	data	votes 3/3
+006146a4	0063a614	data	votes 6/6
+006146ac	0063a61c	data	votes 1/1
+006146c4	0063a634	data	votes 4/4
+006146d8	0063a648	data	votes 3/3
+006146f4	0063a664	data	votes 3/3
+00614718	0063a688	data	votes 3/3
+00614728	0063a698	data	votes 2/2
+00614738	0063a6a8	data	votes 2/2
+00614748	0063a6b8	data	votes 2/2
+00614764	0063a6d4	data	votes 3/3
+00614780	0063a6f0	data	votes 3/3
+00614794	0063a704	data	votes 7/7
+006147a8	0063a718	data	votes 66/66
+006147bc	0063a72c	data	votes 3/3
+00614808	0063a778	data	votes 2/2
+00614828	0063a798	data	votes 3/3
+00614848	0063a7b8	data	votes 3/3
+0061488c	0063a7fc	data	votes 2/2
+006148ac	0063a81c	data	votes 2/2
+006148c8	0063a838	data	votes 1/1
+00614900	0063a870	data	votes 6/6
+0061497c	0063a8f8	data	votes 3/3
+00614b84	0063ab18	data	votes 1/1
+00614bdc	0063ab70	data	votes 3/3
+00614df0	0063ad9c	data	votes 1/1
+00614e3c	0063ade8	data	votes 3/3
+00615044	0063b008	data	votes 1/1
+00615090	0063b054	data	votes 1/1
+006150bc	0063b084	data	votes 1/1
+006150d0	0063b098	data	votes 1/1
+006150e4	0063b0ac	data	votes 1/1
+006150f8	0063b0c0	data	votes 1/1
+0061510c	0063b0d4	data	votes 4/4
+00615120	0063b0e8	data	votes 4/4
+00615160	0063b12c	data	votes 60/60
+00615168	0063b130	data	votes 78/78
+00615170	0063b138	data	votes 40/40
+00615188	0063b150	data	votes 2/2
+006153c0	0063b3a0	data	votes 3/3
+006155c8	0063b5c0	data	votes 1/1
+00615614	0063b60c	data	votes 2/2
+00615628	0063b620	data	votes 1/1
+00615674	0063b66c	data	votes 3/3
+0061587c	0063b88c	data	votes 1/1
+006158c8	0063b8d8	data	votes 4/4
+00615ad0	0063baf8	data	votes 14/14
+00615ae4	0063bb0c	data	votes 1/1
+00615b30	0063bb58	data	votes 1/1
+00615b7c	0063bba4	data	votes 3/3
+00615bdc	0063bc1c	data	votes 3/3
+00615bf0	0063bc30	data	votes 2/2
+00615cbc	0063bd28	data	votes 2/2
+00615cd4	0063bd40	data	votes 2/2
+00615e04	0063be94	data	votes 2/2
+00615f60	0063c014	data	votes 2/2
+00615fe0	0063c094	data	votes 21/21
+00615fe8	0063c09c	data	votes 2/2
+00615ff4	0063c0a8	data	votes 9/9
+00616000	0063c0b4	data	votes 1/1
+0061600c	0063c0c0	data	votes 2/2
+00616018	0063c0cc	data	votes 2/2
+00616038	0063c0ec	data	votes 4/4
+006160b4	0063c168	data	votes 2/2
+006160bc	0063c170	data	votes 3/3
+00616118	0063c1d8	data	votes 2/2
+00616134	0063c1f4	data	votes 2/2
+00616148	0063c208	data	votes 1/1
+006161a4	0063c264	data	votes 2/2
+006161e0	0063c2a4	data	votes 7/7
+0061622c	0063c2f4	data	votes 8/8
+00616268	0063c334	data	votes 2/2
+006162ac	0063c37c	data	votes 4/4
+006162e0	0063c3b4	data	votes 1/1
+0061631c	0063c3f4	data	votes 2/2
+00616350	0063c42c	data	votes 2/2
+00616394	0063c474	data	votes 2/2
+006163c8	0063c4ac	data	votes 2/2
+006163fc	0063c4e4	data	votes 1/1
+00616438	0063c524	data	votes 1/1
+0061646c	0063c55c	data	votes 1/1
+006164a0	0063c594	data	votes 1/1
+006164e4	0063c5dc	data	votes 1/1
+00616520	0063c61c	data	votes 1/1
+00616564	0063c664	data	votes 2/2
+00616598	0063c69c	data	votes 1/1
+006165cc	0063c6d4	data	votes 2/2
+00616610	0063c71c	data	votes 2/2
+00616644	0063c754	data	votes 2/2
+00616678	0063c78c	data	votes 2/2
+006166ac	0063c7c4	data	votes 2/2
+006166e0	0063c7fc	data	votes 2/2
+00616714	0063c834	data	votes 2/2
+00616758	0063c87c	data	votes 2/2
+0061678c	0063c8b4	data	votes 1/1
+006167c8	0063c8f4	data	votes 1/1
+00616808	0063c938	data	votes 1/1
+0061683c	0063c970	data	votes 2/2
+00616878	0063c9b0	data	votes 2/2
+006168c4	0063ca00	data	votes 2/2
+006168f8	0063ca38	data	votes 2/2
+0061692c	0063ca70	data	votes 2/2
+00616960	0063caa8	data	votes 2/2
+00616994	0063cae0	data	votes 2/2
+006169d8	0063cb28	data	votes 1/1
+00616a24	0063cb78	data	votes 2/2
+00616a58	0063cbb0	data	votes 2/2
+00616a8c	0063cbe8	data	votes 2/2
+00616ac0	0063cc20	data	votes 2/2
+00616af4	0063cc58	data	votes 2/2
+00616b28	0063cc90	data	votes 1/1
+00616b74	0063cce0	data	votes 2/2
+00616bb8	0063cd28	data	votes 1/1
+00616bf4	0063cd68	data	votes 1/1
+00616c40	0063cdb8	data	votes 1/1
+00616c8c	0063ce08	data	votes 2/2
+00616cc8	0063ce48	data	votes 2/2
+00616cf8	0063ce78	data	votes 2/2
+00616d28	0063cea8	data	votes 2/2
+00616d58	0063ced8	data	votes 2/2
+00616d88	0063cf08	data	votes 2/2
+00616dc4	0063cf44	data	votes 2/2
+00616df4	0063cf74	data	votes 2/2
+00616e24	0063cfa4	data	votes 2/2
+00616e54	0063cfd4	data	votes 2/2
+00616e84	0063d004	data	votes 2/2
+00616eb4	0063d034	data	votes 2/2
+00616ee4	0063d064	data	votes 2/2
+00616f14	0063d094	data	votes 2/2
+00616f50	0063d0d0	data	votes 2/2
+00616f80	0063d100	data	votes 2/2
+00616f8c	0063d10c	data	votes 2/2
+00616fcc	0063d188	data	votes 3/3
+00616fe4	0063d1a0	data	votes 4/4
+00617020	0063d1dc	data	votes 1/1
+00617074	0063d26c	data	votes 2/2
+00617098	0063d290	data	votes 4/4
+006170d4	0063d2cc	data	votes 2/2
+00617198	0063d390	data	votes 2/2
+006171ac	0063d3a4	data	votes 2/2
+006171e8	0063d3e0	data	votes 2/2
+00617204	0063d3fc	data	votes 2/2
+00617220	0063d418	data	votes 63/63
+0061723c	0063d434	data	votes 2/2
+00617258	0063d450	data	votes 7/7
+00617274	0063d46c	data	votes 2/2
+0061729c	0063d494	data	votes 2/2
+006172c4	0063d4bc	data	votes 2/2
+006172ec	0063d4e4	data	votes 2/2
+00617314	0063d50c	data	votes 2/2
+0061733c	0063d534	data	votes 1/1
+006173d4	0063d5d4	data	votes 1/1
+0061746c	0063d674	data	votes 8/8
+0061748c	0063d694	data	votes 8/8
+006174a8	0063d6b0	data	votes 2/2
+006174c4	0063d6cc	data	votes 2/2
+006174e0	0063d6e8	data	votes 2/2
+006174fc	0063d704	data	votes 2/2
+00617518	0063d720	between	006174fc and 00617534
+00617534	0063d73c	data	votes 2/2
+0061755c	0063d764	data	votes 2/2
+0061757c	0063d784	data	votes 5/5
+006175a8	0063d7b0	data	votes 2/2
+0061760c	0063d8a4	data	votes 8/8
+00617638	0063d8d0	data	votes 1/1
+00617664	0063d8fc	data	votes 1/1
+00617690	0063d928	data	votes 1/1
+006176bc	0063d954	data	votes 2/2
+006176e8	0063d980	data	votes 2/2
+00617720	0063d9c4	data	votes 1/1
+00617748	0063d9ec	data	votes 1/1
+00617788	0063da2c	data	votes 2/2
+006177f4	0063daa4	data	votes 1/1
+00617820	0063dad0	data	votes 1/1
+0061784c	0063dafc	data	votes 1/1
+00617898	0063db40	data	votes 1/1
+006178a4	0063db54	data	votes 11/11
+006178b8	0063db70	data	votes 1/1
+00617924	0063dbf4	data	votes 1/1
+0061796c	0063dc30	data	votes 2/2
+00617980	0063dc44	data	votes 34/34
+00617994	0063dc58	data	votes 5/5
+006179a8	0063dc6c	data	votes 2/2
+00617a10	0063dcf0	data	votes 5/5
+00617a20	0063dd00	data	votes 4/4
+00617a50	0063dd30	data	votes 1/1
+00617a60	0063dd40	data	votes 1/1
+00617df0	0063e0d0	data	votes 1/1
+006185a0	0063e880	data	votes 2/2
+006185b0	0063e890	data	votes 1/1
+006185d0	0063e8b0	data	votes 4/4
+006185e0	0063e8c0	data	votes 2/2
+006185f0	0063e8d0	data	votes 2/2
+00618660	0063e940	data	votes 2/2
+00618670	0063e950	data	votes 1/1
+006186d0	0063e9b0	data	votes 1/1
+00618730	0063ea10	data	votes 1/1
+00618770	0063ea50	data	votes 1/1
+00618790	0063ea70	data	votes 1/1
+00619248	0063f554	data	votes 2/2
+0061932c	0063f638	data	votes 5/5
+00619540	0063fa80	data	votes 2/2
+006197c4	0063fb7c	data	votes 5/5
+00619858	0063fc1c	data	votes 3/3
+0061989c	0063fc60	data	votes 3/3
+00619944	0063f918	data	votes 5/5
+00619c68	00640008	data	votes 4/4
+00619e9c	00640264	data	votes 2/2
+00619f34	00640324	data	votes 4/4
+00619fbc	006403ac	data	votes 2/2
+0061a130	006405a0	data	votes 2/2
+0061a1b8	00640630	data	votes 6/6
+0061a700	00640bc8	data	votes 2/2
+0061a930	00640e20	data	votes 3/3
+0061ab60	00641078	data	votes 5/5
+0061ad80	006412c0	data	votes 5/5
+0061b238	0063ffec	data	votes 3/3
+0061b328	006418dc	data	votes 2/2
+0061b3ac	006419a4	data	votes 2/2
+0061b508	00641b00	data	votes 7/7
+0061b600	00641bec	data	votes 6/6
+0061b684	00641c80	data	votes 3/3
+0061b7c4	00641dbc	data	votes 1/1
+0061b7e8	00641de0	data	votes 1/1
+0061b80c	00641e04	data	votes 1/1
+0061b830	00641e28	data	votes 1/1
+0061b870	00641e68	between	0061b860 and 0061b8b8
+0061bf00	00642508	data	votes 1/1
+0061bf10	00642518	data	votes 1/1
+0061bf2c	006425e0	data	votes 1/1
+0061c0e0	006427d8	hand	rewritten function
+0061c118	00642810	data	votes 2/2
+0061c134	0064282c	data	votes 3/3
+0061c1d0	006428d4	data	votes 3/3
+0061c274	00642978	data	votes 3/3
+0061c298	00642998	data	votes 3/3
+0061c2e8	006429ec	data	votes 2/2
+0061c4c8	00642bdc	data	votes 4/4
+0061c4e0	00642bf4	data	votes 3/3
+0061c4f8	00642c0c	data	votes 3/3
+0061c510	00642c24	data	votes 3/3
+0061c528	00642c3c	data	votes 3/3
+0061c540	00642c54	data	votes 3/3
+0061c558	00642c6c	data	votes 3/3
+0061c570	00642c84	data	votes 3/3
+0061c588	00642c9c	data	votes 2/2
+0061c5a0	00642cb4	data	votes 3/3
+0061c5b8	00642ccc	data	votes 3/3
+0061c6b8	00642e14	data	votes 2/2
+0061ca40	00643184	data	votes 2/2
+0061ca5c	006431a0	data	votes 2/2
+0061caa4	006431e8	data	votes 3/3
+0061cb58	0064329c	data	votes 1/1
+0061cbac	006432f0	data	votes 1/1
+0061cbe4	00642688	data	votes 1/1
+0061cc2c	00643340	data	votes 5/5
+0061ccd0	00643408	data	votes 2/2
+0061ce88	00643628	data	votes 2/2
+0061cfbc	00643780	data	votes 5/5
+0061cfc0	00643784	data	votes 4/4
+0061cfc4	00643788	data	votes 2/2
+0061d114	006438fc	data	votes 3/3
+0061d19c	00643984	data	votes 4/4
+0061d1b4	0064399c	data	votes 3/3
+0061d1f4	006439e0	data	votes 2/2
+0061d60c	00644084	data	votes 4/4
+0061d61c	00644094	data	votes 3/3
+0061d678	00643fa0	data	votes 2/2
+0061d6c8	00643f50	data	votes 2/2
+0061d718	00643f00	data	votes 4/4
+0061d768	006440f0	data	votes 2/2
+0061d784	0064410c	data	votes 2/2
+0061d7a0	00644128	data	votes 3/3
+0061d7bc	00644144	data	votes 3/3
+0061d800	00643b6c	data	votes 1/1
+0061d81c	00643b94	hand	the follow-path order's table, by its functions
+0061d844	00643ffc	data	votes 2/2
+0061d8e0	00644160	data	votes 1/1
+0061d918	006441c8	data	votes 2/2
+0061d9d4	00643e44	data	votes 5/5
+0061d9f4	00644280	data	votes 2/2
+0061db98	00644498	data	votes 3/3
+0061dbb4	006444b4	data	votes 2/2
+0061dc1c	00644524	data	votes 2/2
+0061dd78	006446ec	data	votes 3/3
+0061de58	0064478c	data	votes 2/2
+0061def8	006463cc	data	votes 2/2
+0061df10	006463e4	data	votes 3/3
+0061df14	006463e8	data	votes 2/2
+0061df2c	00646400	data	votes 2/2
+0061df44	00646418	data	votes 2/2
+0061df74	00644850	data	votes 3/3
+0061df88	00644880	data	votes 3/3
+0061dfe8	006448d0	data	votes 2/2
+0061e008	006448f0	data	votes 3/3
+0061e07c	0064496c	data	votes 5/5
+0061e09c	0064498c	data	votes 3/3
+0061e0ac	0064499c	data	votes 1/1
+0061e12c	00644a20	data	votes 3/3
+0061e158	00644a3c	data	votes 2/2
+0061e168	00644a4c	data	votes 3/3
+0061e20c	00644b5c	data	votes 1/1
+0061e218	00644b68	data	votes 2/2
+0061e268	00644bb8	data	votes 1/1
+0061e368	00644c60	data	votes 3/3
+0061e3e0	00644cd8	data	votes 3/3
+0061e480	00644da0	data	votes 2/2
+0061e4bc	00644d78	data	votes 13/13
+0061e4e4	00644dc8	data	votes 2/2
+0061e55c	00644e40	data	votes 3/3
+0061e5d4	00644eb8	data	votes 4/4
+0061e658	00644f3c	data	votes 3/3
+0061e66c	00644f50	data	votes 3/3
+0061e674	00644f58	data	votes 3/3
+0061e67c	00644f60	data	votes 5/5
+0061e694	00644f78	data	votes 3/3
+0061e6cc	00644fb0	data	votes 3/3
+0061e708	00644fec	data	votes 3/3
+0061e710	00644ff4	data	votes 3/3
+0061e718	00644ffc	data	votes 5/5
+0061e730	00645014	data	votes 3/3
+0061e768	0064504c	data	votes 3/3
+0061e7ac	0064508c	data	votes 3/3
+0061e7f0	006450d0	data	votes 4/4
+0061e804	006450e4	data	votes 1/1
+0061e838	00645114	data	votes 2/2
+0061e840	0064511c	data	votes 4/4
+0061e848	00645124	data	votes 2/2
+0061e868	00645144	data	votes 5/5
+0061e878	00645154	data	votes 2/2
+0061e8b4	00645190	data	votes 3/3
+0061e8d0	006451ac	data	votes 4/4
+0061e8d8	006451b4	data	votes 5/5
+0061e8e4	006451c0	data	votes 16/17
+0061e900	006451dc	data	votes 4/4
+0061e934	00645210	data	votes 4/4
+0061e944	00645220	data	votes 3/3
+0061e958	00645234	data	votes 5/5
+0061e968	00645264	data	votes 6/6
+0061e998	00645294	data	votes 3/3
+0061e9a8	006452a4	data	votes 3/3
+0061e9b8	006452b4	data	votes 3/3
+0061e9d0	00645244	data	votes 4/4
+0061e9e0	00645254	data	votes 3/3
+0061e9f0	006452cc	data	votes 3/3
+0061ea20	006452fc	data	votes 4/4
+0061ea38	00645314	data	votes 2/2
+0061ea90	00645368	data	votes 4/4
+0061f934	00646230	data	votes 2/2
+0061fa28	00646318	data	votes 3/3
+00627268	0064dd78	data	votes 85/87
+0063f3e0	00668600	data	votes 86/86
+0063f690	00668930	data	votes 2/2
+0063f6c0	00668960	data	votes 2/2
+0063f800	00668aa0	data	votes 2/2
+0063f830	00668ad0	data	votes 2/2
+0063f8f4	00668b94	data	votes 1/1
+006417bc	0066ab04	data	hand: 00425dd0 +c5 reads it
+006417c0	0066ab08	data	votes 2/2
+00641bb0	0066aef8	data	votes 13/19
+00641c58	0066afa0	data	votes 2/2
+00641d38	0066b090	data	votes 2/2
+00641d78	0066b0d0	data	votes 2/2
+00641efc	0066b2a0	data	votes 5/5
+006421c4	0066b56c	data	votes 2/2
+006421c8	0066b570	data	votes 2/2
+006421cc	0066b574	data	votes 2/2
+00642474	0066b818	data	votes 9/9
+006424bc	0066b860	data	votes 2/2
+006424e0	0066b884	data	votes 1/1
+00642588	0066b92c	data	votes 3/3
+0064258c	0066b930	data	votes 2/2
+0064259c	0066b940	data	votes 17/17
+006425ac	0066b950	data	votes 6/6
+006425bc	0066b960	data	votes 5/5
+006425cc	0066b970	data	votes 2/2
+00642ef0	0066c2b8	data	votes 3/3
+00642ef4	0066c2bc	data	votes 4/4
+00642ef8	0066c2c0	data	votes 4/4
+00642efc	0066c2c4	data	votes 2/2
+00642f00	0066c2c8	data	votes 2/2
+00642f04	0066c2cc	data	votes 2/3
+00642f08	0066c2d0	data	votes 3/3
+00642f0c	0066c2d4	data	votes 4/4
+00642f10	0066c2d8	data	votes 4/4
+00642f14	0066c2dc	data	votes 4/4
+00642f18	0066c2e0	data	votes 1/1
+00642f1c	0066c2e4	data	votes 1/1
+00642f20	0066c2e8	data	votes 1/1
+00642f24	0066c2ec	data	votes 4/4
+00642f28	0066c2f0	data	votes 2/2
+00642f2c	0066c2f4	data	votes 2/2
+00642f30	0066c2f8	data	votes 3/3
+00642f34	0066c2fc	data	votes 4/4
+00642f38	0066c300	data	votes 2/2
+00642f3c	0066c304	data	votes 2/2
+006431e0	0066c5a8	data	votes 2/2
+006433a8	0066c768	data	votes 5/5
+00643798	0066cbd8	data	votes 1/1
+00643d14	0066d154	data	votes 12/12
+00643d18	0066d158	data	votes 2/2
+006442e4	0066d73c	between	006442b8 and 0064430c
+00644484	0066d8cc	data	votes 7/7
+00644488	0066d8d0	data	votes 2/2
+00644af4	0066dea4	data	votes 2/2
+00644af8	0066dea8	data	votes 3/3
+00644afc	0066deac	data	votes 2/2
+00644b00	0066deb0	data	votes 3/3
+00644b04	0066deb4	data	votes 3/3
+00644b08	0066deb8	data	votes 2/2
+00644b0c	0067ee2c	data	votes 1/1
+00644b10	0066dec0	data	votes 2/2
+006460a8	0066f4b8	data	votes 1/1
+006460ac	0066f4bc	data	votes 4/4
+006460b0	0066f4c0	data	votes 4/4
+006460b4	0066f4c4	data	votes 4/4
+006460b8	0066f4c8	data	votes 5/5
+006460bc	0066f4cc	data	votes 5/5
+00646310	0066f7f8	data	votes 1/1
+00646428	0066f918	data	votes 3/3
+00646668	0066fb58	hand	the key of the settings: an array right behind the table 0066f918
+00646be8	0067014c	data	votes 8/8
+00646dd8	00670340	data	votes 1/1
+00646e18	00670380	data	votes 1/1
+00646e1c	00670384	data	votes 5/5
+00646f28	00670628	data	votes 3/3
+00646f2c	0067062c	data	votes 2/2
+00646f30	00670630	data	votes 5/5
+00647298	00670ab8	data	votes 2/2
+00647370	00670b90	data	votes 2/2
+0064822c	00671a80	data	votes 1/1
+00648260	00671af8	data	votes 1/1
+00648290	00671af8	between	0064828c and 006482b4
+00648294	00671afc	between	0064828c and 006482b4
+0064829c	00671b04	between	0064828c and 006482b4
+006482a4	00671b0c	between	0064828c and 006482b4
+006482bc	00671b64	data	votes 6/6
+006485bc	00671b88	data	votes 5/5
+006489bc	00671f88	data	votes 5/5
+00648dbc	00672388	data	votes 1/1
+00648e3c	00672408	data	votes 1/1
+00648e68	00672434	data	votes 1/1
+00648f30	00672898	data	votes 1/1
+00648f34	0067289c	data	votes 2/2
+00648f40	00672500	data	votes 10/10
+006492b8	00672aa8	data	votes 5/5
+006492bc	00672aac	data	votes 10/10
+006492c0	00672ab0	data	votes 3/3
+006492c4	00672ab4	data	votes 3/3
+0064932c	00672b4c	data	votes 1/1
+006493c0	00672be0	data	votes 3/3
+0064940c	00672c2c	data	votes 1/1
+00649458	00672c78	data	votes 4/4
+00649648	00672e90	data	votes 4/4
+00649a80	006732cc	between	00649a58 and 00649a84
+00649ccc	00673484	data	votes 2/2
+00649d08	006734c0	data	votes 1/1
+00649f10	006736c8	data	votes 1/1
+00649f3c	006736f4	data	votes 1/1
+0064a048	00673800	data	votes 2/2
+0064a264	00673a1c	data	votes 2/2
+0064a480	00673c38	between	0064a264 and 0064a69c
+0064a69c	00673e54	hand	rewritten function
+0064a8b8	00674070	hand	rewritten function
+0064a8d0	006740a0	data	votes 1/1
+0064aa00	006742f4	data	votes 7/7
+0064aa08	006742f8	data	votes 2/2
+0064aa18	00674308	data	votes 2/2
+0064aa28	00674318	data	votes 2/2
+0064aa38	00674328	data	votes 2/2
+0064aa48	00674338	data	votes 2/2
+0064ab60	006744b8	data	votes 1/1
+0064ac20	00674578	data	votes 1/1
+0064ac38	00674590	data	votes 1/1
+0064ac70	006745c8	data	votes 1/1
+0064acf8	00674650	data	votes 1/1
+0064ad20	00674678	data	votes 1/1
+0064ad58	006746b0	data	votes 1/1
+0064adb0	00674708	data	votes 1/1
+0064ae28	00674780	data	votes 1/1
+0064b018	00674980	data	votes 1/1
+0064b050	006749b8	data	votes 1/1
+0064b098	00674a00	data	votes 1/1
+0064b0e8	00674a50	data	votes 1/1
+0064b1f8	00674b60	data	votes 1/1
+0064b248	00674bb0	data	votes 1/1
+0064b7ac	0067512c	data	votes 1/1
+0064bc9c	00675730	data	votes 1/1
+0064bca0	00675734	data	votes 4/4
+0064bca4	00675738	data	votes 8/8
+0064bca8	0067573c	data	votes 9/9
+0064bcac	00675740	data	votes 2/2
+0064bcb0	00675744	data	votes 2/2
+0064bcb4	00675748	data	votes 2/2
+0064bcb8	0067574c	data	votes 3/3
+0064bcbc	00675750	data	votes 1/1
+0064bcc0	00675754	data	votes 1/1
+0064ccc0	00676754	data	votes 2/2
+0064cdc0	00676854	data	votes 2/2
+0064cec0	00676954	data	votes 2/2
+0064cfc0	00676a54	data	votes 6/6
+0064cfc4	00676a58	data	votes 18/18
+0064d574	00677064	data	votes 1/1
+0064d590	00677084	data	votes 2/2
+0064d5b0	006770a4	data	votes 4/5
+0064d668	0067715c	hand	rewritten function
+0064d884	00677378	hand	rewritten function
+0064dadc	006775d0	data	votes 1/1
+0064dae0	006775d8	data	votes 1/1
+0064db08	00677600	data	votes 1/1
+0064db28	00677628	data	votes 2/2
+0064db2c	0067762c	data	votes 4/4
+0064db30	00677630	data	votes 16/16
+0064db34	00677634	data	votes 3/3
+0064db38	00677638	data	votes 13/14
+0064db3c	0067763c	data	votes 13/14
+0064db40	00677640	data	votes 5/5
+0064db44	00677644	between	0064db40 and 0064db50
+0064db50	00677650	data	votes 3/3
+0064db54	00677654	between	0064db50 and 0064db74
+0064db58	00677658	between	0064db50 and 0064db74
+0064db5c	0067765c	between	0064db50 and 0064db74
+0064db60	00677660	between	0064db50 and 0064db74
+0064db74	00677674	data	votes 1/1
+0064db78	00677678	data	votes 1/1
+0064db7c	0067767c	data	votes 1/1
+0064db80	00677680	between	0064db7c and 0064db84
+0064db84	00677684	data	votes 2/2
+0064dc88	00678e0c	data	votes 2/2
+0064ddf8	00677860	data	votes 2/2
+0064dfd8	00677b00	data	votes 2/2
+0064e008	00677b30	data	votes 2/2
+0064e030	00677b58	data	votes 2/2
+0064e060	00677b88	data	votes 2/2
+0064e088	00677bb0	data	votes 2/2
+0064e094	00677bbc	data	votes 6/6
+0064ecc4	006788dc	data	votes 4/4
+0064eee8	00678fe8	hand	the order's wait, beside the next one (FUN_00583b10 case 32)
+0064eeec	00678fec	hand	the order's number of tries (FUN_00583b10 case 33); 0064ed44 is a member now
+0064f1e4	00678b94	between	0064f1c4 and 0064f1e8
+0064f1f4	00678b9c	data	votes 1/1
+0064f260	00678c08	data	votes 3/3
+0064f2b0	00678c58	data	votes 3/3
+0064f314	00678cbc	data	votes 2/2
+0064f50c	00678f10	data	votes 1/1
+0064f568	00679480	data	votes 2/2
+0064f5b8	006794d0	data	votes 2/2
+0064f5f8	00679510	data	votes 2/2
+0064f720	00679650	hand	rewritten function
+0064f750	00679680	hand	rewritten function
+0064f788	006796b8	hand	rewritten function
+0064f7b0	006796e0	hand	rewritten function
+0064f7c8	006796f8	data	votes 6/6
+0064f9ec	006792c8	data	votes 3/3
+0064fa30	00679958	data	votes 2/2
+0064fb48	00679a70	data	votes 4/4
+0064fb78	00679aa0	data	votes 2/2
+0064fbb8	00679ae0	data	votes 2/2
+0064fbe8	00679b10	data	votes 2/2
+0064fc10	00679c60	data	votes 2/2
+0064fc40	00679c90	data	votes 2/2
+0064fc68	00679cb8	data	votes 2/2
+0064fc98	00679ce8	data	votes 2/2
+00650038	00679d30	data	votes 1/1
+00650294	0067a070	data	votes 9/11
+00650298	0067a010	data	votes 5/5
+006502f8	0067a09c	data	votes 9/9
+00650314	0067a074	data	votes 10/11
+00650318	0067a078	data	votes 1/1
+00650340	0067a0b8	data	votes 1/1
+00650348	0067a0c0	data	votes 1/1
+00650418	0067a118	data	votes 3/3
+0065050c	0067a250	data	votes 7/8
+00650f40	0067ac34	data	votes 48/48
+0065101c	0067ad5c	data	votes 2/2
+00651038	0067ad78	data	votes 4/4
+006512a8	0067af38	data	votes 3/3
+006517c4	0067b51c	data	votes 1/1
+00652540	0067c2a0	data	votes 5/5
+006540d0	0067de30	data	votes 6/6
+006540d4	0067de34	data	votes 41/41
+006540da	0067de3a	data	votes 2/2
+006540e0	0067de40	data	votes 5/5
+006540f8	0067de50	data	votes 25/25
+0065411a	0067de73	data	votes 2/2
+00654120	0067de78	data	votes 43/43
+00654128	0067de84	data	votes 2/2
+006541a8	0067df08	data	votes 3/3
+006541ac	0067df15	data	votes 2/2
+006541b0	0067df18	data	votes 39/39
+006541b8	0067df30	data	votes 3/3
+006541bc	0067df21	hand	rewritten function
+006541c0	0067df24	data	votes 3/3
+006541c6	0067df20	data	votes 2/2
+006541c8	0067df2c	data	votes 6/6
+006541cc	0067df3c	data	votes 6/6
+006541d0	0067df40	data	votes 40/40
+006541d4	0067df44	data	votes 8/8
+006541d8	0067df48	data	votes 44/44
+006541dc	0067df4c	data	votes 12/12
+006541e0	0067df50	data	votes 58/58
+006541e4	0067df54	data	votes 30/30
+006541e8	0067df58	data	votes 38/38
+006541f0	0067df60	data	votes 3/3
+00654270	0067dfe0	data	votes 2/2
+0065433c	0067e0ac	between	00654339 and 006543bc
+006543bc	0067e12c	data	votes 3/3
+0065443c	0067e1ac	data	votes 6/6
+006544bc	0067e22c	data	votes 11/11
+006544c4	0067e238	data	votes 275/276
+006544c8	0067e23c	data	votes 49/49
+006544cc	0067e240	data	votes 3/3
+006544d2	0067e246	data	votes 1/1
+006544d4	0067e230	data	votes 120/124
+006544dc	0067e24c	data	votes 8/8
+006544e0	0067e250	data	votes 57/57
+006544e4	0067e254	data	votes 116/116
+006544f8	0067e268	data	votes 2/2
+006544f9	0067e269	data	votes 2/2
+006544fa	0067e27c	data	votes 3/3
+006544fc	0067e280	data	votes 17/17
+00654530	0067e288	data	votes 2/2
+00654534	0067e28c	data	votes 2/2
+00654538	0067e290	data	votes 2/2
+0065453c	0067e294	data	votes 3/3
+00654540	0067e298	data	votes 36/36
+00654548	0067e2a0	data	votes 1/1
+0065454c	0067e2a4	data	votes 1/1
+00654550	0067e2a8	data	votes 1/1
+00654554	0067e2ac	data	votes 1/1
+00654558	0067e2b0	data	votes 1/1
+0065455c	0067e2b4	data	votes 1/1
+00654560	0067e2b8	data	votes 1/1
+00654564	0067e2bc	data	votes 1/1
+00654568	0067e2c0	data	votes 1/1
+0065456c	0067e2c4	data	votes 1/1
+00654570	0067e2c8	data	votes 1/1
+00654574	0067e2cc	data	votes 1/1
+00654578	0067e2d0	data	votes 1/1
+0065457c	0067e2d4	data	votes 1/1
+00654580	0067e2d8	data	votes 1/1
+00654584	0067e2dc	data	votes 1/1
+00654588	0067e2e0	data	votes 1/1
+0065458c	0067e2e4	data	votes 1/1
+00654590	0067e2e8	data	votes 1/1
+00654594	0067e2ec	data	votes 1/1
+00654598	0067e2f0	data	votes 1/1
+0065459c	0067e2f4	data	votes 1/1
+006545a0	0067e2f8	data	votes 1/1
+006545a4	0067e2fc	data	votes 1/1
+006545a8	0067e300	data	votes 1/1
+006545ac	0067e304	data	votes 1/1
+006545b0	0067e308	data	votes 1/1
+006545b4	0067e30c	data	votes 1/1
+006545b8	0067e310	data	votes 1/1
+006545bc	0067e314	data	votes 1/1
+006545c0	0067e318	data	votes 1/1
+006545c4	0067e31c	data	votes 1/1
+006545c8	0067e320	data	votes 1/1
+006545cc	0067e324	data	votes 1/1
+006545d0	0067e328	data	votes 1/1
+006545d4	0067e32c	data	votes 1/1
+006545d8	0067e330	data	votes 1/1
+006545dc	0067e334	data	votes 1/1
+006545e0	0067e338	data	votes 1/1
+006545e4	0067e33c	data	votes 1/1
+006545e8	0067e340	data	votes 1/1
+006545ec	0067e344	data	votes 1/1
+006545f0	0067e348	data	votes 1/1
+006545f4	0067e34c	data	votes 1/1
+006545f8	0067e350	data	votes 1/1
+006545fc	0067e354	data	votes 1/1
+00654600	0067e358	data	votes 1/1
+00654604	0067e35c	data	votes 1/1
+00654608	0067e360	data	votes 1/1
+0065460c	0067e364	data	votes 1/1
+00654610	0067e368	data	votes 1/1
+00654614	0067e36c	data	votes 1/1
+00654618	0067e370	data	votes 1/1
+0065461c	0067e374	data	votes 1/1
+00654620	0067e378	data	votes 1/1
+00654624	0067e37c	data	votes 1/1
+00654628	0067e380	data	votes 1/1
+0065462c	0067e384	data	votes 1/1
+00654630	0067e388	data	votes 1/1
+00654634	0067e38c	data	votes 1/1
+00654638	0067e390	data	votes 1/1
+0065463c	0067e394	data	votes 1/1
+00654640	0067e398	data	votes 1/1
+00654644	0067e39c	data	votes 1/1
+00654648	0067e3a0	data	votes 1/1
+0065464c	0067e3a4	data	votes 1/1
+00654650	0067e3a8	data	votes 1/1
+00654654	0067e3ac	data	votes 1/1
+00654658	0067e3b0	data	votes 1/1
+0065465c	0067e3b4	data	votes 1/1
+00654660	0067e3b8	data	votes 1/1
+00654664	0067e3bc	data	votes 1/1
+00654668	0067e3c0	data	votes 1/1
+0065466c	0067e3c4	data	votes 1/1
+00654670	0067e3c8	data	votes 1/1
+00654674	0067e3cc	data	votes 1/1
+00654678	0067e3d0	data	votes 1/1
+0065467c	0067e3d4	data	votes 1/1
+00654680	0067e3d8	data	votes 1/1
+00654688	0067e3e4	data	votes 1/1
+0065468c	0067e3e8	data	votes 1/1
+00654690	0067e3ec	data	votes 1/1
+00654694	0067e3f0	data	votes 1/1
+00654698	0067e3f4	data	votes 1/1
+0065469c	0067e3f8	data	votes 1/1
+006546a0	0067e3fc	data	votes 1/1
+006546a4	0067e400	data	votes 1/1
+006546a8	0067e404	data	votes 1/1
+006546ac	0067e408	data	votes 1/1
+006546b0	0067e40c	data	votes 1/1
+006546b4	0067e410	data	votes 1/1
+006546b8	0067e414	data	votes 1/1
+006546bc	0067e418	data	votes 1/1
+006546c0	0067e41c	data	votes 1/1
+006546c4	0067e420	data	votes 1/1
+006546c8	0067e424	data	votes 1/1
+006546cc	0067e428	data	votes 1/1
+006546d0	0067e42c	data	votes 1/1
+006546d4	0067e430	data	votes 1/1
+006546dc	0067e434	data	votes 1/1
+006546e0	0067e438	data	votes 1/1
+006546e4	0067e43c	data	votes 1/1
+006546e8	0067e440	data	votes 1/1
+006546ec	0067e444	data	votes 1/1
+006546f0	0067e448	data	votes 1/1
+006546f4	0067e44c	data	votes 1/1
+006546f8	0067e450	data	votes 1/1
+006546fc	0067e454	data	votes 1/1
+00654700	0067e458	data	votes 1/1
+00654704	0067e45c	data	votes 1/1
+00654708	0067e460	data	votes 1/1
+0065470c	0067e464	data	votes 1/1
+00654710	0067e468	data	votes 1/1
+00654714	0067e46c	data	votes 1/1
+00654718	0067e470	data	votes 1/1
+0065471c	0067e474	data	votes 1/1
+00654720	0067e478	data	votes 1/1
+00654724	0067e47c	data	votes 1/1
+00654728	0067e480	data	votes 1/1
+0065472c	0067e488	data	votes 1/1
+00654730	0067e48c	data	votes 1/1
+00654734	0067e490	data	votes 1/1
+00654738	0067e494	data	votes 1/1
+0065473c	0067e498	data	votes 1/1
+00654740	0067e49c	data	votes 1/1
+00654744	0067e4a0	data	votes 1/1
+00654748	0067e4a4	data	votes 1/1
+0065474c	0067e4a8	data	votes 1/1
+00654750	0067e4ac	data	votes 1/1
+00654754	0067e4b0	data	votes 1/1
+00654758	0067e4b4	data	votes 1/1
+0065475c	0067e4b8	data	votes 1/1
+00654760	0067e4bc	data	votes 1/1
+00654764	0067e4c0	data	votes 1/1
+00654768	0067e4c4	data	votes 1/1
+0065476c	0067e4c8	data	votes 1/1
+00654770	0067e4cc	data	votes 1/1
+00654774	0067e4d0	data	votes 1/1
+00654778	0067e4d4	data	votes 1/1
+0065477c	0067e4d8	data	votes 1/1
+00654780	0067e4dc	data	votes 1/1
+00654784	0067e4e0	data	votes 1/1
+00654788	0067e4e4	data	votes 1/1
+0065478c	0067e4e8	data	votes 1/1
+00654790	0067e4ec	data	votes 1/1
+00654794	0067e4f0	data	votes 1/1
+00654798	0067e4f4	data	votes 1/1
+0065479c	0067e4f8	data	votes 1/1
+006547a0	0067e4fc	data	votes 1/1
+006547a4	0067e500	data	votes 1/1
+006547a8	0067e504	data	votes 1/1
+006547ac	0067e508	data	votes 1/1
+006547b0	0067e50c	data	votes 1/1
+006547b4	0067e510	data	votes 1/1
+006547b8	0067e514	data	votes 1/1
+006547bc	0067e518	data	votes 1/1
+006547c0	0067e51c	data	votes 1/1
+006547c4	0067e520	data	votes 1/1
+006547c8	0067e528	data	votes 1/1
+006547cc	0067e52c	data	votes 1/1
+006547d0	0067e530	data	votes 1/1
+006547d4	0067e534	data	votes 1/1
+006547d8	0067e538	data	votes 1/1
+006547dc	0067e53c	data	votes 1/1
+006547e0	0067e540	data	votes 1/1
+006547e4	0067e544	data	votes 1/1
+006547e8	0067e548	data	votes 1/1
+006547ec	0067e54c	data	votes 1/1
+006547f0	0067e550	data	votes 1/1
+006547f4	0067e554	data	votes 1/1
+006547f8	0067e558	data	votes 1/1
+006547fc	0067e55c	data	votes 1/1
+00654800	0067e560	data	votes 1/1
+00654804	0067e564	data	votes 1/1
+00654808	0067e568	data	votes 1/1
+0065480c	0067e56c	data	votes 1/1
+00654810	0067e570	data	votes 1/1
+00654814	0067e574	data	votes 1/1
+00654818	0067e578	data	votes 1/1
+0065481c	0067e57c	data	votes 1/1
+00654820	0067e580	data	votes 1/1
+00654824	0067e584	data	votes 1/1
+00654828	0067e588	data	votes 1/1
+00654830	0067e608	data	votes 1/1
+00654831	0067e609	data	votes 1/1
+00654834	0067e60c	between	00654831 and 00654838
+00654838	0067e610	data	votes 4/4
+0065483c	0067e58c	data	votes 2/2
+00654840	0067e614	data	votes 1/1
+00654844	0067e61c	data	votes 2/2
+0065484c	0067e594	data	votes 2/2
+00654850	0067e598	data	votes 3/3
+00654858	0067e628	data	votes 1/1
+00654868	0067e638	data	votes 4/4
+0065486c	0067e63c	data	votes 3/3
+00654870	0067e640	data	votes 1/1
+00654874	0067e64c	data	votes 4/4
+00654878	0067e650	data	the text 'subtype', 00424870
+0065487c	0067e59c	data	votes 6/6
+006548e0	0067e660	data	votes 1/1
+006548e4	0067e678	data	votes 3/3
+006548f0	0067e604	data	votes 55/55
+006548f8	0067e6a8	data	votes 9/9
+00654908	0067e6b0	data	votes 8/8
+00654920	0067e6c8	data	votes 12/12
+00654930	0067e6d9	data	votes 4/4
+00654934	0067e6dc	data	votes 4/4
+00654938	0067e6e0	data	votes 32/32
+00654952	0067e6fa	data	votes 6/6
+00654970	0067e728	data	votes 1/1
+0065499c	0067e718	data	votes 3/3
+006549a0	0067e71c	data	votes 3/3
+006549a8	0067e734	data	votes 5/5
+00654a28	0067e758	data	votes 1/1
+00654b28	0067e858	data	votes 2/2
+00654b30	0067e860	data	votes 12/12
+00654b40	0067e870	data	votes 12/14
+00654b60	0067e8a4	data	votes 4/4
+00654b64	0067e8a8	data	votes 1/1
+00654b68	0067e8ac	data	hand: 00417080 +38a reads it
+00654b84	0067e8c8	data	votes 1/1
+00654ba0	0067e8ec	data	votes 95/95
+00654ba4	0067e8f0	data	votes 8/8
+00654c10	0067e8fc	data	votes 13/13
+00654c16	0067e902	data	votes 3/3
+00654c54	0067e906	data	votes 6/6
+00654c58	0067e908	data	votes 16/16
+00654c5c	0067e90c	data	votes 1/1
+00654c60	0067e910	data	votes 2/2
+00654c68	0067e91c	data	votes 2/2
+00654c72	0067e926	data	votes 1/1
+00654c73	0067e927	data	votes 3/3
+00654c76	0067e92a	data	votes 3/3
+00654c78	0067e92c	data	votes 4/4
+00654c80	0067e934	data	votes 7/7
+00654c84	0067e938	data	votes 20/20
+00654c88	0067e93c	data	votes 63/63
+00654c8c	0067e940	data	votes 10/10
+00654c90	0067e944	data	votes 49/49
+00654c9a	0067e94a	data	votes 4/4
+00654ca0	0067e950	data	votes 3/3
+00654cc4	0067e974	data	votes 31/31
+00654cd0	0067e980	data	votes 4/4
+00654cdc	0067e98c	data	votes 5/5
+00654ce0	0067e990	data	votes 2/2
+00654d68	0067e9b0	data	votes 28/30
+00654d6c	0067e9b4	data	votes 71/75
+00654d70	0067e9b8	data	votes 69/69
+00654e80	0067e9d9	data	votes 8/8
+00655088	0067e9d8	data	votes 10/10
+00655090	0067e9d0	data	votes 4/4
+00655098	0067e9e0	data	votes 9/9
+006550b4	0067ea04	data	votes 12/12
+006550c4	0067ea1c	data	votes 4/4
+006550c8	0067ea20	data	votes 1/1
+00655158	0067eab0	data	votes 1/1
+0065515c	0067eab4	data	votes 3/3
+00655160	0067eab8	data	votes 2/2
+00655164	0067eabc	data	votes 18/18
+00655168	0067eac0	data	votes 6/6
+00655170	0067eac8	data	votes 6/6
+00655174	0067eacc	data	votes 9/10
+00655178	0067ead0	data	votes 2/2
+0065517c	0067ead4	data	votes 3/3
+00655180	0067ead8	data	votes 8/8
+006551d4	0067eb2c	data	votes 3/3
+006551d8	0067eb30	data	votes 51/51
+006551dc	0067eb34	data	votes 14/16
+006551e0	0067eb38	data	votes 77/80
+006551e8	0067eb50	data	votes 29/30
+006551ec	0067eb74	data	votes 2/2
+006551f4	0067eb76	data	votes 2/2
+006551f8	0067eb78	data	votes 1/1
+006551fc	0067eb7c	data	votes 1/1
+00655200	0067eb80	data	votes 1/1
+00655204	0067f5e8	data	votes 14/18
+00655208	0067eb84	data	votes 42/42
+0065520c	0067eb88	data	votes 8/8
+00655210	0067eb8c	data	votes 10/10
+00655214	0067eb90	data	votes 52/52
+00655218	0067eb94	data	votes 6/6
+0065521c	0067eb98	data	votes 41/41
+00655228	0067eba4	data	votes 3/3
+00655234	0067ebb0	data	votes 8/8
+00655250	0067ebc8	data	votes 3/3
+00655350	0067ebd6	data	votes 3/3
+00655354	0067ebd8	data	votes 14/14
+00655358	0067ebdc	data	votes 6/6
+0065535c	0067ebe0	data	votes 8/8
+00655360	0067ebe4	data	votes 8/8
+00655364	0067ebe8	data	votes 4/4
+00655370	0067ebf8	data	votes 2/2
+00655372	0067ec0c	data	votes 6/6
+00655374	0067ec10	data	votes 14/14
+00655378	0067ec14	data	votes 2/2
+0065537c	0067ec18	data	votes 3/3
+00655390	0067ec2c	data	votes 2/2
+00655394	0067ec30	data	votes 1/1
+0065539c	0067ec38	between	00655394 and 006553a0
+006553a0	0067ec3c	data	votes 1/1
+006553a4	0067ec40	data	votes 2/2
+006553a8	0067ec44	data	votes 2/2
+006553b4	0067ec58	data	votes 2/2
+0065547c	0067ec64	data	votes 8/8
+0065549c	0067ec84	between	00655499 and 006554ce
+006554e4	0067eccc	data	votes 2/2
+006554ea	0067ecd2	data	votes 2/2
+0065551e	0067ecda	between	0065551d and 00655520
+00655524	0067ece0	data	votes 4/5
+00655528	0067ece8	data	votes 5/5
+0065552c	0067ecec	data	votes 2/2
+00655530	0067ecf0	data	votes 26/26
+00655540	0067ed00	data	votes 9/9
+00655544	0067ed04	data	votes 4/4
+00655548	0067ed08	data	votes 42/42
+0065556c	0067ed14	data	votes 18/18
+00655570	0067ed18	data	votes 15/16
+00655574	0067ed1c	data	votes 2/2
+006555e0	0067ed24	data	votes 2/2
+00655680	0067ed38	data	votes 73/73
+00655690	0067ed48	data	votes 2/2
+00655692	0067ed4a	data	votes 11/11
+00655694	0067ed4c	data	votes 4/4
+00655698	0067ed50	data	votes 42/42
+006556a0	0067ed58	between	0065569d and 006556a4
+006556a4	0067ed5c	data	votes 2/2
+006556a8	0067ed60	data	votes 4/4
+006556ac	0067ed64	data	votes 4/4
+006556b0	0067ed68	data	votes 2/2
+006556b4	0067ed6c	data	votes 15/15
+006556c0	0067ed78	data	votes 5/5
+006556c4	0067ed7c	data	votes 3/3
+006556c8	0067ed80	data	votes 3/3
+006556cc	0067ed84	data	votes 2/2
+006556d0	0067ed88	data	votes 2/2
+00655708	0067ed8c	data	votes 2/2
+00655718	0067ed98	data	votes 2/3
+0065571c	0067ed9c	data	votes 2/2
+00655758	0067edac	hand	rewritten function
+0065575c	0067edb0	data	votes 2/2
+00655762	0067edb6	data	votes 2/2
+00655764	0067edb8	data	votes 2/2
+00655768	0067edbc	data	votes 2/2
+00655770	0067edc4	data	votes 3/3
+00655774	0067edc8	data	votes 3/3
+00655778	0067edcc	data	votes 2/2
+00655784	0067edd8	data	votes 9/9
+006557be	0067edf6	between	006557bd and 006557c0
+006557c0	0067edf8	data	votes 5/5
+006557c4	0067edfc	data	votes 3/3
+006557c8	0067ee00	data	votes 12/12
+006557d4	0067ee0c	data	votes 11/11
+006557dc	0067ee14	data	votes 39/39
+006557e0	0067ee18	data	votes 3/3
+006557e1	0067ee19	data	votes 5/5
+006557e4	0067ee1c	between	006557e1 and 006557ec
+006557e8	0067ee20	between	006557e1 and 006557ec
+006557ec	0067ee24	data	votes 2/2
+006557f4	0067ee2c	data	votes 38/38
+00655810	0067ee4c	data	votes 2/2
+00655818	0067ee54	data	votes 3/3
+0065581c	0067ee58	data	votes 3/3
+00655a10	006c22a0	data	votes 1/1
+00655c60	0067ee88	data	votes 10/10
+00655c64	0067ee8c	data	votes 4/4
+00655c68	0067ee90	data	votes 3/3
+00655c70	0067ee98	data	votes 3/3
+00655c7a	0067eea2	data	votes 2/2
+00655c80	0067eea8	data	votes 4/4
+00655c88	0067eeb0	data	votes 6/6
+00655c8c	0067eeb4	data	votes 40/40
+00655c90	0067eeb8	data	votes 2/2
+00655c98	0067eec0	data	votes 80/80
+00655c9c	0067eec4	data	votes 9/9
+00655ca0	0067eec8	data	votes 8/8
+00655ca4	0067eecc	data	votes 10/10
+00655cac	0067eed4	data	votes 8/8
+00655cb0	0067eed8	data	votes 43/43
+00655cbc	0067eee4	data	votes 9/9
+00655cc4	0067eef4	data	votes 2/2
+00655cc8	0067eefc	data	votes 3/3
+00655ccc	0067ef04	data	votes 4/4
+00655cd0	0067eef8	data	votes 1/1
+00655cd4	0067ef0c	data	votes 2/2
+00655d3e	0067ef12	between	00655d3d and 00655d40
+00655d50	0067ef24	data	votes 2/2
+00655d78	0067ef4c	data	votes 4/4
+00655d7c	0067ef50	data	votes 23/24
+00655d80	0067ef54	data	votes 3/4
+00655d84	0067ef58	data	votes 2/3
+00655d88	0067ef5c	data	votes 4/7
+00655d8c	0067ef60	data	votes 4/5
+00655d90	0067ef64	data	votes 3/4
+00655d94	0067ef68	data	votes 3/3
+00655d98	0067ef6c	data	votes 20/20
+00655d9c	0067ef70	data	votes 5/5
+00655da0	0067ef74	data	votes 4/4
+00655da4	0067ef78	data	votes 4/4
+00655da8	0067ef7c	data	votes 4/4
+00655dac	0067ef80	data	votes 4/4
+00655db0	0067ef84	data	votes 36/38
+00655db4	0067ef88	data	votes 6/10
+00655db8	0067ef8c	data	votes 40/48
+00655dbc	0067ef90	data	votes 6/6
+00655dc0	0067ef94	data	votes 33/33
+00655dc4	0067ef98	data	votes 41/41
+00655dc8	0067ef9c	data	votes 37/37
+00655dcc	0067efa0	data	votes 4/4
+00656268	0067efc8	data	votes 1/1
+0065629c	0067efce	data	votes 2/2
+006562a4	0067efd4	data	votes 1/1
+006562a8	0067efd8	data	votes 2/2
+006562cc	0067f000	data	votes 1/1
+006562d2	0067f006	data	votes 2/2
+006562d4	0067f008	data	votes 2/2
+006562dc	0067f010	data	votes 4/4
+006562e0	0067f014	data	votes 4/4
+006562e8	0067f018	data	votes 2/2
+006562f0	0067f020	data	votes 26/26
+00656328	0067f060	data	votes 4/4
+0065632c	0067f064	data	votes 16/18
+00656330	0067f068	data	votes 83/87
+00656339	0067f084	data	votes 2/2
+00656348	0067f090	data	votes 2/2
+00656358	0067f078	data	by reading: 004a5980 constructs it, 004a62b0 and 004a59a0 use it
+00656360	0067f0a0	data	votes 2/2
+00656368	0067f0b0	data	votes 2/2
+0065646c	0067f0d0	data	votes 19/19
+00656470	0067f0d4	data	votes 2/2
+00656474	0067f0d8	data	votes 8/8
+00656478	0067f0dc	data	votes 4/4
+00656484	0067f0e8	data	votes 4/4
+00656488	0067f0ec	data	votes 5/5
+0065648c	0067f0f0	data	votes 4/4
+00656498	0067f0f9	data	votes 2/2
+0065649a	0067f0f8	data	votes 2/2
+006564a0	0067f100	data	votes 3/3
+006564e0	0067f140	data	votes 44/44
+006564e4	0067f144	data	votes 8/8
+006564e8	0067f148	data	votes 41/41
+006564ec	0067f14c	data	votes 8/8
+006564f8	0067f158	data	votes 8/8
+006564fc	0067f15c	data	votes 9/9
+00656500	0067f160	data	votes 3/3
+00656508	0067f168	data	votes 38/38
+0065650c	0067f16c	data	votes 6/6
+00656510	0067f170	data	votes 51/51
+00656514	0067f174	data	votes 16/16
+00656520	0067f180	data	votes 2/2
+00656524	0067f190	data	votes 2/2
+0065652c	0067f1a0	data	votes 2/2
+00656530	0067f1b0	data	votes 2/2
+00656538	0067f1c0	data	votes 2/2
+00656570	0067f1f8	data	votes 2/2
+00656573	0067f1fb	data	votes 1/1
+00656574	0067f1fc	data	votes 4/4
+0065657c	0067f208	data	votes 1/1
+00656780	0067f218	data	votes 6/6
+00656781	0067f219	data	votes 2/2
+00656788	0067f220	data	votes 6/6
+006567a0	0067f238	data	votes 6/6
+006567a4	0067f23c	data	votes 45/45
+006567b0	0067f280	data	votes 4/4
+006567c4	0067f2a0	data	votes 2/2
+006567c8	0067f478	data	votes 4/4
+006567d0	0067f2b8	data	votes 4/4
+00656884	0067f5f0	data	votes 6/6
+00656888	0067f5f4	data	votes 47/47
+00656894	006c244c	data	votes 25/26
+00656899	0067f617	data	votes 2/2
+0065689a	0067f618	data	votes 1/1
+0065689b	0067f619	data	votes 1/1
+006568a4	0067f624	data	votes 1/1
+006568a8	006c21ac	data	votes 37/37
+006568b0	0067f62c	data	votes 1/1
+006568b4	0067f630	data	votes 2/2
+006568b8	0067f634	data	votes 2/2
+006568bc	0067f638	data	votes 2/2
+006568c0	0067f63c	data	votes 2/2
+006568c4	0067f644	data	votes 2/2
+006568cc	0067f654	data	votes 6/6
+006568d0	0067f658	data	votes 7/7
+006568d8	0067f668	data	votes 4/4
+006569d8	0067f768	data	votes 2/2
+006569dc	0067f76c	data	votes 108/108
+006569e0	0067f770	data	votes 3/3
+006569e4	0067f774	data	votes 6/6
+00656afc	0067f89c	data	votes 2/2
+00656b00	0067f90c	data	votes 2/2
+00656b08	006bfb98	data	votes 6/6
+00656c98	0067f8ac	data	votes 7/7
+00656cec	0067f900	data	votes 11/11
+00656cf0	0067f904	data	votes 23/23
+00656cf4	0067f914	data	votes 11/11
+00656cf8	006bfd30	data	votes 5/5
+00656cfc	006bfd34	data	votes 8/8
+00656d00	006bfd38	data	votes 3/3
+00656d04	0067f918	data	votes 4/4
+00656d0c	0067f91c	data	votes 3/3
+00656d14	0067fb38	data	votes 55/55
+00656d18	0067f922	data	votes 2/2
+00656d20	0067f928	data	votes 2/2
+00656d2a	006c0114	data	votes 2/2
+00656d44	0067f944	data	votes 4/4
+00656d48	0067f948	data	votes 2/2
+00656d4c	0067f94c	data	votes 2/2
+00656d50	0067f950	data	votes 2/2
+00656d54	0067f954	data	votes 9/9
+00656d58	0067f958	data	votes 2/2
+00656d68	0067f968	data	votes 46/46
+00656d80	0067f980	data	votes 5/5
+00656d84	0067f984	data	votes 30/30
+00656d90	0067f990	data	votes 19/19
+00656da0	0067f9a0	data	votes 3/3
+00656da4	0067f9a4	data	votes 52/52
+00656da8	0067f9a8	data	votes 8/8
+00656dac	0067f9ac	data	votes 4/4
+00656db0	0067f9b0	data	votes 40/40
+00656db8	0067f9b8	data	votes 4/4
+00656dbc	0067f9bc	data	votes 32/32
+00656dce	0067f9ce	data	votes 3/3
+00656dec	0067f660	data	votes 6/9
+00656df8	0067fb40	data	votes 13/13
+00656e00	0067fb48	data	votes 12/12
+00656e04	0067fb4c	data	votes 12/12
+00656e08	0067fb50	data	votes 34/34
+00656e18	0067fb60	data	votes 12/12
+00656e1c	0067fb64	data	votes 4/4
+00656e20	0067fb68	data	votes 9/9
+00656e24	0067fb6c	data	votes 11/11
+00676e28	0069fb70	data	votes 12/12
+00696e30	006bfb78	data	votes 4/4
+00696e34	006bfb7c	data	votes 37/37
+00696e38	006bfb80	data	votes 2/2
+00696e40	006bfb88	data	votes 8/8
+00696e44	006bfb8c	data	votes 9/9
+00696e48	006bfb90	data	votes 7/7
+00696e4c	006bfb94	data	votes 8/8
+00696e54	006bfd40	data	votes 1/1
+00696e58	006bfd44	data	votes 4/4
+00696e5c	006bfd48	data	votes 4/4
+00696e60	006bfd4c	data	votes 3/3
+00696e64	006bfd50	data	votes 16/16
+00696e68	006bfd54	data	votes 12/12
+00696e6c	006bfd58	data	votes 15/15
+00696e70	006bfd5c	data	votes 35/35
+00696e74	006bfd60	data	votes 1/1
+00696e78	006bfd64	data	votes 1/1
+00696e7c	006bfd68	data	votes 1/1
+00696e84	006bfd70	between	00696e81 and 00696e8c
+00696e88	006bfd74	between	00696e81 and 00696e8c
+00696e8c	006bfd78	data	votes 1/1
+00696e90	006bfd7c	data	votes 43/43
+00696e94	006bfd80	data	votes 71/73
+00696e98	006bfd84	data	votes 36/36
+00696e9c	006bfd84	data	votes 3/3
+00696ea0	006bfd88	data	votes 2/2
+00696ec8	006bfdb0	data	votes 6/7
+00696ed0	006bfdb8	data	votes 4/4
+00696fd0	006bfeb8	data	votes 31/31
+00696fe8	006bfed0	data	votes 3/3
+006970e8	006bffd0	data	votes 2/2
+006970ec	006bffd4	data	votes 2/2
+00697138	006c0020	data	votes 14/14
+0069713c	006c0024	data	votes 4/4
+00697140	006c0028	data	votes 34/35
+00697144	006c002c	data	votes 6/6
+00697148	006c0030	data	votes 6/6
+0069714c	006c0034	data	votes 1/1
+00697150	006c0038	data	votes 5/5
+00697154	006c003c	data	votes 6/6
+0069715c	0067fae8	data	votes 2/2
+00697168	0067faf8	data	votes 4/4
+0069716c	0067fafc	data	votes 4/4
+00697170	0067fb00	data	votes 4/4
+00697174	0067fb04	data	votes 11/11
+0069717c	0067fb0c	data	votes 4/4
+00697180	0067fb10	data	votes 15/15
+00697184	0067fb14	data	votes 16/16
+00697188	0067fb18	data	votes 5/5
+0069718c	0067fb1c	data	votes 4/4
+00697190	0067fb20	data	votes 2/2
+00697194	0067fb24	data	votes 18/18
+00697198	0067fb28	data	votes 1/1
+0069719c	0067fb2c	data	votes 13/13
+006971a0	0067fb30	data	votes 7/7
+006971b8	006c0068	between	006971b5 and 006971bc
+006971bc	006c006c	data	votes 3/3
+006971c0	006c0070	data	votes 23/23
+006971c4	006c0074	data	votes 1/1
+006971c8	006c0078	data	votes 6/6
+006971cc	006c007c	data	votes 8/8
+006971d0	006c0080	data	votes 4/4
+006971d4	006c0084	data	votes 41/41
+006971ee	006c009e	data	votes 2/2
+006971f4	006c00a4	data	votes 21/21
+006971fa	006c00aa	data	votes 3/3
+00697200	006c00b0	data	votes 4/4
+0069723c	006c00ec	data	votes 11/11
+00697244	006c00f4	data	votes 1/1
+00697248	006c00f8	data	votes 1/1
+00697250	006c0100	data	votes 19/19
+00697254	006c0104	data	votes 14/14
+00697264	006c0120	data	votes 40/45
+00697268	006c0124	data	votes 36/38
+0069726c	006c0128	data	votes 39/40
+00697270	006c012c	data	votes 13/14
+00697274	006c0130	data	votes 11/11
+00697280	006c0140	data	votes 1/1
+00697284	006c0144	data	votes 1/1
+00697288	006c0148	between	00697284 and 00697290
+0069728c	006c014c	between	00697284 and 00697290
+00697290	006c0150	data	votes 5/5
+006972a0	006c0160	data	votes 4/4
+006972b0	006c0170	data	votes 2/2
+006972cc	006c0390	data	votes 4/4
+006972ec	006c03b0	data	votes 9/9
+0069730c	006c0808	hand	the row FUN_004f1a60 builds from its end (006c1008); 006c03d0 is a table of its own there
+00697b0c	006c1224	hand	rewritten function
+00697b10	006c1228	data	votes 5/5
+00697b14	006c122c	data	votes 6/6
+00697b18	006c1230	data	votes 4/4
+00697b1c	006c1234	data	votes 4/4
+00697b20	006c1238	data	votes 4/4
+00697b24	006c123c	data	votes 4/4
+00697b2c	006c1240	data	votes 6/6
+00697b34	006c124c	data	votes 19/19
+00697b38	006c1250	data	votes 19/19
+00697b44	006c125c	data	votes 3/3
+00697b4c	006c1264	hand	rewritten function
+00697b54	006c1270	data	votes 5/5
+00697b58	006c1274	data	votes 4/4
+00697b5c	006c1278	data	votes 7/7
+00697b60	006c127c	data	votes 7/7
+00697b64	006c1280	data	votes 6/6
+00697b6c	006c1288	data	votes 2/2
+00697b70	006c128c	data	votes 11/11
+00697b7c	006c1298	data	votes 1/1
+00697b80	006c129c	data	votes 11/11
+00697b84	006c12a0	data	votes 6/6
+00697b88	006c12a4	data	votes 9/9
+00697bb0	006c12d0	data	votes 6/6
+00697bb4	006c12d4	data	votes 41/41
+00697bb8	006c12d8	data	votes 2/2
+00697bcc	006c12ec	data	votes 7/7
+00697bd0	006c12f0	data	votes 3/3
+00697bd4	006c12f4	data	votes 3/3
+00697bd8	006c12f8	data	votes 3/3
+00697bdc	006c12fc	data	votes 3/3
+00697be4	006c1304	data	votes 4/4
+00697be8	006c1308	data	votes 1/1
+00697bec	006c130c	data	votes 6/6
+00697bf0	006c1310	data	votes 2/2
+00697bf4	006c1314	data	votes 20/20
+00697bf8	006c1318	data	votes 2/2
+00697bfc	006c131c	data	votes 7/7
+00697c00	006c1320	data	votes 1/1
+00697c04	006c1324	data	votes 80/80
+00697c08	006c1328	data	votes 4/4
+00697c24	006c135c	data	votes 4/4
+00697c58	006c1390	data	votes 6/6
+00697c6c	006c13a4	data	votes 3/3
+00697c70	006c13a8	data	votes 3/3
+00697c78	006c13b0	data	votes 3/3
+00697c80	006c13b8	data	votes 3/3
+00697c88	006c13c0	data	votes 10/10
+00697f08	006c1640	data	votes 15/15
+00697f14	006c164c	data	votes 9/9
+00697f3a	006c1672	data	votes 7/7
+00697f3b	006c1673	data	votes 4/4
+00697f40	006c1678	data	votes 3/3
+00697f44	006c167c	data	votes 2/2
+00697f4c	006c1684	data	votes 2/2
+00697f50	006c1688	data	votes 5/5
+00697f64	006c169c	data	votes 1/1
+00697f68	006c16a0	data	votes 5/5
+00697f7c	006c16b4	data	votes 4/4
+00697f84	006c16bc	data	votes 5/5
+00697f9c	006c16d4	data	votes 1/1
+006981cc	006c1904	data	votes 8/8
+006981d0	006c1908	data	votes 3/3
+006981d4	006c190c	data	votes 6/6
+006981d8	006c1910	data	votes 35/35
+006981e0	006c1918	data	votes 8/8
+006981e4	006c191c	data	votes 19/19
+006981e8	006c1920	data	votes 5/5
+006985f0	006c1d28	data	votes 7/7
+006989fc	006c2134	data	votes 2/2
+00698a04	006c213c	data	votes 4/4
+00698a14	006c013c	data	votes 2/2
+00698a3c	006c2170	data	votes 24/24
+00698a40	006c2174	data	votes 69/69
+00698a44	006c2178	data	votes 6/6
+00698a48	006c2180	data	votes 6/6
+00698a58	006c2190	data	votes 4/4
+00698a5c	006c2194	data	votes 30/30
+00698a6c	006c24d0	data	votes 1/1
+00698b70	006c25d4	data	votes 1/1
+00698c74	006c21b4	data	votes 4/4
+00698c78	006c21b8	data	votes 6/6
+00698c7c	006c21bc	between	00698c78 and 00698c80
+00698c80	006c21c0	data	votes 4/4
+00698c84	006c26d8	data	votes 10/10
+00698d88	006c21c4	data	votes 117/117
+00698d8c	006c21c8	data	votes 53/53
+00698d98	006c21d8	data	votes 4/4
+00698dac	006c2220	data	votes 3/3
+00698db0	006c2208	data	votes 3/3
+00698db4	006c2214	data	votes 4/4
+00698db8	006c2218	data	votes 3/3
+00698dbc	006c221c	data	votes 3/3
+006fa848	006c2230	data	votes 2/2
+006fa86c	006c2290	data	votes 2/2
+006fa870	006c2294	data	votes 6/6
+006fa874	006c2298	data	votes 2/2
+006fa87c	006c22a0	data	votes 161/161
+006fa884	006c22ac	data	votes 8/8
+006fa888	006c22b0	data	votes 23/23
+006fa88c	006c22b4	data	votes 2/2
+006fa894	006c22bc	data	votes 58/58
+006fa898	006c22c0	data	votes 6/6
+006fa8a0	006c22c8	data	votes 11/11
+006fa8a8	006c22d0	data	votes 28/28
+006fa8b4	006c22dc	data	votes 53/53
+006fa8bc	006c22e4	data	votes 47/47
+006fa92c	006c22f8	data	votes 23/23
+006fa930	006c22fc	between	006fa92c and 006fa938
+006fa934	006c2300	between	006fa92c and 006fa938
+006fa938	006c2304	data	votes 2/2
+006fa93c	006c2308	data	votes 2/2
+006fa9a8	006c230c	data	votes 3/3
+006fa9ac	006c2310	data	votes 3/3
+006fa9cc	006c232c	data	votes 2/2
+006fa9f8	006c2348	data	votes 2/2
+006faa14	006c2364	data	votes 11/11
+006faa1a	006c236a	data	votes 8/8
+006faa2c	006c2378	data	votes 1/1
+006faa38	006c2390	data	votes 20/20
+006faa44	006c21a8	data	votes 25/25
+006faa50	006c23a0	data	votes 2/2
+006faa90	006c23e0	data	votes 8/8
+006faa94	006c23e4	data	votes 2/2
+006faa98	006c23e8	data	votes 1/1
+006faa9c	006c23ec	data	votes 2/2
+006faaa0	006c23f0	data	votes 1/1
+006faaa4	006c23f4	between	006faaa0 and 006faaa8
+006faab0	006c2400	data	votes 28/28
+006faac4	006c2418	data	votes 16/16
+006faada	006c245e	data	votes 1/1
+006faaf0	006c2474	data	votes 7/7
+006faaf4	006c2478	data	votes 8/8
+006faaf8	006c247c	data	votes 38/38
+006fab02	006c2486	data	votes 1/1
+006fab03	006c2487	data	votes 11/11
+006fab08	006c2488	data	votes 2/2
+006fab10	006c2490	data	votes 38/38
+006fab20	006c24a0	data	votes 18/18
+006fab24	006c24a4	data	votes 4/4
+006fab28	006c24a8	data	votes 40/40
+006fab2c	006c24ac	data	votes 106/106
+006fab30	006c24b0	data	votes 40/40
+006fab34	006c24b4	data	votes 6/6
+006fab38	006c24b8	data	votes 12/12
+006fab3c	006c24bc	data	votes 67/67
+006fab40	006c24c0	data	votes 20/20
+006fab44	006c24c4	data	votes 85/85
+006fab48	006c24c8	data	votes 22/22
+006fab4c	006c2420	data	votes 1/1
+006fab70	006c27f8	data	votes 1/1
+006fabf8	006c2832	data	votes 2/2
+006fabf9	006c2830	data	votes 2/2
+006fac00	006c2838	data	votes 3/3
+006fac18	006c2888	data	votes 3/3
+006fac1c	006c288c	data	votes 4/4
+006fac28	006c2894	data	votes 9/9
+006fac2c	006c2898	data	votes 10/10
+006fac30	006c289c	between	006fac2c and 006fac34
+006fac48	006c28b0	data	votes 15/15
+006fac50	006c28b8	data	votes 7/7
+006fac58	006c28ec	data	votes 6/6
+006fac60	006c28f4	data	votes 8/8
+006fac68	006c28fc	data	votes 14/14
+006fac74	006c28d0	data	votes 8/8
+006fac7c	006c28c8	data	votes 8/8
+006fac84	006c28c0	data	votes 6/6
+006fac98	006c2910	data	votes 1/1
+006facd8	006c28a8	data	votes 8/8
+006fad10	006c2960	data	votes 2/2
+006fb4e8	006c3138	data	votes 1/1
+006fd428	006c5078	data	votes 2/2
+006fd4a8	006c3132	data	votes 2/2
+006fd4b0	006c5100	data	votes 1/1
+006fd530	006c50f8	data	votes 2/2
+006fd534	006c5180	data	votes 2/2
+006fdd08	006c5958	data	votes 3/3
+006fde48	006c5a98	data	votes 12/12
+006fde58	006c5aa8	data	votes 2/2
+006fde60	006c5ab0	data	votes 2/2
+006fde68	006c5ab8	data	votes 12/12
+006fde80	006c5ae0	data	votes 6/6
+006fde92	006c5af2	data	votes 2/2
+006fdea0	006c98b0	data	votes 2/2
+006fdea8	006c98a0	data	votes 13/13
+006fdeac	006c98a4	data	votes 13/13
+006fdeb0	006c98a8	data	votes 8/8
+006fdeb4	006c98ac	data	votes 14/14
+006fded8	006c5b30	data	votes 2/2
+006fdee0	006c5b38	data	votes 2/2
+006fdef0	006c5b90	data	votes 13/13
+006fdf00	006c5b40	data	votes 2/2
+006fdf08	006c5b48	data	votes 3/3
+006fdf20	006c5b64	data	votes 2/2
+006fdf28	006c5b68	data	votes 3/3
+006fdf4a	006c5da8	data	votes 2/2
+006fdf50	006c5bb0	data	votes 3/3
+006fe008	006c5c70	data	votes 3/3
+006fe124	006c5c6c	data	votes 2/2
+006fe148	0067f064	data	votes 2/2
+006fe14c	006c5db4	data	votes 6/6
+006fe150	006c5db8	data	votes 58/58
+006fe154	006c5dbc	data	votes 2/2
+006fe158	006c5dc0	data	votes 4/4
+006fe15c	006c5dc4	data	votes 51/51
+006fe160	006c5dc8	data	votes 2/2
+006fe164	006c5dcc	data	votes 6/6
+006fe168	006c5dd0	data	votes 65/65
+006fe170	006c5dda	data	votes 2/2
+006fe171	006c5dd8	data	votes 2/2
+006fe178	006c5de0	data	votes 4/4
+006fe21c	006c5ea0	data	votes 2/2
+006fe3b8	006c636c	data	votes 2/2
+006fe3c0	006c6374	data	votes 1/1
+006fe3c4	006c5e88	data	votes 4/6
+006fe3c8	006c5e8c	data	votes 54/62
+006fe3d0	006c637a	data	votes 2/2
+006fe3d4	006c637c	data	votes 10/10
+006fe3d8	006c6380	data	votes 10/10
+006fe3dc	006c6384	data	votes 2/2
+006fe3e0	006c6388	data	votes 4/4
+006fe3e4	006c638c	data	votes 4/4
+006fe3e8	006c6390	data	votes 6/6
+006fe3ec	006c6394	data	votes 24/24
+006fe3f0	006c6398	data	votes 6/6
+006fe3f4	006c639c	data	votes 47/47
+006fe3f8	006c63a0	data	votes 2/2
+006fe3fc	006c63a4	data	votes 16/16
+006fe400	006c63aa	data	votes 4/4
+006fe401	006c63ab	data	votes 2/2
+006fe402	006c63a9	data	votes 2/2
+006fe403	006c63ac	data	votes 2/2
+006fe404	006c63a8	data	votes 2/2
+006fe408	006c63b0	data	votes 11/11
+006fe40c	006c63b4	data	votes 3/3
+006fe410	006c63c8	data	votes 9/9
+006fe420	006c6500	data	votes 16/16
+006fe430	006c63b8	data	votes 3/3
+006fe440	006c6520	data	votes 8/8
+006fe454	006c63dc	data	votes 18/18
+006fe458	006c63e0	data	votes 4/4
+006fe45c	006c63e4	data	votes 4/4
+006fe460	006c63e8	data	votes 8/8
+006fe464	006c63ec	data	votes 9/9
+006fe470	006c6510	data	votes 4/4
+006fe480	006c63f8	data	votes 8/8
+006fe584	006c6530	data	votes 1/1
+006fe588	006c6534	data	votes 8/8
+006fe58c	006c6538	data	votes 4/4
+006fe590	006c653c	data	votes 37/37
+006fe594	006c6540	data	votes 4/4
+006fe598	006c6544	data	votes 4/4
+006fe59c	006c6548	data	votes 81/81
+006fe5a0	006c654c	data	votes 20/20
+006fe5a4	006c6550	data	votes 38/38
+006fe5a8	006c655c	data	votes 4/4
+006fe5ac	006c6560	data	votes 20/20
+006fe5f8	006c6564	data	votes 16/16
+006fe5fd	006c6568	data	votes 2/2
+006fe604	006c656c	data	votes 17/17
+006fe608	006c6570	data	votes 2/2
+006fe60c	006c6574	data	votes 2/2
+006fe610	006c6578	data	votes 4/4
+006fe614	006c657c	data	votes 2/2
+006fe618	006c6580	between	006fe615 and 006fe67c
+006fe680	006c65e8	data	votes 5/5
+006ffa0c	006c7978	data	votes 2/2
+006ffa10	006c797c	between	006ffa0d and 006ffa74
+006ffa80	006c79e8	data	votes 2/2
+006ffa84	006c7a18	data	votes 6/6
+006ffa88	006c7a1c	data	votes 40/40
+006ffa8c	006c7a20	data	votes 2/2
+006ffa90	006c7a24	data	votes 6/6
+006ffa94	006c7a28	data	votes 42/42
+006ffa98	006c7a2c	data	votes 6/6
+006ffaa0	006c7a30	data	votes 2/2
+006ffadc	006c7a38	data	votes 2/2
+006ffae0	006c7a3c	between	006ffadd and 006ffae4
+006ffae4	006c7a40	data	votes 4/4
+006ffae8	006c7a3c	data	votes 2/2
+006ffaec	006c7a44	data	votes 2/2
+006ffaf0	006c7a48	data	votes 2/2
+006ffb00	006c7a80	data	votes 4/4
+006ffb01	006c7a81	data	votes 2/2
+006ffb08	006c7b18	data	votes 2/2
+006ffb14	006c7a94	data	votes 2/2
+006ffb18	006c7a98	data	votes 2/2
+006ffb98	006c7b38	data	votes 5/5
+006ffba8	006c7a88	data	votes 2/3
+006ffbb4	006c7b4c	data	votes 2/2
+006ffbb8	006c7b50	data	votes 4/4
+006ffbbc	006c7b54	data	votes 35/35
+006ffbc0	006c7b58	data	votes 6/6
+006ffbc4	006c7a00	data	votes 2/2
+006ffbc8	006c7a04	data	votes 19/19
+006ffbcc	006c7a08	data	votes 71/71
+006ffbd0	006c7a0c	data	votes 18/18
+006ffbd8	006c7b5c	data	votes 4/4
+006ffbdc	006c7b60	data	votes 37/37
+006ffbe0	006c7b64	data	votes 2/2
+006ffbf0	006c7a60	data	votes 5/5
+006ffc04	006c7a74	data	votes 2/2
+006ffc08	006c7a78	data	votes 29/29
+006ffc24	006c7b7c	between	006ffc21 and 006ffca4
+006ffca4	006c7bfc	data	votes 4/4
+00701060	006c8f88	data	votes 2/2
+00701520	006c9448	data	votes 1/1
+00701900	006c982c	data	votes 2/2
+0070191c	006c9868	data	votes 6/6
+00701924	006c9870	data	votes 9/9
+00701928	006c9874	data	votes 3/3
+0070192c	006c9878	data	votes 4/4
+00701930	006c987c	data	votes 6/6
+00701934	006c9880	data	votes 4/4
+00701938	006c9884	data	votes 2/2
+0070193e	006c98be	data	votes 1010/1010
+00617890	0063db38	hand	the size in front of 00617898, read by the constructor 0049a7e0

@@ -1,0 +1,35 @@
+# address in src/	address in 1.5.1.1	evidence  (tools/vershift.py, from 1.5.1.2's; not edited here)
+00617890	00683268	1.5.1.2 has it there: 1.1.0.11-gold has it at 0064fe60: data
+0061cda4	0068a658	1.5.1.2 has it there: 1.1.0.11-gold has it at 00655914: data
+006417bc	006bd294	1.5.1.2 has it there: 1.1.0.11-gold has it at 006830f4: data
+0064829c	006c557c	1.5.1.2 has it there: 1.1.0.11-gold has it at 0068ac54: data
+006482a4	006c5584	1.5.1.2 has it there: 1.1.0.11-gold has it at 0068ac5c: data
+0064a69c	006c8a88	1.5.1.2 has it there: 1.1.0.11-gold has it at 0068cfa4: data
+0064d574	006cc094	1.5.1.2 has it there: 1.1.0.11-gold has it at 006901b4: data
+0064d668	006cc2c0	1.5.1.2 has it there: 1.1.0.11-gold has it at 006902ac: data
+0064d884	006cc7d0	1.5.1.2 has it there: 1.1.0.11-gold has it at 006904c8: data
+0064f720	006cf2a0	1.5.1.2 has it there: 1.1.0.11-gold has it at 00693110: data
+0064f750	006cf2d0	1.5.1.2 has it there: 1.1.0.11-gold has it at 00693140: data
+0064f788	006cf308	1.5.1.2 has it there: 1.1.0.11-gold has it at 00693178: between
+0064f7b0	006cf330	1.5.1.2 has it there: 1.1.0.11-gold has it at 006931a0: between
+0064fce0	006cf950	1.5.1.2 has it there: 1.1.0.11-gold has it at 006937e8: data
+0064fd10	006cf980	1.5.1.2 has it there: 1.1.0.11-gold has it at 00693818: data
+0064fd58	006cf8a8	1.5.1.2 has it there: 1.1.0.11-gold has it at 00693740: data
+0064fd88	006cf8d8	1.5.1.2 has it there: 1.1.0.11-gold has it at 00693770: data
+0064fdb0	006cf808	1.5.1.2 has it there: 1.1.0.11-gold has it at 006936a0: data
+0064fde0	006cf838	1.5.1.2 has it there: 1.1.0.11-gold has it at 006936d0: data
+006509cc	006d0cf8	1.5.1.2 has it there: 1.1.0.11-gold has it at 00694b70: data
+00651124	006cde60	1.5.1.2 has it there: 1.1.0.11-gold has it at 00691bd0: data
+00651134	006cde60	1.5.1.2 has it there: 1.1.0.11-gold has it at 00691bd0: data
+00651144	006cde60	1.5.1.2 has it there: 1.1.0.11-gold has it at 00691bd0: data
+v26_0063db48	00683278	1.5.1.2 has it there: 1.1.0.11-gold has it at 0064fe70: data
+v26_006755d0	006caa10	1.5.1.2 has it there: 1.1.0.11-gold has it at 0068e720: data
+v26_006755e8	006caa28	1.5.1.2 has it there: 1.1.0.11-gold has it at 0068e738: data
+v26_006792f8	006ce960	1.5.1.2 has it there: 1.1.0.11-gold has it at 006927f0: data
+0061db80	0068b820	1.5.1.2 has it there: 1.1.0.11-gold has it at 006569a0: data
+0061db84	0068b808	1.5.1.2 has it there: 1.1.0.11-gold has it at 006569a4: data
+v26_00671ad0	006c5518	1.5.1.2 has it there: 1.1.0.11-gold has it at 0068ac20: data
+0064f1e4	006ce55c	1.5.1.2 has it there: 1.1.0.11-gold has it at 006922cc: between
+006144dc	0067f44c	by reading: the first of 622 copies of the four constants in a row that the objects begin with (src/common/angle.h)
+006144e0	0067f454	by reading: the first of 622 copies of the four constants in a row that the objects begin with (src/common/angle.h)
+006144e4	0067f458	by reading: the first of 622 copies of the four constants in a row that the objects begin with (src/common/angle.h)

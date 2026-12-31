@@ -1,0 +1,17 @@
+# version	product	name (installer)	source	compiler	file	sha256	size  (config/README.md)
+1.0.0.4	1.0	Majesty	disc MAJESTYGM10	vc60sp3	restored.exe	cae92af0257f994473053dc244e6070a5cd76dc8c2515c145012baf3f7e58813	2449504
+1.0.0.26	1.3	Majesty Update #3	disc MAJX, folder Maj1.3	vc60sp3	restored.exe	393119fd75e3d0ea1c0c50e148f85fbf9bbd57e66aff768c5c17d0c90eb74faa	2617440
+1.0.0.28	1.4	Majesty Update #4	MajestyUpdate4.exe (Cyberlore site)	vc60sp4	restored.exe	de3a2b0c8f88e9f3ac4075a41adaeb57183931f6a774780d05b3b42a2d90679f	2617440
+1.1.0.7	1.1.0.7	Majesty - The Northern Expansion	disc MAJX, folder MajX	vc60sp3	restored.exe	dde40bce3d3347b891081898eb251cbe81dc8bc1f804e404ec2a62a2aedc9f93	2732128
+1.1.0.11	1.1.0.11	Majesty - The Northern Expansion Update #2	MajxUpdate2.exe (Cyberlore site)	vc60sp3	restored.exe	0cfc307ace319cac42217b64b2a143b8d63e6b7bd29e62fb9a2c89e71c9d1048	2732128
+1.0.0.28-gold	1.0.0.28-gold	Majesty Gold Edition	disc MAJESTYGOLD	vc60sp5	Majesty.exe	55b0d0219fadf22c529cd9cfe745a3810edde3043ecff573457538542eab6b7d	2621492
+1.1.0.11-gold	1.1.0.11-gold	Majesty Gold Edition, The Northern Expansion	disc MAJESTYGOLD	vc60sp5	MajX.exe	959bf60ac9b056b2ca72a42ae0b39a6ac77c57f1a6eced1b3c5982e3228087c9	2736185
+1.5.1.1	1.5.1.1	Majesty Gold HD (2011)	the build of June 22, 2011	vc60sp6	MajestyHD.exe	8bbc484823a353cc9643c467d33b4148850e792598f2e30fe4e0ad4d0c9a8ecb	2986089
+1.5.1.2	1.5.1.2	Majesty Gold HD (2011)	Steam or GOG download, beside the newer MajestyHD.exe	vc60sp6	MajestyHD - Old.exe	654365fd1bdefa6d7f2349d162869f255388fadcb1bb8db9f7db2f3468dd5542	2986089
+1.5.2.24	1.5.2.24	Majesty Gold HD (2017)	Steam download, the default	vc90sp1	MajestyHD.exe	aa9be61dc095773ccc5c08b9e5729a30ee856258249371c5189ce52fb675db00	3933696
+1.5.2.28-steam	1.5.2.28	Majesty Gold HD (2018)	Steam download, branch beta2	vc90sp1	MajestyHD.exe	99848b5db16cc3ea540d7e909cb24966ad9f3cd15d302cde47aab3ba81e3167e	4056064
+1.5.2.28-gog	1.5.2.28	Majesty Gold HD (2018)	GOG download	vc90sp1	MajestyHD.exe	65c6dd32c3d873c2e320bdaa2de1b00488af85b44573fd0fd82f79a2ffd37792	4058112
+automenu-original	automenu-original	Majesty, the disc's menu	disc MAJESTYGM10	vc60sp3	AutoMenu.exe	14c67c7e037ad733601597ca61d036047d9be86fac65dbacf0ab283261b1ad00	389120
+automenu-expansion	automenu-expansion	Majesty - The Northern Expansion, the disc's menu	disc MAJX	vc60sp3	AutoMenu.exe	eec0f989c35137c3f2e77448d84ceb15f9b98e24022e15ead71926d59a33eca1	434176
+automenu-gold	automenu-gold	Majesty Gold Edition, the disc's menu	disc MAJESTYGOLD	vc60sp5	AutoMenu.exe	e54933ee11f1e6e992e3a4afb80a89b864613cd0d8f08887b0a26a697216980d	446464
+soundedit	soundedit	Majesty Sound Editor	the build of April 27, 2000	vc60sp3	Majesty Sound Editor.exe	49780ff478863ced4b05d22e508739236aa39ced7ae0c7a65095191514b6ae6e	290816

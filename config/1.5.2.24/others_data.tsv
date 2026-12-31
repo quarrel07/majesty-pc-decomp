@@ -1,0 +1,3 @@
+# address	object	why  (tools/data9.py: this object's code names the place, but the variable is another object's)
+007c0008	obj304	the end of 281's table, behind 329's type record at 007bfb00
+007c0010	obj304	the same

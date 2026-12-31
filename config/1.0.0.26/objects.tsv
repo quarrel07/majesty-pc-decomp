@@ -1,0 +1,618 @@
+# index	code_start	code_end	ios_var	grade	start_could_be	evidence  (the C++ initializer table 00666000..006680c0; guard byte 006c98be, of the locale guard initializer; 63 of the 73 vote-fixed cuts are right after the earlier object's initializers; the Rich header counts 19 more C++ objects)
+obj001	00401000	004034d0	0067de39	guess	401000..4010d0	iostream (IWg); initializers 4024c0..4034d0; start: first function before its initializers that is linked to them (call or .bss); end: votes 0|1 leave 4034d0..403510; edge: 00401000, as in 1.0.0.4
+obj002	004034d0	00403bc0	0067de71	guess	4034d0..403510	iostream (IWg); initializers 403b40..403bc0; start: votes 0|1 leave 4034d0..403510; end: votes 0|3 leave 403bc0..403cb0
+obj003	00403bc0	00403dc0	0067de75	guess	403bc0..403cb0	iostream (IWg); initializers 403d40..403dc0; start: votes 0|3 leave 403bc0..403cb0; end: votes 0|7 leave 403dc0..403f50
+obj004	00403dc0	004061b0	0067de81	guess	403dc0..403f50	iostream (IWg); initializers 405a20..4061b0; start: votes 0|7 leave 403dc0..403f50; end: no votes
+obj005	004061b0	004062f0	0067df1d	guess	4061b0..406270	iostream (IWg); initializers 406270..4062f0; start: no votes; end: votes 0|10 fix it
+obj006	004062f0	00410360	0067df29	guess		iostream (IWg); initializers 4079a0..40b9d0; start: votes 0|10 fix it; end: votes 48|0 leave 410360..410630
+obj007	00410360	004106b0	0067df5d	guess	410360..410630	iostream (IWg); initializers 410630..4106b0; start: votes 48|0 leave 410360..410630; end: votes 0|2 leave 4106b0..410790
+obj008	004106b0	00410c10	0067e0a9	guess	4106b0..410790	iostream (IWg); initializers 410b90..410c10; start: votes 0|2 leave 4106b0..410790; end: votes 0|5 leave 410c10..410c80
+obj009	00410c10	00411c50	0067e235	guess	410c10..410c80	iostream (IWg); initializers 411a30..411c50; start: votes 0|5 leave 410c10..410c80; end: votes 0|1 leave 411c50..411d30
+obj010	00411c50	00412040	0067e245	guess	411c50..411d30	iostream (IWg); initializers 411fc0..412040; start: votes 0|1 leave 411c50..411d30; end: no votes
+obj011	00412040	00412790	0067e249	guess	412040..412710	iostream (IWg); initializers 412710..412790; start: no votes; end: votes 0|3 leave 412790..412920
+obj012	00412790	00414100	0067e259	guess	412790..412920	iostream (IWg); initializers 413430..414020; start: votes 0|3 leave 412790..412920; end: votes 1|0 leave 414100..414370
+obj013	00414100	004143f0	0067e25d	guess	414100..414370	iostream (IWg); initializers 414370..4143f0; start: votes 1|0 leave 414100..414370; end: no votes
+obj014	004143f0	00414770	0067e261	guess	4143f0..4146f0	iostream (IWg); initializers 4146f0..414770; start: no votes; end: votes 0|3 fix it
+obj015	00414770	00415d60	0067e265	likely		iostream (IWg); initializers 415bc0..415d60; start: votes 0|3 fix it; end: the two objects' initializers meet
+obj016	00415d60	00417020	0067e269	proven		iostream (IWog); initializers 415d60..417020; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj017	00417020	00417e90	0067e285	proven		iostream (IWg); initializers 417020..417e90; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj018	00417e90	00418860	0067e29d	proven		iostream (IWg); initializers 417e90..418860; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj019	00418860	0041e5e0	0067e3dd	proven		iostream (IWoooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooog); initializers 418860..41e5e0; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj020	0041e5e0	004247a0	0067e591	proven		iostream (IWg); initializers 41e5e0..4247a0; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj021	004247a0	00425b20	0067e621	guess		iostream (IWooooog); initializers 4247a0..425920; start: the two objects' initializers meet; end: votes 3|0 leave 425b20..425d70
+obj022	00425b20	00427520	0067e6a5	guess	425b20..425d70	iostream (IWg); initializers 425d70..427520; start: votes 3|0 leave 425b20..425d70; end: the two objects' initializers meet
+obj023	00427520	00429530	0067e6c1	guess		iostream (IWog); initializers 427520..429530; start: the two objects' initializers meet; end: no votes
+obj024	00429530	00429770	0067e6ed	guess	429530..4296f0	iostream (IWg); initializers 4296f0..429770; start: no votes; end: votes 0|1 leave 429770..429790
+obj025	00429770	00429fb0	0067e6f1	guess	429770..429790	iostream (IWg); initializers 429e50..429f40; start: votes 0|1 leave 429770..429790; end: no votes; edge: 00429fb0, the earliest calls of 00429f50 are in the older object (00428a40 of 1.0.0.4), a late instance of a class template, as in 1.0.0.4
+obj026	00429fb0	0042a260	0067e6f5	guess	429f40..42a1e0	iostream (IWg); initializers 42a1e0..42a260; start: no votes; end: votes 0|2 leave 42a260..42a390; edge: 00429fb0, as the row before
+obj027	0042a260	0042b5c0	0067e6f9	guess	42a260..42a390	iostream (IWg); initializers 42adf0..42b3c0; start: votes 0|2 leave 42a260..42a390; end: votes 2|1 leave 42b5c0..42b630
+obj028	0042b5c0	0042b9f0	0067e705	guess	42b5c0..42b630	iostream (IWg); initializers 42b930..42b9f0; start: votes 2|1 leave 42b5c0..42b630; end: votes 0|2 leave 42b9f0..42ba20
+obj029	0042b9f0	0042c6b0	0067e709	guess	42b9f0..42ba20	iostream (IWg); initializers 42c610..42c6b0; start: votes 0|2 leave 42b9f0..42ba20; end: no votes
+obj030	0042c6b0	0042cc30	0067e70d	guess	42c6b0..42cbb0	iostream (IWg); initializers 42cbb0..42cc30; start: no votes; end: no votes
+obj031	0042cc30	0042cf80	0067e711	guess	42cc30..42cf00	iostream (IWg); initializers 42cf00..42cf80; start: no votes; end: no votes
+obj032	0042cf80	0042d410	0067e715	guess	42cf80..42d390	iostream (IWg); initializers 42d390..42d410; start: no votes; end: the two objects' initializers meet
+obj033	0042d410	0042e660	0067e721	guess		iostream (IWog); initializers 42d410..42e660; start: the two objects' initializers meet; end: no votes
+obj034	0042e660	0042ea10	0067e739	guess	42e660..42e990	iostream (IWg); initializers 42e990..42ea10; start: no votes; end: votes 0|5 leave 42ea10..42ec70
+obj035	0042ea10	0042f530	0067e73d	guess	42ea10..42ec70	iostream (IWg); initializers 42f0b0..42f530; start: votes 0|5 leave 42ea10..42ec70; end: no votes
+obj036	0042f530	0042f670	0067e741	guess	42f530..42f5f0	iostream (IWg); initializers 42f5f0..42f670; start: no votes; end: no votes
+obj037	0042f670	0042fa60	0067e745	guess	42f670..42f9e0	iostream (IWg); initializers 42f9e0..42fa60; start: no votes; end: the two objects' initializers meet
+obj038	0042fa60	004312c0	0067e749	guess		iostream (IWg); initializers 42fa60..4312c0; start: the two objects' initializers meet; end: no votes
+obj039	004312c0	00431440	0067e74d	guess	4312c0..4313c0	iostream (IWg); initializers 4313c0..431440; start: no votes; end: the two objects' initializers meet
+obj040	00431440	00432a10	0067e751	likely		iostream (IWg); initializers 431440..432310; start: the two objects' initializers meet; end: votes 3|0 fix it
+obj041	00432a10	00432a90	0067e85d	likely		iostream (IWg); initializers 432a10..432a90; start: votes 3|0 fix it; end: the two objects' initializers meet
+obj042	00432a90	00434140	0067e869	guess		iostream (IWog); initializers 432a90..433cf0; start: the two objects' initializers meet; end: votes 2|0 leave 434140..4345e0
+obj043	00434140	00434660	0067e8e5	guess	434140..4345e0	iostream (IWg); initializers 4345e0..434660; start: votes 2|0 leave 434140..4345e0; end: no votes
+obj044	00434660	00434830	0067e8e9	guess	434660..4347b0	iostream (IWg); initializers 4347b0..434830; start: no votes; end: votes 0|5 leave 434830..434850
+obj045	00434830	00436830	0067e8f5	guess	434830..434850	iostream (IWg); initializers 435df0..436830; start: votes 0|5 leave 434830..434850; end: no votes
+obj046	00436830	00436f50	0067e8f9	guess	436830..436ed0	iostream (IWg); initializers 436ed0..436f50; start: no votes; end: votes 0|2 leave 436f50..437290
+obj047	00436f50	00438500	0067e901	guess	436f50..437290	iostream (IWg); initializers 438230..438500; start: votes 0|2 leave 436f50..437290; end: the two objects' initializers meet
+obj048	00438500	00439d60	0067e905	guess		iostream (IWg); initializers 438500..439d50; start: the two objects' initializers meet; end: votes 1|0 leave 439d60..439e80
+obj049	00439d60	00439f00	0067e919	guess	439d60..439e80	iostream (IWg); initializers 439e80..439f00; start: votes 1|0 leave 439d60..439e80; end: no votes
+obj050	00439f00	0043a160	0067e921	guess	439f00..43a0e0	iostream (IWg); initializers 43a0e0..43a160; start: no votes; end: votes 0|2 leave 43a160..43a5d0
+obj051	0043a160	0043c8e0	0067e925	guess	43a160..43a5d0	iostream (IWg); initializers 43aba0..43c3d0; start: votes 0|2 leave 43a160..43a5d0; end: votes 3|2 leave 43c8e0..43c9c0, 2 against
+obj052	0043c8e0	0043ca40	0067e929	guess	43c8e0..43c9c0	iostream (IWg); initializers 43c9c0..43ca40; start: votes 3|2 leave 43c8e0..43c9c0, 2 against; end: votes 0|24 leave 43ca40..43ca70
+obj053	0043ca40	004404b0	0067e931	guess	43ca40..43ca70	iostream (IWg); initializers 43e780..4404b0; start: votes 0|24 leave 43ca40..43ca70; end: votes 0|2 leave 4404b0..440580
+obj054	004404b0	00440730	0067e949	guess	4404b0..440580	iostream (IWg); initializers 4406b0..440730; start: votes 0|2 leave 4404b0..440580; end: votes 0|2 fix it
+obj055	00440730	00440890	0067e962	guess		iostream (IWg); initializers 440810..440890; start: votes 0|2 fix it; end: no votes
+obj056	00440890	00441860	0067e971	guess	440890..4408c0	iostream (IWg); initializers 4408c0..441860; start: no votes; end: no votes
+obj057	00441860	00442730	0067e979	guess	441860..4426b0	iostream (IWg); initializers 4426b0..442730; start: no votes; end: votes 0|1 fix it
+obj058	00442730	00442ab0	0067e97d	guess		iostream (IWg); initializers 442a30..442ab0; start: votes 0|1 fix it; end: no votes
+obj059	00442ab0	00442e00	0067e985	guess	442ab0..442d80	iostream (IWg); initializers 442d80..442e00; start: no votes; end: the two objects' initializers meet
+obj060	00442e00	00443470	0067e989	likely		iostream (IWg); initializers 442e00..443470; start: the two objects' initializers meet; end: votes 0|3 fix it
+obj061	00443470	004446b0	0067e999	guess		iostream (IWg); initializers 4440f0..4446b0; start: votes 0|3 fix it; end: no votes
+obj062	004446b0	00445100	0067e9bd	guess	4446b0..445080	iostream (IWg); initializers 445080..445100; start: no votes; end: no votes
+obj063	00445100	00445420	0067e9c1	guess	445100..4453a0	iostream (IWg); initializers 4453a0..445420; start: no votes; end: votes 0|4 fix it
+obj064	00445420	00445da0	0067e9c9	likely		iostream (IWg); initializers 445d20..445da0; start: votes 0|4 fix it; end: votes 0|1 fix it
+obj065	00445da0	004482e0	0067ea01	guess		iostream (IWg); initializers 4463c0..4482e0; start: votes 0|1 fix it; end: votes 0|1 leave 4482e0..448310
+obj066	004482e0	00448c00	0067ea09	guess	4482e0..448310	iostream (IWg); initializers 448820..448bb0; start: votes 0|1 leave 4482e0..448310; end: hand (_Upper_bound of its own lines stands behind the initializers)
+obj067	00448c00	00449330	0067ea11	likely		iostream (IWg); initializers 448c00..449330; start: votes 1|0 fix it; end: votes 0|2 fix it
+obj068	00449330	0044a510	0067ea19	likely		iostream (IWg); initializers 44a490..44a510; start: votes 0|2 fix it; end: votes 0|4 fix it
+obj069	0044a510	0044c180	0067eab5	likely		iostream (IWg); initializers 44b5a0..44c180; start: votes 0|4 fix it; end: the two objects' initializers meet
+obj070	0044c180	00454380	0067eac5	guess		iostream (IWg); initializers 44c180..454380; start: the two objects' initializers meet; end: no votes
+obj071	00454380	004545f0	0067eb3d	guess	454380..454570	iostream (IWg); initializers 454570..4545f0; start: no votes; end: the two objects' initializers meet
+obj072	004545f0	00458a20	0067eb75	guess		iostream (IWooog); initializers 4545f0..458a20; start: the two objects' initializers meet; end: votes 0|4 leave 458a20..459530
+obj073	00458a20	0045bc80	0067eb9d	guess	458a20..459530	iostream (IWg); initializers 45a1f0..45bc80; start: votes 0|4 leave 458a20..459530; end: votes 0|1 fix it
+obj074	0045bc80	0045bea0	0067eba1	guess		iostream (IWg); initializers 45be20..45bea0; start: votes 0|1 fix it; end: no votes
+obj075	0045bea0	0045c130	0067eba9	guess	45bea0..45c0b0	iostream (IWg); initializers 45c0b0..45c130; start: no votes; end: the two objects' initializers meet
+obj076	0045c130	0045c3e0	0067ebad	proven		iostream (IWg); initializers 45c130..45c3e0; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj077	0045c3e0	0045ca30	0067ebb5	likely		iostream (IWg); initializers 45c3e0..45c790; start: the two objects' initializers meet; end: votes 1|0 fix it
+obj078	0045ca30	0045cab0	0067ebb9	guess		iostream (IWg); initializers 45ca30..45cab0; start: votes 1|0 fix it; end: no votes
+obj079	0045cab0	0045dab0	0067ebbd	guess	45cab0..45da30	iostream (IWg); initializers 45da30..45dab0; start: no votes; end: votes 0|3 leave 45dab0..45dd10
+obj080	0045dab0	0045f120	0067ebc1	guess	45dab0..45dd10	iostream (IWg); initializers 45e460..45f110; start: votes 0|3 leave 45dab0..45dd10; end: votes 1|1 leave 45f120..45f280
+obj081	0045f120	0045f7b0	0067ebc5	guess	45f120..45f280	iostream (IWg); initializers 45f5e0..45f7b0; start: votes 1|1 leave 45f120..45f280; end: the two objects' initializers meet
+obj082	0045f7b0	00460c00	0067ebd5	guess		iostream (IWog); initializers 45f7b0..460c00; start: the two objects' initializers meet; end: no votes
+obj083	00460c00	00460d70	0067ebed	guess	460c00..460cf0	iostream (IWg); initializers 460cf0..460d70; start: no votes; end: no votes
+obj084	00460d70	00461130	0067ebf1	guess	460d70..4610b0	iostream (IWg); initializers 4610b0..461130; start: no votes; end: the two objects' initializers meet
+obj085	00461130	00462ce0	0067ebf9	likely		iostream (IWog); initializers 461130..462ce0; start: the two objects' initializers meet; end: votes 0|2 fix it
+obj086	00462ce0	00463630	0067ec1d	guess		iostream (IWg); initializers 463310..463630; start: votes 0|2 fix it; end: no votes
+obj087	00463630	00463860	0067ec21	guess	463630..4637e0	iostream (IWg); initializers 4637e0..463860; start: no votes; end: no votes
+obj088	00463860	00463af0	0067ec25	guess	463860..463a70	iostream (IWg); initializers 463a70..463af0; start: no votes; end: no votes
+obj089	00463af0	00464130	0067ec29	guess	463af0..4640b0	iostream (IWg); initializers 4640b0..464130; start: no votes; end: the two objects' initializers meet
+obj090	00464130	00465670	0067ec35	guess		iostream (IWg); initializers 464130..465670; start: the two objects' initializers meet; end: no votes
+obj091	00465670	004658d0	0067ec49	guess	465670..465850	iostream (IWg); initializers 465850..4658d0; start: no votes; end: no votes
+obj092	004658d0	00465ec0	0067ec51	guess	4658d0..465930	iostream (IWog); initializers 465930..465ec0; start: no votes; end: no votes
+obj093	00465ec0	00466000	0067ec69	guess	465ec0..465f80	iostream (IWg); initializers 465f80..466000; start: no votes; end: no votes
+obj094	00466000	00466740	0067ec6d	guess	466000..4666c0	iostream (IWg); initializers 4666c0..466740; start: no votes; end: no votes
+obj095	00466740	00466a80	0067ec71	guess	466740..466a00	iostream (IWg); initializers 466a00..466a80; start: no votes; end: no votes
+obj096	00466a80	00466c50	0067ec75	guess	466a80..466bd0	iostream (IWg); initializers 466bd0..466c50; start: no votes; end: votes 0|1 fix it
+obj097	00466c50	00467140	0067ec79	guess		iostream (IWg); initializers 4670b0..467140; start: votes 0|1 fix it; end: no votes
+obj098	00467140	00467cd0	0067ec7d	guess	467140..467c50	iostream (IWg); initializers 467c50..467cd0; start: no votes; end: no votes
+obj099	00467cd0	004688f0	0067ec81	guess	467cd0..468870	iostream (IWg); initializers 468870..4688f0; start: no votes; end: no votes
+obj100	004688f0	00469040	0067ecb7	guess	4688f0..468fc0	iostream (IWg); initializers 468fc0..469040; start: no votes; end: no votes
+obj101	00469040	00469d00	0067ecb9	guess	469040..469c80	iostream (IWg); initializers 469c80..469d00; start: no votes; end: no votes
+obj102	00469d00	00469fa0	0067ecbd	guess	469d00..469f20	iostream (IWg); initializers 469f20..469fa0; start: no votes; end: no votes
+obj103	00469fa0	0046a460	0067ecc1	guess	469fa0..46a3e0	iostream (IWg); initializers 46a3e0..46a460; start: no votes; end: no votes
+obj104	0046a460	0046a5e0	0067ecc5	guess	46a460..46a560	iostream (IWg); initializers 46a560..46a5e0; start: no votes; end: no votes
+obj105	0046a5e0	0046a700	0067ecc9	guess	46a5e0..46a680	iostream (IWg); initializers 46a680..46a700; start: no votes; end: votes 0|1 fix it
+obj106	0046a700	0046aad0	0067ecd1	guess		iostream (IWg); initializers 46aa50..46aad0; start: votes 0|1 fix it; end: no votes
+obj107	0046aad0	0046acf0	0067ecd5	guess	46aad0..46ac70	iostream (IWg); initializers 46ac70..46acf0; start: no votes; end: no votes
+obj108	0046acf0	0046b1c0	0067ecd9	guess	46acf0..46b140	iostream (IWg); initializers 46b140..46b1c0; start: no votes; end: votes 0|4 leave 46b1c0..46b2a0
+obj109	0046b1c0	0046b6e0	0067ecdd	guess	46b1c0..46b2a0	iostream (IWg); initializers 46b660..46b6e0; start: votes 0|4 leave 46b1c0..46b2a0; end: the two objects' initializers meet
+obj110	0046b6e0	0046dfc0	0067eced	guess		iostream (IWoog); initializers 46b6e0..46dfc0; start: the two objects' initializers meet; end: no votes
+obj111	0046dfc0	0046e0f0	0067ed0d	guess	46dfc0..46e070	iostream (IWg); initializers 46e070..46e0f0; start: no votes; end: votes 0|5 fix it
+obj112	0046e0f0	0046e7b0	0067ed11	guess		iostream (IWg); initializers 46e730..46e7b0; start: votes 0|5 fix it; end: votes 0|2 leave 46e7b0..46ea00
+obj113	0046e7b0	0046ef30	0067ed21	guess	46e7b0..46ea00	iostream (IWg); initializers 46eeb0..46ef30; start: votes 0|2 leave 46e7b0..46ea00; end: no votes
+obj114	0046ef30	0046f4c0	0067ed29	guess	46ef30..46f440	iostream (IWg); initializers 46f440..46f4c0; start: no votes; end: no votes
+obj115	0046f4c0	0046fc70	0067ed2d	guess	46f4c0..46fbf0	iostream (IWg); initializers 46fbf0..46fc70; start: no votes; end: no votes
+obj116	0046fc70	0046ffe0	0067ed31	guess	46fc70..46ff60	iostream (IWg); initializers 46ff60..46ffe0; start: no votes; end: the two objects' initializers meet
+obj117	0046ffe0	004736e0	0067ed49	guess		iostream (IWog); initializers 46ffe0..473640; start: the two objects' initializers meet; end: votes 4|4 leave 4736e0..473780, 2 against
+obj118	004736e0	00474140	0067ed55	guess	4736e0..473780	iostream (IWg); initializers 4740c0..474140; start: votes 4|4 leave 4736e0..473780, 2 against; end: no votes
+obj119	00474140	004745d0	0067ed71	guess	474140..474550	iostream (IWg); initializers 474550..4745d0; start: no votes; end: votes 0|6 fix it
+obj120	004745d0	00474c40	0067ed75	likely		iostream (IWg); initializers 474bc0..474c40; start: votes 0|6 fix it; end: votes 0|5 fix it
+obj121	00474c40	004754e0	0067ed91	guess		iostream (IWg); initializers 475460..4754e0; start: votes 0|5 fix it; end: no votes
+obj122	004754e0	00475ab0	0067eda1	guess	4754e0..475a30	iostream (IWg); initializers 475a30..475ab0; start: no votes; end: no votes
+obj123	00475ab0	00475bf0	0067eda5	guess	475ab0..475b70	iostream (IWg); initializers 475b70..475bf0; start: no votes; end: the two objects' initializers meet
+obj124	00475bf0	00476e30	0067eda9	likely		iostream (IWg); initializers 475bf0..476e30; start: the two objects' initializers meet; end: votes 0|1 fix it
+obj125	00476e30	004771e0	0067edb5	guess		iostream (IWg); initializers 477160..4771e0; start: votes 0|1 fix it; end: votes 0|3 leave 4771e0..477330
+obj126	004771e0	00477ac0	0067edc1	guess	4771e0..477330	iostream (IWg); initializers 477a40..477ac0; start: votes 0|3 leave 4771e0..477330; end: the two objects' initializers meet
+obj127	00477ac0	00478c50	0067edd1	likely		iostream (IWg); initializers 477ac0..478c50; start: the two objects' initializers meet; end: votes 0|2 fix it
+obj128	00478c50	00478e20	0067edd5	guess		iostream (IWg); initializers 478da0..478e20; start: votes 0|2 fix it; end: no votes
+obj129	00478e20	00479270	0067ede2	guess	478e20..478e30	iostream (IWog); initializers 478e30..479270; start: no votes; end: no votes
+obj130	00479270	0047a1a0	0067edf5	guess	479270..479280	iostream (IWg); initializers 479280..47a070; start: no votes; end: votes 3|0 leave 47a1a0..47a460
+obj131	0047a1a0	0047a4e0	0067ee05	guess	47a1a0..47a460	iostream (IWg); initializers 47a460..47a4e0; start: votes 3|0 leave 47a1a0..47a460; end: no votes
+obj132	0047a4e0	0047a710	0067ee09	guess	47a4e0..47a690	iostream (IWg); initializers 47a690..47a710; start: no votes; end: the two objects' initializers meet
+obj133	0047a710	0047b820	0067ee11	likely		iostream (IWg); initializers 47a710..47b820; start: the two objects' initializers meet; end: votes 0|4 fix it
+obj134	0047b820	0047bce0	0067ee29	guess		iostream (IWg); initializers 47bc60..47bce0; start: votes 0|4 fix it; end: no votes
+obj135	0047bce0	0047c3c0	0067ee31	guess	47bce0..47bec0	iostream (IWg); initializers 47bec0..47c3c0; start: no votes; end: the two objects' initializers meet
+obj136	0047c3c0	0047c6f0	0067ee35	guess		iostream (IWg); initializers 47c3c0..47c6f0; start: the two objects' initializers meet; end: no votes
+obj137	0047c6f0	0047cb50	0067ee39	guess	47c6f0..47cad0	iostream (IWg); initializers 47cad0..47cb50; start: no votes; end: no votes
+obj138	0047cb50	0047cdd0	0067ee3d	guess	47cb50..47cd50	iostream (IWg); initializers 47cd50..47cdd0; start: no votes; end: no votes
+obj139	0047cdd0	0047cfa0	0067ee41	guess	47cdd0..47cf20	iostream (IWg); initializers 47cf20..47cfa0; start: no votes; end: the two objects' initializers meet
+obj140	0047cfa0	0047e3d0	0067ee51	likely		iostream (IWooog); initializers 47cfa0..47e3d0; start: the two objects' initializers meet; end: votes 0|4 fix it
+obj141	0047e3d0	0047e940	0067ee85	guess		iostream (IWg); initializers 47e8c0..47e940; start: votes 0|4 fix it; end: no votes
+obj142	0047e940	0047f440	0067ee95	guess	47e940..47f3c0	iostream (IWg); initializers 47f3c0..47f440; start: no votes; end: votes 0|1 leave 47f440..47f460
+obj143	0047f440	0047f5f0	0067eea1	guess	47f440..47f460	iostream (IWg); initializers 47f570..47f5f0; start: votes 0|1 leave 47f440..47f460; end: votes 0|2 leave 47f5f0..47f620
+obj144	0047f5f0	0047fc10	0067eea5	guess	47f5f0..47f620	iostream (IWg); initializers 47fb90..47fc10; start: votes 0|2 leave 47f5f0..47f620; end: no votes
+obj145	0047fc10	0047fd10	0067eead	guess	47fc10..47fc90	iostream (IWg); initializers 47fc90..47fd10; start: no votes; end: votes 0|4 leave 47fd10..47fe90
+obj146	0047fd10	00481210	0067eeb9	guess	47fd10..47fe90	iostream (IWg); initializers 4805c0..481210; start: votes 0|4 leave 47fd10..47fe90; end: votes 0|6 fix it
+obj147	00481210	00481bf0	0067eebd	likely		iostream (IWg); initializers 481b70..481bf0; start: votes 0|6 fix it; end: the two objects' initializers meet
+obj148	00481bf0	00483740	0067eed1	guess		iostream (IWg); initializers 481bf0..483740; start: the two objects' initializers meet; end: votes 0|7 leave 483740..483820
+obj149	00483740	00484aa0	0067eedd	guess	483740..483820	iostream (IWg); initializers 484030..484aa0; start: votes 0|7 leave 483740..483820; end: no votes
+obj150	00484aa0	00484b90	0067eee1	guess	484aa0..484b10	iostream (IWg); initializers 484b10..484b90; start: no votes; end: no votes
+obj151	00484b90	00484d30	0067eee9	guess	484b90..484cb0	iostream (IWg); initializers 484cb0..484d30; start: no votes; end: the two objects' initializers meet
+obj152	00484d30	00486650	0067eef5	proven		iostream (IWoog); initializers 484d30..486650; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj153	00486650	004870a0	0067ef11	guess		iostream (IWg); initializers 486650..4870a0; start: the two objects' initializers meet; end: no votes
+obj154	004870a0	004872d0	0067ef15	guess	4870a0..487250	iostream (IWg); initializers 487250..4872d0; start: no votes; end: no votes
+obj155	004872d0	004875b0	0067ef19	guess	4872d0..487530	iostream (IWg); initializers 487530..4875b0; start: no votes; end: the two objects' initializers meet
+obj156	004875b0	00488110	0067ef1d	proven		iostream (IWg); initializers 4875b0..488110; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj157	00488110	00495990	0067ef21	proven		iostream (IWg); initializers 488110..495990; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj158	00495990	00495d00	0067efa5	proven		iostream (IWg); initializers 495990..495d00; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj159	00495d00	004969a0	0067efa9	proven		iostream (IWg); initializers 495d00..4969a0; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj160	004969a0	00497b80	0067efad	proven		iostream (IWg); initializers 4969a0..497b80; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj161	00497b80	004982e0	0067efb1	proven		iostream (IWg); initializers 497b80..4982e0; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj162	004982e0	00498720	0067efb5	guess		iostream (IWg); initializers 4982e0..498720; start: the two objects' initializers meet; end: no votes
+obj163	00498720	00499100	0067efb9	guess	498720..498950	iostream (IWg); initializers 498950..499100; start: no votes; end: the two objects' initializers meet
+obj164	00499100	00499790	0067efbd	guess		iostream (IWg); initializers 499100..499790; start: the two objects' initializers meet; end: no votes
+obj165	00499790	00499a40	0067efc1	guess	499790..4999c0	iostream (IWg); initializers 4999c0..499a40; start: no votes; end: votes 0|2 fix it
+obj166	00499a40	0049a0d0	0067efc5	guess		iostream (IWg); initializers 499f60..49a0d0; start: votes 0|2 fix it; end: votes 0|1 leave 49a0d0..49a3d0
+obj167	0049a0d0	0049a590	0067efcd	guess	49a0d0..49a3d0	iostream (IWg); initializers 49a510..49a590; start: votes 0|1 leave 49a0d0..49a3d0; end: votes 0|1 leave 49a590..49a7d0
+obj168	0049a590	0049a9e0	0067efd1	guess	49a590..49a7d0	iostream (IWg); initializers 49a960..49a9e0; start: votes 0|1 leave 49a590..49a7d0; end: no votes
+obj169	0049a9e0	0049b030	0067efdd	guess	49a9e0..49afb0	iostream (IWg); initializers 49afb0..49b030; start: no votes; end: no votes
+obj170	0049b030	0049b4b0	0067efe1	guess	49b030..49b430	iostream (IWg); initializers 49b430..49b4b0; start: no votes; end: no votes
+obj171	0049b4b0	0049b5e0	0067efe5	guess	49b4b0..49b560	iostream (IWg); initializers 49b560..49b5e0; start: no votes; end: the two objects' initializers meet
+obj172	0049b5e0	0049b660	0067efe9	guess		iostream (IWg); initializers 49b5e0..49b660; start: the two objects' initializers meet; end: no votes
+obj173	0049b660	0049b890	0067efed	guess	49b660..49b810	iostream (IWg); initializers 49b810..49b890; start: no votes; end: no votes
+obj174	0049b890	0049ba90	0067eff1	guess	49b890..49ba10	iostream (IWg); initializers 49ba10..49ba90; start: no votes; end: no votes
+obj175	0049ba90	0049bb60	0067eff5	guess	49ba90..49bae0	iostream (IWg); initializers 49bae0..49bb60; start: no votes; end: no votes
+obj176	0049bb60	0049bd40	0067eff9	guess	49bb60..49bcc0	iostream (IWg); initializers 49bcc0..49bd40; start: no votes; end: no votes
+obj177	0049bd40	0049c280	0067effd	guess	49bd40..49c200	iostream (IWg); initializers 49c200..49c280; start: no votes; end: votes 0|1 leave 49c280..49c3f0
+obj178	0049c280	0049c590	0067f005	guess	49c280..49c3f0	iostream (IWg); initializers 49c510..49c590; start: votes 0|1 leave 49c280..49c3f0; end: votes 0|3 leave 49c590..49c7d0
+obj179	0049c590	0049cbe0	0067f00d	guess	49c590..49c7d0	iostream (IWg); initializers 49cb60..49cbe0; start: votes 0|3 leave 49c590..49c7d0; end: the two objects' initializers meet
+obj180	0049cbe0	0049dab0	0067f01a	proven		iostream (IWog); initializers 49cbe0..49dab0; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj181	0049dab0	004a5690	0067f05d	proven		iostream (IWg); initializers 49dab0..4a5690; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj182	004a5690	004a6e00	0067f08d	guess		iostream (IWooog); initializers 4a5690..4a6e00; start: the two objects' initializers meet; end: no votes
+obj183	004a6e00	004a6f90	0067f0a5	guess	4a6e00..4a6f10	iostream (IWg); initializers 4a6f10..4a6f90; start: no votes; end: the two objects' initializers meet
+obj184	004a6f90	004aa4e0	0067f0a9	guess		iostream (IWoog); initializers 4a6f90..4aa4e0; start: the two objects' initializers meet; end: no votes
+obj185	004aa4e0	004aa620	0067f0e1	guess	4aa4e0..4aa5a0	iostream (IWg); initializers 4aa5a0..4aa620; start: no votes; end: votes 0|1 fix it
+obj186	004aa620	004aa8f0	0067f0e5	likely		iostream (IWg); initializers 4aa870..4aa8f0; start: votes 0|1 fix it; end: votes 0|10 fix it
+obj187	004aa8f0	004ad6d0	0067f0fa	guess		iostream (IWg); initializers 4abab0..4ad6d0; start: votes 0|10 fix it; end: no votes
+obj188	004ad6d0	004ada30	0067f151	guess	4ad6d0..4ad9b0	iostream (IWg); initializers 4ad9b0..4ada30; start: no votes; end: votes 0|7 fix it
+obj189	004ada30	004ae1a0	0067f155	guess		iostream (IWg); initializers 4ae120..4ae1a0; start: votes 0|7 fix it; end: no votes
+obj190	004ae1a0	004af5e0	0067f165	guess	4ae1a0..4af560	iostream (IWg); initializers 4af560..4af5e0; start: no votes; end: votes 0|3 leave 4af5e0..4af720
+obj191	004af5e0	004b2770	0067f179	guess	4af5e0..4af720	iostream (IWg); initializers 4b0ce0..4b2770; start: votes 0|3 leave 4af5e0..4af720; end: votes 0|3 fix it
+obj192	004b2770	004b2bb0	0067f19d	guess		iostream (IWoooog); initializers 4b27d0..4b2bb0; start: votes 0|3 fix it; end: votes 0|1 leave 4b2bb0..4b2cb0
+obj193	004b2bb0	004b2e10	0067f1bd	guess	4b2bb0..4b2cb0	iostream (IWg); initializers 4b2d90..4b2e10; start: votes 0|1 leave 4b2bb0..4b2cb0; end: no votes
+obj194	004b2e10	004b2fa0	0067f1f5	guess	4b2e10..4b2f20	iostream (IWg); initializers 4b2f20..4b2fa0; start: no votes; end: votes 0|3 fix it
+obj195	004b2fa0	004b49e0	0067f1fa	guess		iostream (IWg); initializers 4b4910..4b49e0; start: votes 0|3 fix it; end: no votes
+obj196	004b49e0	004b4ef0	0067f201	guess	4b49e0..4b4e70	iostream (IWg); initializers 4b4e70..4b4ef0; start: no votes; end: votes 0|8 leave 4b4ef0..4b4f20
+obj197	004b4ef0	004b64f0	0067f215	guess	4b4ef0..4b4f20	iostream (IWog); initializers 4b6000..4b64f0; start: votes 0|8 leave 4b4ef0..4b4f20; end: votes 0|13 fix it
+obj198	004b64f0	004b85f0	0067f21a	guess		iostream (IWg); initializers 4b7880..4b85f0; start: votes 0|13 fix it; end: no votes
+obj199	004b85f0	004b8820	0067f241	guess	4b85f0..4b87a0	iostream (IWg); initializers 4b87a0..4b8820; start: no votes; end: the two objects' initializers meet
+obj200	004b8820	004bed20	0067f29d	guess		iostream (IWooog); initializers 4b8820..4bed20; start: the two objects' initializers meet; end: votes 0|7 leave 4bed20..4bede0
+obj201	004bed20	004c03d0	0067f5f9	guess	4bed20..4bede0	iostream (IWog); initializers 4bf5f0..4c03d0; start: votes 0|7 leave 4bed20..4bede0; end: no votes
+obj202	004c03d0	004c0510	0067f60d	guess	4c03d0..4c0490	iostream (IWg); initializers 4c0490..4c0510; start: no votes; end: no votes
+obj203	004c0510	004c07b0	0067f611	guess	4c0510..4c0730	iostream (IWg); initializers 4c0730..4c07b0; start: no votes; end: the two objects' initializers meet
+obj204	004c07b0	004c22d0	0067f615	guess		iostream (IWg); initializers 4c07b0..4c22d0; start: the two objects' initializers meet; end: votes 0|2 leave 4c22d0..4c3130
+obj205	004c22d0	004c3cc0	0067f651	guess	4c22d0..4c3130	iostream (IWg); initializers 4c36f0..4c3cc0; start: votes 0|2 leave 4c22d0..4c3130; import thunks 4c22d0..4c237e, which LINK wrote, then the object from 4c2380; end: votes 0|4 leave 4c3cc0..4c3ce0
+obj206	004c3cc0	004c4bd0	0067f65d	guess	4c3cc0..4c3ce0	iostream (IWg); initializers 4c4b40..4c4bd0; start: votes 0|4 leave 4c3cc0..4c3ce0; end: votes 0|16 fix it
+obj207	004c4bd0	004c5410	0067f665	guess		iostream (IWg); initializers 4c5390..4c5410; start: votes 0|16 fix it; end: votes 0|4 leave 4c5410..4c5590
+obj208	004c5410	004c9970	0067f879	guess	4c5410..4c5590	iostream (IWg); initializers 4c5fd0..4c9970; start: votes 0|4 leave 4c5410..4c5590; end: votes 0|5 fix it
+obj209	004c9970	004ccf90	0067f87d	guess		iostream (IWg); initializers 4ccf10..4ccf90; start: votes 0|5 fix it; end: no votes
+obj210	004ccf90	004cd2e0	0067f885	guess	4ccf90..4cd260	iostream (IWg); initializers 4cd260..4cd2e0; start: no votes; end: no votes
+obj211	004cd2e0	004ce140	0067f889	guess	4cd2e0..4ce0c0	iostream (IWg); initializers 4ce0c0..4ce140; start: no votes; end: votes 0|8 leave 4ce140..4ce1a0
+obj212	004ce140	004cf6b0	0067f88d	guess	4ce140..4ce1a0	iostream (IWg); initializers 4cee90..4cf6b0; start: votes 0|8 leave 4ce140..4ce1a0; end: votes 0|4 fix it
+obj213	004cf6b0	004d0420	0067f891	likely		iostream (IWg); initializers 4d0090..4d0420; start: votes 0|4 fix it; end: the two objects' initializers meet
+obj214	004d0420	004d27a0	0067f89d	guess		iostream (IWooooog); initializers 4d0420..4d27a0; start: the two objects' initializers meet; end: votes 0|11 leave 4d27a0..4d27d0
+obj215	004d27a0	004d2b00	0067f8fd	guess	4d27a0..4d27d0	iostream (IWg); initializers 4d2a80..4d2b00; start: votes 0|11 leave 4d27a0..4d27d0; end: no votes
+obj216	004d2b00	004d3c30	0067f909	guess	4d2b00..4d3bb0	iostream (IWg); initializers 4d3bb0..4d3c30; start: no votes; end: votes 0|3 leave 4d3c30..4d3da0
+obj217	004d3c30	004d4420	0067f911	guess	4d3c30..4d3da0	iostream (IWg); initializers 4d43a0..4d4420; start: votes 0|3 leave 4d3c30..4d3da0; end: votes 0|1 leave 4d4420..4d44c0
+obj218	004d4420	004d4590	0067f921	guess	4d4420..4d44c0	iostream (IWg); initializers 4d4510..4d4590; start: votes 0|1 leave 4d4420..4d44c0; end: no votes
+obj219	004d4590	004d46c0	0067f931	guess	4d4590..4d4640	iostream (IWg); initializers 4d4640..4d46c0; start: no votes; end: no votes
+obj220	004d46c0	004d4820	0067f935	guess	4d46c0..4d47a0	iostream (IWg); initializers 4d47a0..4d4820; start: no votes; end: no votes
+obj221	004d4820	004d49d0	0067f939	guess	4d4820..4d4950	iostream (IWg); initializers 4d4950..4d49d0; start: no votes; end: no votes
+obj222	004d49d0	004d4a10		guess		assembler: no compiler id, one of the six objects without one (docs/ASSEMBLY.md)
+obj222b	004d4a10	004d4c10	0067f93d	guess	4d49d0..4d4b90	iostream (IWg); initializers 4d4b90..4d4c10; start: no votes; end: votes 0|6 leave 4d4c10..4d4ef0
+obj223	004d4c10	004d5150	0067f941	guess	4d4c10..4d4ef0	iostream (IWg); initializers 4d50d0..4d5150; start: votes 0|6 leave 4d4c10..4d4ef0; end: the two objects' initializers meet
+obj224	004d5150	004d7b50	0067f961	guess		iostream (IWoog); initializers 4d5150..4d7b50; start: the two objects' initializers meet; edge: one of the 2 objects of 004d5150..004d9210, each a source file of its own (sources.tsv cut there already)
+obj224b	004d7b50	004d9b50	0067f9b5	guess	4d9210..4d9ad0	iostream (IWg); initializers 4d9ad0..4d9b50; start: votes 20|0 leave 4d9210..4d9ad0; end: votes 0|5 leave 4d9b50..4d9d80
+obj226	004d9b50	004daa30	0067f9c1	guess	4d9b50..4d9d80	iostream (IWg); initializers 4da670..4daa30; start: votes 0|5 leave 4d9b50..4d9d80; end: no votes
+obj227	004daa30	004dac30	0067f9c5	guess	4daa30..4dabb0	iostream (IWg); initializers 4dabb0..4dac30; start: no votes; end: no votes
+obj228	004dac30	004dae20	0067f9c9	guess	4dac30..4dada0	iostream (IWg); initializers 4dada0..4dae20; start: no votes; end: votes 0|15 fix it
+obj229	004dae20	004de370	0067f9cd	guess		iostream (IWg); initializers 4ddf90..4de0a0; start: votes 0|15 fix it; end: votes 4|0 leave 4de370..4dee40
+obj230	004de370	004deec0	0067f9d1	guess	4de370..4dee40	iostream (IWg); initializers 4dee40..4deec0; start: votes 4|0 leave 4de370..4dee40; end: no votes
+obj231	004deec0	004df320	0067f9d5	guess	4deec0..4df2a0	iostream (IWg); initializers 4df2a0..4df320; start: no votes; end: no votes
+obj232	004df320	004df6e0	0067f9d9	guess	4df320..4df660	iostream (IWg); initializers 4df660..4df6e0; start: no votes; end: no votes
+obj233	004df6e0	004df850		guess		assembler: no compiler id, one of the six objects without one (docs/ASSEMBLY.md)
+obj233b	004df850	004e0bb0	0067fae1	guess	4df6e0..4e0b30	iostream (IWg); initializers 4e0b30..4e0bb0; start: no votes; end: votes 0|2 fix it
+obj234	004e0bb0	004e0dc0	0067fae5	guess		iostream (IWg); initializers 4e0d40..4e0dc0; start: votes 0|2 fix it; end: votes 0|1 leave 4e0dc0..4e0e20
+obj235	004e0dc0	004e13b0	0067faed	guess	4e0dc0..4e0e20	iostream (IWg); initializers 4e1330..4e13b0; start: votes 0|1 leave 4e0dc0..4e0e20; end: votes 0|5 leave 4e13b0..4e14e0
+obj236	004e13b0	004e18c0	0067fb09	guess	4e13b0..4e14e0	iostream (IWg); initializers 4e1840..4e18c0; start: votes 0|5 leave 4e13b0..4e14e0; end: votes 0|2 leave 4e18c0..4e18e0
+obj237	004e18c0	004e33e0	0067fb35	guess	4e18c0..4e18e0	iostream (IWg); initializers 4e3350..4e33e0; start: votes 0|2 leave 4e18c0..4e18e0; end: no votes
+obj238	004e33e0	004e4880	0067fb3d	guess	4e33e0..4e4800	iostream (IWg); initializers 4e4800..4e4880; start: no votes; end: votes 0|7 fix it
+obj239	004e4880	004e4c10	0067fb45	guess		iostream (IWg); initializers 4e4b90..4e4c10; start: votes 0|7 fix it; end: votes 0|3 leave 4e4c10..4e5450
+obj240	004e4c10	004e6aa0	0069fb6d	guess	4e4c10..4e5450	iostream (IWg); initializers 4e6a20..4e6aa0; start: votes 0|3 leave 4e4c10..4e5450; end: no votes
+obj241	004e6aa0	004e6e10	006bfb75	guess	4e6aa0..4e6d90	iostream (IWg); initializers 4e6d90..4e6e10; start: no votes; end: votes 0|5 leave 4e6e10..4e6f10
+obj242	004e6e10	004e7e50	006bfb81	guess	4e6e10..4e6f10	iostream (IWg); initializers 4e79b0..4e7e50; start: votes 0|5 leave 4e6e10..4e6f10; end: votes 0|9 fix it
+obj243	004e7e50	004e8610	006bfb85	likely		iostream (IWg); initializers 4e8590..4e8610; start: votes 0|9 fix it; end: votes 0|5 fix it
+obj244	004e8610	004e8bc0	006bfd29	guess		iostream (IWg); initializers 4e8b40..4e8bc0; start: votes 0|5 fix it; end: votes 0|24 leave 4e8bc0..4e8e30
+obj245	004e8bc0	004ea270	006bfd3d	guess	4e8bc0..4e8e30	iostream (IWg); initializers 4ea1f0..4ea270; start: votes 0|24 leave 4e8bc0..4e8e30; end: votes 0|4 leave 4ea270..4ea470
+obj246	004ea270	004eb1f0	006bfd6d	guess	4ea270..4ea470	iostream (IWg); initializers 4eb170..4eb1f0; start: votes 0|4 leave 4ea270..4ea470; end: votes 0|13 leave 4eb1f0..4eb330
+obj247	004eb1f0	004ed390	006bfdb5	guess	4eb1f0..4eb330	iostream (IWg); initializers 4ec290..4ec310; start: votes 0|13 leave 4eb1f0..4eb330; end: votes 10|0 leave 4ed390..4ed5a0
+obj248	004ed390	004ed620	006c0041	guess	4ed390..4ed5a0	iostream (IWg); initializers 4ed5a0..4ed620; start: votes 10|0 leave 4ed390..4ed5a0; end: no votes
+obj249	004ed620	004ed8a0	006c0045	guess	4ed620..4ed820	iostream (IWg); initializers 4ed820..4ed8a0; start: no votes; end: votes 0|1 fix it
+obj250	004ed8a0	004f3830	006c0049	guess		iostream (IWg); initializers 4ee3f0..4f3830; start: votes 0|1 fix it; end: no votes
+obj251	004f3830	004f3870		guess		assembler: no compiler id, one of the six objects without one (docs/ASSEMBLY.md)
+obj251b	004f3870	004f3a70	006c004d	guess	4f3830..4f39f0	iostream (IWg); initializers 4f39f0..4f3a70; start: no votes; end: the two objects' initializers meet
+obj252	004f3a70	004f4f20	006c0055	guess		iostream (IWoog); initializers 4f3a70..4f4ee0; start: the two objects' initializers meet; end: votes 1|0 leave 4f4f20..4f67c0
+obj253	004f4f20	004f6840	006c005d	guess	4f4f20..4f67c0	iostream (IWg); initializers 4f67c0..4f6840; start: votes 1|0 leave 4f4f20..4f67c0; end: no votes
+obj254	004f6840	004f6930	006c0061	guess	4f6840..4f68b0	iostream (IWg); initializers 4f68b0..4f6930; start: no votes; end: votes 0|13 leave 4f6930..4f6970
+obj255	004f6930	004f8410	006c0065	guess	4f6930..4f6970	iostream (IWg); initializers 4f7790..4f8410; start: votes 0|13 leave 4f6930..4f6970; end: no votes
+obj256	004f8410	004f9bd0	006c0089	guess	4f8410..4f9b50	iostream (IWg); initializers 4f9b50..4f9bd0; start: no votes; end: no votes
+obj257	004f9bd0	004fae30	006c008d	guess	4f9bd0..4fadb0	iostream (IWg); initializers 4fadb0..4fae30; start: no votes; end: no votes
+obj258	004fae30	004fb5f0	006c0091	guess	4fae30..4fb570	iostream (IWg); initializers 4fb570..4fb5f0; start: no votes; end: no votes
+obj259	004fb5f0	004fbc40	006c0095	guess	4fb5f0..4fbbc0	iostream (IWg); initializers 4fbbc0..4fbc40; start: no votes; end: no votes
+obj260	004fbc40	004fc090	006c0099	guess	4fbc40..4fc010	iostream (IWg); initializers 4fc010..4fc090; start: no votes; end: votes 0|2 leave 4fc090..4fc7e0
+obj261	004fc090	004fc8b0	006c009d	guess	4fc090..4fc7e0	iostream (IWg); initializers 4fc830..4fc8b0; start: votes 0|2 leave 4fc090..4fc7e0; end: no votes
+obj262	004fc8b0	004fde70	006c00a1	guess	4fc8b0..4fddf0	iostream (IWg); initializers 4fddf0..4fde70; start: no votes; end: votes 0|2 leave 4fde70..4fe650
+obj263	004fde70	004ff120	006c00a9	guess	4fde70..4fe650	iostream (IWg); initializers 4ff0a0..4ff120; start: votes 0|2 leave 4fde70..4fe650; end: votes 0|1 leave 4ff120..4ff980
+obj264	004ff120	004ffcf0	006c00f1	guess	4ff120..4ff980	iostream (IWg); initializers 4ffc70..4ffcf0; start: votes 0|1 leave 4ff120..4ff980; end: votes 0|5 leave 4ffcf0..4ffd70
+obj265	004ffcf0	00500300	006c00fd	guess	4ffcf0..4ffd70	iostream (IWg); initializers 500280..500300; start: votes 0|5 leave 4ffcf0..4ffd70; end: no votes
+obj266	00500300	00500490	006c0109	guess	500300..500410	iostream (IWg); initializers 500410..500490; start: no votes; end: votes 0|4 leave 500490..5006d0
+obj267	00500490	00500820	006c010d	guess	500490..5006d0	iostream (IWg); initializers 5007a0..500820; start: votes 0|4 leave 500490..5006d0; end: no votes
+obj268	00500820	005009e0	006c0119	guess	500820..500960	iostream (IWg); initializers 500960..5009e0; start: no votes; end: votes 0|14 fix it
+obj269	005009e0	00501f00	006c011d	guess		iostream (IWg); initializers 501e80..501f00; start: votes 0|14 fix it; end: votes 0|10 leave 501f00..501f40
+obj270	00501f00	00503460	006c038d	guess	501f00..501f40	iostream (IWg); initializers 5033e0..503460; start: votes 0|10 leave 501f00..501f40; end: no votes
+obj271	00503460	00503510	006c1255	guess	503460..503490	iostream (IWg); initializers 503490..503510; start: no votes; end: votes 0|1 leave 503510..504df0
+obj272	00503510	00504ee0	006c1259	guess	503510..504df0	iostream (IWg); initializers 504e60..504ee0; start: votes 0|1 leave 503510..504df0; end: votes 0|3 leave 504ee0..505800
+obj273	00504ee0	00505ae0	006c1261	guess	504ee0..505800	iostream (IWg); initializers 505a60..505ae0; start: votes 0|3 leave 504ee0..505800; end: votes 0|8 leave 505ae0..505b40
+obj274	00505ae0	005069a0	006c126d	guess	505ae0..505b40	iostream (IWg); initializers 506920..5069a0; start: votes 0|8 leave 505ae0..505b40; end: votes 0|4 leave 5069a0..506c90
+obj275	005069a0	00507ab0	006c1285	guess	5069a0..506c90	iostream (IWg); initializers 507a30..507ab0; start: votes 0|4 leave 5069a0..506c90; end: no votes
+obj276	00507ab0	00507c20	006c1291	guess	507ab0..507ba0	iostream (IWg); initializers 507ba0..507c20; start: no votes; end: votes 0|5 fix it
+obj277	00507c20	00507ef0	006c1295	guess		iostream (IWg); initializers 507e70..507ef0; start: votes 0|5 fix it; end: no votes
+obj278	00507ef0	00509760	006c12a9	guess	507ef0..5096b0	iostream (IWg); initializers 5096b0..509760; start: no votes; end: votes 0|4 fix it
+obj279	00509760	0050b460	006c12ad	guess		iostream (IWg); initializers 50b0a0..50b460; start: votes 0|4 fix it; end: votes 0|11 leave 50b460..50bd90
+obj280	0050b460	0050e270	006c12b1	guess	50b460..50bd90	iostream (IWg); initializers 50d4c0..50e270; start: votes 0|11 leave 50b460..50bd90; end: no votes
+obj281	0050e270	0050f5c0	006c12b5	guess	50e270..50f540	iostream (IWg); initializers 50f540..50f5c0; start: no votes; end: no votes
+obj282	0050f5c0	0050fba0	006c12b9	guess	50f5c0..50fb20	iostream (IWg); initializers 50fb20..50fba0; start: no votes; end: no votes
+obj283	0050fba0	00510110	006c12bd	guess	50fba0..510090	iostream (IWg); initializers 510090..510110; start: no votes; end: no votes
+obj284	00510110	005103c0	006c12c1	guess	510110..510340	iostream (IWg); initializers 510340..5103c0; start: no votes; end: no votes
+obj285	005103c0	005105a0	006c12c5	guess	5103c0..510520	iostream (IWg); initializers 510520..5105a0; start: no votes; end: no votes
+obj286	005105a0	005107c0	006c12c9	guess	5105a0..510740	iostream (IWg); initializers 510740..5107c0; start: no votes; end: no votes
+obj287	005107c0	00510de0	006c12cd	guess	5107c0..510d60	iostream (IWg); initializers 510d60..510de0; start: no votes; end: votes 0|12 leave 510de0..510df0
+obj288	00510de0	00512800	006c12d9	guess	510de0..510df0	iostream (IWg); initializers 511a10..512800; start: votes 0|12 leave 510de0..510df0; end: no votes
+obj289	00512800	005135f0	006c12dd	guess	512800..513570	iostream (IWg); initializers 513570..5135f0; start: no votes; end: no votes
+obj290	005135f0	00513840	006c12e1	guess	5135f0..5137c0	iostream (IWg); initializers 5137c0..513840; start: no votes; end: no votes
+obj291	00513840	00513960	006c12e5	guess	513840..5138e0	iostream (IWg); initializers 5138e0..513960; start: no votes; end: no votes
+obj292	00513960	00513cc0	006c12e9	guess	513960..513c40	iostream (IWg); initializers 513c40..513cc0; start: no votes; end: the two objects' initializers meet
+obj293	00513cc0	00513e30	006c1301	proven		iostream (IWooooooooooooooog); initializers 513cc0..513e30; start: the two objects' initializers meet; end: the two objects' initializers meet
+obj294	00513e30	00515270	006c1339	guess		iostream (IWooooog); initializers 513e30..515130; start: the two objects' initializers meet; end: votes 2|0 leave 515270..5154b0
+obj295	00515270	00515530	006c1345	guess	515270..5154b0	iostream (IWg); initializers 5154b0..515530; start: votes 2|0 leave 515270..5154b0; end: no votes
+obj296	00515530	00515730	006c1349	guess	515530..5156b0	iostream (IWg); initializers 5156b0..515730; start: no votes; end: no votes
+obj297	00515730	00515e90	006c134d	guess	515730..515e10	iostream (IWg); initializers 515e10..515e90; start: no votes; end: no votes
+obj298	00515e90	005162d0	006c1351	guess	515e90..516250	iostream (IWg); initializers 516250..5162d0; start: no votes; end: no votes
+obj299	005162d0	00516370	006c1355	guess	5162d0..5162f0	iostream (IWg); initializers 5162f0..516370; start: no votes; end: votes 0|3 leave 516370..516b10
+obj300	00516370	00516be0	006c1359	guess	516370..516b10	iostream (IWg); initializers 516b60..516be0; start: votes 0|3 leave 516370..516b10; end: no votes
+obj301	00516be0	005172f0	006c1361	guess	516be0..517270	iostream (IWg); initializers 517270..5172f0; start: no votes; end: no votes
+obj302	005172f0	005185e0	006c1365	guess	5172f0..518560	iostream (IWg); initializers 518560..5185e0; start: no votes; end: no votes
+obj303	005185e0	00518d00	006c1369	guess	5185e0..518c80	iostream (IWg); initializers 518c80..518d00; start: no votes; end: no votes
+obj304	00518d00	00519490	006c136d	guess	518d00..5192c0	iostream (IWg); initializers 5192c0..519340; start: no votes; end: no votes; end: std::sort's three functions of this file stand behind the initializers
+obj305b	00519490	00519e90		guess		assembler: no compiler id, one of the six objects without one (docs/ASSEMBLY.md)
+obj305c	00519e90	0051a150	006c1371	guess	519340..51a0d0	iostream (IWg); initializers 51a0d0..51a150; start: no votes; end: no votes
+obj306	0051a150	0051aca0	006c1375	guess	51a150..51ac20	iostream (IWg); initializers 51ac20..51aca0; start: no votes; end: no votes
+obj307	0051aca0	0051acc0		guess		assembler: no compiler id, one of the six objects without one (docs/ASSEMBLY.md)
+obj307b	0051acc0	0051afb0	006c1379	guess	51aca0..51af30	iostream (IWg); initializers 51af30..51afb0; start: no votes; end: no votes
+obj308	0051afb0	0051b430	006c137d	guess	51afb0..51b3b0	iostream (IWg); initializers 51b3b0..51b430; start: no votes; end: no votes
+obj309	0051b430	0051b6d0	006c1381	guess	51b430..51b650	iostream (IWg); initializers 51b650..51b6d0; start: no votes; end: no votes
+obj310	0051b6d0	0051bfc0	006c1385	guess	51b6d0..51bf40	iostream (IWg); initializers 51bf40..51bfc0; start: no votes; end: no votes
+obj311	0051bfc0	0051d950	006c1389	guess	51bfc0..51d8d0	iostream (IWg); initializers 51d8d0..51d950; start: no votes; end: votes 0|7 leave 51d950..51d980
+obj312	0051d950	0051e180	006c13a1	guess	51d950..51d980	iostream (IWg); initializers 51e100..51e180; start: votes 0|7 leave 51d950..51d980; end: no votes
+obj313	0051e180	0051f760	006c1649	guess	51e180..51f6e0	iostream (IWg); initializers 51f6e0..51f760; start: no votes; end: no votes
+obj314	0051f760	0051fe90	006c1651	guess	51f760..51fe10	iostream (IWg); initializers 51fe10..51fe90; start: no votes; end: no votes
+obj315	0051fe90	00520020	006c1655	guess	51fe90..51ffa0	iostream (IWg); initializers 51ffa0..520020; start: no votes; end: no votes
+obj316	00520020	00520200	006c1659	guess	520020..520180	iostream (IWg); initializers 520180..520200; start: no votes; end: no votes
+obj317	00520200	00520810	006c165d	guess	520200..520790	iostream (IWg); initializers 520790..520810; start: no votes; end: no votes
+obj318	00520810	005210f0	006c1661	guess	520810..521070	iostream (IWg); initializers 521070..5210f0; start: no votes; end: no votes
+obj319	005210f0	005217b0	006c1665	guess	5210f0..521730	iostream (IWg); initializers 521730..5217b0; start: no votes; end: no votes
+obj320	005217b0	00522890	006c1669	guess	5217b0..522810	iostream (IWg); initializers 522810..522890; start: no votes; end: no votes
+obj321	00522890	00523490	006c166d	guess	522890..523410	iostream (IWg); initializers 523410..523490; start: no votes; end: votes 0|2 leave 523490..523580
+obj322	00523490	00523b90	006c1671	guess	523490..523580	iostream (IWg); initializers 523b10..523b90; start: votes 0|2 leave 523490..523580; end: votes 0|4 fix it
+obj323	00523b90	00524d20	006c1681	guess		iostream (IWg); initializers 524ca0..524d20; start: votes 0|4 fix it; end: no votes
+obj324	00524d20	00525470	006c16a5	guess	524d20..5253f0	iostream (IWg); initializers 5253f0..525470; start: no votes; end: no votes
+obj325	00525470	005255d0	006c16a9	guess	525470..525550	iostream (IWg); initializers 525550..5255d0; start: no votes; end: no votes
+obj326	005255d0	005257f0	006c16ad	guess	5255d0..525770	iostream (IWg); initializers 525770..5257f0; start: no votes; end: votes 0|2 fix it
+obj327	005257f0	00526af0	006c16b1	likely		iostream (IWg); initializers 526a70..526af0; start: votes 0|2 fix it; end: votes 0|2 fix it
+obj328	00526af0	00526bc0	006c16b9	guess		iostream (IWg); initializers 526b40..526bc0; start: votes 0|2 fix it; end: no votes
+obj329	00526bc0	00527fd0	006c16c1	guess	526bc0..527f50	iostream (IWg); initializers 527f50..527fd0; start: no votes; end: no votes
+obj330	00527fd0	00528a00	006c16c5	guess	527fd0..528980	iostream (IWg); initializers 528980..528a00; start: no votes; end: no votes
+obj331	00528a00	005293d0	006c16c9	guess	528a00..529350	iostream (IWg); initializers 529350..5293d0; start: no votes; end: no votes
+obj332	005293d0	005294c0		guess		assembler: no compiler id, one of the six objects without one (docs/ASSEMBLY.md)
+obj332b	005294c0	005299f0	006c16cd	guess	5293d0..529970	iostream (IWg); initializers 529970..5299f0; start: no votes; end: votes 0|1 fix it
+obj333	005299f0	00529ab0	006c16d1	guess		iostream (IWg); initializers 529a30..529ab0; start: votes 0|1 fix it; end: no votes
+obj334	00529ab0	00529c70	006c18f1	guess	529ab0..529bf0	iostream (IWg); initializers 529bf0..529c70; start: no votes; end: no votes
+obj335	00529c70	0052a440	006c18f5	guess	529c70..52a3c0	iostream (IWg); initializers 52a3c0..52a440; start: no votes; end: no votes
+obj336	0052a440	0052a9c0	006c18f9	guess	52a440..52a920	iostream (IWg); initializers 52a920..52a9a0; start: no votes; end: no votes; edge: 0052a9c0, the inline functions after the guard initializer are of a class or template obj336 uses
+obj337	0052a9c0	0052aa80	006c18fd	guess	52a9a0..52aa00	iostream (IWg); initializers 52aa00..52aa80; start: no votes; end: votes 0|8 fix it; edge: 0052a9c0, the inline functions after the guard initializer are of a class or template obj336 uses
+obj338	0052aa80	0052b420	006c1901	likely		iostream (IWg); initializers 52b350..52b420; start: votes 0|8 fix it; end: votes 0|4 fix it
+obj339	0052b420	00536c90	006c1915	guess		iostream (IWg); initializers 52f6e0..536c90; start: votes 0|4 fix it; end: no votes
+obj340	00536c90	00536d50	006c1d25	guess	536c90..536cd0	iostream (IWg); initializers 536cd0..536d50; start: no votes; end: no votes
+obj341	00536d50	00538610	006c212d	guess	536d50..538590	iostream (IWg); initializers 538590..538610; start: no votes; end: votes 0|2 leave 538610..5386f0
+obj342	00538610	005387c0	006c2131	guess	538610..5386f0	iostream (IWg); initializers 538740..5387c0; start: votes 0|2 leave 538610..5386f0; end: votes 0|1 leave 5387c0..538970
+obj343	005387c0	00538e90	006c2139	guess	5387c0..538970	iostream (IWg); initializers 538e10..538e90; start: votes 0|1 leave 5387c0..538970; end: no votes
+obj344	00538e90	005397b0	006c2141	guess	538e90..539730	iostream (IWg); initializers 539730..5397b0; start: no votes; end: no votes
+obj345	005397b0	00539d80	006c2145	guess	5397b0..539d00	iostream (IWg); initializers 539d00..539d80; start: no votes; end: no votes
+obj346	00539d80	0053a400	006c2149	guess	539d80..53a380	iostream (IWg); initializers 53a380..53a400; start: no votes; end: no votes
+obj347	0053a400	0053a840	006c214d	guess	53a400..53a7c0	iostream (IWg); initializers 53a7c0..53a840; start: no votes; end: no votes
+obj348	0053a840	0053af60	006c2151	guess	53a840..53aee0	iostream (IWg); initializers 53aee0..53af60; start: no votes; end: no votes
+obj349	0053af60	0053ba00	006c2155	guess	53af60..53b980	iostream (IWg); initializers 53b980..53ba00; start: no votes; end: no votes
+obj350	0053ba00	0053bae0	006c2159	guess	53ba00..53ba60	iostream (IWg); initializers 53ba60..53bae0; start: no votes; end: no votes
+obj351	0053bae0	0053bc40	006c215d	guess	53bae0..53bbc0	iostream (IWg); initializers 53bbc0..53bc40; start: no votes; end: no votes
+obj352	0053bc40	0053bd90	006c2161	guess	53bc40..53bd10	iostream (IWg); initializers 53bd10..53bd90; start: no votes; end: no votes
+obj353	0053bd90	0053d520	006c2165	guess	53bd90..53d4a0	iostream (IWg); initializers 53d4a0..53d520; start: no votes; end: no votes
+obj354	0053d520	0053d670	006c2169	guess	53d520..53d5f0	iostream (IWg); initializers 53d5f0..53d670; start: no votes; end: no votes
+obj355	0053d670	0053d7b0	006c216d	guess	53d670..53d730	iostream (IWg); initializers 53d730..53d7b0; start: no votes; end: votes 0|16 fix it
+obj356	0053d7b0	0053dc70		guess		other initializer (o); initializers 5403a0..5403b0; start: votes 0|16 fix it; end: votes 140|0 leave 548e00..549130; moved to the import thunks LINK put between the two
+obj356b	0053dc70	0053fa00		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356c	0053fa00	005403a0		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356d	005403a0	00541ad0		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356e	00541ad0	00541af0		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356e2	00541af0	00542f50		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356f	00542f50	00542fc0		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356f2	00542fc0	00542fe0		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356g	00542fe0	005434f0		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356h	005434f0	005437b0		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356i	005437b0	005437d0		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356i1	005437d0	00543820		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356i2	00543820	00543860		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356i3	00543860	00543b00		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356j	00543b00	00545080		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356k	00545080	00547a40		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356l	00547a40	00547b80		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356m	00547b80	00548e20		guess		edge: one of the objects of 0053d7b0..00548e20, each a source file of its own, as in 1.0.0.4 (obj344..obj344k)
+obj356n	00548e20	00548e20		guess		LIKELY: two ids that CNDirectPlayLobby.cpp asks for, no code
+obj357	00548e20	005491b0	006c2199	guess		iostream (IWg); initializers 549130..5491b0; start: votes 140|0 leave 548e00..549130; moved to the import thunks LINK put between the two; end: no votes
+obj358	005491b0	005496f0	006c219d	guess	5491b0..549670	iostream (IWg); initializers 549670..5496f0; start: no votes; end: votes 0|5 leave 5496f0..5497e0
+obj359	005496f0	00549bc0	006c21a5	guess	5496f0..5497e0	iostream (IWg); initializers 549b40..549bc0; start: votes 0|5 leave 5496f0..5497e0; end: votes 0|10 fix it
+obj360	00549bc0	0054ac70	006c21b1	likely		iostream (IWg); initializers 54a880..54ac70; start: votes 0|10 fix it; end: the two objects' initializers meet
+obj361	0054ac70	0054ed60	006c21d1	guess		iostream (IWoooooog); initializers 54ac70..54c510; start: the two objects' initializers meet; end: votes 7|5 leave 54ed60..54eea0, 3 against
+obj362	0054ed60	0054fa10	006c225d	guess	54ed60..54eea0	iostream (IWog); initializers 54f230..54fa10; start: votes 7|5 leave 54ed60..54eea0, 3 against; end: votes 0|9 leave 54fa10..54fc40
+obj363	0054fa10	005511d0	006c2299	guess	54fa10..54fc40	iostream (IWg); initializers 550450..5511d0; start: votes 0|9 leave 54fa10..54fc40; end: votes 0|3 leave 5511d0..551320
+obj364	005511d0	005514b0	006c229d	guess	5511d0..551320	iostream (IWg); initializers 551430..5514b0; start: votes 0|3 leave 5511d0..551320; end: votes 0|8 leave 5514b0..5515a0
+obj365	005514b0	00553680	006c22a5	guess	5514b0..5515a0	iostream (IWg); initializers 553040..553680; start: votes 0|8 leave 5514b0..5515a0; end: votes 0|5 leave 553680..5538e0
+obj366	00553680	005544a0	006c22a9	guess	553680..5538e0	iostream (IWg); initializers 553be0..554490; start: votes 0|5 leave 553680..5538e0; end: no votes
+obj367	005544a0	005545a0	006c22b9	guess	554490..554520	iostream (IWg); initializers 554520..5545a0; start: no votes; end: votes 0|19 leave 5545a0..554c30
+obj368	005545a0	005577b0	006c22c5	guess	5545a0..554c30	iostream (IWg); initializers 556b70..5577b0; start: votes 0|19 leave 5545a0..554c30; end: votes 0|4 leave 5577b0..557dc0
+obj369	005577b0	00558190	006c22cd	guess	5577b0..557dc0	iostream (IWg); initializers 558110..558190; start: votes 0|4 leave 5577b0..557dc0; end: votes 0|2 leave 558190..558270
+obj370	00558190	005588f0	006c22d5	guess	558190..558270	iostream (IWg); initializers 5587e0..5588f0; start: votes 0|2 leave 558190..558270; end: votes 0|3 leave 5588f0..559410
+obj371	005588f0	005595f0	006c22d9	guess	5588f0..559410	iostream (IWg); initializers 559570..5595f0; start: votes 0|3 leave 5588f0..559410; end: votes 0|6 leave 5595f0..559770
+obj372	005595f0	0055a350	006c22e1	guess	5595f0..559770	iostream (IWg); initializers 55a270..55a350; start: votes 0|6 leave 5595f0..559770; end: votes 0|1 leave 55a350..55a980
+obj373	0055a350	0055ac40	006c22e9	guess	55a350..55a980	iostream (IWg); initializers 55ab20..55ac40; start: votes 0|1 leave 55a350..55a980; end: no votes
+obj374	0055ac40	0055b010	006c22ed	guess	55ac40..55af90	iostream (IWg); initializers 55af90..55b010; start: no votes; end: no votes
+obj375	0055b010	0055bab0	006c22f1	guess	55b010..55ba30	iostream (IWg); initializers 55ba30..55bab0; start: no votes; end: no votes
+obj376	0055bab0	00560560	006c22f5	guess	55bab0..55bae0	iostream (IWg); initializers 55bae0..560470; start: no votes; end: votes 1|3 leave 5604d0..560560
+obj377	00560560	00564a80	006c230a	guess	5604d0..560560	iostream (IWg); initializers 560590..564a60; start: votes 1|3 leave 5604d0..560560; end: votes 2|0 leave 564a90..565550
+obj378	00564a80	005655d0	006c2315	guess	564a90..565550	iostream (IWg); initializers 565550..5655d0; start: votes 2|0 leave 564a90..565550; end: votes 0|7 fix it
+obj379	005655d0	005666f0	006c2319	guess		iostream (IWg); initializers 566650..5666f0; start: votes 0|7 fix it; end: votes 0|2 leave 5666f0..566910
+obj380	005666f0	00567290	006c2325	guess	5666f0..566910	iostream (IWg); initializers 5671f0..567290; start: votes 0|2 leave 5666f0..566910; end: no votes
+obj381	00567290	00567a50	006c2329	guess	567290..5679d0	iostream (IWg); initializers 5679d0..567a50; start: no votes; end: no votes
+obj382	00567a50	00567e60	006c232d	guess	567a50..567de0	iostream (IWg); initializers 567de0..567e60; start: no votes; end: votes 0|3 leave 567e60..5685d0
+obj383	00567e60	0056afb0	006c2331	guess	567e60..5685d0	iostream (IWg); initializers 56aa30..56ae80; start: votes 0|3 leave 567e60..5685d0; end: hand, the vector class's functions behind the initializers, as in 1.0.0.4
+obj384	0056afb0	0056b410	006c2335	guess	56afb0..56b390	iostream (IWg); initializers 56b390..56b410; start: no votes; end: no votes
+obj385	0056b410	0056b860	006c2339	guess	56b410..56b7e0	iostream (IWg); initializers 56b7e0..56b860; start: no votes; end: no votes
+obj386	0056b860	0056bf80	006c233d	guess	56b860..56bf00	iostream (IWg); initializers 56bf00..56bf80; start: no votes; end: no votes
+obj387	0056bf80	0056c460	006c2341	guess	56bf80..56c3e0	iostream (IWg); initializers 56c3e0..56c460; start: no votes; end: no votes
+obj388	0056c460	0056c720	006c2345	guess	56c460..56c6a0	iostream (IWg); initializers 56c6a0..56c720; start: no votes; end: no votes
+obj389	0056c720	0056d320	006c2349	guess	56c720..56d2a0	iostream (IWg); initializers 56d2a0..56d320; start: no votes; end: no votes
+obj390	0056d320	0056d9d0	006c234d	guess	56d320..56d950	iostream (IWg); initializers 56d950..56d9d0; start: no votes; end: no votes
+obj391	0056d9d0	0056ddc0	006c2351	guess	56d9d0..56dd40	iostream (IWg); initializers 56dd40..56ddc0; start: no votes; end: no votes
+obj392	0056ddc0	0056f560	006c2355	guess	56ddc0..56f4e0	iostream (IWg); initializers 56f4e0..56f560; start: no votes; end: no votes
+obj393	0056f560	0056f710	006c2359	guess	56f560..56f690	iostream (IWg); initializers 56f690..56f710; start: no votes; end: no votes
+obj394	0056f710	0056fb80	006c235d	guess	56f710..56fb00	iostream (IWg); initializers 56fb00..56fb80; start: no votes; end: no votes
+obj395	0056fb80	00570040	006c2361	guess	56fb80..56ffc0	iostream (IWg); initializers 56ffc0..570040; start: no votes; end: votes 0|1 leave 570040..5704c0
+obj396	00570040	00571090	006c2369	guess	570040..5704c0	iostream (IWog); initializers 570740..571080; start: votes 0|1 leave 570040..5704c0; end: votes 2|1 leave 571090..572fe0, 1 against
+obj397	00571090	00573270	006c236d	guess	571090..572fe0	iostream (IWg); initializers 572fe0..573270; start: votes 2|1 leave 571090..572fe0, 1 against; end: no votes
+obj398	00573270	00573aa0	006c2371	guess	573270..573a20	iostream (IWg); initializers 573a20..573aa0; start: no votes; end: votes 0|1 leave 573aa0..573e20
+obj399	00573aa0	005741a0	006c2375	guess	573aa0..573e20	iostream (IWg); initializers 574050..5741a0; start: votes 0|1 leave 573aa0..573e20; end: the two objects' initializers meet
+obj400	005741a0	005751e0	006c2385	guess		iostream (IWog); initializers 5741a0..5751e0; start: the two objects' initializers meet; end: votes 0|3 leave 5751e0..5753a0
+obj401	005751e0	00576c10	006c2389	guess	5751e0..5753a0	iostream (IWg); initializers 575cf0..576b90; start: votes 0|3 leave 5751e0..5753a0; end: votes 2|3 fix it
+obj402	00576c10	00577470	006c238d	guess		iostream (IWg); initializers 5773f0..577470; start: votes 2|3 fix it; end: votes 0|1 leave 577470..5775a0
+obj403	00577470	00577970	006c2395	guess	577470..5775a0	iostream (IWg); initializers 577880..577970; start: votes 0|1 leave 577470..5775a0; end: votes 0|4 leave 577970..5779d0
+obj404	00577970	00577bb0	006c2399	guess	577970..5779d0	iostream (IWg); initializers 577b30..577bb0; start: votes 0|4 leave 577970..5779d0; end: no votes
+obj405	00577bb0	00578690	006c23f9	guess	577bb0..578610	iostream (IWg); initializers 578610..578690; start: no votes; end: votes 0|3 leave 578690..578c00
+obj406	00578690	00578e60	006c23fd	guess	578690..578c00	iostream (IWg); initializers 578de0..578e60; start: votes 0|3 leave 578690..578c00; end: no votes
+obj407	00578e60	00579050	006c2405	guess	578e60..578fd0	iostream (IWg); initializers 578fd0..579050; start: no votes; end: no votes
+obj408	00579050	00579380	006c2409	guess	579050..579300	iostream (IWg); initializers 579300..579380; start: no votes; end: no votes
+obj409	00579380	0057a500	006c240d	guess	579380..57a480	iostream (IWg); initializers 57a480..57a500; start: no votes; end: no votes
+obj410	0057a500	0057ad00	006c2411	guess	57a500..57ac80	iostream (IWg); initializers 57ac80..57ad00; start: no votes; end: votes 0|4 leave 57ad00..57af60
+obj411	0057ad00	0057b430	006c2415	guess	57ad00..57af60	iostream (IWg); initializers 57b3b0..57b430; start: votes 0|4 leave 57ad00..57af60; end: no votes
+obj412	0057b430	0057bae0	006c241d	guess	57b430..57ba60	iostream (IWg); initializers 57ba60..57bae0; start: no votes; end: the two objects' initializers meet
+obj413	0057bae0	0057be70	006c2445	likely		iostream (IWoog); initializers 57bae0..57be20; start: the two objects' initializers meet; end: hand (rw_slist<CYString>::erase of its own list stands behind the initializers)
+obj414	0057be70	0057bf20	006c2449	guess		iostream (IWg); initializers 57bea0..57bf20; start: votes 1|1 fix it; end: votes 0|6 leave 57bf20..57c1c0
+obj415	0057bf20	0057d2b0	006c2451	guess	57bf20..57c1c0	iostream (IWg); initializers 57d1c0..57d2b0; start: votes 0|6 leave 57bf20..57c1c0; end: no votes
+obj416	0057d2b0	0057da60	006c2455	guess	57d2b0..57d9e0	iostream (IWg); initializers 57d9e0..57da60; start: no votes; end: votes 0|2 fix it
+obj417	0057da60	005811b0	006c2459	guess		iostream (IWg); initializers 57faa0..5811b0; start: votes 0|2 fix it; end: votes 0|3 leave 5811b0..581330
+obj418	005811b0	005835f0	006c245d	guess	5811b0..581330	iostream (IWg); initializers 583220..5835f0; start: votes 0|3 leave 5811b0..581330; end: no votes
+obj419	005835f0	00585ef0	006c2461	guess	5835f0..585e70	iostream (IWg); initializers 585e70..585ef0; start: no votes; end: no votes
+obj420	00585ef0	00586140	006c2465	guess	585ef0..5860c0	iostream (IWg); initializers 5860c0..586140; start: no votes; end: no votes
+obj421	00586140	00586940	006c2469	guess	586140..5868c0	iostream (IWg); initializers 5868c0..586940; start: no votes; end: no votes
+obj422	00586940	00586df0	006c246d	guess	586940..586d70	iostream (IWg); initializers 586d70..586df0; start: no votes; end: votes 0|9 fix it
+obj423	00586df0	005882b0	006c2471	guess		iostream (IWg); initializers 5879b0..5882b0; start: votes 0|9 fix it; end: no votes
+obj424	005882b0	00588710	006c2481	guess	5882b0..588690	iostream (IWg); initializers 588690..588710; start: no votes; end: votes 0|3 leave 588710..588740
+obj425	00588710	005899c0	006c2485	guess	588710..588740	iostream (IWg); initializers 589940..5899c0; start: votes 0|3 leave 588710..588740; end: the two objects' initializers meet
+obj426	005899c0	005921f0	006c248a	likely		iostream (IWog); initializers 5899c0..5921f0; start: the two objects' initializers meet; end: votes 0|5 fix it
+obj427	005921f0	00592d00	006c24cd	guess		iostream (IWg); initializers 592c00..592d00; start: votes 0|5 fix it; end: no votes
+obj428	00592d00	00593610	006c27dd	guess	592d00..593590	iostream (IWg); initializers 593590..593610; start: no votes; end: no votes
+obj429	00593610	005938e0	006c27e1	guess	593610..593860	iostream (IWg); initializers 593860..5938e0; start: no votes; end: no votes
+obj430	005938e0	005939a0	006c27e5	guess	5938e0..593920	iostream (IWg); initializers 593920..5939a0; start: no votes; end: no votes
+obj431	005939a0	00593b70	006c27e9	guess	5939a0..593af0	iostream (IWg); initializers 593af0..593b70; start: no votes; end: no votes
+obj432	00593b70	00593c50	006c27ed	guess	593b70..593bd0	iostream (IWg); initializers 593bd0..593c50; start: no votes; end: no votes
+obj433	00593c50	00593fc0	006c27f1	guess	593c50..593f40	iostream (IWg); initializers 593f40..593fc0; start: no votes; end: the two objects' initializers meet
+obj434	00593fc0	00594240	006c2819	guess		iostream (IWog); initializers 593fc0..594240; start: the two objects' initializers meet; end: no votes
+obj435	00594240	00594380	006c281d	guess	594240..594300	iostream (IWg); initializers 594300..594380; start: no votes; end: votes 0|1 leave 594380..5944c0
+obj436	00594380	00594dd0	006c2821	guess	594380..5944c0	iostream (IWg); initializers 594690..594dd0; start: votes 0|1 leave 594380..5944c0; end: no votes
+obj437	00594dd0	005950a0	006c2825	guess	594dd0..595020	iostream (IWg); initializers 595020..5950a0; start: no votes; end: no votes
+obj438	005950a0	00595520	006c2829	guess	5950a0..5954a0	iostream (IWg); initializers 5954a0..595520; start: no votes; end: votes 0|9 fix it
+obj439	00595520	00598720	006c2831	guess		iostream (IWg); initializers 597050..598720; start: votes 0|9 fix it; end: no votes
+obj440	00598720	00598960	006c2841	guess	598720..5988e0	iostream (IWg); initializers 5988e0..598960; start: no votes; end: no votes
+obj441	00598960	005998d0	006c2845	guess	598960..599850	iostream (IWg); initializers 599850..5998d0; start: no votes; end: votes 0|1 leave 5998d0..599c80
+obj442	005998d0	0059a450	006c2849	guess	5998d0..599c80	iostream (IWg); initializers 59a330..59a450; start: votes 0|1 leave 5998d0..599c80; end: no votes
+obj443	0059a450	0059b3a0	006c284d	guess	59a450..59b320	iostream (IWg); initializers 59b320..59b3a0; start: no votes; end: votes 0|1 leave 59b3a0..59b6d0
+obj444	0059b3a0	0059baa0	006c2851	guess	59b3a0..59b6d0	iostream (IWg); initializers 59b9f0..59baa0; start: votes 0|1 leave 59b3a0..59b6d0; end: no votes
+obj445	0059baa0	0059c3c0	006c2855	guess	59baa0..59c340	iostream (IWg); initializers 59c340..59c3c0; start: no votes; end: no votes
+obj446	0059c3c0	0059ca70	006c2859	guess	59c3c0..59c9f0	iostream (IWg); initializers 59c9f0..59ca70; start: no votes; end: no votes
+obj447	0059ca70	0059cde0	006c285d	guess	59ca70..59cd60	iostream (IWg); initializers 59cd60..59cde0; start: no votes; end: no votes
+obj448	0059cde0	0059d0c0	006c2861	guess	59cde0..59d040	iostream (IWg); initializers 59d040..59d0c0; start: no votes; end: no votes
+obj449	0059d0c0	0059d550	006c2865	guess	59d0c0..59d4d0	iostream (IWg); initializers 59d4d0..59d550; start: no votes; end: no votes
+obj450	0059d550	0059d8b0	006c2869	guess	59d550..59d830	iostream (IWg); initializers 59d830..59d8b0; start: no votes; end: no votes
+obj451	0059d8b0	0059dfd0	006c286d	guess	59d8b0..59df50	iostream (IWg); initializers 59df50..59dfd0; start: no votes; end: hand (the vector of callbacks stands among the next object's initializers)
+obj452	0059dfd0	0059ec00	006c2871	guess		iostream (IWg); initializers 59eac0..59ec00; start: votes 0|5 fix it; end: no votes
+obj453	0059ec00	0059f190	006c287d	guess	59ec00..59f110	iostream (IWg); initializers 59f110..59f190; start: no votes; end: hand (the constructor after it uses the vtable after the next object\'s first constant)
+obj454	0059f190	0059f800	006c2881	guess	59f190..59f780	iostream (IWg); initializers 59f780..59f800; start: no votes; end: votes 0|1 leave 59f800..59fdf0
+obj455	0059f800	005a0020	006c2885	guess	59f800..59fdf0	iostream (IWg); initializers 59ffa0..5a0020; start: votes 0|1 leave 59f800..59fdf0; end: votes 0|6 leave 5a0020..5a0530
+obj456	005a0020	005a0d60	006c2891	guess	5a0020..5a0530	iostream (IWg); initializers 5a0ce0..5a0d60; start: votes 0|6 leave 5a0020..5a0530; end: no votes
+obj457	005a0d60	005a1ac0	006c28a1	guess	5a0d60..5a1a40	iostream (IWg); initializers 5a1a40..5a1ac0; start: no votes; end: votes 0|3 leave 5a1ac0..5a1b70
+obj458	005a1ac0	005a1d40	006c28a5	guess	5a1ac0..5a1b70	iostream (IWg); initializers 5a1cc0..5a1d40; start: votes 0|3 leave 5a1ac0..5a1b70; end: votes 0|3 leave 5a1d40..5a2b30
+obj459	005a1d40	005a2d20	006c28ad	guess	5a1d40..5a2b30	iostream (IWg); initializers 5a2c70..5a2cf0; start: votes 0|3 leave 5a1d40..5a2b30; end: votes 0|3 leave 5a2cf0..5a2e10; edge: 005a2d20, the inline functions after the guard initializer are of a class or template obj459 uses
+obj460	005a2d20	005a2fb0	006c28b5	guess	5a2cf0..5a2e10	iostream (IWg); initializers 5a2f30..5a2fb0; start: votes 0|3 leave 5a2cf0..5a2e10; end: votes 0|3 leave 5a2fb0..5a3420; edge: 005a2d20, the inline functions after the guard initializer are of a class or template obj459 uses
+obj461	005a2fb0	005a35c0	006c28bd	guess	5a2fb0..5a3420	iostream (IWg); initializers 5a3540..5a35c0; start: votes 0|3 leave 5a2fb0..5a3420; end: votes 0|3 leave 5a35c0..5a38f0
+obj462	005a35c0	005a3a90	006c28c5	guess	5a35c0..5a38f0	iostream (IWg); initializers 5a3a10..5a3a90; start: votes 0|3 leave 5a35c0..5a38f0; end: votes 0|3 leave 5a3a90..5a3f00
+obj463	005a3a90	005a40a0	006c28cd	guess	5a3a90..5a3f00	iostream (IWg); initializers 5a4020..5a40a0; start: votes 0|3 leave 5a3a90..5a3f00; end: no votes
+obj464	005a40a0	005a4460	006c28d5	guess	5a40a0..5a43e0	iostream (IWg); initializers 5a43e0..5a4460; start: no votes; end: votes 0|10 fix it
+obj465	005a4460	005a6af0	006c28d9	guess		iostream (IWg); initializers 5a51d0..5a58e0; start: votes 0|10 fix it; end: votes 18|3 leave 5a6af0..5a6b90
+obj466	005a6af0	005a6f10	006c28e1	guess	5a6af0..5a6b90	iostream (IWg); initializers 5a6d30..5a6ea0; start: votes 18|3 leave 5a6af0..5a6b90; end: hand (a template function after its initializers)
+obj467	005a6f10	005a70c0	006c28e9	guess	5a6f10..5a6fe0	iostream (IWg); initializers 5a7040..5a70c0; start: votes 0|2 leave 5a6ea0..5a6fe0; end: votes 0|3 leave 5a70c0..5a71b0
+obj468	005a70c0	005a7350	006c28f1	guess	5a70c0..5a71b0	iostream (IWg); initializers 5a72d0..5a7350; start: votes 0|3 leave 5a70c0..5a71b0; end: votes 0|3 leave 5a7350..5a77a0
+obj469	005a7350	005a7a90	006c28f9	guess	5a7350..5a77a0	iostream (IWg); initializers 5a7a10..5a7a90; start: votes 0|3 leave 5a7350..5a77a0; end: no votes
+obj470	005a7a90	005a7b50	006c2901	guess	5a7a90..5a7ad0	iostream (IWg); initializers 5a7ad0..5a7b50; start: no votes; end: no votes
+obj471	005a7b50	005a7c90	006c2905	guess	5a7b50..5a7c10	iostream (IWg); initializers 5a7c10..5a7c90; start: no votes; end: votes 0|7 fix it
+obj472	005a7c90	005a8fd0	006c2909	guess		iostream (IWog); initializers 5a8400..5a8fc0; start: votes 0|7 fix it; end: votes 1|0 leave 5a8fd0..5a93b0
+obj473	005a8fd0	005a9430	006c291d	guess	5a8fd0..5a93b0	iostream (IWg); initializers 5a93b0..5a9430; start: votes 1|0 leave 5a8fd0..5a93b0; end: no votes
+obj474	005a9430	005a9a60	006c2921	guess	5a9430..5a99e0	iostream (IWg); initializers 5a99e0..5a9a60; start: no votes; end: hand (the constructor after it uses the vtable after the next object\'s first constant)
+obj475	005a9a60	005aae30	006c2925	guess	5a9a60..5aadb0	iostream (IWg); initializers 5aadb0..5aae30; start: no votes; end: no votes
+obj476	005aae30	005ab170	006c2929	guess	5aae30..5ab0f0	iostream (IWg); initializers 5ab0f0..5ab170; start: no votes; end: votes 0|2 leave 5ab170..5ab290
+obj477	005ab170	005ab740	006c292d	guess	5ab170..5ab290	iostream (IWg); initializers 5ab620..5ab740; start: votes 0|2 leave 5ab170..5ab290; end: no votes
+obj478	005ab740	005ab8a0	006c2931	guess	5ab740..5ab820	iostream (IWg); initializers 5ab820..5ab8a0; start: no votes; end: no votes
+obj479	005ab8a0	005abb80	006c2935	guess	5ab8a0..5abb00	iostream (IWg); initializers 5abb00..5abb80; start: no votes; end: no votes
+obj480	005abb80	005abd90	006c2939	guess	5abb80..5abd10	iostream (IWg); initializers 5abd10..5abd90; start: no votes; end: hand (the constructor after it uses the vtable after the next object's first constant)
+obj481	005abd90	005ac670	006c293d	guess	5abd90..5ac5f0	iostream (IWg); initializers 5ac5f0..5ac670; start: no votes; end: no votes
+obj482	005ac670	005ad330	006c2941	guess	5ac670..5ad2b0	iostream (IWg); initializers 5ad2b0..5ad330; start: no votes; end: no votes
+obj483	005ad330	005ad4c0	006c2945	guess	5ad330..5ad440	iostream (IWg); initializers 5ad440..5ad4c0; start: no votes; end: no votes
+obj484	005ad4c0	005ad620	006c2949	guess	5ad4c0..5ad5a0	iostream (IWg); initializers 5ad5a0..5ad620; start: no votes; end: no votes
+obj485	005ad620	005addb0	006c294d	guess	5ad620..5add30	iostream (IWg); initializers 5add30..5addb0; start: no votes; end: no votes
+obj486	005addb0	005ae0b0	006c2951	guess	5addb0..5ae030	iostream (IWg); initializers 5ae030..5ae0b0; start: no votes; end: no votes
+obj487	005ae0b0	005ae350	006c2955	guess	5ae0b0..5ae2d0	iostream (IWg); initializers 5ae2d0..5ae350; start: no votes; end: no votes
+obj488	005ae350	005ae6c0	006c2959	guess	5ae350..5ae640	iostream (IWg); initializers 5ae640..5ae6c0; start: no votes; end: the two objects' initializers meet
+obj489	005ae6c0	005affd0	006c3131	likely		iostream (IWog); initializers 5ae6c0..5af550; start: the two objects' initializers meet; end: votes 6|0 fix it
+obj490	005affd0	005b0050	006c5951	guess		iostream (IWg); initializers 5affd0..5b0050; start: votes 6|0 fix it; end: no votes
+obj491	005b0050	005b0790	006c5955	guess	5b0050..5b0710	iostream (IWg); initializers 5b0710..5b0790; start: no votes; end: the two objects' initializers meet
+obj492	005b0790	005b3ad0	006c5a95	likely		iostream (IWooog); initializers 5b0790..5b37b0; start: the two objects' initializers meet; end: votes 5|0 fix it
+obj493	005b3ad0	005b3b50	006c5ab5	guess		iostream (IWg); initializers 5b3ad0..5b3b50; start: votes 5|0 fix it; end: votes 0|2 leave 5b3b50..5b4590
+obj494	005b3b50	005b4f90	006c5abd	guess	5b3b50..5b4590	iostream (IWg); initializers 5b4bd0..5b4f90; start: votes 0|2 leave 5b3b50..5b4590; end: votes 0|4 leave 5b4f90..5b51c0
+obj495	005b4f90	005b6d80	006c5ac1	guess	5b4f90..5b51c0	iostream (IWg); initializers 5b64b0..5b6d80; start: votes 0|4 leave 5b4f90..5b51c0; end: no votes
+obj496	005b6d80	005b7190	006c5ac5	guess	5b6d80..5b7110	iostream (IWg); initializers 5b7110..5b7190; start: no votes; end: no votes
+obj497	005b7190	005b7770	006c5ac9	guess	5b7190..5b76f0	iostream (IWg); initializers 5b76f0..5b7770; start: no votes; end: no votes
+obj498	005b7770	005b7a30	006c5acd	guess	5b7770..5b79b0	iostream (IWg); initializers 5b79b0..5b7a30; start: no votes; end: no votes
+obj499	005b7a30	005b7b50	006c5ad1	guess	5b7a30..5b7ad0	iostream (IWg); initializers 5b7ad0..5b7b50; start: no votes; end: no votes
+obj500	005b7b50	005b7bf0	006c5ad5	guess	5b7b50..5b7b70	iostream (IWg); initializers 5b7b70..5b7bf0; start: no votes; end: no votes
+obj501	005b7bf0	005b7d60	006c5ad9	guess	5b7bf0..5b7ce0	iostream (IWg); initializers 5b7ce0..5b7d60; start: no votes; end: no votes
+obj502	005b7d60	005b7ef0	006c5add	guess	5b7d60..5b7e70	iostream (IWg); initializers 5b7e70..5b7ef0; start: no votes; end: votes 0|1 leave 5b7ef0..5b7f50
+obj503	005b7ef0	005b87e0	006c5af1	guess	5b7ef0..5b7f50	iostream (IWg); initializers 5b8220..5b87e0; start: votes 0|1 leave 5b7ef0..5b7f50; end: no votes
+obj504	005b87e0	005b8bb0	006c5af5	guess	5b87e0..5b8b30	iostream (IWg); initializers 5b8b30..5b8bb0; start: no votes; end: no votes
+obj505	005b8bb0	005b8e20	006c5af9	guess	5b8bb0..5b8da0	iostream (IWg); initializers 5b8da0..5b8e20; start: no votes; end: votes 0|4 leave 5b8e20..5b90b0
+obj506	005b8e20	005b9bf0	006c5afd	guess	5b8e20..5b90b0	iostream (IWg); initializers 5b9aa0..5b9bf0; start: votes 0|4 leave 5b8e20..5b90b0; end: no votes
+obj507	005b9bf0	005bad90	006c5b01	guess	5b9bf0..5bad10	iostream (IWg); initializers 5bad10..5bad90; start: no votes; end: no votes
+obj508	005bad90	005baed0	006c5b05	guess	5bad90..5bae50	iostream (IWg); initializers 5bae50..5baed0; start: no votes; end: no votes
+obj509	005baed0	005baf70	006c5b09	guess	5baed0..5baef0	iostream (IWg); initializers 5baef0..5baf70; start: no votes; end: no votes
+obj510	005baf70	005bb4c0	006c5b0d	guess	5baf70..5bb440	iostream (IWg); initializers 5bb440..5bb4c0; start: no votes; end: the two objects' initializers meet
+obj511	005bb4c0	005bbf30	006c5b1d	guess		iostream (IWog); initializers 5bb4c0..5bbf30; start: the two objects' initializers meet; end: votes 0|3 leave 5bbf30..5bbf50
+obj512	005bbf30	005bc0d0	006c5b21	guess	5bbf30..5bbf50	iostream (IWg); initializers 5bc050..5bc0d0; start: votes 0|3 leave 5bbf30..5bbf50; end: no votes
+obj513	005bc0d0	005bc540	006c5b29	guess	5bc0d0..5bc4c0	iostream (IWg); initializers 5bc4c0..5bc540; start: no votes; end: votes 0|1 fix it
+obj514	005bc540	005bc610	006c5b32	guess		iostream (IWg); initializers 5bc590..5bc610; start: votes 0|1 fix it; end: votes 0|7 leave 5bc610..5bc7a0
+obj515	005bc610	005bdef0	006c5b42	guess	5bc610..5bc7a0	iostream (IWg); initializers 5bda20..5bdef0; start: votes 0|7 leave 5bc610..5bc7a0; end: the two objects' initializers meet
+obj516	005bdef0	005bf220	006c5b89	guess		iostream (IWog); initializers 5bdef0..5bf160; start: the two objects' initializers meet; end: votes 3|0 leave 5bf220..5bf510
+obj517	005bf220	005bf590	006c5ba1	guess	5bf220..5bf510	iostream (IWg); initializers 5bf510..5bf590; start: votes 3|0 leave 5bf220..5bf510; end: votes 0|10 leave 5bf590..5bfa10
+obj518	005bf590	005c14d0	006c5ba5	guess	5bf590..5bfa10	iostream (IWg); initializers 5c0e60..5c14d0; start: votes 0|10 leave 5bf590..5bfa10; end: votes 0|4 fix it
+obj519	005c14d0	005c1610	006c5ba9	guess		iostream (IWg); initializers 5c1590..5c1610; start: votes 0|4 fix it; end: no votes
+obj520	005c1610	005c1980	006c5dad	guess	5c1610..5c1900	iostream (IWg); initializers 5c1900..5c1980; start: no votes; end: no votes
+obj521	005c1980	005c1dc0	006c5db1	guess	5c1980..5c1d40	iostream (IWg); initializers 5c1d40..5c1dc0; start: no votes; end: votes 0|10 leave 5c1dc0..5c1e50
+obj522	005c1dc0	005c3a20	006c5dbd	guess	5c1dc0..5c1e50	iostream (IWg); initializers 5c2dd0..5c3a20; start: votes 0|10 leave 5c1dc0..5c1e50; end: votes 0|11 leave 5c3a20..5c3ab0
+obj523	005c3a20	005c5760	006c5dc9	guess	5c3a20..5c3ab0	iostream (IWg); initializers 5c4910..5c5760; start: votes 0|11 leave 5c3a20..5c3ab0; end: votes 0|13 leave 5c5760..5c57f0
+obj524	005c5760	005c7800	006c5dd9	guess	5c5760..5c57f0	iostream (IWg); initializers 5c6910..5c7800; start: votes 0|13 leave 5c5760..5c57f0; end: votes 0|3 leave 5c7800..5c7920
+obj525	005c7800	005c8550	006c5e49	guess	5c7800..5c7920	iostream (IWg); initializers 5c8420..5c8550; start: votes 0|3 leave 5c7800..5c7920; end: no votes
+obj526	005c8550	005c86d0	006c5e4d	guess	5c8550..5c8650	iostream (IWg); initializers 5c8650..5c86d0; start: no votes; end: votes 0|4 leave 5c86d0..5c8770
+obj527	005c86d0	005ca790	006c5e51	guess	5c86d0..5c8770	iostream (IWg); initializers 5ca390..5ca790; start: votes 0|4 leave 5c86d0..5c8770; end: votes 0|4 fix it
+obj528	005ca790	005cb660	006c5e55	guess		iostream (IWg); initializers 5cb560..5cb660; start: votes 0|4 fix it; end: no votes
+obj529	005cb660	005cb7b0	006c5e59	guess	5cb660..5cb730	iostream (IWg); initializers 5cb730..5cb7b0; start: no votes; end: votes 0|3 fix it
+obj530	005cb7b0	005cc680	006c5e5d	likely		iostream (IWg); initializers 5cb9b0..5cc0a0; start: votes 0|3 fix it; end: votes 5|0 fix it
+obj531	005cc680	005cc700	006c5e61	guess		iostream (IWg); initializers 5cc680..5cc700; start: votes 5|0 fix it; end: no votes
+obj532	005cc700	005ccb30	006c5e65	guess	5cc700..5ccab0	iostream (IWg); initializers 5ccab0..5ccb30; start: no votes; end: votes 0|2 leave 5ccb30..5ccdb0
+obj533	005ccb30	005ce910	006c5e69	guess	5ccb30..5ccdb0	iostream (IWg); initializers 5cd960..5cda20; start: votes 0|2 leave 5ccb30..5ccdb0; end: votes 5|0 fix it
+obj534	005ce910	005ce990	006c5e6d	guess		iostream (IWg); initializers 5ce910..5ce990; start: votes 5|0 fix it; end: no votes
+obj535	005ce990	005cf7e0	006c5e71	guess	5ce990..5cf760	iostream (IWg); initializers 5cf760..5cf7e0; start: no votes; end: no votes
+obj536	005cf7e0	005cfda0	006c5e75	guess	5cf7e0..5cfd20	iostream (IWg); initializers 5cfd20..5cfda0; start: no votes; end: no votes
+obj537	005cfda0	005d0110	006c5e79	guess	5cfda0..5d0090	iostream (IWg); initializers 5d0090..5d0110; start: no votes; end: votes 0|5 leave 5d0110..5d0210
+obj538	005d0110	005d21d0	006c5e7d	guess	5d0110..5d0210	iostream (IWg); initializers 5d1aa0..5d21d0; start: votes 0|5 leave 5d0110..5d0210; end: no votes
+obj539	005d21d0	005d2980	006c5e81	guess	5d21d0..5d2360	iostream (IWg); initializers 5d2360..5d2980; start: no votes; end: no votes
+obj540	005d2980	005d2e00	006c5e85	guess	5d2980..5d2d80	iostream (IWg); initializers 5d2d80..5d2e00; start: no votes; end: votes 0|9 leave 5d2e00..5d2e90
+obj541	005d2e00	005d4b10	006c5e91	guess	5d2e00..5d2e90	iostream (IWg); initializers 5d3e70..5d4b10; start: votes 0|9 leave 5d2e00..5d2e90; end: no votes
+obj542	005d4b10	005d4ee0	006c5e95	guess	5d4b10..5d4e60	iostream (IWg); initializers 5d4e60..5d4ee0; start: no votes; end: no votes
+obj543	005d4ee0	005d4ff0	006c5e99	guess	5d4ee0..5d4f70	iostream (IWg); initializers 5d4f70..5d4ff0; start: no votes; end: no votes
+obj544	005d4ff0	005d5230	006c5e9d	guess	5d4ff0..5d51b0	iostream (IWg); initializers 5d51b0..5d5230; start: no votes; end: the two objects' initializers meet
+obj545	005d5230	005d5e40	006c6369	guess		iostream (IWog); initializers 5d5230..5d5e40; start: the two objects' initializers meet; end: votes 0|4 leave 5d5e40..5d60c0
+obj546	005d5e40	005d6db0	006c6371	guess	5d5e40..5d60c0	iostream (IWoog); initializers 5d66a0..5d6db0; start: votes 0|4 leave 5d5e40..5d60c0; end: votes 0|12 fix it
+obj547	005d6db0	005d9430	006c6379	likely		iostream (IWg); initializers 5d7bc0..5d9400; start: votes 0|12 fix it; end: votes 2|0 fix it
+obj548	005d9430	005de3f0	006c63d9	guess		iostream (IWoooooog); initializers 5d9430..5de370; start: votes 2|0 fix it; end: votes 0|4 leave 5de370..5de3f0; the three functions of GplFunction_005c9910 at 005de370 end obj548 (inline, precompiled header)
+obj549	005de3f0	005df540	006c6555	guess	5de370..5de3f0	iostream (IWg); initializers 5defc0..5df540; start: votes 0|4 leave 5de370..5de3f0; end: votes 0|3 fix it; the three functions of GplFunction_005c9910 at 005de370 end obj548 (inline, precompiled header)
+obj550	005df540	005e0e20	006c6569	guess		iostream (IWg); initializers 5e0920..5e0e20; start: votes 0|3 fix it; end: no votes
+obj551	005e0e20	005e1770	006c6575	guess	5e0e20..5e16f0	iostream (IWg); initializers 5e16f0..5e1770; start: no votes; end: votes 0|11 leave 5e1770..5e18d0
+obj552	005e1770	005e3780	006c657d	guess	5e1770..5e18d0	iostream (IWg); initializers 5e2640..5e3720; start: votes 0|11 leave 5e1770..5e18d0; end: votes 0|12 leave 5e3720..5e3860
+obj553	005e3780	005e4c90	006c65e5	guess	5e3720..5e3860	iostream (IWg); initializers 5e4750..5e4c90; start: votes 0|12 leave 5e3720..5e3860; end: no votes
+obj554	005e4c90	005e5180	006c7975	guess	5e4c90..5e5100	iostream (IWg); initializers 5e5100..5e5180; start: no votes; end: no votes
+obj555	005e5180	005e55e0	006c7979	guess	5e5180..5e5560	iostream (IWg); initializers 5e5560..5e55e0; start: no votes; end: no votes
+obj556	005e55e0	005e5c60	006c79e1	guess	5e55e0..5e5be0	iostream (IWg); initializers 5e5be0..5e5c60; start: no votes; end: the two objects' initializers meet
+obj557	005e5c60	005e77d0	006c79e9	guess		iostream (IWoooog); initializers 5e5c60..5e76f0; start: the two objects' initializers meet; end: votes 5|23 leave 5e77d0..5e7940
+obj558	005e77d0	005ecf20	006c7a15	guess	5e77d0..5e7940	iostream (IWg); initializers 5e96e0..5ecd00; start: votes 5|23 leave 5e77d0..5e7940; end: votes 3|8 leave 5ecf20..5ecfd0
+obj559	005ecf20	005ee070	006c7a21	guess	5ecf20..5ecfd0	iostream (IWg); initializers 5ed6c0..5ee070; start: votes 3|8 leave 5ecf20..5ecfd0; end: votes 0|16 fix it
+obj560	005ee070	005f0f80	006c7a31	guess		iostream (IWg); initializers 5ef410..5f0f80; start: votes 0|16 fix it; end: no votes
+obj561	005f0f80	005f1460	006c7a35	guess	5f0f80..5f13e0	iostream (IWg); initializers 5f13e0..5f1460; start: no votes; end: no votes
+obj562	005f1460	005f5340	006c7a39	guess	5f1460..5f14a0	iostream (IWog); initializers 5f14a0..5f49e0; start: no votes; end: votes 10|0 leave 5f5340..5f5370
+obj563	005f5340	005f53f0	006c7a45	guess	5f5340..5f5370	iostream (IWg); initializers 5f5370..5f53f0; start: votes 10|0 leave 5f5340..5f5370; end: no votes
+obj564	005f53f0	005f5f70	006c7a4d	guess	5f53f0..5f5ef0	iostream (IWg); initializers 5f5ef0..5f5f70; start: no votes; end: no votes
+obj565	005f5f70	005f6110	006c7a51	guess	5f5f70..5f6090	iostream (IWg); initializers 5f6090..5f6110; start: no votes; end: votes 0|5 leave 5f6110..5f6300
+obj566	005f6110	005f82a0	006c7a55	guess	5f6110..5f6300	iostream (IWg); initializers 5f7c50..5f8280; start: votes 0|5 leave 5f6110..5f6300; end: no votes
+obj567	005f82a0	005f90c0	006c7a71	guess	5f8280..5f82e0	iostream (IWog); initializers 5f82e0..5f90c0; start: no votes; end: the two objects' initializers meet
+obj568	005f90c0	005fb8d0	006c7a95	guess		iostream (IWooog); initializers 5f90c0..5fb8d0; start: the two objects' initializers meet; end: votes 1|12 leave 5fb8d0..5fb940, 1 against
+obj569	005fb8d0	005feae0	006c7b65	guess	5fb8d0..5fb940	iostream (IWg); initializers 5fd510..5feae0; start: votes 1|12 leave 5fb8d0..5fb940, 1 against; end: no votes
+obj570	005feae0	005fef30	006c7b69	guess	5feae0..5feeb0	iostream (IWg); initializers 5feeb0..5fef30; start: no votes; end: no votes
+obj571	005fef30	005ff630	006c7b6d	guess	5fef30..5ff5b0	iostream (IWg); initializers 5ff5b0..5ff630; start: no votes; end: no votes
+obj572	005ff630	005ffe80	006c7b71	guess	5ff630..5ffe00	iostream (IWg); initializers 5ffe00..5ffe80; start: no votes; end: no votes
+obj573	005ffe80	005fffa0	006c7b75	guess	5ffe80..5fff20	iostream (IWg); initializers 5fff20..5fffa0; start: no votes; end: votes 0|2 leave 5fffa0..600a80
+obj574	005fffa0	00601020	006c7b79	guess	5fffa0..600a80	iostream (IWg); initializers 600fa0..601020; start: votes 0|2 leave 5fffa0..600a80; end: no votes
+obj575	00601020	00601110	006c8f8d	guess	601020..601090	iostream (IWg); initializers 601090..601110; start: no votes; end: runtime library code follows (library initializer at 60111b)
+obj576	00618630	00618830	006c9821	guess	618630..6187b0	iostream (IWg); initializers 6187b0..618830; start: first game code after the runtime library; end: no votes
+obj577	00618830	00618ad0	006c9825	guess	618830..618a50	iostream (IWg); initializers 618a50..618ad0; start: no votes; end: no votes
+obj578	00618ad0	00618bb0	006c9829	guess	618ad0..618b30	iostream (IWg); initializers 618b30..618bb0; start: no votes; end: no votes
+obj579	00618bb0	0061a440	006c982d	guess	618bb0..61a360	iostream (IWg); initializers 61a360..61a3e0; start: no votes; end: no votes
+obj580	0061a440	0061a550	006c9831	guess	61a3e0..61a4d0	iostream (IWg); initializers 61a4d0..61a550; start: no votes; end: no votes
+obj581	0061a550	0061b810	006c9835	guess	61a550..61b790	iostream (IWg); initializers 61b790..61b810; start: no votes; end: no votes
+obj582	0061b810	0061df70	006c9839	guess	61b810..61def0	iostream (IWg); initializers 61def0..61df70; start: no votes; end: the two objects' initializers meet
+obj583	0061df70	00621320	006c9861	guess		iostream (IWoog); initializers 61df70..6212c0; start: the two objects' initializers meet; end: votes 2|0 leave 621320..6218f0
+obj584	00621320	00621970	006c9865	guess	621320..6218f0	iostream (IWg); initializers 6218f0..621970; start: votes 2|0 leave 621320..6218f0; end: votes 0|3 leave 621970..6219d0
+obj585	00621970	00621c90	006c986d	guess	621970..6219d0	iostream (IWg); initializers 621c10..621c90; start: votes 0|3 leave 621970..6219d0; end: votes 0|9 leave 621c90..621d30
+obj586	00621c90	006236f0	006c9885	guess	621c90..621d30	iostream (IWg); initializers 623010..6236f0; start: votes 0|9 leave 621c90..621d30; end: no votes
+obj587	006236f0	006237e0	006c9889	guess	6236f0..623760	iostream (IWg); initializers 623760..6237e0; start: no votes; end: no votes
+obj588	006237e0	00623930	006c988d	guess	6237e0..6238b0	iostream (IWg); initializers 6238b0..623930; start: no votes; end: no votes
+obj589	00623930	00623dc0	006c9891	guess	623930..623d40	iostream (IWg); initializers 623d40..623dc0; start: no votes; end: the two objects' initializers meet
+obj590	00623dc0	00623f50	006c9899	guess		iostream (IWog); initializers 623dc0..623f50; start: the two objects' initializers meet; end: no votes
+obj591	00623f50	00624080	006c98b5	guess	623f50..624000	iostream (IWg); initializers 624000..624080; start: no votes; end: no votes
+obj592	00624080	00624530	006c98b9	guess	624080..6244b0	iostream (IWg); initializers 6244b0..624530; start: no votes; end: votes 0|1 leave 624530..624720
+obj593	00624530	00624fc0	006c98bd	guess	624530..624720	iostream (IWg); initializers 624cd0..624d70; start: votes 0|1 leave 624530..624720; end: the .text$x funclets follow; import thunks follow

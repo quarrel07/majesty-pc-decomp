@@ -1,0 +1,11 @@
+; The functions that src/ calls in Galaxy.dll, as in the library that its maker gives (not at hand). Names only: tools/build9.py reads their hints from the program.
+LIBRARY Galaxy.dll
+EXPORTS
+    ?Friends@api@galaxy@@YAPAVIFriends@12@XZ
+    ?Init@api@galaxy@@YAXABUInitOptions@12@@Z
+    ?ListenerRegistrar@api@galaxy@@YAPAVIListenerRegistrar@12@XZ
+    ?Matchmaking@api@galaxy@@YAPAVIMatchmaking@12@XZ
+    ?Networking@api@galaxy@@YAPAVINetworking@12@XZ
+    ?ProcessData@api@galaxy@@YAXXZ
+    ?Shutdown@api@galaxy@@YAXXZ
+    ?User@api@galaxy@@YAPAVIUser@12@XZ

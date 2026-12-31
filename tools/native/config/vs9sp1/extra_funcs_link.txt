@@ -1,0 +1,6 @@
+# Pieces of code that the passes left out (missing_code.py finds them)
+00451064  # from the table 00451094
+0045106b  # from the table 00451094
+00480b12  # from the table 00480b70
+0049da74  # from the table 0049daa4
+0049da7b  # from the table 0049daa4

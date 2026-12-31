@@ -1,0 +1,196 @@
+{
+ "size": 389120,
+ "rich": {
+  "offset": 128,
+  "key": "d76dd6b9",
+  "entries": [
+   {
+    "prodid": 12,
+    "build": 7291,
+    "count": 1
+   },
+   {
+    "prodid": 14,
+    "build": 7299,
+    "count": 21
+   },
+   {
+    "prodid": 10,
+    "build": 8168,
+    "count": 98
+   },
+   {
+    "prodid": 11,
+    "build": 8168,
+    "count": 40
+   },
+   {
+    "prodid": 1,
+    "build": 0,
+    "count": 172
+   },
+   {
+    "prodid": 19,
+    "build": 8034,
+    "count": 16
+   },
+   {
+    "prodid": 0,
+    "build": 0,
+    "count": 8
+   },
+   {
+    "prodid": 11,
+    "build": 8447,
+    "count": 114
+   }
+  ]
+ },
+ "file_header": {
+  "Machine": 332,
+  "NumberOfSections": 3,
+  "TimeDateStamp": 950028940,
+  "TimeDateStamp_utc": "2000-02-08 16:55:40",
+  "Characteristics": 271
+ },
+ "optional_header": {
+  "Magic": 267,
+  "MajorLinkerVersion": 6,
+  "MinorLinkerVersion": 0,
+  "SizeOfCode": 319488,
+  "SizeOfInitializedData": 344064,
+  "SizeOfUninitializedData": 0,
+  "AddressOfEntryPoint": 280139,
+  "BaseOfCode": 4096,
+  "BaseOfData": 323584,
+  "ImageBase": 4194304,
+  "SectionAlignment": 4096,
+  "FileAlignment": 4096,
+  "MajorOperatingSystemVersion": 4,
+  "MinorOperatingSystemVersion": 0,
+  "MajorImageVersion": 0,
+  "MinorImageVersion": 0,
+  "MajorSubsystemVersion": 4,
+  "MinorSubsystemVersion": 0,
+  "Win32VersionValue": 0,
+  "SizeOfImage": 667648,
+  "SizeOfHeaders": 4096,
+  "CheckSum": 0,
+  "Subsystem": 2,
+  "DllCharacteristics": 0,
+  "SizeOfStackReserve": 1048576,
+  "SizeOfStackCommit": 4096,
+  "SizeOfHeapReserve": 1048576,
+  "SizeOfHeapCommit": 4096,
+  "LoaderFlags": 0,
+  "NumberOfRvaAndSizes": 16
+ },
+ "data_directories": [
+  {
+   "name": "export",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "import",
+   "rva": 353480,
+   "size": 140
+  },
+  {
+   "name": "resource",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "exception",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "security",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "basereloc",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "debug",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "copyright",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "globalptr",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "tls",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "load_config",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "bound_import",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "iat",
+   "rva": 323584,
+   "size": 556
+  },
+  {
+   "name": "delay_import",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "com",
+   "rva": 0,
+   "size": 0
+  },
+  {
+   "name": "reserved",
+   "rva": 0,
+   "size": 0
+  }
+ ],
+ "sections": [
+  {
+   "name": ".text",
+   "VirtualSize": 318388,
+   "VirtualAddress": 4096,
+   "SizeOfRawData": 319488,
+   "PointerToRawData": 4096,
+   "Characteristics": "60000020"
+  },
+  {
+   "name": ".rdata",
+   "VirtualSize": 32964,
+   "VirtualAddress": 323584,
+   "SizeOfRawData": 36864,
+   "PointerToRawData": 323584,
+   "Characteristics": "40000040"
+  },
+  {
+   "name": ".data",
+   "VirtualSize": 303608,
+   "VirtualAddress": 360448,
+   "SizeOfRawData": 28672,
+   "PointerToRawData": 360448,
+   "Characteristics": "c0000040"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+# address in src/	address in automenu-gold	evidence  (variables whose values tools/gen_data.py reads and which no row of addresses.tsv places; tools/veraddr.py --values)
+006144dc	0045a238	automenu-expansion has it at 00459238: between
+006144e0	0045a23c	automenu-expansion has it at 0045923c: between
+006144e4	0045a240	automenu-expansion has it at 00459240: between

@@ -1,0 +1,253 @@
+# class	type descriptor	vtable	sub-object offset	slots	bases (nearest first)	code range of its functions  (from RTTI and vtables)
+GplDebugView_Visitor	0063ef70	006144ec	0	1		00401b00..00402420
+GplDebugView_RedrawVisitor	0063ef40	006144f4	0	1	GplDebugView_Visitor	00401ff0..004023c0
+GplDebugView_PollingVisitor	0063eee0	006144fc	0	1	GplDebugView_Visitor	00401440..00401440
+GplDebugView_ButtonPressVisitor	0063ef10	00614504	0	1	GplDebugView_Visitor	004012d0..004102d0
+GplDebugView_InitializationVisitor	0063ef98	0061450c	0	1	GplDebugView_Visitor	00401720..00401ad0
+GplDebugView_GetViewAboveVisitor	0063efd0	00614514	0	1	GplDebugView_Visitor	00401860..00401cc0
+GplDebugView_MessageVisitor	0063f008	0061451c	0	1	GplDebugView_Visitor	00402300..00402380
+LineDebugger_ObjectListCombo	0063f060	00614530	0	5	GplDebugView_SuperComboBase,GplDebugView_BaseController	00403ae0..00405190
+LineDebugger_BreakPointCombo	0063f090	00614548	0	5	GplDebugView_SuperComboBase,GplDebugView_BaseController	004034e0..00405080
+LineDebugger_ScriptNameCombo	0063f120	00614560	0	5	GplDebugView_SuperComboBase,GplDebugView_BaseController	00403aa0..00404f50
+GplDebugView_BaseController	0063f0c0	00614584	0	3		00403b90..00403c70
+GplDebugView_LineDebugger	0063f150	006145a0	0	3	GplDebugView_BaseController	00403d90..004049a0
+GplDebugView_CallingAgentController	0063f1e8	006145b0	0	3	GplDebugView_BaseController	004051a0..004053b0
+GplType	0063f220	006145c0	0	27		00406100..005d34e0
+GplDebugView_LocalVariablesController	0063f250	00614630	0	3	GplDebugView_BaseController	004053d0..00405650
+GplDebugView_VariablesViewController	0063f298	00614640	0	3	GplDebugView_BaseController	00405670..004056f0
+GplDebugView_CallStackController	0063f2d0	00614650	0	3	GplDebugView_BaseController	004057b0..00405970
+GplDebugView_MsgPopup	0063f300	0061466c	0	3	GplDebugView_BaseController	00406130..004061b0
+GplDebugView_Profiler	0063f328	00614688	0	3	GplDebugView_BaseController	00406240..004074b0
+RWTRegularExpression<char>	0063f3b8	006146a4	0	1	RWREBaseClass	00406d60..00407ba0
+Profiler_ScriptNameCombo	0063f468	006146ac	0	5	GplDebugView_SuperComboBase,GplDebugView_BaseController	004076a0..004077b0
+RWTRegularExpressionImp<char>	0063f490	006146c4	0	1	RWREBaseClass	00408050..0040af50
+GplDebugView_RootViewController	0063f4e0	006146d8	0	3	GplDebugView_BaseController	0040fea0..0040ff20
+GplDebugView_SuperComboBase	0063f0f0	006146f4	0	5	GplDebugView_BaseController	004101f0..004104f0
+GplDebugView_Tracker	0063f510	00614718	0	3	GplDebugView_BaseController	00410750..004109e0
+GplDebugView_DebugOutTracker	0063f548	00614728	0	3	GplDebugView_BaseController	00410b10..00410cd0
+GplDebugView_StatsTracker	0063f580	00614738	0	3	GplDebugView_BaseController	00410e80..004111a0
+GplDebugView_ScriptTracker	0063f630	00614748	0	3	GplDebugView_BaseController	004111d0..00411390
+GplDebugView_Xml	0063f670	00614764	0	3	GplDebugView_BaseController	00411640..004116c0
+Game_ActionDesc	0063f708	00614780	0	4	GameDescSubPart	004119d0..00411b70
+GameDescSubPart	0063f6e8	00614794	0	4		00411b50..0055cd90
+BLKHeaderEx	0063f740	006147a8	0	4	BLKHeader	00411bd0..005d40e0
+GS_ActionDescList	0063f7a0	006147bc	0	15	GE_ActionDescList,GameDescList	00411e40..0053e860
+BuildingDesc	0063f7c0	00614808	0	4	GameDescSubPart	00412120..00412730
+GS_OverlayDesc	0063f7e0	00614828	0	4	GameDescSubPart	00413a80..00413b00
+GS_UnitDescList	0063f878	00614848	0	13	GE_UnitDescList,GameDescList	00413e10..0053fbb0
+VehicleDesc	0063f898	0061488c	0	4	GameDescSubPart	004140f0..00414630
+GSRuntimeData	0063f8d8	006148ac	0	2	GE_RuntimeData	00415ba0..004a7850
+GplString	00640dd0	00614900	0	27	GplType	0041faa0..005c9720
+BuildingRec	00641818	0061497c	0	129	GSUnit,IsoGenUnit,GenUnit	00424db0..00426670
+BuildingList	00641888	00614b84	0	15	GEUnitList,ObjList	00425e50..00425e70
+ConstructionDummyRec	006418a8	00614bdc	0	129	GSUnit,IsoGenUnit,GenUnit	00428700..00428860
+AllUnitsList	006418d0	00614df0	0	15	GEUnitList,ObjList	00428dd0..00428e00
+TerrainFeatureRec	006418f0	00614e3c	0	129	GSUnit,IsoGenUnit,GenUnit	004291e0..004292f0
+TerrainFeatureList	00641910	00615044	0	15	GEUnitList,ObjList	00429350..00429360
+GS_Player	00641950	00615090	0	10	GE_Player	00429490..00429a20
+Thread_DwarvesAvailable	00641968	006150bc	0	4	Pseudo_LowPriorityThread	004297e0..00480d50
+Thread_ElvesAvailable	00641990	006150d0	0	4	Pseudo_LowPriorityThread	0042a610..00480c40
+Thread_NeedHeroes	006419e0	006150e4	0	4	Pseudo_LowPriorityThread	0042a5e0..00480ba0
+Thread_LowTreasury	006419b8	006150f8	0	4	Pseudo_LowPriorityThread	0042a5f0..00480b30
+Pseudo_LowPriorityThread	00641a00	0061510c	0	4		00429d40..0042a5d0
+GE_Player	00641938	00615120	0	10		00429ac0..00561110
+GSUnit	00641800	00615188	0	129	IsoGenUnit,GenUnit	00426600..005585d0
+MessageFlagRec	00641af8	006153c0	0	129	GSUnit,IsoGenUnit,GenUnit	0042d5f0..0042d700
+MessageFlagList	00641b18	006155c8	0	15	GEUnitList,ObjList	0042d760..0042d780
+Morgue	00641b38	00615614	0	1		0042d9d0..0042dad0
+OffMapLairList	00641b50	00615628	0	15	GEUnitList,ObjList	0042e4f0..0042e500
+RewardFlagRec	00641b70	00615674	0	129	GSUnit,IsoGenUnit,GenUnit	0042e630..0042e8a0
+RewardFlagList	00641b90	0061587c	0	15	GEUnitList,ObjList	0042e7a0..0042e7b0
+VehicleRec	00641bb8	006158c8	0	129	GSUnit,IsoGenUnit,GenUnit	0042ea80..0042f840
+BLKHeader	0063f728	00615ad0	0	4		004c0230..00563da0
+VehicleList	00641bd8	00615ae4	0	15	GEUnitList,ObjList	0042f080..0042f090
+VisibleUnitList	00641c38	00615b30	0	15	GEUnitList,ObjList	004301a0..00430200
+GS_MapIOManager	00641e80	00615b7c	0	14	GE_MapIOManager	00430670..005647f0
+GameviewController	00641f00	00615bdc	0	1		00432ad0..00432e80
+GSCy3DGameView	00641f60	00615bf0	0	47	Cy3DGameView,GameView	00433350..00566d00
+GSGameView	00641f80	00615cbc	0	2		00433530..00433d70
+GSIsoGameView	00641fd8	00615cd4	0	72	IsoGameView,GameView	00435520..0056a410
+GSOverheadGameView	00642018	00615e04	0	69	OverheadGameView,GameView	00435c60..0056c860
+GS_Cursor	006420c0	00615f60	0	28	GE_Cursor	0043b240..00570ca0
+HotKey	006420d8	00615fe0	0	1		0043b920..0043f280
+BuildingHotKeyList	00642110	00615fe8	0	2	HotKeyList	0043bd00..0043d110
+HotKeyList	006420f0	00615ff4	0	2		0043be00..0043d340
+SpellHotKeyList	00642138	00616000	0	2	HotKeyList	0043ca10..0043cb20
+FastHotKeyList	00642158	0061600c	0	2	HotKeyList	0043cc00..0043cee0
+HotKeyManager	00642178	00616018	0	1		0043d320..0043d320
+KeyboardController	00642198	00616038	0	1		0043f590..0043f6f0
+LoadGameController	00642328	006160bc	0	11	SaveGameController,DialogController	00444b10..00478870
+Base_BuildingController	00643238	006161a4	0	11	StatsWindowController,DialogController	0045b770..0045c530
+Base_GuildController	00643260	006161e0	0	15	Base_BuildingController,StatsWindowController,DialogController	0045c730..00475630
+Base_ResearchedBuildingController	00643288	0061622c	0	11	Base_BuildingController,StatsWindowController,DialogController	0045dea0..00474220
+Base_UnitListController	006432b8	00616268	0	13	StatsWindowController,DialogController	0045e750..0045f740
+Base_VehicleController	006432e0	006162ac	0	9	StatsWindowController,DialogController	0045f900..00468fd0
+BlacksmithController	00643308	006162e0	0	11	Base_ResearchedBuildingController,Base_BuildingController,StatsWindowController,DialogController	0045fa70..0045fcf0
+BuildingListController	00643338	0061631c	0	9	StatsWindowController,DialogController	00460ad0..00460fe0
+BuildingVisitorController	00643360	00616350	0	13	Base_UnitListController,StatsWindowController,DialogController	00461850..00461e70
+CaravanController	00643388	00616394	0	9	StatsWindowController,DialogController	00462250..00462390
+EventMessageController	006433b0	006163c8	0	9	StatsWindowController,DialogController	00462480..00462620
+FairgroundController	006433d8	006163fc	0	11	Base_ResearchedBuildingController,Base_BuildingController,StatsWindowController,DialogController	00462710..00462c80
+GamblingHallController	00643400	00616438	0	9	StatsWindowController,DialogController	00462ef0..00464080
+GraveyardController	00643478	0061646c	0	9	StatsWindowController,DialogController	00464210..00464360
+GraveyardListController	006434a0	006164a0	0	13	Base_UnitListController,StatsWindowController,DialogController	00464450..00464880
+GuardhouseController	006434c8	006164e4	0	11	Base_ResearchedBuildingController,Base_BuildingController,StatsWindowController,DialogController	00464940..004649e0
+GuildMemberController	006434f0	00616520	0	13	Base_UnitListController,StatsWindowController,DialogController	00464a80..004650d0
+HelpController	00643518	00616564	0	9	StatsWindowController,DialogController	004651c0..00465300
+HenchmanController	00643538	00616598	0	9	Base_VehicleController,StatsWindowController,DialogController	00465410..00465580
+HenchmenListController	00643560	006165cc	0	13	Base_UnitListController,StatsWindowController,DialogController	00465610..00465a60
+HeroAttribController	00643588	00616610	0	9	StatsWindowController,DialogController	00465b00..00465fa0
+HeroController	006435c0	00616644	0	9	StatsWindowController,DialogController	004660c0..00466be0
+HeroItemController	006435e0	00616678	0	9	StatsWindowController,DialogController	00466d00..00467190
+HeroSpellsController	00643608	006166ac	0	9	StatsWindowController,DialogController	00467e70..00468110
+KillConfirmController	00643630	006166e0	0	9	StatsWindowController,DialogController	004681a0..004682c0
+KingdomBuildingsController	00643658	00616714	0	13	Base_UnitListController,StatsWindowController,DialogController	00468460..00468890
+LairController	00643688	00616758	0	9	StatsWindowController,DialogController	00468920..004689e0
+LibraryController	006436a8	0061678c	0	11	Base_ResearchedBuildingController,Base_BuildingController,StatsWindowController,DialogController	00468aa0..00468b00
+MarketplaceController	006436c8	006167c8	0	12	Base_ResearchedBuildingController,Base_BuildingController,StatsWindowController,DialogController	00468bc0..00468da0
+MonsterController	00643708	00616808	0	9	Base_VehicleController,StatsWindowController,DialogController	00468f90..00469110
+PalaceController	00643728	0061683c	0	11	Base_BuildingController,StatsWindowController,DialogController	004691e0..00469650
+RangersGuild_Controller	00643760	00616878	0	15	Base_GuildController,Base_BuildingController,StatsWindowController,DialogController	00469720..00469b10
+ResearchController	00643cc8	006168c4	0	9	StatsWindowController,DialogController	0046ac00..0046b4a0
+ResourceController	00643cf0	006168f8	0	9	StatsWindowController,DialogController	0046c3a0..0046c410
+Reward1Controller	00643d40	0061692c	0	9	StatsWindowController,DialogController	0046c6f0..0046cb00
+Reward2Controller	00643d60	00616960	0	9	StatsWindowController,DialogController	0046cbc0..0046d380
+RewardFlagMemberController	00643d80	00616994	0	13	Base_UnitListController,StatsWindowController,DialogController	0046d520..0046d900
+RoguesGuild_Controller	00643db0	006169d8	0	15	Base_GuildController,Base_BuildingController,StatsWindowController,DialogController	0046dac0..0046e260
+SignPostController	00643e10	00616a24	0	9	StatsWindowController,DialogController	0046e370..0046e640
+SpellsController	00644058	00616a58	0	9	StatsWindowController,DialogController	00470730..00471000
+StatsWindowController	00643210	00616a8c	0	9	DialogController	0045b880..00472710
+SummaryChartsController	00644090	00616ac0	0	9	StatsWindowController,DialogController	00472860..00472bb0
+TaxCollectorController	006440b8	00616af4	0	9	StatsWindowController,DialogController	00472cc0..00473260
+TempleToKrolm_Controller	00644120	00616b28	0	15	Base_GuildController,Base_BuildingController,StatsWindowController,DialogController	00473370..00473920
+Top5Controller	00644188	00616b74	0	13	Base_UnitListController,StatsWindowController,DialogController	00473c10..00474150
+TradingPostController	006441a8	00616bb8	0	3	Base_ResearchedBuildingController,Base_BuildingController,StatsWindowController,DialogController	004741e0..00474230
+WarGuildController	006441d0	00616bf4	0	15	Base_GuildController,Base_BuildingController,StatsWindowController,DialogController	00474320..00475370
+WizardsGuildController	00644210	00616c40	0	15	Base_GuildController,Base_BuildingController,StatsWindowController,DialogController	00475560..00475750
+WizardsTower_Controller	00644250	00616c8c	0	11	Base_BuildingController,StatsWindowController,DialogController	00475920..00476160
+ChatController	006442e8	00616cc8	0	8	DialogController	004762b0..00476460
+CoverController	00644368	00616cf8	0	8	DialogController	00476f10..00477040
+DialogController	006422e0	00616d28	0	8		00446f30..004774f0
+EndGameController	00644388	00616d58	0	8	DialogController	00477560..00477930
+EndSummaryController	006443d0	00616d88	0	8	DialogController	00478440..004786e0
+MainFrameController	006443f8	00616dc4	0	8	DialogController	00478a70..00479a40
+MessageDisplayController	00644440	00616df4	0	8	DialogController	00479b60..00479d60
+Option2MenuController	006444b0	00616e24	0	8	DialogController	0047a0c0..0047a4c0
+Option3MenuController	006444f0	00616e54	0	8	DialogController	0047a680..0047a8d0
+Option4MenuController	00644518	00616e84	0	8	DialogController	0047a9d0..0047ac30
+OptionMenuController	00644540	00616eb4	0	8	DialogController	0047ae30..0047aef0
+QuitMenuController	00644568	00616ee4	0	8	DialogController	0047b0b0..0047b120
+SaveGameController	00642300	00616f14	0	11	DialogController	0047b440..0047c3d0
+SpellFastbookController	00644710	00616f50	0	8	DialogController	0047c6b0..0047caf0
+DialogViewException	006431e8	00616f80	0	2	GameException,exception	0047cde0..0047cf10
+DialogView	00644738	00616f8c	0	15		0047cc20..0047d5b0
+GameException	00644770	00616fcc	0	2	exception	0047cdd0..0047cf70
+DialogViewManager	006447a8	00616fe4	0	8		0047d5d0..0047d760
+SimpleMenu	006447c8	00617020	0	17	DialogView	0047dd80..0047dde0
+SMenuManager	00644810	00617074	0	8	DialogViewManagerIMP	0047de80..0047e4d0
+DialogViewManagerIMP	006447e8	00617098	0	8		0047df90..0047dfa0
+GS_Level	00644848	006170d4	0	45	GE_Level	00428d40..0057c540
+GravesRegistration	006448a0	00617198	0	1		00481940..00481a60
+GenericMessageController	006448c8	006171ac	0	8	DialogController	00482b60..00482bc0
+CreateBuildingMessage	00644960	006171e8	0	6	CreateObjectMessage,Message	00482f50..004840e0
+CreateObjectMessage	00644938	00617204	0	6	Message	00482c50..0048d020
+Message	00644920	00617220	0	6		004840a0..0057e820
+DestroyBuildingMessage	00644988	0061723c	0	6	ManipulateObjectMessage,Message	00483230..004842d0
+ManipulateObjectMessage	006449b0	00617258	0	6	Message	00482d00..0048d050
+UpgradeBuildingMessage	006449d8	00617274	0	6	ManipulateObjectMessage,Message	00483280..004843a0
+CheatCodeMessage	00644a30	0061729c	0	6	Message	00484510..0048c870
+DestroyEventFlagMessage	00644a50	006172c4	0	6	ManipulateObjectMessage,Message	00484c10..0048d110
+ExecutionAdjustmentMessage	00644a78	006172ec	0	6	Message	00484e40..0048d440
+GuildActionMessage	00644ad0	00617314	0	6	Message	00485180..0048d3f0
+GSMessageManager	00644b80	0061733c	0	37	MessageManager	00486040..004922d0
+MessageManager	00644b60	006173d4	0	37		00486240..0057dc70
+MessageBundle	00644fb8	0061746c	0	7	CompoundMessage,Message	004895b0..00543ed0
+CompoundMessage	00644f98	0061748c	0	6	Message	00489410..0057ebc0
+DestroyRewardFlagMessage	00645760	006174a8	0	6	ManipulateObjectMessage,Message	0048d0c0..00494aa0
+CreateRewardFlagMessage	00645788	006174c4	0	6	CreateObjectMessage,Message	0048d070..00494a20
+DestroyVehicleMessage	006457b0	006174e0	0	6	ManipulateObjectMessage,Message	0048d2a0..004958d0
+CreateVehicleMessage	006457d8	006174fc	0	6	CreateObjectMessage,Message	0048d160..00495760
+SetUnitNameMessage	00645800	00617518	0	6	ManipulateObjectMessage,Message	0048d2f0..00494ef0
+PlayerSpellMessage	00645828	00617534	0	6	Message	0048d350..00494400
+GSMessageDebug_PlayerWait	00645878	0061755c	0	7	CYLibDebugWindowEntry	00491f10..004920d0
+CYLibDebugWindowEntry	00645850	0061757c	0	7		00491f70..00504140
+PauseGameMessage	00645928	006175a8	0	6	Message	00493030..0057cf00
+GS_BaseDelayedOrder	00645b38	0061760c	0	7	OrderEntry	00495b80..00498d00
+GS_DelayedRecruitOrder	00645ba8	00617638	0	7	GS_BaseDelayedOrder,OrderEntry	00496170..004962a0
+GS_GambleOrder	00645c18	00617664	0	7	GS_BaseDelayedOrder,OrderEntry	004966f0..00496820
+GS_MarketDayOrder	00645c78	00617690	0	7	GS_BaseDelayedOrder,OrderEntry	00496af0..00496c20
+OrderFollowClone	00645ce0	006176bc	0	7	OrderEntry	00496e50..00497220
+GSOrderCombatSignal	00645df0	006176e8	0	7	OrderEntry	004974d0..00497770
+GS_OrderMove	00645e90	00617720	0	9	OrderMove,OrderEntry	00497a70..0055a010
+GS_OrderMoveMissile	00645ed0	00617748	0	9	OrderMoveMissile,OrderMove,OrderEntry	00497ae0..0055a890
+GSOrderStack	00645f18	00617788	0	20	OrderStack	00497eb0..00582480
+GS_ResearchOrder	00645f40	006177f4	0	7	GS_BaseDelayedOrder,OrderEntry	004985c0..004986f0
+GS_RubbleRemovalOrder	00645f98	00617820	0	7	GS_BaseDelayedOrder,OrderEntry	004988e0..00498a10
+GS_WizTowerEnchantOrder	00646028	0061784c	0	7	GS_BaseDelayedOrder,OrderEntry	00498cc0..00498df0
+Array2D<struct LongPoint>	00646108	006178a4	0	1		0049d030..005b2fa0
+GSINIFile	00646b80	006178b8	0	2	GEINIFile	004a2e30..005841c0
+GS_ScoringSystem	00646d70	00617924	0	2	GE_ScoringSystem	004ac850..004ac990
+KeyboardControllerIMP	00646e20	0061796c	0	1		004b0610..004b0720
+NameGenerator	00646e48	00617980	0	1		004b1fa0..004b3ac0
+NameGeneratorIMP	00646e68	00617994	0	1		004b24e0..004b3020
+NameGeneratorManager	00646e98	006179a8	0	1		004b4380..004b4480
+std::basic_istream<char, struct std::char_traits<char>>	00651fd0	0061e66c	8	1	std::basic_ios<char, struct std::char_traits<char>>,std::ios_base	
+std::basic_ostream<char, struct std::char_traits<char>>	00652010	0061e674	4	1	std::basic_ios<char, struct std::char_traits<char>>,std::ios_base	
+std::basic_ios<char, struct std::char_traits<char>>	00651f98	0061e67c	0	1	std::ios_base	005e1d7d..005e1d7d
+std::basic_filebuf<char, struct std::char_traits<char>>	00652090	0061e694	0	13	std::basic_streambuf<char, struct std::char_traits<char>>	005e20cf..005e20cf
+std::basic_streambuf<char, struct std::char_traits<char>>	00652050	0061e6cc	0	13		005e1f54..005e20cc
+std::basic_istream<unsigned short, struct std::char_traits<unsigned short>>	00652108	0061e708	8	1	std::basic_ios<unsigned short, struct std::char_traits<unsigned short>>,std::ios_base	
+std::basic_ostream<unsigned short, struct std::char_traits<unsigned short>>	00652148	0061e710	4	1	std::basic_ios<unsigned short, struct std::char_traits<unsigned short>>,std::ios_base	
+std::basic_ios<unsigned short, struct std::char_traits<unsigned short>>	006520d0	0061e718	0	1	std::ios_base	005e2fda..005e2fda
+std::basic_filebuf<unsigned short, struct std::char_traits<unsigned short>>	00652188	0061e730	0	13	std::basic_streambuf<unsigned short, struct std::char_traits<unsigned short>>	005e32b3..005e32b3
+std::basic_streambuf<unsigned short, struct std::char_traits<unsigned short>>	006521c8	0061e768	0	13		005e310c..005e32b0
+std::ios_base::failure	00652228	0061e7ac	0	0	std::runtime_error,exception	
+std::runtime_error	00652208	0061e7f0	0	3	exception	005e3bba..005e3bba
+std::ios_base	00651f78	0061e804	0	1		
+std::locale::_Locimp	00652270	0061e838	0	1	std::locale::facet	
+std::locale::facet	00652250	0061e840	0	1		005e451f..005e451f
+std::length_error	006522b8	0061e848	0	0	std::logic_error,exception	
+std::logic_error	00652298	0061e868	0	3	exception	005e476c..005e476c
+std::out_of_range	006522d8	0061e878	0	0	std::logic_error,exception	
+std::bad_alloc	006522f8	0061e8b4	0	0	exception	005e4e10..005e4e10
+ios	00652320	0061e8d0	0	1		
+ifstream	00652350	0061e8d8	12	1	istream,ios	
+filebuf	00652380	0061e900	0	11	streambuf	
+ostream	00652398	0061e934	8	1	ios	005e5db1..005e5db1
+ostream_withassign	006523b0	0061e944	8	1	ostream,ios	
+ofstream	006523d8	0061e958	8	1	ostream,ios	
+strstreambuf	006523f0	0061e968	0	11	streambuf	005e6cf5..005e6cf5
+istrstream	00652410	0061e998	12	1	istream,ios	
+ostrstream	00652430	0061e9a8	8	1	ostream,ios	
+strstream	00652468	0061e9b8	20	1	iostream,istream,ios,ostream,ios	
+istream	00652338	0061e9d0	12	1	ios	005e7552..005e7552
+istream_withassign	00652480	0061e9e0	12	1	istream,ios	
+streambuf	00652368	0061e9f0	0	11		005e7f1f..005e7f1f
+iostream	00652450	0061ea20	20	1	istream,ios,ostream,ios	
+type_info	006524b8	0061ea38	0	1		
+exception	00644758	0061ea90	0	2		005e94ee..005e94ee
+RWREBaseClass	0063f398					(type information only: no vtable)
+RWRECompileError	0063f4c0					(type information only: no vtable)
+GameDescList	0063f760					(type information only: no vtable)
+GE_ActionDescList	0063f780					(type information only: no vtable)
+GE_UnitDescList	0063f858					(type information only: no vtable)
+GE_RuntimeData	0063f8b8					(type information only: no vtable)
+GplException	00640ad8					(type information only: no vtable)
+GenUnit	006417c8					(type information only: no vtable)
+IsoGenUnit	006417e0					(type information only: no vtable)
+ObjList	00641850					(type information only: no vtable)
+GEUnitList	00641868					(type information only: no vtable)
+GE_MapIOManager	00641e60					(type information only: no vtable)
+GameView	00641f28					(type information only: no vtable)
+Cy3DGameView	00641f40					(type information only: no vtable)
+IsoGameView	00641fb8					(type information only: no vtable)
+OverheadGameView	00641ff8					(type information only: no vtable)
+GE_Cursor	006420a8					(type information only: no vtable)
+GE_Level	00644830					(type information only: no vtable)
+OrderEntry	00645b18					(type information only: no vtable)
+OrderMove	00645e78					(type information only: no vtable)
+OrderMoveMissile	00645eb0					(type information only: no vtable)
+OrderStack	00645ef8					(type information only: no vtable)
+GEINIFile	00646b68					(type information only: no vtable)
+GE_ScoringSystem	00646d50					(type information only: no vtable)
+CyXml::Exception	0064de00					(type information only: no vtable)

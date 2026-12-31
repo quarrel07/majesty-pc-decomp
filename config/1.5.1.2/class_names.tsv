@@ -1,0 +1,197 @@
+# class (type information of 1.5.1.2; 1.0.0.4 has none for it)	its bases, nearest first	sub-object	slots	of them paired and in no other table	class our source has for those (functions)	1.0.0.4 functions by slot
+.?AV?$Array2D@H@@		0	1	1	Table_005ad940*1	0:005ad960
+.?AV?$Array2D@K@@		0	1	1	Table_0061e07c*1	0:005af2a0
+.?AV?$Array2D@VRGSCell@@@@		0	1	1	Grid_005adea0*1	0:005adee0
+.?AV?$SerializeContainerABT@V?$map@VCYString@@PAVGplType@@Vstring_less_ci@@V?$allocator@PAVGplType@@@std@@@std@@@@		0	2	0		
+.?AV?$UnserializeContainerABT@V?$map@VCYString@@PAVGplType@@Vstring_less_ci@@V?$allocator@PAVGplType@@@std@@@std@@@@		0	2	0		
+.?AVActionDesc@@	.?AVGameDescData@@	0	4	2	Class_0053e4c0*2	0:0053e4e0 3:0053e530
+.?AVActionDesc_Std_Engine@@	.?AVGameDescSubPart@@	0	4	3	Class_0053e1d0*3	0:0053e1a0 1:0053e290 2:0053e2f0
+.?AVActionMessage@@	.?AVMessage@@	0	5	4	Message_00543460*2 Class_005719b0*2	0:00543470 1:00571760 3:005717b0 4:00543460
+.?AVAllocUnitMessage@@	.?AVMessage@@	0	5	0		
+.?AVAlterAttributeDeltaMessage@@	.?AVMessage@@	0	5	5	Msg_0057c1a0*3 Message_00543760*2	0:00543770 1:0057c0a0 2:0057c0c0 3:0057c0d0 4:00543760
+.?AVAlterAttributeMessage@@	.?AVMessage@@	0	5	5	Message_0057be00*3 Message_005434b0*2	0:005434c0 1:0057bb70 2:0057bc30 3:0057bc60 4:005434b0
+.?AVAlterPlayerDictionaryMessage@@	.?AVMessage@@	0	5	4	Class_0057d020*4	0:00547030 1:0057d050 2:0057d100 3:0057d130
+.?AVArrayPool@@		0	3	1	Class_0058f5d0*1	0:0058f640
+.?AVBackgroundFillController@@	.?AVDialogController@@	0	9	0		
+.?AVBackgroundFillDialogView@@	.?AVDialogView@@	0	30	0		
+.?AVBuildTreeEditor_Controller@@	.?AVDialogController@@	0	9	0		
+.?AVCY3D_PS_Particle@@	.?AUCY3D_PS_Particle_Data_t@@	0	6	6	Class_005951b0*6	0:00595200 1:00595210 2:00595220 3:00595230 4:00595240 5:00595450
+.?AVCY3D_ParticleSystem@@		0	14	6	Class_00595ba0*6	0:00595e60 3:005966e0 5:005977c0 6:00595fd0 7:00595fb0 13:00595fa0
+.?AVCYWinFileSystem@@	.?AVCYFileSystem@@	0	37	1		11:004d3510
+.?AVCommandUnitDesc@@	.?AVGameDescSubPart@@	0	4	3	Class_00587c40*3	0:00587c60 1:00587cb0 2:00587cc0
+.?AVCommonUnitDesc_Engine@@	.?AVGameDescSubPart@@	0	4	1	Class_0055cc10*1	0:0055cd70
+.?AVCy3DGameView@@	.?AVGameView@@	0	58	1	Base_00566700*1	0:00566950
+.?AVDeallocUnitMessage@@	.?AVMessage@@	0	5	2	Message_00543940*2	0:00543950 4:00543940
+.?AVEmbassy_Controller@@	.?AVBase_GuildController@@ .?AVBase_BuildingController@@ .?AVStatsWindowController@@ .?AVDialogController@@	0	17	0		
+.?AVEnterBuildingMessage@@	.?AVMessage@@	0	5	3	Class_Prop4_0056fe00*3	1:0056fe00 2:0056fe20 3:0056fe30
+.?AVExitBuildingMessage@@	.?AVMessage@@	0	5	3	Class_Prop3_0056fed0*3	1:0056fed0 2:0056fef0 3:0056ff00
+.?AVExplosionDesc_Std_Engine@@	.?AVGameDescSubPart@@	0	4	3	Class_Rec_005871a0*3	0:005871c0 1:00587220 2:00587250
+.?AVExpressionTypeDecoder@@		0	1	0		
+.?AVFastBar@@	.?AVDialogController@@	0	9	2	SpellFastbookController*2	2:0047ca70 8:0047caf0
+.?AVFootprintRectManager@@		0	8	3	Disp_005607d0*3	0:005607f0 5:005607e0 6:005607d0
+.?AVFreestyleIO_Controller@@	.?AVDialogController@@	0	9	0		
+.?AVGEPlayerColors@@		0	9	9	Class_00562310*9	0:005625b0 1:00562640 2:00562610 3:00562820 4:00562850 5:005626f0 6:00562690 7:005626d0 8:005623e0
+.?AVGEUnitList@@	.?AVObjList@@	0	15	0		
+.?AVGE_ActionDescList@@	.?AVGameDescList@@	0	15	1	Class_0053e870*1	0:0053e8f0
+.?AVGE_AllUnitsList@@	.?AVGEUnitList@@ .?AVObjList@@	0	15	1	GE_Level*1	3:00540c90
+.?AVGE_CYDialogManager@@	.?AVCYDialogManager@@	0	38	29	Class_004b9af0*7 Class_004b9f30*6 Class_004bb1e0*6	0:00533180 1:004b9f50 2:00532df0 3:004ba9a0 4:004ba930 5:004ba0b0 6:004b9e20 7:004b9da0 8:004b9bd0 9:004b9de0 10:004b9f30 11:004b9f40
+.?AVGE_Cursor@@		0	28	4	GE_Cursor*4	16:005707e0 18:00570800 20:00570820 27:005702f0
+.?AVGE_ExplosionDescList@@	.?AVGameDescList@@	0	13	1	Class_Base_0053b600*1	8:00587350
+.?AVGE_FactionDescList@@	.?AVGameDescList@@	0	13	1	Class_00585cc0*1	0:00585d40
+.?AVGE_FilenameList@@		0	4	0		
+.?AVGE_GlobalData@@		0	2	0		
+.?AVGE_Level@@		0	45	7	GE_Level*6 Class_0055eb70*1	0:0055dfc0 5:0055e820 12:0055eb70 24:00540f20 28:00540e70 37:0055e780 44:0055e460
+.?AVGE_LevelManager@@		0	6	6	Svc_00586020*6	0:00585f50 1:00586000 2:00585fe0 3:00585f90 4:00585fb0 5:00585f70
+.?AVGE_MapIOManager@@		0	12	1	GE_MapIOManager*1	0:00564ad0
+.?AVGE_MoveDescList@@	.?AVGameDescList@@	0	13	1	Class_00586f10*1	8:00586eb0
+.?AVGE_MusicManager@@		0	25	0		
+.?AVGE_OrderProcessor@@		0	26	1		3:00581c00
+.?AVGE_RuntimeData@@		0	2	1	Mgr_0053a080*1	0:0053a060
+.?AVGE_ScoringSystem@@		0	2	2	Class_00573220*2	0:00574240 1:005748b0
+.?AVGE_Sound@@		0	4	4	Class_0053ff60*4	0:0053ffc0 1:005400e0 2:005402e0 3:005402f0
+.?AVGE_SoundDescList@@	.?AVGameDescList@@	0	13	3	Class_00585a10*1 Class_00585990*1	0:00585a90 6:00585990 8:00585910
+.?AVGE_SoundGroupDescList@@	.?AVGameDescList@@	0	17	6	Class_Base_0053b600*5 Class_List_005866f0*1	0:00586770 8:00586670 13:00586900 14:00586960 15:005869b0 16:00586a00
+.?AVGE_SoundManager@@		0	12	9	Class_005404b0*8 GE_SoundManager*1	0:005404f0 1:00540610 2:00540700 3:005403d0 4:00540490 5:00540790 6:00540890 7:005409e0 11:005403b0
+.?AVGE_SoundPhaseIDDescList@@	.?AVGameDescList@@	0	13	1	Class_00586100*1	0:00586180
+.?AVGE_TerrainDescList@@	.?AVGameDescList@@	0	13	3	Class_W_005833c0*3	0:00583440 8:005832d0 11:00583380
+.?AVGE_TerrainPartDescList@@	.?AVGameDescList@@	0	13	2	Class_Z_00583240*2	0:00583260 8:005831b0
+.?AVGE_UnitDescList@@	.?AVGameDescList@@	0	13	1	Class_0053fc90*1	0:0053fd10
+.?AVGE_UnitManager@@		0	2	2	Class_0058f080*2	0:0058f120 1:0058f110
+.?AVGE_WeaponDescList@@	.?AVGameDescList@@	0	13	1	Class_005879b0*1	8:00587910
+.?AVGS_EmbassyRecruitOrder@@	.?AVOrderEntry@@	0	7	0		
+.?AVGS_GlobalData@@	.?AVGE_GlobalData@@	0	2	0		
+.?AVGS_OrderProcessor@@	.?AVGE_OrderProcessor@@	0	37	6	GSOrderStack*1	3:00497f00 29:004977f0 32:00496850 33:00496c50 35:00498a40 36:00498fd0
+.?AVGS_Order_Earthquake@@	.?AVOrderEntry@@	0	7	0		
+.?AVGTMArgumentVector@@	.?AV?$RWTValOrderedVector@PAVGplType@@@@ .?AV?$RW_VSeq@V?$vector@PAVGplType@@V?$allocator@PAVGplType@@@std@@@std@@V?$RWTValOrderedVector@PAVGplType@@@@@@ .?AV?$RW_VCntnr@V?$vector@PAVGplType@@V?$allocator@PAVGplType@@@std@@@std@@V?$RWTValOrderedVector@PAVGplType@@@@@@ .?AV?$RW_VBase@V?$vector@PAVGplType@@V?$allocator@PAVGplType@@@std@@@std@@V?$RWTValOrderedVector@PAVGplType@@@@@@	0	1	1		0:005d2740
+.?AVGTS_Frame@@		0	1	1	Class_005dd0c0*1	0:005dd190
+.?AVGTS_OperandNode@@		0	1	1	Class_005dc360*1	0:005dc3a0
+.?AVGUIView@@		0	11	1	Class_0059c950*1	0:0059ca10
+.?AVGameDescData@@		0	4	1	Class_0053b210*1	3:0053b460
+.?AVGameDescList@@		0	13	1	Class_0053b600*1	0:0053b6a0
+.?AVGameView@@		0	55	4	Class_00565540*4	0:00565650 7:00565a10 18:00565b00 20:00565b10
+.?AVGameViewList@@		0	4	2	Class_00565f30*2	0:00565f60 1:00566070
+.?AVGameViewMasterList@@	.?AVGameViewList@@	0	4	2	Class_005663d0*2	0:00566400 1:005664d0
+.?AVGenUnit@@		0	121	6	Class_Unit_00557d00*3 Class_005554d0*2 Class_00541940*1	0:00541a50 42:00557cb0 43:00557c70 52:00557c50 82:005552a0 83:00555320
+.?AVGplAgentRef@@	.?AVGplType@@	0	28	9	GplAgent_005c48c0*8 Entry_005c5230*1	0:005c97f0 1:005c4d30 2:005c4ef0 3:005c4f20 4:005c50e0 5:005c4d10 6:005c4cf0 8:005c5120 23:005c5200
+.?AVGplBoolean@@	.?AVGplType@@	0	28	8	Class_005df200*8	1:005df260 2:005df3f0 3:005df420 5:005df3d0 6:005df3b0 11:005df5b0 17:005df5d0 25:005df5c0
+.?AVGplCoord@@	.?AVGplType@@	0	28	7	Class_Coord_005cf0c0*6 Class_005cf510*1	0:005c98b0 1:005cf190 2:005cf2b0 3:005cf2e0 5:005cf150 6:005cf130 22:005cf510
+.?AVGplDataInitializationTable@@		0	1	0		
+.?AVGplDataSet@@		0	1	1	Class_005d6d90*1	0:005d91e0
+.?AVGplDispatcherHandle@@		0	1	1	Class_005c79c0*1	0:005c79e0
+.?AVGplExpressionHandle@@		0	1	1	Class_005c7d00*1	0:005c7d10
+.?AVGplFloat@@	.?AVGplType@@	0	28	9	Class_005df600*9	2:005dfbb0 3:005dfbe0 5:005df6a0 6:005df680 7:005dfc60 14:005dfd50 20:005dfd80 24:005dfd60 27:005dfd70
+.?AVGplFunction@@	.?AVGplType@@	0	28	6	GplFunction_005c9910*6	0:005c9910 1:005d2900 2:005d2a30 3:005d2a60 5:005d2a00 9:005d30b0
+.?AVGplFunctionSet@@		0	1	1	Class_005cb010*1	0:005cb0a0
+.?AVGplInteger@@	.?AVGplType@@	0	28	9	GplInt_005dfdf0*9	1:005dfe70 2:005e04f0 3:005e0520 5:005dfe50 6:005dfe30 10:005e0620 16:005e0630 24:005e0640 27:005e0650
+.?AVGplInterpreterUtility@@		0	1	1	Class_005bcf50*1	0:005bcf60
+.?AVGplList@@	.?AVGplType@@	0	28	8	GplList_005d3340*7 Class_005d4060*1	0:005c9790 1:005d37a0 2:005d3980 3:005d39b0 4:005d3b80 5:005d3740 6:005d3630 19:005d4060
+.?AVGplNull@@	.?AVGplType@@	0	28	5	Class_005c4240*5	2:005caee0 3:005caf10 4:005caed0 5:005c4240 6:005c4260
+.?AVGplSymbols@@		0	1	1	Class_005d92e0*1	0:005d9310
+.?AVGplTapeMachine@@		0	1	1	Class_005e1590*1	0:005e15b0
+.?AVGplTapeMachineContainer@@	.?AV?$RWTValMap@VCYString@@PAVGplTapeMachine@@Vstring_less_ci@@@@ .?AV?$RW_VMapAssoc@V?$map@VCYString@@PAVGplTapeMachine@@Vstring_less_ci@@V?$allocator@PAVGplTapeMachine@@@std@@@std@@V?$RWTValMap@VCYString@@PAVGplTapeMachine@@Vstring_less_ci@@@@VCYString@@PAVGplTapeMachine@@@@ .?AV?$RW_VMapCntnr@V?$map@VCYString@@PAVGplTapeMachine@@Vstring_less_ci@@V?$allocator@PAVGplTapeMachine@@@std@@@std@@V?$RWTValMap@VCYString@@PAVGplTapeMachine@@Vstring_less_ci@@@@VCYString@@PAVGplTapeMachine@@@@ .?AV?$RW_VBase@V?$map@VCYString@@PAVGplTapeMachine@@Vstring_less_ci@@V?$allocator@PAVGplTapeMachine@@@std@@@std@@V?$RWTValMap@VCYString@@PAVGplTapeMachine@@Vstring_less_ci@@@@@@	0	1	1	Class_005d4410*1	0:005d44a0
+.?AVGplTapeStore@@		0	1	1	Class_005dd910*1	0:005de3c0
+.?AVGplTapeStoreContainer@@	.?AV?$RWTValMap@VCYString@@PAVGplTapeStore@@Vstring_less_ci@@@@ .?AV?$RW_VMapAssoc@V?$map@VCYString@@PAVGplTapeStore@@Vstring_less_ci@@V?$allocator@PAVGplTapeStore@@@std@@@std@@V?$RWTValMap@VCYString@@PAVGplTapeStore@@Vstring_less_ci@@@@VCYString@@PAVGplTapeStore@@@@ .?AV?$RW_VMapCntnr@V?$map@VCYString@@PAVGplTapeStore@@Vstring_less_ci@@V?$allocator@PAVGplTapeStore@@@std@@@std@@V?$RWTValMap@VCYString@@PAVGplTapeStore@@Vstring_less_ci@@@@VCYString@@PAVGplTapeStore@@@@ .?AV?$RW_VBase@V?$map@VCYString@@PAVGplTapeStore@@Vstring_less_ci@@V?$allocator@PAVGplTapeStore@@@std@@@std@@V?$RWTValMap@VCYString@@PAVGplTapeStore@@Vstring_less_ci@@@@@@	0	1	1	Class_005ba6f0*1	0:005ba830
+.?AVHallOfChampionsP2_Controller@@	.?AVStatsWindowController@@ .?AVDialogController@@	0	11	0		
+.?AVHallOfChampions_Controller@@	.?AVBase_BuildingController@@ .?AVStatsWindowController@@ .?AVDialogController@@	0	13	0		
+.?AVHaltMessage@@	.?AVMessage@@	0	5	5	Message_0056f5e0*3 Message_005437c0*2	0:005437d0 1:0056f5e0 2:0056f600 3:0056f610 4:005437c0
+.?AVHasOrdersList@@	.?AVGEUnitList@@ .?AVObjList@@	0	15	0		
+.?AVImplementation@GplAI@@		0	1	1	Class_005c20c0*1	0:005c22c0
+.?AVImplementation@MemSerialBlock@@		0	31	0		
+.?AVIsoDrawEntryMemPool@@	.?AVArrayPool@@	0	3	0		
+.?AVIsoDrawList@@	.?AVObjDrawList@@	0	8	4	Class_0058fd00*3 IsoDrawList*1	0:00590020 3:00590460 5:005906d0 6:005908f0
+.?AVIsoFootprintRectManager@@	.?AVFootprintRectManager@@	0	8	3		0:00560c80 5:00560af0 6:00560a40
+.?AVIsoGameView@@	.?AVGameView@@	0	81	3	IsoGameView*3	0:00566f70 29:00569190 78:005698f0
+.?AVIsoGenUnit@@	.?AVGenUnit@@	0	121	4	Class_00541940*2 Class_00555550*1 GenUnit*1	0:00555620 42:00561ac0 43:00561900 52:00561850
+.?AVIsoMap@@	.?AVMap@@	0	11	5	Class_0059b880*3 Class_00590e50*2	0:00590e80 6:0059b880 8:00590ed0 9:0059b8c0 10:0059b900
+.?AVIsoUnitIMG@@	.?AVUnitIMG@@	0	40	10	Class_0058e1d0*9 Class_0058e4d0*1	6:0058ed20 7:0058ecd0 8:0058ed10 10:0058e280 13:0058ec90 29:0058ebe0 30:0058e4d0 36:0058e260 38:0058ed40 39:0058ee60
+.?AVIsoUnitIMGPartEntry@@	.?AVUnitIMGPartEntry@@	0	23	8	Class_0058dde0*6 IsoUnitIMGPartEntry*1 Class_0058e1d0*1	0:0058e380 8:0058e050 10:0058df90 12:0058dec0 14:0058de70 15:0058def0 16:0058e3e0 19:0058e010
+.?AVLocalOnlyList@@	.?AVGEUnitList@@ .?AVObjList@@	0	15	0		
+.?AVMagicBazaar_Controller@@	.?AVBase_ResearchedBuildingController@@ .?AVBase_BuildingController@@ .?AVStatsWindowController@@ .?AVDialogController@@	0	13	0		
+.?AVMap@@		0	8	1	Class_0059c2f0*1	0:0059c470
+.?AVMausoleumP2_Controller@@	.?AVBase_UnitListController@@ .?AVStatsWindowController@@ .?AVDialogController@@	0	15	0		
+.?AVMausoleum_Controller@@	.?AVBase_BuildingController@@ .?AVStatsWindowController@@ .?AVDialogController@@	0	13	0		
+.?AVMemSerialBlock@@		0	1	1	Class_0057c620*1	0:0057c6b0
+.?AVMemSerialBlock_serialize_Imp@@	.?AVImplementation@MemSerialBlock@@	0	31	30	Class_00599670*30	0:005996d0 1:005997e0 2:005998b0 3:00599970 4:00599a30 5:00599af0 6:00599bb0 7:00599c70 8:00599d30 9:00599df0 10:00599eb0 11:00599f70
+.?AVMemSerialBlock_unserialize_Imp@@	.?AVImplementation@MemSerialBlock@@	0	31	29	Class_005981b0*29	0:00598220 1:00598390 2:00598490 3:00598410 4:00598510 5:00598590 6:00598610 7:00598690 8:00598710 9:00598790 10:00598810 11:00598890
+.?AVMoveMessage@@	.?AVMessage@@	0	5	5	Message_0056f780*3 Message_00543810*2	0:00543820 1:0056f780 2:0056f7d0 3:0056f7e0 4:00543810
+.?AVMovementDesc_Linear_Engine@@	.?AVGameDescSubPart@@	0	4	4	Class_00586b90*4	0:00586bd0 1:00586c60 2:00586c80 3:00586c90
+.?AVNormalGUIView@@	.?AVGUIView@@	0	11	3	Class_00592db0*1 Class_00592e60*1	0:00592de0 1:00592e60 2:00592e50
+.?AVObjDrawList@@		0	8	1	Class_0058fff0*1	0:00590000
+.?AVObjList@@		0	4	0		
+.?AVOrderAction@@	.?AVOrderEntry@@	0	7	2	Class_0058cfe0*1 OrderAction*1	3:0058d130 6:0058da80
+.?AVOrderAnimate@@	.?AVOrderEntry@@	0	7	3	Class_0054b040*3	0:0054b0b0 3:0054b210 5:0054b3e0
+.?AVOrderAnimateExtended@@	.?AVOrderAnimate@@ .?AVOrderEntry@@	0	7	2	Class_0059b460*2	3:0059b560 5:0059b620
+.?AVOrderCounter@@	.?AVOrderEntry@@	0	7	4	GS_CounterOrder*4	0:005825e0 3:00582700 5:00582840 6:005828b0
+.?AVOrderEntry@@		0	7	6	Class_00554870*6	0:005548b0 1:005548e0 2:00554910 3:00554950 5:005549b0 6:005549d0
+.?AVOrderFade@@	.?AVOrderEntry@@	0	7	3	Class_00589bc0*3	3:00589cb0 5:00589d70 6:00589db0
+.?AVOrderFollowPath@@	.?AVOrderEntry@@	0	7	3	Class_0058a370*3	3:0058a4f0 5:0058a6a0 6:0058ab10
+.?AVOrderFollowUnit@@	.?AVOrderEntry@@	0	7	4	Class_00589f40*4	0:00589fb0 3:0058a100 5:0058a2d0 6:0058a730
+.?AVOrderHeader@@		0	6	3	Class_00554400*3	0:00554440 3:005545b0 5:005547c0
+.?AVOrderInitAction@@	.?AVOrderAnimate@@ .?AVOrderEntry@@	0	7	3	Class_0058d310*3	0:0058d350 3:0058d470 5:0058d5d0
+.?AVOrderMove@@	.?AVOrderEntry@@	0	9	1	OrderMove*1	0:00558740
+.?AVOrderMoveMissile@@	.?AVOrderMove@@ .?AVOrderEntry@@	0	9	1	OrderMoveMissile*1	0:00558b70
+.?AVOrderMovePath@@	.?AVOrderEntry@@	0	8	4	OrderMovePath*4	0:00558d80 3:00558fe0 5:00559270 6:005595e0
+.?AVOrderPhysics@@	.?AVOrderEntry@@	0	8	1	Class_0059b460*1	0:0059b480
+.?AVOrderPhysicsMissile@@	.?AVOrderPhysics@@ .?AVOrderEntry@@	0	8	0		
+.?AVOrderStack@@		0	23	1	OrderStack*1	0:00581b80
+.?AVOrderTracker@@	.?AVOrderEntry@@	0	7	0		
+.?AVOrderTurn@@	.?AVOrderEntry@@	0	7	4	Class_0058c220*4	0:0058c250 3:0058c3e0 5:0058c600 6:0058c6f0
+.?AVOrderWait@@	.?AVOrderEntry@@	0	7	5	Class_00581910*5	0:00581930 1:00581960 2:00581990 3:005819d0 5:00581a20
+.?AVOutpost_Controller@@	.?AVPalaceController@@ .?AVBase_BuildingController@@ .?AVStatsWindowController@@ .?AVDialogController@@	0	13	0		
+.?AVOverheadGameView@@	.?AVGameView@@	0	78	8	GameView_0056a8c0*8	0:0056a9b0 16:0056b230 43:0056b3c0 45:0056c1e0 60:0056c000 62:0056c410 64:0056c5c0 77:0056c230
+.?AVOverlayDesc_Engine@@	.?AVCommonUnitDesc_Engine@@ .?AVGameDescSubPart@@	0	4	3	Class_00589130*3	0:00589160 1:005891d0 2:00589240
+.?AVParticleSystemDesc_Engine@@	.?AVCommonUnitDesc_Engine@@ .?AVGameDescSubPart@@	0	4	3	Class_00588510*3	0:00588620 1:005887f0 2:00588850
+.?AVPathGrid@@		0	2	2	Class_88*2	0:00564350 1:005644b0
+.?AVPathGridArrayPool@@	.?AVArrayPool@@	0	3	3	CellPool*3	0:0058fbd0 1:0058fc30 2:0058fc70
+.?AVPathNodeArrayPool@@	.?AVArrayPool@@	0	3	3	Pool_0058ae00*3	0:0058ae00 1:0058ae20 2:0058ae70
+.?AVPlayerResourceMessage@@	.?AVMessage@@	0	5	4	PlayerResourceMessage*3 Message_005436c0*1	1:0056f350 2:0056f370 3:0056f380 4:005436c0
+.?AVPolyVisibleElement@@	.?AVVisibleElement@@	0	4	4	Class_0059c9c0*4	0:0059ca00 1:0059ebd0 2:0059ec20 3:0059c9f0
+.?AVProjectileDesc_Engine@@	.?AVCommonUnitDesc_Engine@@ .?AVGameDescSubPart@@	0	4	3	Class_00589590*3	0:005895e0 1:00589670 2:00589700
+.?AVRGSCellChart@@	.?AVRGSChart@@	0	2	0		
+.?AVRGSChart@@		0	2	0		
+.?AVRGSDistNode@@	.?AVRGSNode@@	0	2	1	Rec_005a4620*1	1:005a48f0
+.?AVRGSDistributionPattern@@	.?AVRGSPattern@@	0	3	2	Class_005a1400*2	1:005a2570 2:005a1d30
+.?AVRGSForceChart@@	.?AVRGSCellChart@@ .?AVRGSChart@@	0	2	1	Class_005b3ea0*1	1:005b4580
+.?AVRGSFractalChart@@	.?AVRGSChart@@	0	2	0		
+.?AVRGSFractalSettings@@		0	1	1	Class_005b7670*1	0:005b7b80
+.?AVRGSLandscapeChart@@	.?AVRGSCellChart@@ .?AVRGSChart@@	0	2	0		
+.?AVRGSLayoutNode@@	.?AVRGSNode@@	0	2	1	Class_005ac0f0*1	1:005acec0
+.?AVRGSLayoutPattern@@	.?AVRGSPattern@@	0	3	2	Layout_005a28d0*2	1:005a4020 2:005a3f90
+.?AVRGSMobjectChart@@	.?AVRGSCellChart@@ .?AVRGSChart@@	0	2	1	Class_005ae450*1	1:005aebb0
+.?AVRGSNode@@		0	2	1	Base_005abf70*1	1:005ac040
+.?AVRGSPattern@@		0	3	1	Class_005a4ad0*1	1:005a4d80
+.?AVRGSPlayer@@		0	1	1	Class_005ab160*1	0:005ab1d0
+.?AVRGSRegionChart@@	.?AVRGSCellChart@@ .?AVRGSChart@@	0	2	1	Class_005b1d20*1	1:005b2930
+.?AVRGSSetOfDistPatterns@@		0	2	1	Class_005a76b0*1	1:005a8410
+.?AVRGSSetOfFractalSettings@@		0	2	1	Class_005b8bb0*1	1:005b9800
+.?AVRGSSetOfLayoutPatterns@@		0	2	1	Class_005a9260*1	1:005aa260
+.?AVRGSSetOfRegions@@		0	2	1	Class_005a5be0*1	1:005a6810
+.?AVRGSSurfaceChart@@	.?AVRGSCellChart@@ .?AVRGSChart@@	0	2	1	Class_005af3a0*1	1:005afb90
+.?AVRGSTerrainChart@@	.?AVRGSCellChart@@ .?AVRGSChart@@	0	2	1	Class_005b1980*1	1:005b1b80
+.?AVRGSUnitChart@@	.?AVRGSCellChart@@ .?AVRGSChart@@	0	2	0		
+.?AVRotateRelativeCameraMotion@@	.?AVCameraMotion@@	0	1	0		
+.?AVRotateWorldAbsoluteCameraMotion@@	.?AVCameraMotion@@	0	1	0		
+.?AVRotateWorldRelativeCameraMotion@@	.?AVCameraMotion@@	0	1	0		
+.?AVScene@@		0	3	3	Class_005935d0*3	0:005935f0 1:00593630 2:005936d0
+.?AVSerialize_AttributeMap@@	.?AV?$SerializeContainerABT@V?$map@VCYString@@PAVGplType@@Vstring_less_ci@@V?$allocator@PAVGplType@@@std@@@std@@@@	0	2	1	ScriptIO_005c5d60*1	1:005c5d60
+.?AVSibViewRect@@		0	1	1	Class_0056a560*1	0:0056a5a0
+.?AVSibViewRectList@@		0	1	1	Class_0056a610*1	0:0056a640
+.?AVSorcerersAbode_Controller@@	.?AVBase_BuildingController@@ .?AVStatsWindowController@@ .?AVDialogController@@	0	13	0		
+.?AVSoundDesc@@	.?AVGameDescData@@	0	6	4	Class_00585830*2 Class_00585760*1 Class_005857d0*1	0:00585780 3:005857d0 4:00585830 5:005858a0
+.?AVSoundDesc_General_Engine@@	.?AVGameDescSubPart@@	0	4	3	Class_00584e30*2 Class_00584d10*1	0:00584e50 1:00584fa0 2:00585000
+.?AVSoundGroupDesc_Engine@@	.?AVGameDescSubPart@@	0	4	3	Class_Group_00586390*3	0:005863c0 1:00586430 2:005864b0
+.?AVSymbolEntry@@		0	1	1	Class_005d9b50*1	0:005d9bc0
+.?AVTerrainDesc_Engine@@	.?AVGameDescSubPart@@	0	4	3	Class_Y_00582d10*3	0:00582d80 1:00582e40 2:00582ee0
+.?AVTerrainPartDesc_Engine@@	.?AVGameDescSubPart@@	0	4	3	Class_Item_00582a70*3	0:00582ad0 1:00582b70 2:00582bf0
+.?AVTranslateRelativeCameraMotion@@	.?AVCameraMotion@@	0	1	0		
+.?AVTranslateZRelativeCameraMotion@@	.?AVCameraMotion@@	0	1	0		
+.?AVUnitDesc_Engine@@	.?AVCommonUnitDesc_Engine@@ .?AVGameDescSubPart@@	0	4	3	Class_0053f250*3	0:0053f2a0 1:0053f340 2:0053f3f0
+.?AVUnitIMG@@		0	38	3	Class_00556d50*2 Class_Unit_00557d00*1	6:00556e20 7:00556e30 29:00557c00
+.?AVUnitIMGPartEntry@@		0	23	4	Class_00556b80*2 Class_Unit_00557d00*2	0:00556bc0 8:00556cd0 18:00557bd0 19:00557be0
+.?AVUnitIMGParticle@@	.?AVCY3D_PS_Particle@@ .?AUCY3D_PS_Particle_Data_t@@	0	6	6	Class_00571ab0*6	0:00571ae0 1:00571be0 2:00571c30 3:00571d50 4:00571e20 5:00571e80
+.?AVUnitIMGParticleSystem@@	.?AVCY3D_ParticleSystem@@	0	14	6	Class_00571ee0*6	0:00571f50 3:005726a0 5:005728e0 6:005726b0 7:005726e0 13:005728f0
+.?AVUnserialize_AttributeMap@@	.?AV?$UnserializeContainerABT@V?$map@VCYString@@PAVGplType@@Vstring_less_ci@@V?$allocator@PAVGplType@@@std@@@std@@@@	0	2	1	ScriptIO_005c5d60*1	0:005c5e40
+.?AVWeaponDesc_Std_Engine@@	.?AVGameDescSubPart@@	0	4	3	Class_00587670*3	0:005876d0 1:00587770 2:005877f0
+.?AVZoo_Controller@@	.?AVBase_BuildingController@@ .?AVStatsWindowController@@ .?AVDialogController@@	0	13	0		
+.?AV__Declaration@@		0	1	1	Class_005da7b0*1	0:005da7d0
+.?AV__InitLock@@	.?AVios@@	0	1	0		

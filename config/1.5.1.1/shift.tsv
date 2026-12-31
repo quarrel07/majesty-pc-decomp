@@ -1,0 +1,6 @@
+# function there	bytes there	bytes here	what  (tools/vershift.py; config/README.md)
+0046eff0	177	124	HeroAttribController::V3
+00470870	156	130	HeroItemController::Slot3
+00471920	165	139	HeroSpellsController::Slot3
+0048ebb0	291	284	the constructor of MausoleumP2_Controller
+0048ef90	221	214	MausoleumP2_Controller::V1

@@ -1,0 +1,3 @@
+# Parts of mspdbcore.dll's .text that are data
+10001000 100072d5   # import address table, strings, tables, handlers
+1003f6a0 10041f11   # exception tables, import descriptors and names, exports

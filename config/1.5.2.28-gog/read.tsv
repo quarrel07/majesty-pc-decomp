@@ -1,0 +1,10 @@
+# 1.0.0.4 address	address in 1.5.2.28-gog	why  (places read by hand; compiled bytes that say otherwise win)
+0047f7a0	004558d0	00424eb0 calls it as the older one does
+00521f10	006b15a0	0064c390 calls it as the older one does
+0053ccd0	005c6a50	the destructor both 005c6ae0 and 005c6c10 call
+00550f30	005d6c50	00625270 calls it as the older one does
+005843a0	0060b900	its entry in the table of callbacks 007d8288
+v26_0059b650	0060d700	its entry in the table of callbacks 007d8288
+v26_005b76e0	0062b960	its entry in the table of callbacks 007d8288
+006ffca4	007e2c70	00596980 writes its text there
+00477a40	004697d0	it makes the object of 007e00d0 and stands before 00477b00 (00469840), as in 1.5.1.2

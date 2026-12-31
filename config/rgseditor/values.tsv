@@ -1,0 +1,73 @@
+# address in src/	address in rgseditor	evidence  (the last ones from values_own.tsv where it is there)
+00646428	00614ca8	1.5.2.24 007b6908
+00647370	00616870	1.5.2.24 007ba518
+00648f30	0061976c	1.5.2.24 007ba944
+00648f34	00660574	1.5.2.24 007c89cc
+006493c0	006186c0	1.5.2.24 007bc520
+00649648	00619308	1.5.2.24 007bd1e0
+0064aa08	0061b8f8	1.5.2.24 007bc5c0
+0064aa18	0061b908	1.5.2.24 007bc5d0
+0064aa28	0061b918	1.5.2.24 007bc5e0
+0064aa38	0061b928	1.5.2.24 007bc5f0
+0064aa48	0061b938	1.5.2.24 007bc600
+0064ab60	0061be28	1.5.2.24 007bfb20
+0064ac20	0061bee8	1.5.2.24 007bfbe0
+0064ac38	0061bf00	1.5.2.24 007bfbf8
+0064ac70	0061bf38	1.5.2.24 007bfc30
+0064acf8	0061bfc0	1.5.2.24 007bfcb8
+0064ad20	0061bfe8	1.5.2.24 007bfce0
+0064ad58	0061c020	1.5.2.24 007bfd18
+0064adb0	0061c078	1.5.2.24 007bfd70
+0064ae28	0061c0f0	1.5.2.24 007bfde8
+0064b018	0061c2f0	1.5.2.24 007bffe8
+0064b050	0061c328	1.5.2.24 007c0020
+0064b098	0061c370	1.5.2.24 007c0068
+0064b0e8	0061c3c0	1.5.2.24 007c00b8
+0064b1f8	0061c4d0	1.5.2.24 007c01c8
+0064b248	0061c520	1.5.2.24 007c0218
+0064db74	00615888	1.5.2.24 007b8e40
+0064db78	0061588c	1.5.2.24 007b8e44
+0064ddf8	00618908	1.5.2.24 007bd754
+006509cc	005dadd4	1.5.2.24 0074503c
+v1512_006c3648	00615138	1.5.2.24 007b6c78
+v1512_006c5524	0061673c	1.5.2.24 007ba438
+v1512_006cbeb0	00619990	1.5.2.24 007bfa70
+v26_006724b4	00619148	1.5.2.24 007bd110
+006144dc	005cc5f0	angle.h's four numbers, 64 times in .rdata; 1.5.2.24 00742584
+006144e0	005cc5f8	as 006144dc
+006144e4	005cc5fc	as 006144dc
+0061cda4	005dd2ac	the same bytes at 1.5.2.24's 0074a81c, at one place only
+0061db80	005dd2a0	the same bytes at 1.5.2.24's 0074a810, at one place only
+0061db84	005dd2a4	the same bytes at 1.5.2.24's 0074a814, at one place only
+0064db28	00615840	the same bytes at 1.5.2.24's 007b8df8, at one place only
+0064db34	0061584c	the same bytes at 1.5.2.24's 007b8e04, at one place only
+0064db54	00615868	the same bytes at 1.5.2.24's 007b8e20, at one place only
+0064db58	0061586c	the same bytes at 1.5.2.24's 007b8e24, at one place only
+0064db5c	00615870	the same bytes at 1.5.2.24's 007b8e28, at one place only
+0064db60	00615874	the same bytes at 1.5.2.24's 007b8e2c, at one place only
+v1512_0067f450	005cc5f4	as 006144dc
+v1512_006cbef8	006199d8	the same bytes at 1.5.2.24's 007bfab8, at one place only
+0064f5f8	00615b40	the same entries as 1.5.2.24's 007b9868
+0064f720	00615c80	the same entries as 1.5.2.24's 007b99a8, at one place only
+0064f750	00615cb0	the same entries as 1.5.2.24's 007b99d8, at one place only
+0064f788	00615ce8	the same entries as 1.5.2.24's 007b9a10, at one place only
+0064f7b0	00615d10	the same entries as 1.5.2.24's 007b9a38, at one place only
+00649aa8	0061c6b8	the six settings in front of obj245's type names, in one place with all six
+00649ab8	0061c6c8	the six settings in front of obj245's type names, in one place with all six
+00649ac8	0061c6d8	the six settings in front of obj245's type names, in one place with all six
+00649ad8	0061c6e8	the six settings in front of obj245's type names, in one place with all six
+00649ae8	0061c6f8	the six settings in front of obj245's type names, in one place with all six
+00649af8	0061c708	the six settings in front of obj245's type names, in one place with all six
+0064db30	00615848	by the distance from 0064db28 and 0064db50: the variables of obj346 stand in one piece
+0064db7c	00615890	by the distance from 0064db28 and 0064db50: the variables of obj346 stand in one piece
+0064f1e4	00615a80	the same bytes at 1.5.2.24's 007b9278, at one place only
+006417bc	00614704	the same bytes at 1.5.2.24's 007b4814, at one place only
+v107_006840e8	00614708	the same bytes at 1.5.2.24's 007b4818, behind 006417bc
+v107_006840e9	00614709	the same bytes at 1.5.2.24's 007b4819, behind 006417bc
+v1522_0076252c	005dc8b8	the same bytes at 1.5.2.24's 0074959c, in front of the table 005dc8c4 as there
+v1522_00762530	005dc8bc	the same bytes at 1.5.2.24's 007495a0, in front of the table 005dc8c4 as there
+0064db2c	00615844	by the distance from 0064db28 and 0064db50: the variables of obj346 stand in one piece
+0064db38	00615850	by the distance from 0064db28 and 0064db50: the variables of obj346 stand in one piece
+0064db3c	00615854	by the distance from 0064db28 and 0064db50: the variables of obj346 stand in one piece
+0064db40	00615858	by the distance from 0064db28 and 0064db50: the variables of obj346 stand in one piece
+0064db44	0061585c	by the distance from 0064db28 and 0064db50: the variables of obj346 stand in one piece

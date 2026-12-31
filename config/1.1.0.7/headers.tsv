@@ -1,0 +1,2 @@
+# header	from	grade and evidence  (as config/1.0.0.4/headers.tsv; read by tools/match.py)
+XTREE	sp3-nolock	certain for these: 851 member functions of the tree template (insert, _Insert, _Inc, erase and others), compiled for 1.0.0.4 with this header, are this version's bytes at their places in an identical link (tools/build.py --version 1.1.0.7 --each)

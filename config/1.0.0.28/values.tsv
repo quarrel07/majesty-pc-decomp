@@ -1,0 +1,35 @@
+# address in src/	address in 1.0.0.28	evidence  (variables whose values tools/gen_data.py reads and which no row of addresses.tsv places)
+006144dc	0063844c	as far as 6 of its 12 neighbors moved, and the same bytes but for pointers
+006144e0	00638450	as far as 6 of its 12 neighbors moved, and the same bytes but for pointers
+006144e4	00638454	as far as 6 of its 12 neighbors moved, and the same bytes but for pointers
+00617890	0063bb38	the one place with the same values, texts and functions
+0061cda4	00641508	between the two constants beside it, the one place with all four
+006417bc	00668b04	as far as 3 of its 12 neighbors moved, and the same bytes but for pointers
+0064829c	0066fb04	as far as 2 of its 12 neighbors moved, and the same bytes but for pointers
+006482a4	0066fb0c	as far as 2 of its 12 neighbors moved, and the same bytes but for pointers
+00648f3c	006708a4	as far as 2 of its 12 neighbors moved, and the same bytes but for pointers
+0064a69c	00671e54	as far as 6 of its 12 neighbors moved, and the same bytes but for pointers
+0064d574	00675064	the one place with the same values, texts and functions
+0064d668	0067515c	as far as 3 of its 12 neighbors moved, and the same bytes but for pointers
+0064d884	00675378	as far as 3 of its 12 neighbors moved, and the same bytes but for pointers
+0064f720	00677650	the one place with the same values, texts and functions
+0064f750	00677680	the one place with the same values, texts and functions
+0064f788	006776b8	the one place with the same values, texts and functions
+0064f7b0	006776e0	the one place with the same values, texts and functions
+0064fce0	00677be8	the one place with the same values, texts and functions
+0064fd10	00677c18	the one place with the same values, texts and functions
+0064fd58	00677b90	the one place with the same values, texts and functions
+0064fd88	00677bc0	the one place with the same values, texts and functions
+0064fdb0	00677b38	the one place with the same values, texts and functions
+0064fde0	00677b68	the one place with the same values, texts and functions
+006509cc	00678710	the one text of that value
+00651124	0067659c	the one place with the same values, texts and functions
+00651134	0067659c	the one place with the same values, texts and functions
+00651144	0067659c	the one place with the same values, texts and functions
+v26_0063db48	0063bb48	the one place with the same values, texts and functions
+v26_006755d0	006735d0	the one place with the same values, texts and functions
+v26_006755e8	006735e8	the one place with the same values, texts and functions
+v26_006792f8	006772f8	the one place with the same values, texts and functions
+0061db80	00642480	the places the functions that use it name
+0061db84	00642484	the places the functions that use it name
+v26_00671ad0	0066fad0	beside its neighbor, the same bytes

@@ -1,0 +1,14 @@
+# address in src/	why it is zeros in gplbcc: a variable whose place in the program is not known, or that the program does not have  (by hand; tools/gen_data.py stops at every one without a row)
+0061cda4	the header of the angles names it; no function of this program reads it (only src/engine/CY3D_ParticleSystem.cpp and src/engine/Cy3DGameView.cpp do)
+0061db84	read by src/engine/CY3D_ParticleSystem.cpp alone, which has no function in this program
+0061db80	read by src/engine/CY3D_ParticleSystem.cpp alone, which has no function in this program
+v1512_006d1ae0	read by src/gpl/GplScheduler.cpp alone, which has no function in this program
+v1512_006d1ae4	read by src/gpl/GplScheduler.cpp alone, which has no function in this program
+v1512_006d1ae8	read by src/gpl/GplScheduler.cpp alone, which has no function in this program
+v107_006840e9	read by src/game/units/BuildingRec.cpp alone, which has no function in this program
+v107_006840e8	read by src/game/units/BuildingRec.cpp and src/game/app/game_setup.cpp alone, which have no function in this program
+006417c0	read by src/game/units/BuildingRec.cpp and src/game/app/game_setup.cpp alone, which have no function in this program
+006417bc	read by src/game/units/BuildingRec.cpp alone, which has no function in this program
+0064ecc4	read by src/engine/UnitPlace.cpp alone, which has no function in this program
+v1522_00759314	read by src/game/app/GS_GlobalData.cpp alone, which has no function in this program
+v1522_00759324	read by src/game/app/GS_GlobalData.cpp alone, which has no function in this program

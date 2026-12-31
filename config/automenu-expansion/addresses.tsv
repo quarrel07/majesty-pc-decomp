@@ -1,0 +1,1170 @@
+# 1.0.0.4 address	address in automenu-expansion	kind	evidence  (tools/veraddr.py; functions are in pairs.txt)
+00432530	0040bec0	through	over 1.0.0.26, certain
+00432630	0040c470	through	over 1.0.0.26, certain
+004328b0	0040ca10	through	over 1.0.0.26, certain
+00432990	0040ce90	through	over 1.0.0.26, certain
+004bbda0	0040a9f0	through	over 1.0.0.26, certain
+004bbdc0	0040aa10	through	over 1.0.0.26, certain
+004bbdd0	0040aa40	through	over 1.0.0.26, certain
+004bbdf0	0040aa60	through	over 1.0.0.26, certain
+004c0610	004120d0	own	folded with 004c0d60
+004c0d60	004120d0	own	by its place in its object
+004c0e50	00412160	compiled	2 functions
+004c1a40	0041a9f0	compiled	1 functions
+004c2190	0041acb0	through	over 1.0.0.26, certain
+004c3510	0040ada0	through	over 1.0.0.26, certain
+004c36c0	0040af00	through	over 1.0.0.26, likely
+004c36d0	0040af10	through	over 1.0.0.26, certain
+004c36f0	0040af30	through	over 1.0.0.26, certain
+004c3ac0	0040b230	through	over 1.0.0.26, certain
+004c45f0	0040b7c0	through	over 1.0.0.26, certain
+004c4730	0040b9d0	through	over 1.0.0.26, certain
+004c4830	0040bd50	through	over 1.0.0.26, certain
+004c4980	0040cf60	through	over 1.0.0.26, certain
+004c4c60	00402590	through	over 1.0.0.26, certain
+004c9370	00403610	through	over 1.0.0.26, certain
+004c9390	00403630	through	over 1.0.0.26, certain
+004c9630	004038f0	through	over 1.0.0.26, certain
+004ca730	00404a80	through	over 1.0.0.26, certain
+004ca9e0	00404d30	own	sets the variable FUN_004ca8e0 uses
+004cac90	00404fb0	through	over 1.0.0.26, certain
+004cb340	004055f0	through	over 1.0.0.26, certain
+004cb8a0	00405b40	through	over 1.0.0.26, likely
+004cb900	00405ba0	through	over 1.0.0.26, likely
+004cb9b0	00405c30	through	over 1.0.0.26, certain
+004cbbf0	0042f450	through	over 1.0.0.26, certain
+004cbd20	0042f4b0	through	over 1.0.0.26, certain
+004cdd00	00412160	compiled	1 functions
+004cf7f0	0043a810	own	as in 1.0.0.26: called by the same functions
+004cfa50	0043ab10	through	over 1.0.0.26, certain
+004cfc50	0043ac60	through	over 1.0.0.26, certain
+004d0360	0043b2f0	through	over 1.0.0.26, certain
+004d0ce0	0043bdc0	through	over 1.0.0.26, certain
+004d0d20	0043bdf0	through	over 1.0.0.26, certain
+004d0e30	0043bf80	through	over 1.0.0.26, certain
+004d15f0	0043c8c0	through	over 1.0.0.26, certain
+004d4270	00412600	through	over 1.0.0.26, uncertain
+004d48a0	0041b7a0	own	by its place in its object
+004d4ab0	0041bb10	own	by its place in its object
+004d4c10	0041bcd0	own	by its place in its object
+004d6250	004148e0	through	over 1.0.0.26, certain
+004d6270	00414900	through	over 1.0.0.26, certain
+004d6280	00414910	through	over 1.0.0.26, certain
+004d62a0	00414930	through	over 1.0.0.26, certain
+004d6300	00406cd0	through	over 1.0.0.26, certain
+004d88c0	004179f0	through	over 1.0.0.26, certain
+004d88e0	00417a10	through	over 1.0.0.26, certain
+004d88f0	00417a20	through	over 1.0.0.26, certain
+004d8910	00417a40	through	over 1.0.0.26, certain
+004d8ad0	00417b90	through	over 1.0.0.26, uncertain
+004d9040	0040a420	own	by its place in its object
+004d9250	00417e40	through	over 1.0.0.26, certain
+004d9270	00417e60	through	over 1.0.0.26, certain
+004d9280	00417e70	through	over 1.0.0.26, certain
+004d92a0	00417e90	through	over 1.0.0.26, certain
+004da880	00419410	through	over 1.0.0.26, certain
+004da8a0	00419430	through	over 1.0.0.26, certain
+004da8b0	00419440	through	over 1.0.0.26, certain
+004da8d0	00419460	through	over 1.0.0.26, certain
+004da8e0	00419470	through	over 1.0.0.26, uncertain
+004da900	00408a10	own	by its place in its object
+004dba80	00405dd0	through	over 1.0.0.26, certain
+004dbd20	004060e0	through	over 1.0.0.26, certain
+004dbd40	00406100	through	over 1.0.0.26, certain
+004dbd50	00406110	through	over 1.0.0.26, certain
+004dc1e0	00406590	through	over 1.0.0.26, certain
+004dc360	00406710	through	over 1.0.0.26, certain
+004dc380	00406730	through	over 1.0.0.26, certain
+004dc3a0	00406750	through	over 1.0.0.26, certain
+004dc7d0	00406b90	own	its object's layout leads there and it matches
+004dc850	0041a3d0	through	over 1.0.0.26, certain
+004dc870	0041a3f0	through	over 1.0.0.26, certain
+004dc880	0041a400	through	over 1.0.0.26, certain
+004dc8a0	0041a420	through	over 1.0.0.26, certain
+004dc900	00406fd0	own	the same place in both builds
+004dd0a0	0042d010	compiled	1 functions
+004de000	0041b100	through	over 1.0.0.26, uncertain
+004de020	0041be30	through	over 1.0.0.26, certain
+004de040	0041be50	through	over 1.0.0.26, certain
+004de050	0041be60	through	over 1.0.0.26, certain
+004de070	0041be80	through	over 1.0.0.26, certain
+004de100	00401df0	own	its object's layout leads there and it matches
+004de2c0	00401fa0	own	its object's layout leads there and it matches
+004de2e0	00401fb0	own	its object's layout leads there and it matches
+004de2f0	00401fc0	own	by its place in its object
+004de300	00401fd0	own	its object's layout leads there and it matches
+004de340	00401fe0	own	its object's layout leads there and it matches
+004de360	00402000	own	its object's layout leads there and it matches
+004de3b0	00402050	own	its object's layout leads there and it matches
+004de400	00402070	own	by its place in its object
+004de480	004020c0	own	by its place in its object
+004de7b0	0041c120	own	its object's layout leads there and it matches
+004debe0	0041c500	own	its object's layout leads there and it matches
+004e0d30	00401df0	through	over 1.0.0.26, likely
+004e0f70	0041eba0	through	over 1.0.0.26, likely
+004e1150	0041ed60	through	over 1.0.0.26, certain
+004e8270	00440ee0	through	over 1.0.0.26, certain
+004e8500	00441040	own	by its place in its object
+004e8730	00441260	own	by its place in its object
+004e8960	00441480	own	by its place in its object
+004f0ab0	00402970	through	over 1.0.0.26, certain
+004f47e0	00430920	through	over 1.0.0.26, certain
+004f4800	00430940	through	over 1.0.0.26, uncertain
+004f4860	00430990	through	over 1.0.0.26, uncertain
+004f48c0	0042d010	compiled	1 functions
+004f48d0	004309c0	through	over 1.0.0.26, uncertain
+004f48e0	00419390	compiled	1 functions
+004f48f0	00419380	compiled	1 functions
+004f75f0	00424570	own	its object's layout leads there and it matches
+004f7610	00402070	through	over 1.0.0.26, likely
+004f9ec0	00426cd0	own	its object's layout leads there and it matches
+004fd4d0	0042a130	own	its object's layout leads there and it matches
+004fe1a0	0042ac80	compiled	read at the 1 operands that name it
+004fef50	004345d0	through	over 1.0.0.26, certain
+005004e0	0042ac70	compiled	5 functions
+00500600	004367f0	compiled	1 functions
+00500d50	00437280	compiled	2 functions
+00500db0	004372e0	compiled	3 functions
+00500f60	00437650	compiled	1 functions
+00500fa0	004376a0	compiled	1 functions
+00501000	00437700	compiled	1 functions
+00502fb0	00418d10	through	over 1.0.0.26, likely
+00503700	0043ca30	through	over 1.0.0.26, certain
+00503720	0043ca50	through	over 1.0.0.26, certain
+00503730	0043ca60	through	over 1.0.0.26, certain
+00503750	0043ca80	through	over 1.0.0.26, certain
+00503760	0043cac0	through	over 1.0.0.26, uncertain
+00503780	004409a0	through	over 1.0.0.26, certain
+00503bc0	00419350	compiled	2 functions
+00504360	0041a780	compiled	read at the operand that names it
+00504ab0	0043cd60	through	over 1.0.0.26, certain
+00504ad0	0043cd80	through	over 1.0.0.26, certain
+00504ae0	0043cd90	through	over 1.0.0.26, certain
+00504b00	0043cdb0	through	over 1.0.0.26, certain
+00505b10	0043d210	through	over 1.0.0.26, certain
+00505b30	0043d230	through	over 1.0.0.26, certain
+00505b40	0043d240	through	over 1.0.0.26, certain
+00505b60	0043d260	through	over 1.0.0.26, certain
+00506240	0043d560	through	over 1.0.0.26, certain
+00506260	0043d580	through	over 1.0.0.26, certain
+00506270	0043d590	through	over 1.0.0.26, certain
+00506290	0043d5b0	through	over 1.0.0.26, certain
+00506f90	0043db50	through	over 1.0.0.26, certain
+00506fb0	0043db70	through	over 1.0.0.26, certain
+00506fc0	0043db80	through	over 1.0.0.26, certain
+00506fe0	0043dba0	through	over 1.0.0.26, certain
+00506ff0	0043dbb0	through	over 1.0.0.26, uncertain
+0050a840	00417ea0	through	over 1.0.0.26, certain
+0050ab40	004182d0	compiled	1 functions
+0050abb0	004183a0	compiled	1 functions
+0050ac20	00418470	compiled	1 functions
+0050aca0	00418570	compiled	1 functions
+0050ad20	00418670	compiled	1 functions
+0050b2b0	004188a0	own	by its place in its object
+0050b870	00418900	through	over 1.0.0.26, likely
+0050e660	0043e4d0	through	over 1.0.0.26, certain
+0050e680	0043e4f0	through	over 1.0.0.26, certain
+0050e690	0043e500	through	over 1.0.0.26, certain
+0050e6b0	0043e520	through	over 1.0.0.26, certain
+0050e6c0	0043e530	through	over 1.0.0.26, uncertain
+0050e6e0	0043eeb0	through	over 1.0.0.26, certain
+0050eda0	0043f380	through	over 1.0.0.26, certain
+0050edc0	0043f3a0	through	over 1.0.0.26, certain
+0050edd0	0043f3b0	through	over 1.0.0.26, certain
+0050edf0	0043f3d0	through	over 1.0.0.26, certain
+0050ff50	0043fcb0	through	over 1.0.0.26, certain
+0050ff70	0043fcd0	through	over 1.0.0.26, certain
+0050ff80	0043fce0	through	over 1.0.0.26, certain
+0050ffa0	0043fd00	through	over 1.0.0.26, certain
+0050ffb0	0043fd10	through	over 1.0.0.26, uncertain
+005106e0	004403e0	through	over 1.0.0.26, certain
+00510700	00440400	through	over 1.0.0.26, certain
+00510710	00440410	through	over 1.0.0.26, certain
+00510730	00440430	through	over 1.0.0.26, certain
+00510740	00440440	through	over 1.0.0.26, certain
+00510820	00440490	through	over 1.0.0.26, uncertain
+00510840	004404b0	through	over 1.0.0.26, certain
+00510860	004404d0	through	over 1.0.0.26, certain
+00510870	004404e0	through	over 1.0.0.26, certain
+00510890	00440500	through	over 1.0.0.26, certain
+00512700	004405e0	through	over 1.0.0.26, uncertain
+00513340	00412c50	own	the same place in its object
+005137a0	004130b0	own	the same place in its object
+00513d70	00414080	own	the same place in its object
+005141a0	004144b0	own	the same place in its object
+005145d0	00440aa0	through	over 1.0.0.26, certain
+005145f0	00440ac0	through	over 1.0.0.26, certain
+00514600	00440ad0	through	over 1.0.0.26, certain
+00514620	00440af0	through	over 1.0.0.26, certain
+00514bf0	00440b20	through	over 1.0.0.26, uncertain
+00514c10	00440b40	through	over 1.0.0.26, certain
+00514c30	00440b60	through	over 1.0.0.26, certain
+00514c40	00440b70	through	over 1.0.0.26, certain
+00514c60	00440b90	through	over 1.0.0.26, certain
+00515c80	004419d0	through	over 1.0.0.26, uncertain
+005165d0	00442020	through	over 1.0.0.26, certain
+005165f0	00442040	through	over 1.0.0.26, certain
+00516600	00442050	through	over 1.0.0.26, certain
+00516620	00442070	through	over 1.0.0.26, certain
+00516680	00442080	through	over 1.0.0.26, uncertain
+0051a960	00442700	through	over 1.0.0.26, certain
+0051a980	00442720	through	over 1.0.0.26, certain
+0051a990	00442730	through	over 1.0.0.26, certain
+0051a9b0	00442750	through	over 1.0.0.26, certain
+005220a0	00442820	through	over 1.0.0.26, certain
+005220c0	00442f30	through	over 1.0.0.26, certain
+00522300	004431c0	own	its object's layout leads there and it matches
+00522360	00443240	own	its object's layout leads there and it matches
+005223a0	004432b0	own	its object's layout leads there and it matches
+00522420	00443350	own	its object's layout leads there and it matches
+00522aa0	0041e440	compiled	1 functions
+00522ac0	00443940	through	over 1.0.0.26, certain
+00522ae0	00443960	through	over 1.0.0.26, certain
+00522af0	00443970	through	over 1.0.0.26, certain
+00522b10	00443990	through	over 1.0.0.26, certain
+00522b20	004439a0	through	over 1.0.0.26, uncertain
+00522c90	00443a80	through	over 1.0.0.26, uncertain
+00522cb0	00443aa0	through	over 1.0.0.26, certain
+00522cd0	00443ac0	through	over 1.0.0.26, certain
+00522ce0	00443ad0	through	over 1.0.0.26, certain
+00522d00	00443af0	through	over 1.0.0.26, certain
+00523380	00444290	through	over 1.0.0.26, certain
+005233a0	004442b0	through	over 1.0.0.26, certain
+005233b0	004442c0	through	over 1.0.0.26, certain
+005233d0	004442e0	through	over 1.0.0.26, certain
+005233e0	00436620	compiled	2 functions
+00523cd0	00445bd0	through	over 1.0.0.26, certain
+00523cf0	00445bf0	through	over 1.0.0.26, certain
+00532c50	00446022	compiled	1 functions
+00532c56	00446574	compiled	1 functions
+00532c5c	004466ab	compiled	1 functions
+00532c62	0044654f	compiled	1 functions
+00532c68	00445f50	compiled	1 functions
+00532c6e	00446a6e	compiled	1 functions
+005e592c	0044c655	own	the code map names it
+005e59b4	0044c612	compiled	12 functions
+005e642f	0044c548	compiled	1 functions
+005e65fe	0044c5ff	compiled	1 functions
+005e67d2	0044bb67	through	over 1.0.0.26, uncertain
+005e683a	0044bb97	through	over 1.0.0.26, uncertain
+005e68a6	0044bbcb	through	over 1.0.0.26, uncertain
+005e6cf5	0045575f	through	over 1.0.0.26, likely
+005e6fa2	0044c8ff	through	over 1.0.0.26, certain
+005e707b	0044c98f	through	over 1.0.0.26, uncertain
+005e7990	0044c036	through	over 1.0.0.26, likely
+005e8dd2	0044d6f1	compiled	3 functions
+005e9c27	0044d68c	through	over 1.0.0.26, certain
+005e9ffe	0044f013	through	over 1.0.0.26, certain
+005ea007	0044f01c	through	over 1.0.0.26, certain
+005ea49f	0044ec2b	through	over 1.0.0.26, certain
+005ea704	0044ec40	library	the one row of its name
+005eaa65	0044ed69	library	the one row of its name
+005eaab0	0044ed8d	library	the one row of its name
+005eab47	0044edfb	library	the one row of its name
+005eab83	0044ee15	library	the one row of its name
+005eaba5	0044eec3	library	the one row of its name
+005eabbd	0044eedb	library	the one row of its name
+005eac70	0044f090	library	the one row of its name
+005eb010	0044e120	library	the one row of its name
+005eb2d5	0044f31c	library	the one row of its name
+005eb400	0044e650	library	the one row of its name
+005ebc48	00454569	library	the one row of its name
+005ebccd	0044f4cf	library	the one row of its name
+005ec2b3	0044f9bf	library	the one row of its name
+005ec4da	0044fb92	library	the one row of its name
+005ec863	00450780	library	the one row of its name
+005ec8fe	0045081b	library	the one row of its name
+005ecab1	004509c2	library	the one row of its name
+005ecb5b	00450a6a	library	the one row of its name
+005ecbb8	00450ac7	library	the one row of its name
+005ecc6c	00450b7b	library	the one row of its name
+005ece02	00450d02	library	the one row of its name
+005ece2c	00450d2c	library	the one row of its name
+005ed057	00450f57	library	the one row of its name
+005ed080	00450f80	library	the one row of its name
+005ed340	00453840	library	the one row of its name
+005ed3c4	00452086	library	the one row of its name
+005ed4dc	0045219b	library	the one row of its name
+005edc1d	004528dc	library	the one row of its name
+005edc52	00452911	library	the one row of its name
+005edc83	00452942	library	the one row of its name
+005edcc8	00452987	library	the one row of its name
+005edce6	00451bd2	library	the one row of its name
+005edcf8	00451be4	library	the one row of its name
+005edd36	00451c22	library	the one row of its name
+005edd5f	00451c4b	library	the one row of its name
+005eddb9	00451ca5	library	the one row of its name
+005ede07	00451cf3	library	the one row of its name
+005ede1f	00451d0b	library	the one row of its name
+005ede5d	00451d49	library	the one row of its name
+005edf80	00451e4d	library	the one row of its name
+005ee07c	00451f2b	library	the one row of its name
+005ee10f	00452010	library	the one row of its name
+005ee160	00452061	library	the one row of its name
+005ee185	004529a5	library	the one row of its name
+005ee1fa	004537cf	library	the one row of its name
+005ee240	00453815	library	the one row of its name
+005ee25e	004504d5	library	the one row of its name
+005ee32c	00451093	library	the one row of its name
+005ee36a	004510d1	library	the one row of its name
+005ee395	004510fc	library	the one row of its name
+005ee6c0	00451427	library	the one row of its name
+005ee9c9	00451730	library	the one row of its name
+005eea7a	004517e1	library	the one row of its name
+005eeb75	004518dc	library	the one row of its name
+005ef26b	00452a54	library	the one row of its name
+005eff6b	004541af	library	the one row of its name
+005eff96	00453d67	library	the one row of its name
+005f04aa	00451078	library	the one row of its name
+005f04c5	0044fec1	library	the one row of its name
+005f0603	00450002	library	the one row of its name
+005f063d	00450045	library	the one row of its name
+005f0695	0045009d	library	the one row of its name
+005f074e	00450156	library	the one row of its name
+005f07e7	004501ef	library	the one row of its name
+005f099b	004503a3	library	the one row of its name
+005f0acd	004505f4	library	the one row of its name
+005f0b06	0045062d	library	the one row of its name
+005f0c8a	00453c4e	library	the one row of its name
+005f0d20	00452a20	library	the one row of its name
+005f0d5c	0044da3f	library	the one row of its name
+005f0e96	004541da	library	the one row of its name
+005f0fe0	00453ccb	library	the one row of its name
+005f49ae	00455927	through	over 1.0.0.26, certain
+006140cc	004590cc	through	over 1.0.0.26, votes 1/1
+00615168	004598a8	through	over 1.0.0.26, votes 9/9
+00615170	004598b8	through	over 1.0.0.26, votes 12/12
+00617df0	0045bc00	through	over 1.0.0.26, votes 1/1
+00619248	00459730	through	over 1.0.0.26, votes 2/2
+0061932c	00459814	through	over 1.0.0.26, votes 5/5
+006197c4	00459658	through	over 1.0.0.26, votes 1/1
+00619858	004594c4	through	over 1.0.0.26, votes 2/2
+0061989c	00459508	through	over 1.0.0.26, votes 3/3
+00619944	00459274	through	over 1.0.0.26, votes 4/4
+00619c68	00459cdc	through	over 1.0.0.26, votes 4/4
+0061a130	00459394	through	over 1.0.0.26, votes 1/1
+0061a700	0045a3e0	through	over 1.0.0.26, votes 1/1
+0061a930	0045a638	through	over 1.0.0.26, votes 5/5
+0061ab60	0045a890	through	over 1.0.0.26, votes 5/5
+0061ad80	0045aad8	through	over 1.0.0.26, votes 5/5
+0061b238	0045b0bc	through	over 1.0.0.26, votes 3/3
+0061b328	0045b310	through	over 1.0.0.26, votes 2/2
+0061b3ac	004595b0	through	over 1.0.0.26, votes 2/2
+0061b508	00459990	through	over 1.0.0.26, votes 2/2
+0061b600	0045b200	through	over 1.0.0.26, votes 3/3
+0061b870	0045b364	through	over 1.0.0.26, votes 2/2
+0061e66c	0045cfa4	through	over 1.0.0.26, votes 3/3
+0061e674	0045cfac	through	over 1.0.0.26, votes 3/3
+0061e67c	0045cfb4	through	over 1.0.0.26, votes 5/5
+0061e694	0045cfcc	through	over 1.0.0.26, votes 3/3
+0061e6cc	0045d004	through	over 1.0.0.26, votes 3/3
+0061e708	0045d040	through	over 1.0.0.26, votes 3/3
+0061e710	0045d048	through	over 1.0.0.26, votes 3/3
+0061e718	0045d050	through	over 1.0.0.26, votes 5/5
+0061e730	0045d068	through	over 1.0.0.26, votes 3/3
+0061e768	0045d0a0	through	over 1.0.0.26, votes 3/3
+0061e7ac	0045d0e4	through	over 1.0.0.26, votes 2/2
+0061e7f0	0045d128	through	over 1.0.0.26, votes 4/4
+0061e804	0045d13c	through	over 1.0.0.26, votes 1/1
+0061e838	0045d150	through	over 1.0.0.26, votes 2/2
+0061e840	0045d158	through	over 1.0.0.26, votes 4/4
+0061e848	0045d160	through	over 1.0.0.26, votes 2/2
+0061e868	0045d180	through	over 1.0.0.26, votes 5/5
+0061e878	0045d190	through	over 1.0.0.26, votes 2/2
+0061e8d0	0045d220	through	over 1.0.0.26, votes 1/1
+0061e8d8	0045d1bc	through	over 1.0.0.26, votes 2/2
+0061e8e4	0045d1c8	through	over 1.0.0.26, votes 4/4
+0061e900	0045d1e4	through	over 1.0.0.26, votes 2/2
+0061e934	0045d288	through	over 1.0.0.26, votes 1/1
+0061e968	0045d228	through	over 1.0.0.26, votes 2/2
+0061e998	0045d258	through	over 1.0.0.26, votes 2/2
+0061e9a8	0045d288	through	over 1.0.0.26, votes 1/1
+0061e9e0	0045d288	data	votes 1/1
+0061e9f0	0045d298	through	over 1.0.0.26, votes 1/1
+0061ea90	0045d334	through	over 1.0.0.26, votes 3/3
+00641bb0	004634ac	through	over 1.0.0.26, votes 3/3
+006442e4	00464788	through	over 1.0.0.26, votes 3/3
+00647298	00463580	through	over 1.0.0.26, votes 2/2
+00647370	00463658	through	over 1.0.0.26, votes 2/2
+0064822c	00464734	through	over 1.0.0.26, votes 1/1
+00648260	00464518	through	over 1.0.0.26, votes 1/1
+00648290	00464518	through	over 1.0.0.26, votes 1/1
+00648294	0046451c	through	over 1.0.0.26, votes 1/1
+0064829c	00464524	through	over 1.0.0.26, votes 1/1
+006482a4	0046452c	hand	the one place with these four texts in a row
+006482bc	0046286c	through	over 1.0.0.26, votes 3/3
+006485bc	004677b8	hand	the one place with the same 1,024 bytes
+006489bc	00467bb8	hand	the one place with the same 1,024 bytes
+00648dbc	00467fb8	through	over 1.0.0.26, votes 1/1
+00648e3c	00462840	through	over 1.0.0.26, votes 1/1
+00648e68	00463274	hand	the same texts on both sides
+00648f30	004660c8	hand	the one place with these three in a row
+00648f34	004660cc	hand	the one place with these three in a row
+00648f3c	004660d4	hand	the one place with these three in a row
+00648f40	00464544	through	over 1.0.0.26, votes 4/4
+006492b8	00463570	through	over 1.0.0.26, votes 1/1
+006492bc	00463574	between	006492b8 and 006492c0
+006492c0	00463578	through	over 1.0.0.26, votes 1/1
+006492c4	0046357c	through	over 1.0.0.26, votes 1/1
+0064932c	00465f40	hand	a text in front of it as in 1.0.0.4
+006493c0	004632f4	through	over 1.0.0.26, votes 3/3
+0064940c	00463340	through	over 1.0.0.26, votes 1/1
+00649458	0046338c	through	over 1.0.0.26, votes 4/4
+00649ccc	004665b4	through	over 1.0.0.26, votes 1/1
+00649d08	00465ad4	through	over 1.0.0.26, votes 1/1
+00649f10	004627f8	through	over 1.0.0.26, votes 1/1
+00649f3c	00462824	through	over 1.0.0.26, votes 1/1
+0064a048	004628a8	through	over 1.0.0.26, votes 3/3
+0064a264	00462ac4	through	over 1.0.0.26, votes 8/8
+0064a480	00462ce0	through	over 1.0.0.26, votes 6/6
+0064a69c	00462efc	through	over 1.0.0.26, votes 2/2
+0064a8b8	00463118	through	over 1.0.0.26, votes 1/1
+0064a8d0	00463148	through	over 1.0.0.26, votes 2/2
+0064aa00	004665b0	through	over 1.0.0.26, votes 5/5
+0064ab60	004666a0	through	over 1.0.0.26, votes 1/1
+0064ac20	00466760	through	over 1.0.0.26, votes 1/1
+0064ac38	00466778	through	over 1.0.0.26, votes 1/1
+0064ac70	004667b0	through	over 1.0.0.26, votes 1/1
+0064acf8	00466838	through	over 1.0.0.26, votes 1/1
+0064ad20	00466860	through	over 1.0.0.26, votes 1/1
+0064ad58	00466898	through	over 1.0.0.26, votes 1/1
+0064adb0	004668f0	through	over 1.0.0.26, votes 1/1
+0064ae28	00466968	through	over 1.0.0.26, votes 1/1
+0064b018	00466b68	through	over 1.0.0.26, votes 1/1
+0064b050	00466ba0	through	over 1.0.0.26, votes 1/1
+0064b098	00466be8	through	over 1.0.0.26, votes 1/1
+0064b0e8	00466c38	through	over 1.0.0.26, votes 1/1
+0064b1f8	00466d48	through	over 1.0.0.26, votes 1/1
+0064b248	00466d98	through	over 1.0.0.26, votes 1/1
+0064bc9c	0046821c	through	over 1.0.0.26, votes 1/1
+0064bca0	00468034	through	over 1.0.0.26, votes 3/3
+0064bca4	004647b0	through	over 1.0.0.26, votes 8/8
+0064bca8	004647b4	through	over 1.0.0.26, votes 7/7
+0064bcac	004647b8	through	over 1.0.0.26, votes 2/2
+0064bcb0	004647bc	through	over 1.0.0.26, votes 2/2
+0064bcb4	004647c0	through	over 1.0.0.26, votes 2/2
+0064bcb8	004647c4	through	over 1.0.0.26, votes 3/3
+0064bcbc	004647c8	through	over 1.0.0.26, votes 1/1
+0064bcc0	004647cc	through	over 1.0.0.26, votes 1/1
+0064ccc0	004657cc	through	over 1.0.0.26, votes 2/2
+0064cdc0	004658cc	through	over 1.0.0.26, votes 2/2
+0064cec0	004659cc	through	over 1.0.0.26, votes 2/2
+0064cfc0	00465acc	through	over 1.0.0.26, votes 6/6
+0064cfc4	00465ad0	through	over 1.0.0.26, votes 24/24
+0064d574	00468038	through	over 1.0.0.26, votes 1/1
+0064d590	00468058	through	over 1.0.0.26, votes 1/1
+0064d668	00465ae0	through	over 1.0.0.26, votes 1/1
+0064d884	00465cfc	through	over 1.0.0.26, votes 1/1
+00652500	00468ed0	data	votes 3/3
+006544c4	0046b044	through	over 1.0.0.26, votes 64/64
+006544d4	0046ad44	through	over 1.0.0.26, votes 4/4
+006544e4	0046b040	through	over 1.0.0.26, votes 14/14
+006548f0	0046ad40	data	votes 6/6
+006568cc	0046b038	own	used by FUN_004b9b50
+006568d0	0046b03c	through	over 1.0.0.26, votes 5/5
+006568d8	0046b094	through	over 1.0.0.26, votes 4/4
+006569d8	0046b194	through	over 1.0.0.26, votes 2/2
+006569dc	0046b198	through	over 1.0.0.26, votes 57/57
+006569e0	0046b19c	through	over 1.0.0.26, votes 1/1
+006569e4	0046b1a0	through	over 1.0.0.26, votes 4/4
+00656afc	0046b3cc	data	votes 2/2
+00656b00	00469bc8	through	over 1.0.0.26, votes 1/1
+00656b08	0046b430	through	over 1.0.0.26, votes 6/6
+00656c98	0046b3d0	through	over 1.0.0.26, votes 3/3
+00656cec	0046b424	through	over 1.0.0.26, votes 6/6
+00656cf0	0046b428	through	over 1.0.0.26, votes 8/8
+00656cf8	0046b5c8	through	over 1.0.0.26, votes 5/5
+00656cfc	0046b5cc	through	over 1.0.0.26, votes 8/8
+00656d00	0046b5d0	through	over 1.0.0.26, votes 3/3
+00656d04	00469bd4	through	over 1.0.0.26, votes 2/2
+00656d14	004ab918	through	over 1.0.0.26, votes 2/2
+00656d2a	004abd68	through	over 1.0.0.26, votes 1/1
+00656d2c	004abd64	data	votes 2/2
+00656d44	00469bb0	through	over 1.0.0.26, votes 1/1
+00656d48	00469bb4	through	over 1.0.0.26, votes 1/1
+00656d4c	00469bb8	through	over 1.0.0.26, votes 1/1
+00656d50	00469bbc	through	over 1.0.0.26, votes 1/1
+00656d54	00469bc0	through	over 1.0.0.26, votes 4/4
+00656d58	00469bc4	through	over 1.0.0.26, votes 1/1
+00656d68	0046acf8	through	over 1.0.0.26, votes 35/35
+00656d80	0046ad10	through	over 1.0.0.26, votes 3/3
+00656d84	0046ad14	through	over 1.0.0.26, votes 33/33
+00656d90	0046ad20	through	over 1.0.0.26, votes 17/17
+00656da0	0046ad30	through	over 1.0.0.26, votes 2/2
+00656da4	0046ad34	through	over 1.0.0.26, votes 41/41
+00656da8	0046ad38	through	over 1.0.0.26, votes 4/4
+00656dac	0046ad3c	through	over 1.0.0.26, votes 2/2
+00656db0	0046ad40	through	over 1.0.0.26, votes 35/35
+00656db8	004abd54	through	over 1.0.0.26, votes 4/4
+00656dbc	004abd58	through	over 1.0.0.26, votes 31/31
+00656dce	004ab9a2	through	over 1.0.0.26, votes 1/1
+00656dec	004ab878	through	over 1.0.0.26, votes 3/3
+00656df8	0046b000	through	over 1.0.0.26, votes 12/12
+00656e00	0046b008	through	over 1.0.0.26, votes 11/11
+00656e04	0046b00c	through	over 1.0.0.26, votes 11/11
+00656e08	0046b010	through	over 1.0.0.26, votes 19/19
+00656e18	0046b020	through	over 1.0.0.26, votes 11/11
+00656e1c	0046b024	through	over 1.0.0.26, votes 4/4
+00656e20	0046b028	through	over 1.0.0.26, votes 9/9
+00656e24	0046b5dc	through	over 1.0.0.26, votes 10/10
+006724b4	00466584	compiled	4 functions
+00674088	00463130	compiled	1 functions
+00676e28	0048b5e0	through	over 1.0.0.26, votes 11/11
+0067f9dc	0046b2bc	compiled	1 functions
+00696e38	004ab5ec	through	over 1.0.0.26, votes 2/2
+00696e40	0046b078	through	over 1.0.0.26, votes 2/2
+00696e44	0046b07c	through	over 1.0.0.26, votes 2/2
+00696e48	0046b080	through	over 1.0.0.26, votes 6/6
+00696e4c	0046b084	through	over 1.0.0.26, votes 1/1
+00696e54	004ab830	through	over 1.0.0.26, votes 4/4
+00696e64	004ab840	through	over 1.0.0.26, votes 1/1
+00696e68	004ab844	through	over 1.0.0.26, votes 1/1
+00696e6c	004ab848	between	00696e68 and 00696e70
+00696e70	004ab84c	through	over 1.0.0.26, votes 1/1
+00696e74	0046b048	through	over 1.0.0.26, votes 1/1
+00696e78	0046b04c	through	over 1.0.0.26, votes 1/1
+00696e7c	0046b050	through	over 1.0.0.26, votes 1/1
+00696e84	0046b058	between	00696e7c and 00696e8c
+00696e88	0046b05c	between	00696e7c and 00696e8c
+00696e8c	0046b060	through	over 1.0.0.26, votes 1/1
+00696e90	0046b064	through	over 1.0.0.26, votes 35/35
+00696e94	0046b068	through	over 1.0.0.26, votes 17/17
+00696e98	0046b06c	own	read at its uses in FUN_004de260
+00696e9c	0046ad44	through	over 1.0.0.26, votes 3/5
+00696ea0	0046ad48	through	over 1.0.0.26, votes 2/2
+00696ec8	0046ad70	through	over 1.0.0.26, votes 3/3
+00696ed0	0046ad78	through	over 1.0.0.26, votes 4/4
+00696fd0	0046ae78	through	over 1.0.0.26, votes 5/5
+00696fe8	0046ae90	through	over 1.0.0.26, votes 3/3
+006970e8	0046af90	through	over 1.0.0.26, votes 2/2
+006970ec	0046af94	through	over 1.0.0.26, votes 2/2
+00697138	0046afe0	through	over 1.0.0.26, votes 8/8
+0069713c	0046afe4	through	over 1.0.0.26, votes 2/2
+00697140	0046afe8	through	over 1.0.0.26, votes 8/8
+00697144	0046afec	through	over 1.0.0.26, votes 6/6
+00697148	0046aff0	through	over 1.0.0.26, votes 6/6
+0069714c	0046aff4	through	over 1.0.0.26, votes 1/1
+00697150	0046aff8	through	over 1.0.0.26, votes 5/5
+00697154	0046affc	through	over 1.0.0.26, votes 6/6
+0069715c	0046b030	compiled	read at the operand that names it
+00697174	00469b7c	through	over 1.0.0.26, votes 5/5
+0069717c	00469b84	between	00697174 and 00697180
+00697180	00469b88	through	over 1.0.0.26, votes 6/6
+00697184	00469b8c	through	over 1.0.0.26, votes 10/10
+00697188	00469b90	through	over 1.0.0.26, votes 7/7
+0069718c	00469b94	through	over 1.0.0.26, votes 4/4
+00697190	00469b98	through	over 1.0.0.26, votes 2/2
+00697194	00469b9c	through	over 1.0.0.26, votes 10/10
+00697198	00469ba0	through	over 1.0.0.26, votes 1/1
+0069719c	00469ba4	through	over 1.0.0.26, votes 9/9
+006971a0	00469ba8	through	over 1.0.0.26, votes 5/5
+006971f4	004ab8a4	through	over 1.0.0.26, votes 21/21
+006971fa	004ab8aa	through	over 1.0.0.26, votes 2/2
+00697200	004abc78	through	over 1.0.0.26, votes 3/3
+0069723c	004abcb4	through	over 1.0.0.26, votes 4/4
+00697244	004abcbc	through	over 1.0.0.26, votes 1/1
+00697268	004abd1c	through	over 1.0.0.26, votes 2/2
+0069726c	004abd20	through	over 1.0.0.26, votes 4/4
+00697280	00469bdc	through	over 1.0.0.26, votes 1/1
+00697284	00469be0	through	over 1.0.0.26, votes 1/1
+00697288	00469be4	between	00697284 and 00697290
+0069728c	00469be8	between	00697284 and 00697290
+00697290	00469bec	through	over 1.0.0.26, votes 2/2
+006972a0	00469bfc	through	over 1.0.0.26, votes 2/2
+006972b0	00469c0c	through	over 1.0.0.26, votes 2/2
+006972cc	00469e2c	through	over 1.0.0.26, votes 3/3
+006972ec	00469e4c	through	over 1.0.0.26, votes 5/5
+00697b0c	0046acc0	through	over 1.0.0.26, votes 4/4
+00697b10	0046acc4	through	over 1.0.0.26, votes 7/7
+00697b14	0046acc8	through	over 1.0.0.26, votes 9/9
+00697b18	0046accc	through	over 1.0.0.26, votes 4/4
+00697b1c	0046acd0	through	over 1.0.0.26, votes 4/4
+00697b20	0046acd4	through	over 1.0.0.26, votes 4/4
+00697b24	0046acd8	through	over 1.0.0.26, votes 4/4
+00697b28	0046ace4	data	votes 1/1
+00697b2c	0046acdc	through	over 1.0.0.26, votes 6/6
+00697b30	0046ace0	data	votes 2/2
+00697b34	0046ace8	through	over 1.0.0.26, votes 3/3
+00697b38	0046acec	through	over 1.0.0.26, votes 3/3
+00697b54	004ab8d0	through	over 1.0.0.26, votes 4/4
+00697b58	004ab8d4	through	over 1.0.0.26, votes 3/3
+00697b5c	004ab8d8	through	over 1.0.0.26, votes 4/4
+00697b60	004ab8dc	through	over 1.0.0.26, votes 3/3
+00697b64	004ab8e0	through	over 1.0.0.26, votes 3/3
+00697b7c	004ab818	through	over 1.0.0.26, votes 1/1
+00697bb0	004ab904	through	over 1.0.0.26, votes 6/6
+00697bb4	004ab908	through	over 1.0.0.26, votes 41/41
+00697bb8	004ab90c	through	over 1.0.0.26, votes 2/2
+00697bcc	004ab92c	through	over 1.0.0.26, votes 7/7
+00697bd0	004ab930	through	over 1.0.0.26, votes 4/4
+00697bd4	004ab934	through	over 1.0.0.26, votes 4/4
+00697bd8	004ab938	through	over 1.0.0.26, votes 3/3
+00697bdc	004ab93c	through	over 1.0.0.26, votes 3/3
+00697be4	004ab944	through	over 1.0.0.26, votes 5/5
+00697be8	004ab948	through	over 1.0.0.26, votes 3/3
+00697bec	004ab94c	through	over 1.0.0.26, votes 7/7
+00697bf0	004ab950	through	over 1.0.0.26, votes 2/2
+00697bf4	004ab954	through	over 1.0.0.26, votes 21/21
+00697bf8	004ab958	through	over 1.0.0.26, votes 3/3
+00697bfc	004ab95c	through	over 1.0.0.26, votes 8/8
+00697c00	004ab960	through	over 1.0.0.26, votes 2/2
+00697c04	004ab964	through	over 1.0.0.26, votes 85/85
+00697c08	004ab968	through	over 1.0.0.26, votes 4/4
+00697c24	004ab858	through	over 1.0.0.26, votes 1/1
+00697f14	004ab864	through	over 1.0.0.26, votes 4/4
+00697f3a	004abcca	through	over 1.0.0.26, votes 7/7
+00697f3b	004abccb	through	over 1.0.0.26, votes 4/4
+00697f40	004abcd0	through	over 1.0.0.26, votes 3/3
+00697f44	004abcd4	through	over 1.0.0.26, votes 2/2
+00697f4c	004abcdc	between	00697f44 and 00697f50
+00697f50	004abce0	through	over 1.0.0.26, votes 5/5
+00697f9c	004ab5f0	through	over 1.0.0.26, votes 1/1
+006981d8	0046ad40	data	votes 1/1
+006989fc	004abd48	through	over 1.0.0.26, votes 1/1
+00698a14	004abd34	through	over 1.0.0.26, votes 2/2
+006bfd2c	0046b5c4	compiled	2 functions
+006bfd40	004ab830	compiled	2 functions
+006c0050	004ab8f4	compiled	11 functions
+006c0058	004ab8fc	compiled	2 functions
+006c0110	004abd64	compiled	2 functions
+006c0170	00469c0c	compiled	1 functions
+006c03d0	00469e6c	compiled	1 functions
+006c05ec	0046a088	compiled	1 functions
+006c1008	0046aaa4	compiled	1 functions
+006c1244	0046ace0	compiled	3 functions
+006c1248	0046ace4	compiled	4 functions
+006c132c	004ab96c	compiled	2 functions
+006c1330	004ab970	compiled	1 functions
+006c1334	004ab974	compiled	1 functions
+006c133c	004ab97c	compiled	34 functions
+006c1340	004ab980	compiled	30 functions
+006faaf8	0046ad40	data	votes 7/7
+006fab38	0046b040	data	votes 2/2
+006fab3c	0046b044	data	votes 9/9
+006ffbcc	0046ad40	data	votes 1/1
+006ffc04	0046ad3c	through	over 1.0.0.26, votes 2/2
+006ffc08	0046ad40	through	over 1.0.0.26, votes 4/4
+0070193e	004ac44c	through	over 1.0.0.26, votes 142/142
+v10_00401000	00401000	own	the same place in both builds
+v10_004010c0	004010c0	own	the same place in both builds
+v10_00401310	00401360	own	the same place in both builds
+v10_004013d0	00401440	own	the same place in both builds
+v10_00401440	004014b0	own	the same place in both builds
+v10_004014d0	00401690	own	the same place in both builds
+v10_00401500	004016c0	own	the same place in both builds
+v10_004015e0	004017a0	own	the same place in both builds
+v10_00401930	00401b00	own	the same place in both builds
+v10_00401f20	004020c0	own	the same place in both builds
+v10_0040a5a0	0040a420	own	the same place in both builds
+v10_0043d69e	00445efe	own	the same place in both builds
+v10_0043d6a9	00445f09	own	the same place in both builds
+v10_0043d6f0	00445f50	own	the same place in both builds
+v10_0043d777	00445fd7	own	the same place in both builds
+v10_0043d7c2	00446022	own	the same place in both builds
+v10_0043d7e3	00446043	own	the same place in both builds
+v10_0043d870	004460d0	own	the same place in both builds
+v10_0043d91e	0044617e	own	the same place in both builds
+v10_0043d94a	004461aa	own	the same place in both builds
+v10_0043d97b	004461db	own	the same place in both builds
+v10_0043d9c9	00446229	own	the same place in both builds
+v10_0043da00	00446260	own	the same place in both builds
+v10_0043da45	004462a5	own	the same place in both builds
+v10_0043da8e	004462ee	own	the same place in both builds
+v10_0043daa5	00446305	own	the same place in both builds
+v10_0043dae0	00446340	own	the same place in both builds
+v10_0043dafc	0044635c	own	the same place in both builds
+v10_0043db21	00446381	own	the same place in both builds
+v10_0043db46	004463a6	own	the same place in both builds
+v10_0043db62	004463c2	own	the same place in both builds
+v10_0043db99	004463f9	own	the same place in both builds
+v10_0043dbd0	00446430	own	the same place in both builds
+v10_0043dbec	0044644c	own	the same place in both builds
+v10_0043dc1a	0044647a	own	the same place in both builds
+v10_0043dc48	004464a8	own	the same place in both builds
+v10_0043dc64	004464c4	own	the same place in both builds
+v10_0043dc89	004464e9	own	the same place in both builds
+v10_0043dcae	0044650e	own	the same place in both builds
+v10_0043dcca	0044652a	own	the same place in both builds
+v10_0043dcef	0044654f	own	the same place in both builds
+v10_0043dd14	00446574	own	the same place in both builds
+v10_0043dd30	00446590	own	the same place in both builds
+v10_0043dd57	004465b7	own	the same place in both builds
+v10_0043dd73	004465d3	own	the same place in both builds
+v10_0043dd97	004465f7	own	the same place in both builds
+v10_0043ddbb	0044661b	own	the same place in both builds
+v10_0043dddf	0044663f	own	the same place in both builds
+v10_0043de03	00446663	own	the same place in both builds
+v10_0043de27	00446687	own	the same place in both builds
+v10_0043de4b	004466ab	own	the same place in both builds
+v10_0043de90	004466f0	own	the same place in both builds
+v10_0043dec0	00446720	own	the same place in both builds
+v10_0043def0	00446750	own	the same place in both builds
+v10_0043df20	00446780	own	the same place in both builds
+v10_0043df50	004467b0	own	the same place in both builds
+v10_0043df80	004467e0	own	the same place in both builds
+v10_0043dfb0	00446810	own	the same place in both builds
+v10_0043dfe0	00446840	own	the same place in both builds
+v10_0043e000	00446860	own	the same place in both builds
+v10_0043e040	004468a0	own	the same place in both builds
+v10_0043e070	004468d0	own	the same place in both builds
+v10_0043e0b0	00446910	own	the same place in both builds
+v10_0043e0f0	00446950	own	the same place in both builds
+v10_0043e120	00446980	own	the same place in both builds
+v10_0043e150	004469b0	own	the same place in both builds
+v10_0043e15a	004469ba	own	the same place in both builds
+v10_0043e164	004469c4	own	the same place in both builds
+v10_0043e16e	004469ce	own	the same place in both builds
+v10_0043e178	004469d8	own	the same place in both builds
+v10_0043e182	004469e2	own	the same place in both builds
+v10_0043e18c	004469ec	own	the same place in both builds
+v10_0043e196	004469f6	own	the same place in both builds
+v10_0043e1a0	00446a00	own	the same place in both builds
+v10_0043e1aa	00446a0a	own	the same place in both builds
+v10_0043e1b4	00446a14	own	the same place in both builds
+v10_0043e1be	00446a1e	own	the same place in both builds
+v10_0043e1c8	00446a28	own	the same place in both builds
+v10_0043e1d2	00446a32	own	the same place in both builds
+v10_0043e1dc	00446a3c	own	the same place in both builds
+v10_0043e1e6	00446a46	own	the same place in both builds
+v10_0043e1f0	00446a50	own	the same place in both builds
+v10_0043e1fa	00446a5a	own	the same place in both builds
+v10_0043e204	00446a64	own	the same place in both builds
+v10_0043e20e	00446a6e	own	the same place in both builds
+v10_0043e218	00446a78	own	the same place in both builds
+v10_0043e222	00446a82	own	the same place in both builds
+v10_0043e22c	00446a8c	own	the same place in both builds
+v10_0043e2be	00446b1e	own	the same place in both builds
+v10_0043e335	00446b95	own	the same place in both builds
+v10_0043e396	00446bf6	own	the same place in both builds
+v10_0043e3e0	00446c40	own	the same place in both builds
+v10_0043e432	00446c92	own	the same place in both builds
+v10_0043e47e	00446cde	own	the same place in both builds
+v10_0043e4c7	00446d27	own	the same place in both builds
+v10_0043e51d	00446d7d	own	the same place in both builds
+v10_0043e58d	00446ded	own	the same place in both builds
+v10_0043e657	00446eb7	own	the same place in both builds
+v10_0043e678	00446ed8	own	the same place in both builds
+v10_0043e6dc	00446f3c	own	the same place in both builds
+v10_0043e72a	00446f8a	own	the same place in both builds
+v10_0043e77c	00446fdc	own	the same place in both builds
+v10_0043e7bb	0044701b	own	the same place in both builds
+v10_0043e806	00447066	own	the same place in both builds
+v10_0043e839	00447099	own	the same place in both builds
+v10_0043e890	004470f0	own	the same place in both builds
+v10_0043e8d6	00447136	own	the same place in both builds
+v10_0043e90d	0044716d	own	the same place in both builds
+v10_0043e95d	004471bd	own	the same place in both builds
+v10_0043e9de	0044723e	own	the same place in both builds
+v10_0043ea07	00447267	own	the same place in both builds
+v10_0043ea21	00447281	own	the same place in both builds
+v10_0043eaac	0044730c	own	the same place in both builds
+v10_0043eb7c	004473dc	own	the same place in both builds
+v10_0043ebf7	00447457	own	the same place in both builds
+v10_0043ec32	00447492	own	the same place in both builds
+v10_0043ed50	004475b0	own	the same place in both builds
+v10_0043ee6b	004476cb	own	the same place in both builds
+v10_0043eedf	0044773f	own	the same place in both builds
+v10_0043ef1d	0044777d	own	the same place in both builds
+v10_0043f062	004478c2	own	the same place in both builds
+v10_0043f0c7	00447927	own	the same place in both builds
+v10_0043f1d4	00447a34	own	the same place in both builds
+v10_0043f3b6	00447c16	own	the same place in both builds
+v10_0043f3f6	00447c56	own	the same place in both builds
+v10_0043f4b7	00447d17	own	the same place in both builds
+v10_0043f4e6	00447d46	own	the same place in both builds
+v10_0043f53e	00447d9e	own	the same place in both builds
+v10_0043f596	00447df6	own	the same place in both builds
+v10_0043f5bf	00447e1f	own	the same place in both builds
+v10_0043f6d7	00447f37	own	the same place in both builds
+v10_0043f764	00447fc4	own	the same place in both builds
+v10_0043f7a4	00448004	own	the same place in both builds
+v10_0043f818	00448078	own	the same place in both builds
+v10_0043f885	004480e5	own	the same place in both builds
+v10_0043f8fe	0044815e	own	the same place in both builds
+v10_0043f96c	004481cc	own	the same place in both builds
+v10_0043fa2e	0044828e	own	the same place in both builds
+v10_0043faf0	00448350	own	the same place in both builds
+v10_0043fb36	00448396	own	the same place in both builds
+v10_0043fb7c	004483dc	own	the same place in both builds
+v10_0043fbc2	00448422	own	the same place in both builds
+v10_0043fbde	0044843e	own	the same place in both builds
+v10_0043fbfa	0044845a	own	the same place in both builds
+v10_0043fc16	00448476	own	the same place in both builds
+v10_0043fc25	00448485	own	the same place in both builds
+v10_0043fc4f	004484af	own	the same place in both builds
+v10_0043fc7e	004484de	own	the same place in both builds
+v10_0043fce1	00448541	own	the same place in both builds
+v10_0043fd16	00448576	own	the same place in both builds
+v10_0043fd3f	0044859f	own	the same place in both builds
+v10_0043fd6e	004485ce	own	the same place in both builds
+v10_0043fdd1	00448631	own	the same place in both builds
+v10_0043fe2d	0044868d	own	the same place in both builds
+v10_0043fe86	004486e6	own	the same place in both builds
+v10_0043fee1	00448741	own	the same place in both builds
+v10_0043ff72	004487d2	own	the same place in both builds
+v10_0043ffd4	00448834	own	the same place in both builds
+v10_0044003c	0044889c	own	the same place in both builds
+v10_004400b0	00448910	own	the same place in both builds
+v10_00440124	00448984	own	the same place in both builds
+v10_004401c0	00448a20	own	the same place in both builds
+v10_004402d8	00448b38	own	the same place in both builds
+v10_00440327	00448b87	own	the same place in both builds
+v10_00440349	00448ba9	own	the same place in both builds
+v10_00440412	00448c72	own	the same place in both builds
+v10_004404d0	00448d30	own	the same place in both builds
+v10_004404f0	00448d50	own	the same place in both builds
+v10_00440510	00448da0	own	the same place in both builds
+v10_00440520	00448d70	own	the same place in both builds
+v10_00440540	00448db0	own	the same place in both builds
+v10_00440560	00448dd0	own	the same place in both builds
+v10_00440580	00448d90	own	the same place in both builds
+v10_00440590	00448df0	own	the same place in both builds
+v10_004405b0	00448e10	own	the same place in both builds
+v10_004405d0	00448e30	own	the same place in both builds
+v10_00440610	00448e70	own	the same place in both builds
+v10_00440630	00448e90	own	the same place in both builds
+v10_00440650	00448eb0	own	the same place in both builds
+v10_00440670	00448ed0	own	the same place in both builds
+v10_004406b0	00448f10	own	the same place in both builds
+v10_004406d0	00448f30	own	the same place in both builds
+v10_00440700	00448f60	own	the same place in both builds
+v10_00440710	00448f70	own	the same place in both builds
+v10_00440740	00448fa0	own	the same place in both builds
+v10_00440780	00448fe0	own	the same place in both builds
+v10_004407b0	00449010	own	the same place in both builds
+v10_004407c0	00449020	own	the same place in both builds
+v10_004407e0	00449040	own	the same place in both builds
+v10_004407ea	0044904a	own	the same place in both builds
+v10_004407f4	00449054	own	the same place in both builds
+v10_004407fe	0044905e	own	the same place in both builds
+v10_00440808	00449068	own	the same place in both builds
+v10_00440812	00449072	own	the same place in both builds
+v10_0044081c	0044907c	own	the same place in both builds
+v10_00440826	00449086	own	the same place in both builds
+v10_00440830	00449090	own	the same place in both builds
+v10_0044083a	0044909a	own	the same place in both builds
+v10_00440844	004490a4	own	the same place in both builds
+v10_004408ce	0044912e	own	the same place in both builds
+v10_004408d8	00449138	own	the same place in both builds
+v10_004408e2	00449142	own	the same place in both builds
+v10_004408e9	00449149	own	the same place in both builds
+v10_004408f0	00449150	own	the same place in both builds
+v10_004408f7	00449157	own	the same place in both builds
+v10_004408fe	0044915e	own	the same place in both builds
+v10_00440905	00449165	own	the same place in both builds
+v10_0044090c	0044916c	own	the same place in both builds
+v10_00442726	0044af85	own	the same place in both builds
+v10_0044458f	0044cdec	own	the same place in both builds
+v10_00444b8b	0044d3e7	own	the same place in both builds
+v10_00444e44	0044d6a0	own	the same place in both builds
+v10_00444e95	0044d6f1	own	the same place in both builds
+v10_004452cc	0044dfeb	own	the same place in both builds
+v10_00445530	0044e030	own	the same place in both builds
+v10_00445620	0044e120	own	the same place in both builds
+v10_004456e0	0044e1e0	own	the same place in both builds
+v10_004457a0	0044e2a0	own	the same place in both builds
+v10_004457e0	0044e2e0	own	the same place in both builds
+v10_00445810	0044e310	own	the same place in both builds
+v10_00445b45	0044da3f	own	the same place in both builds
+v10_00445c10	0044e650	own	the same place in both builds
+v10_00445cc0	0044e700	own	the same place in both builds
+v10_00445ff5	0044ea35	own	the same place in both builds
+v10_00446046	0044ea86	own	the same place in both builds
+v10_004460cf	0044eb0f	own	the same place in both builds
+v10_004512e4	0045b590	own	the same place in both builds
+v10_004512e8	0045b594	own	the same place in both builds
+v10_004512ec	0045b598	own	the same place in both builds
+v10_004512f0	0045b59c	own	the same place in both builds
+v10_004512f4	0045b5a0	own	the same place in both builds
+v10_004512f8	0045b5a4	own	the same place in both builds
+v10_004512fc	0045b5a8	own	the same place in both builds
+v10_00451310	0045b5c0	own	the same place in both builds
+v10_00451320	0045b5d0	own	the same place in both builds
+v10_00451330	0045b5e0	own	the same place in both builds
+v10_00451340	0045b5f0	own	the same place in both builds
+v10_00451350	0045b600	own	the same place in both builds
+v10_00451360	0045b610	own	the same place in both builds
+v10_00451370	0045b620	own	the same place in both builds
+v10_00451380	0045b630	own	the same place in both builds
+v10_00451390	0045b640	own	the same place in both builds
+v10_004513a0	0045b650	own	the same place in both builds
+v10_004513b0	0045b660	own	the same place in both builds
+v10_004513c0	0045b670	own	the same place in both builds
+v10_004513d0	0045b680	own	the same place in both builds
+v10_004513e0	0045b690	own	the same place in both builds
+v10_004513f0	0045b6a0	own	the same place in both builds
+v10_00451400	0045b6b0	own	the same place in both builds
+v10_00451410	0045b6c0	own	the same place in both builds
+v10_00451420	0045b6d0	own	the same place in both builds
+v10_00451430	0045b6e0	own	the same place in both builds
+v10_00451440	0045b6f0	own	the same place in both builds
+v10_00451450	0045b700	own	the same place in both builds
+v10_00451460	0045b710	own	the same place in both builds
+v10_00451470	0045b720	own	the same place in both builds
+v10_00451490	0045b740	own	the same place in both builds
+v10_004514a0	0045b750	own	the same place in both builds
+v10_004514b0	0045b760	own	the same place in both builds
+v10_004514c0	0045b770	own	the same place in both builds
+v10_004514d0	0045b780	own	the same place in both builds
+v10_004514e0	0045b790	own	the same place in both builds
+v10_004514f0	0045b7a0	own	the same place in both builds
+v10_00451500	0045b7b0	own	the same place in both builds
+v10_00451510	0045b7c0	own	the same place in both builds
+v10_00451520	0045b7d0	own	the same place in both builds
+v10_00451530	0045b7e0	own	the same place in both builds
+v10_00458660	004626d0	own	the same place in both builds
+v10_00458664	004626d4	own	the same place in both builds
+v10_00458668	004626d8	own	the same place in both builds
+v10_0045d7b0	004682c4	own	the same place in both builds
+v10_0045dcf0	00468808	own	the same place in both builds
+v10_0045dcf4	0046880c	own	the same place in both builds
+v10_0045dcf8	00468810	own	the same place in both builds
+v10_0045e3a0	00468ec0	own	the same place in both builds
+v10_0045eef0	00469b38	own	the same place in both builds
+v10_0045eef4	00469b3c	own	the same place in both builds
+v10_0045eef8	00469b44	own	the same place in both builds
+v10_0045ef00	00469b4c	own	the same place in both builds
+v10_0045ef04	00469b50	own	the same place in both builds
+v10_0045ef08	00469b54	own	the same place in both builds
+v10_0045ef0c	00469b58	own	the same place in both builds
+v10_0045ef14	00469b68	own	the same place in both builds
+v26_004c0d60	00401440	later	paired, certain
+v26_004c42e0	0041b600	later	paired, certain
+v26_004c4690	0041b9b0	own	by its place in its object
+v26_004c4950	0041bc70	own	by its place in its object
+v26_004c4db0	0040a790	later	paired, certain
+v26_004c9970	004313d0	later	paired, certain
+v26_004c99d0	00431430	later	paired, certain
+v26_004c9b10	004314a0	later	paired, certain
+v26_004c9c10	00431500	later	paired, certain
+v26_004c9de0	00431520	later	paired, certain
+v26_004c9e00	00431540	later	paired, certain
+v26_004c9f00	00431640	later	paired, certain
+v26_004ca1e0	00431710	later	paired, certain
+v26_004ca270	004317a0	later	paired, certain
+v26_004ca3f0	00431890	later	paired, certain
+v26_004ca580	00431950	later	paired, certain
+v26_004ca700	00431a20	later	paired, certain
+v26_004ca9e0	00431ab0	later	paired, certain
+v26_004cab00	00431bd0	later	paired, certain
+v26_004cb0a0	00431c90	later	paired, certain
+v26_004cb1d0	00431dc0	later	paired, certain
+v26_004cb610	00431ee0	later	paired, certain
+v26_004cb6e0	00431f50	later	paired, certain
+v26_004cba70	00432180	later	paired, certain
+v26_004cc500	004323b0	later	paired, certain
+v26_004cc550	004323d0	later	paired, certain
+v26_004cc5f0	00432470	later	paired, certain
+v26_004cc650	004324d0	later	paired, certain
+v26_004cc750	004325d0	later	paired, certain
+v26_004ccb40	004327f0	later	paired, certain
+v26_004cd6b0	00411c60	later	paired, certain
+v26_004cdb20	004120d0	later	paired, uncertain
+v26_004cdb40	004120f0	later	paired, certain
+v26_004cdc10	00412160	later	paired, uncertain
+v26_004cdc60	004121b0	later	paired, uncertain
+v26_004cdd00	00412160	compiled	read at the 1 operands that name it
+v26_004cde00	00412200	later	paired, certain
+v26_004cdf30	00412250	later	paired, certain
+v26_004cdfa0	00412270	later	paired, certain
+v26_004d06d0	0040acf0	later	paired, certain
+v26_004d0710	0040ad20	later	paired, certain
+v26_004d0a40	0040af90	later	paired, certain
+v26_004d0f50	0040b230	later	paired, certain
+v26_004d1020	0040b300	later	paired, certain
+v26_004d1290	0040b500	later	paired, certain
+v26_004d1550	0040b7c0	later	paired, certain
+v26_004d1570	0040b7e0	later	paired, certain
+v26_004d15f0	0040b860	later	paired, certain
+v26_004d1630	0040b8a0	later	paired, certain
+v26_004d1700	0040b960	later	paired, likely
+v26_004d1740	0040b9a0	later	paired, certain
+v26_004d1770	0040b9d0	later	paired, certain
+v26_004d17c0	0040ba20	later	paired, certain
+v26_004d1af0	0040bd50	later	paired, certain
+v26_004d3d60	00402480	later	paired, certain
+v26_004d3f50	004025f0	later	paired, certain
+v26_004d4100	00402650	later	by hand (its code and its place)
+v26_004d5690	004039e0	later	paired, certain
+v26_004d6570	004048c0	later	paired, certain
+v26_004d69b0	00404c30	later	paired, certain
+v26_004db040	00439f30	later	paired, certain
+v26_004db210	0043a100	later	paired, certain
+v26_004db760	0043a5f0	later	paired, certain
+v26_004db8b0	0043a740	later	paired, certain
+v26_004dbe50	0043ac40	later	paired, likely
+v26_004dbfa0	0043ad90	later	paired, certain
+v26_004dc470	0043b200	later	paired, certain
+v26_004dc790	0043b2f0	later	paired, certain
+v26_004de370	0043ccf0	later	paired, certain
+v26_004df850	0040cf80	later	paired, certain
+v26_004e5840	00415490	later	paired, certain
+v26_004e5c10	00415860	later	paired, certain
+v26_004e5d70	004159c0	later	paired, certain
+v26_004e5f90	00415be0	later	paired, certain
+v26_004e6190	00415de0	later	paired, certain
+v26_004e62b0	00415f00	later	paired, certain
+v26_004e8610	00412680	later	paired, certain
+v26_004e86f0	00412710	later	paired, certain
+v26_004e8b40	00417e20	later	paired, uncertain
+v26_004ebda0	00406730	later	paired, certain
+v26_004ebdc0	00406750	later	paired, certain
+v26_004ebe60	004067f0	later	paired, certain
+v26_004ee640	0041cb20	later	paired, certain
+v26_004f0210	0041e6d0	later	paired, certain
+v26_004f02d0	0041e790	later	paired, certain
+v26_004f0390	0041e850	later	paired, certain
+v26_004f0460	0041e920	later	paired, certain
+v26_004f05b0	0041ea70	later	paired, certain
+v26_004f0620	0041eae0	later	paired, certain
+v26_004f0670	0041eb30	later	paired, certain
+v26_004f06b0	0041eb70	later	paired, certain
+v26_004f1d20	00420180	later	paired, certain
+v26_004f1d50	004201a0	later	paired, certain
+v26_004f1f70	004203c0	later	paired, certain
+v26_004f3bb0	00432a10	later	paired, certain
+v26_004f3c20	00432a80	later	paired, certain
+v26_004f3ec0	00432b30	later	paired, certain
+v26_004f3f80	00432b90	later	paired, certain
+v26_004f4050	00432c30	later	paired, certain
+v26_004f4100	00432c50	later	paired, certain
+v26_004f4910	00433460	later	paired, certain
+v26_004f4990	004334e0	later	paired, certain
+v26_004f4e50	004193c0	compiled	read at the 34 operands that name it
+v26_004f4ee0	004382a0	later	paired, likely
+v26_004f9250	004416a0	later	paired, certain
+v26_004fa680	00419a80	later	paired, certain
+v26_004faa20	00419d30	later	paired, certain
+v26_004fc790	00431310	later	paired, certain
+v26_004fecc0	0042b800	later	paired, certain
+v26_004fed80	0042b8c0	later	paired, certain
+v26_004fee20	0042b960	later	paired, certain
+v26_004fef70	0042bab0	later	paired, certain
+v26_004ff010	0042bb50	later	paired, certain
+v26_004ff130	0042bc60	later	paired, certain
+v26_00500490	00444fb0	later	paired, certain
+v26_005004e0	00445000	later	paired, certain
+v26_005005b0	00445010	later	paired, likely
+v26_00500630	00445020	later	paired, likely
+v26_00500650	00445040	later	paired, certain
+v26_00500670	00445060	later	paired, certain
+v26_005006a0	00445090	later	paired, certain
+v26_00500790	004450c0	later	paired, likely
+v26_005026e0	00402d10	later	paired, certain
+v26_0050b660	004262c0	later	paired, likely
+v26_0050b760	004263c0	later	paired, likely
+v26_0050b7e0	00426440	later	paired, certain
+v26_0050b8b0	00426510	later	paired, certain
+v26_0050c300	00426d80	later	paired, certain
+v26_0050f1b0	00429ae0	later	paired, certain
+v26_00512930	004359f0	later	paired, certain
+v26_00512f20	00435fe0	later	paired, certain
+v26_00512f30	00435ff0	later	paired, certain
+v26_00514110	00437280	later	paired, certain
+v26_00514170	004372e0	later	paired, certain
+v26_005144e0	00437650	later	paired, certain
+v26_00514530	004376a0	later	paired, certain
+v26_00514590	00437700	later	paired, certain
+v26_00514940	00437ab0	later	paired, certain
+v26_00514ce0	00437e50	later	paired, certain
+v26_005151e0	00438350	later	paired, certain
+v26_00517bb0	00442630	later	paired, certain
+v26_0051a150	00440510	later	paired, certain
+v26_0051a260	004405e0	own	its object's layout leads there and it matches
+v26_0051a270	004405f0	later	paired, certain
+v26_0051a3a0	00440720	later	paired, certain
+v26_0051a3f0	00440770	later	paired, certain
+v26_0051a5a0	00440870	later	paired, certain
+v26_0051a640	004203e0	compiled	read at the 1 operands that name it
+v26_0051a830	00440920	later	paired, certain
+v26_0051a910	00440950	later	paired, certain
+v26_0051a970	00440950	compiled	read at the 4 operands that name it
+v26_0051e500	00418220	later	paired, certain
+v26_0051f1b0	004188d0	later	paired, certain
+v26_0051f680	00418940	later	paired, certain
+v26_0051f760	00418a20	later	paired, certain
+v26_00522990	0043e820	later	paired, certain
+v26_00522cd0	0043eaa0	later	paired, certain
+v26_00523020	0043edf0	compiled	called at the same places
+v26_00523410	0043ee30	later	paired, certain
+v26_00536d50	004427a0	later	paired, certain
+v26_00536dd0	004420b0	own	its object's layout leads there and it matches
+v26_00536e10	00442840	later	paired, certain
+v26_00539b50	00445a80	later	paired, certain
+v26_00539d00	00445b80	later	paired, uncertain
+v26_005e683a	0044bb97	compiled	read at the 1 operands that name it
+v26_00601110	0044af85	later	paired, certain
+v26_00604781	0044c052	later	paired, likely
+v26_0060493d	0044bc22	later	paired, certain
+v26_00604b0c	0044bcd9	later	paired, certain
+v26_00607af1	0044cdec	later	paired, certain
+v26_0060806d	0044d5af	later	paired, certain
+v26_00608170	0044d7c0	later	paired, certain
+v26_00609252	0044db0a	compiled	read at the 1 operands that name it
+v26_00609420	0044dc0c	compiled	read at the 1 operands that name it
+v26_00609596	0044d68c	later	paired, certain
+v26_00609684	0044dc83	later	paired, certain
+v26_006099f8	0044d7e7	later	paired, certain
+v26_0063f6d8	004596d4	later	votes 2/2
+v26_006402f0	0045af74	later	votes 2/2
+v26_00640304	0045af88	later	votes 2/2
+v26_00641954	0045b2d0	later	votes 3/3
+v26_006451c0	0045d1c8	later	votes 4/4
+v26_0066d73c	00464788	later	votes 3/3
+v26_00671ad0	004665f0	later	votes 1/1
+v26_00671ad4	004665f4	hand	behind v26_00671ad0
+v26_00671ad8	004665f8	hand	behind v26_00671ad0
+v26_006724b4	00466584	later	votes 4/4
+v26_00674088	00463130	later	votes 1/1
+v26_0067c260	00468ed0	later	votes 3/3
+v26_0067e230	0046ad44	later	votes 4/4
+v26_0067f894	0046b2a4	later	votes 2/2
+v26_0067f898	0046b2a8	compiled	read at the operand that names it
+v26_0067f8a0	0046b2b0	later	votes 2/2
+v26_0067f8a4	0046b2b4	compiled	read at the operand that names it
+v26_0067f8a8	0046b2b8	compiled	read at the operand that names it
+v26_0067f9dc	0046b2bc	later	votes 1/1
+v26_006bfd2c	0046b5c4	later	votes 4/4
+v26_006bfd40	004ab830	later	votes 4/4
+v26_006bfd5c	004ab84c	later	votes 1/1
+v26_006bfd80	0046b068	later	votes 17/17
+v26_006c0050	004ab8f4	later	votes 11/11
+v26_006c0058	004ab8fc	later	votes 2/2
+v26_006c0110	004abd64	later	votes 2/2
+v26_006c0114	004abd68	later	votes 1/1
+v26_006c013c	004abd34	later	votes 2/2
+v26_006c0170	00469c0c	later	votes 2/2
+v26_006c05ec	0046a088	later	votes 1/1
+v26_006c1008	0046aaa4	later	votes 1/1
+v26_006c1244	0046ace0	later	votes 3/3
+v26_006c1248	0046ace4	later	votes 4/4
+v26_006c132c	004ab96c	later	votes 4/4
+v26_006c1330	004ab970	later	votes 3/3
+v26_006c1334	004ab974	later	votes 3/3
+v26_006c133c	004ab97c	later	votes 36/36
+v26_006c1340	004ab980	later	votes 32/32
+v10_00451300	0045b5b0	hand	in front of the messages that name it
+v10_00451480	0045b730	hand	in front of the messages that name it
+v10_004a0418	004abcc0	hand	behind gJ_00697244, as in the first build
+004ca1f0	00404500	hand	the jump to timeGetTime between its neighbors
+00649aa8	00468220	hand	the table whose texts are Col2Width .. WindowX
+00649ab8	00468230	hand	the table whose texts are Col2Width .. WindowX
+00649ac8	00468240	hand	the table whose texts are Col2Width .. WindowX
+00649ad8	00468250	hand	the table whose texts are Col2Width .. WindowX
+00649ae8	00468260	hand	the table whose texts are Col2Width .. WindowX
+00649af8	00468270	hand	the table whose texts are Col2Width .. WindowX
+006971b8	004abd94	hand	by the compiler's order of the object's variables
+006971bc	004abd98	hand	by the compiler's order of the object's variables
+006971c0	004abd9c	hand	by the compiler's order of the object's variables
+006971c4	004abda0	hand	by the compiler's order of the object's variables
+006971c8	004abda4	hand	by the compiler's order of the object's variables
+006971cc	004abda8	hand	by the compiler's order of the object's variables
+v26_004cdcb0	004121b0	hand	its code is v26_004cdc60's (folded): the calls in v26_00536e10
+005224c0	004433f0	hand	the last function of its object that is left
+v26_004f1f90	004203e0	hand	the last of its object, behind v26_004f1f70
+0069730c	0046a2a4	hand	behind v26_006c05ec in its object's .bss (no code refers to it)
+v26_006c03d0	00469e6c	hand	the first of the two tables behind 006972ec
+v26_006755d0	004680fc	hand	the first table of v26_00515e10 in its .data
+v26_006755e8	00468114	hand	the table behind v26_006755d0
+v26_006756e8	00468214	hand	the table behind v26_006755e8
+00500740	004369f0	hand	slot 1 of the table 0061a700

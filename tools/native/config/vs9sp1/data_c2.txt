@@ -1,0 +1,3 @@
+# Parts of c2.dll's .text that are data
+51031000 510565b0   # import address table, strings, tables, handlers
+51243998 512464bc   # exception tables, import descriptors and names, exports

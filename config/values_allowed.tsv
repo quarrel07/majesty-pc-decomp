@@ -1,0 +1,88 @@
+# file	name	reason  (values that may stand in src/ or in its objects, and why; tools/valuecheck.py)
+library	npos	a constant of the runtime library's and Rogue Wave's own headers, not of src/
+library	@std@@	a constant of the compiler's own standard library headers
+library	@ATL@@	a constant of the compiler's own ATL headers
+library	__bad_alloc_Message	a variable of the compiler's own <new>, not of src/
+library	?generic@CArchiveException@@2HB	a constant of MFC's own <afx.h>
+library	?generic@CFileException@@2HB	a constant of MFC's own <afx.h>
+library	__pIncludeInitManaged	a variable of ATL's own headers
+library	?clash@Define_the_symbol__ATL_MIXED@@3UThank_you@1@A	a variable of ATL's own headers
+library	?CLSID_WinFormsControl@@3U_GUID@@B	an identifier of MFC's own headers
+library	_IID_IAMFilterGraphCallback	an identifier of the Windows SDK's <strmif.h>
+library	_LIBID_ATLLib	an identifier of ATL's own headers
+library	_CLSID_Registrar	an identifier of ATL's own headers
+library	_IID_IRegistrar	an identifier of ATL's own headers
+library	_IID_IAxWinHostWindow	an identifier of ATL's own headers
+library	_IID_IAxWinAmbientDispatch	an identifier of ATL's own headers
+library	_IID_IInternalConnection	an identifier of ATL's own headers
+library	_IID_IDocHostUIHandlerDispatch	an identifier of ATL's own headers
+library	_IID_IAxWinHostWindowLic	an identifier of ATL's own headers
+library	_IID_IAxWinAmbientDispatchEx	an identifier of ATL's own headers
+library	_szStringVal	a text of ATL's own <atlbase.h> (the registrar's words)
+library	_multiszStringVal	a text of ATL's own <atlbase.h> (the registrar's words)
+library	_szDwordVal	a text of ATL's own <atlbase.h> (the registrar's words)
+library	_szBinaryVal	a text of ATL's own <atlbase.h> (the registrar's words)
+library	_szValToken	a text of ATL's own <atlbase.h> (the registrar's words)
+library	_szForceRemove	a text of ATL's own <atlbase.h> (the registrar's words)
+library	_szNoRemove	a text of ATL's own <atlbase.h> (the registrar's words)
+library	_szDelete	a text of ATL's own <atlbase.h> (the registrar's words)
+src/tls/estream.cpp	hostEndian	computed by start-up code from endianTest: no stored value
+src/tls/wstring.cpp	nullStringRef	the address of nullref: no value
+src/tls/zone.cpp	usaOld	built by start-up code, not a table in .data: the numbers are operands of its instructions
+src/tls/zone.cpp	usRule67	built by start-up code, not a table in .data: the numbers are operands of its instructions
+src/tls/zone.cpp	usRule74	built by start-up code, not a table in .data: the numbers are operands of its instructions
+src/tls/zone.cpp	usRule75	built by start-up code, not a table in .data: the numbers are operands of its instructions
+src/tls/zone.cpp	usRule76	built by start-up code, not a table in .data: the numbers are operands of its instructions
+src/tls/zone.cpp	usRule87	built by start-up code, not a table in .data: the numbers are operands of its instructions
+src/tls/zone.cpp	euroRule	built by start-up code, not a table in .data: the numbers are operands of its instructions
+src/game/ui/MenuGoalAmount.cpp	g_006422c0	the text itself is read from the program; beside it stands only one more 0, the end of the list of filters
+src/bink/dsound.cpp	ds	the value is read from the DLL (data/ds.inc); in src/ stands only its type
+src/bink/radmss.c	digdriver	the value is read from the DLL (data/digdriver.inc); in src/ stands only its type
+src/bink/expand.c	huff_tables	names of the tables above it in their order; the tables' values are read from the DLL
+src/bink/yuv.c	yuv_format32	names of the functions of src/bink that draw the format; its numbers are read from the DLL
+src/bink/yuv.c	yuv_format24	names of the functions of src/bink that draw the format; its numbers are read from the DLL
+src/bink/yuv.c	yuv_format16	names of the functions of src/bink that draw the format; its numbers are read from the DLL
+src/bink/yuv.c	yuv_formatYUY2	names of the functions of src/bink that draw the format; its numbers are read from the DLL
+src/bink/yuv.c	yuv_formatUYVY	names of the functions of src/bink that draw the format; its numbers are read from the DLL
+src/cglib/StringVector.cpp	g_v1522_007db3a0	the text is the one of the compiler library's <exception> (_bad_alloc_Message), not of the game
+src/cy3d/Spline.cpp	g_v1522_007dd958	the text is the one of the compiler library's <exception> (_bad_alloc_Message), not of the game
+object:src/cglib/LayoutTables.cpp	gE_00697bf4	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gF_00697bd8	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gM_v1522_007defa0	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gR_00697bfc	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	g_00697bdc	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gH_00697bf8	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	g_00697bd0	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gI_00697bcc	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gH_00697c04	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gM_00697c00	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gQ_00697bd4	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gO_v1522_007defc4	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gH_00697c08	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gG_00697bf0	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutTables.cpp	gN_00697be4	the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gE_00697bf4	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gF_00697bd8	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gM_v1522_007defa0	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gR_00697bfc	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	g_00697bdc	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gH_00697bf8	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	g_00697bd0	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gI_00697bcc	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gH_00697c04	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gM_00697c00	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gQ_00697bd4	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gO_v1522_007defc4	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gH_00697c08	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gG_00697bf0	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/cglib/LayoutWords.cpp	gN_00697be4	(in Gplbcc the same variables stand here, src/cglib/LayoutTables_words.h) the address of the table it is made with (its constructor's argument), which Visual C++ 2008 writes in the place of start-up code: no value; the table's are read from the program
+object:src/tls/in_game/restring.cpp	allOnes	Rogue Wave's own source: made with TRUE by its constructor, which Visual C++ 2008 works out in the place of start-up code
+object:src/cglib/TextTables.cpp	g_noTexts	the language -1 is an argument of its constructor in the code, which Visual C++ 2008 works out in the place of start-up code
+src/cglib/MemoryBlocks.cpp	g_v1522_007dd958	the text is the one of the compiler library's <exception> (_bad_alloc_Message), not of the game
+object:src/cglib/Remotery.cpp	k_64	Remotery's own source: the size its shared buffer is rounded up to, 64 * 1024, which the third party published; not of the game
+src/gplbcc/datafilelexer.cpp	dfa	names of the tables or functions above it, in their order: no values; the tables' own values are read from the program
+src/gplbcc/datafilelexer.cpp	actions	names of the tables or functions above it, in their order: no values; the tables' own values are read from the program
+src/gplbcc/datafilelexer.cpp	b_class_no	names of the tables or functions above it, in their order: no values; the tables' own values are read from the program
+src/gplbcc/grlexer.cpp	dfa	names of the tables or functions above it, in their order: no values; the tables' own values are read from the program
+src/gplbcc/grlexer.cpp	actions	names of the tables or functions above it, in their order: no values; the tables' own values are read from the program
+src/gplbcc/grlexer.cpp	b_class_no	names of the tables or functions above it, in their order: no values; the tables' own values are read from the program

@@ -1,0 +1,618 @@
+# object	source file	code start	code end	grade	bytes of functions with no counterpart	files its paired functions come from (bytes, 600 a function at most, a quarter of an uncertain one)
+obj001	src/game/debug/GplDebugView.cpp	00401000	004034e0	certain	0	src/game/debug/GplDebugView.cpp 8212
+obj002	src/game/debug/GplDebugViewInstance.cpp	004034e0	00403bc0	certain	0	src/game/debug/GplDebugViewInstance.cpp 777
+obj003	src/game/debug/GplDebugView_BaseController.cpp	00403bc0	00403dc0	certain	0	src/game/debug/GplDebugView_BaseController.cpp 343
+obj004	src/game/debug/GplDebugView_LineDebugger.cpp	00403dc0	004061e0	certain	0	src/game/debug/GplDebugView_LineDebugger.cpp 5573
+obj005	src/game/debug/GplDebugView_MsgPopup.cpp	004061e0	004062f0	certain	0	src/game/debug/GplDebugView_MsgPopup.cpp 141
+obj006	src/game/debug/GplDebugView_Profiler.cpp	004062f0	00410360	certain	872	src/game/debug/GplDebugView_Profiler.cpp 30518, src/gpl/GplInterpreter.cpp 9
+obj007	src/game/debug/GplDebugView_RootViewController.cpp	00410360	004106b0	certain	0	src/game/debug/GplDebugView_RootViewController.cpp 726
+obj008	src/game/debug/GplDebugView_SuperComboBase.cpp	004106b0	00410c10	certain	0	src/game/debug/GplDebugView_SuperComboBase.cpp 1233
+obj009	src/game/debug/GplDebugView_Tracker.cpp	00410c10	00411cb0	certain	0	src/game/debug/GplDebugView_Tracker.cpp 3387
+obj010	src/game/debug/GplDebugView_Xml.cpp	00411cb0	00412040	certain	0	src/game/debug/GplDebugView_Xml.cpp 746
+obj011	src/game/units/GS_ActionDescList.cpp	00412040	00412790	certain	0	src/game/units/GS_ActionDescList.cpp 1532
+obj012	src/game/units/BuildingDesc.cpp	00412790	00414100	certain	0	src/game/units/BuildingDesc.cpp 5442
+obj013	src/game/units/GS_OverlayDesc.cpp	00414100	004143f0	certain	0	src/game/units/GS_OverlayDesc.cpp 586
+obj014	src/game/units/GS_UnitDescList.cpp	004143f0	00414770	certain	0	src/game/units/GS_UnitDescList.cpp 760
+obj015	src/game/units/VehicleDesc.cpp	00414770	00415d60	certain	0	src/game/units/VehicleDesc.cpp 5389
+obj016	src/game/app/GameStates.cpp	00415d60	00417020	certain	10	src/game/app/GameStates.cpp 4112
+obj017	src/game/app/GameStart.cpp	00417020	00417e90	certain	0	src/game/app/GameStart.cpp 2109
+obj018	src/game/app/GamePanels.cpp	00417e90	00418860	certain	0	src/game/app/GamePanels.cpp 2285
+obj019	src/game/app/ScriptAttributeNames.cpp	00418860	0041e5e0	certain	318	src/game/app/ScriptAttributeNames.cpp 5030
+obj020	src/game/app/ScriptOperations.cpp	0041e5e0	004247a0	certain	475	src/game/app/ScriptOperations.cpp 9412, src/game/units/vehicles.cpp 167, src/game/view/GSIsoGameView.cpp 51, src/gpl/GplList.cpp 42
+obj021	src/game/app/ScriptListObjects.cpp	004247a0	00425b20	new	2515	obj021 1200
+obj022	src/game/units/BuildingRec.cpp	00425b20	00427520	certain	20	src/game/units/BuildingRec.cpp 4936, src/game/units/BuildingRequirements.cpp 139
+obj023	src/game/units/BuildingRequirements.cpp	00427520	00429530	certain	20	src/game/units/BuildingRequirements.cpp 6771
+obj024	src/game/units/ConstructionDummyRec.cpp	00429530	00429770	certain	0	src/game/units/ConstructionDummyRec.cpp 350, src/game/units/game_unit.cpp 7
+obj025	src/game/units/game_unit.cpp	00429770	00429fb0	certain	0	src/game/units/game_unit.cpp 1414
+obj026	src/game/units/TerrainFeatureRec.cpp	00429fb0	0042a260	certain	0	src/game/units/TerrainFeatureRec.cpp 628
+obj027	src/game/units/GS_Player.cpp	0042a260	0042b5c0	certain	0	src/game/units/GS_Player.cpp 3582
+obj028	src/game/units/AIThreads.cpp	0042b5c0	0042b9f0	certain	0	src/game/units/AIThreads.cpp 906
+obj029	src/game/units/GSUnitDraw.cpp	0042b9f0	0042c6b0	certain	0	src/game/units/GSUnitDraw.cpp 2699
+obj030	src/game/units/GSUnit.cpp	0042c6b0	0042cc30	certain	77	src/game/units/GSUnit.cpp 1199
+obj031	src/game/units/GSUnitBounds.cpp	0042cc30	0042cf80	certain	0	src/game/units/GSUnitBounds.cpp 686
+obj032	src/game/units/gs_unitimg.cpp	0042cf80	0042d410	certain	0	src/game/units/gs_unitimg.cpp 1052
+obj033	src/game/units/GSUnitActions.cpp	0042d410	0042e660	certain	3	src/game/units/GSUnitActions.cpp 3912, src/game/app/ScriptOperations.cpp 104
+obj034	src/game/units/MessageFlagRec.cpp	0042e660	0042ea10	certain	0	src/game/units/MessageFlagRec.cpp 786
+obj035	src/game/units/Morgue.cpp	0042ea10	0042f530	certain	33	src/game/units/Morgue.cpp 1862
+obj036	src/game/units/OffMapLairList.cpp	0042f530	0042f670	certain	0	src/game/units/OffMapLairList.cpp 219
+obj037	src/game/units/RewardFlagRec.cpp	0042f670	0042fa60	certain	0	src/game/units/RewardFlagRec.cpp 828
+obj038	src/game/units/vehicles.cpp	0042fa60	004312c0	certain	0	src/game/units/vehicles.cpp 4111
+obj039	src/game/units/VisibleUnitList.cpp	004312c0	00431440	certain	0	src/game/units/VisibleUnitList.cpp 277
+obj040	src/game/app/game_io.cpp	00431440	00432310	certain	0	src/game/app/game_io.cpp 2803
+obj041	src/game/app/GameMusic.cpp	00432310	00432a90	certain	0	src/game/app/GameMusic.cpp 841
+obj042	src/game/app/SaveGameDescription.cpp	00432a90	00433cf0	certain	56	src/game/app/SaveGameDescription.cpp 3118
+obj043	src/game/view/GameviewController.cpp	00433cf0	00434660	certain	0	src/game/view/GameviewController.cpp 1852, src/game/app/ScriptOperations.cpp 27
+obj044	src/game/view/GSCy3DGameView.cpp	00434660	00434830	certain	11	src/game/view/GSCy3DGameView.cpp 232
+obj045	src/game/view/GSGameView.cpp	00434830	00436830	certain	0	src/game/view/GSGameView.cpp 6606
+obj046	src/game/view/GSIsoGameView.cpp	00436830	00436f50	certain	12	src/game/view/GSIsoGameView.cpp 1610
+obj047	src/game/view/GSOverheadGameView.cpp	00436f50	00438500	certain	20	src/game/view/GSOverheadGameView.cpp 4172
+obj048	src/game/view/BuildPlacement.cpp	00438500	00439d60	part	0	src/game/view/BuildPlacement.cpp 3678, src/game/orders/GSMessageManager.cpp 202, src/game/orders/GS_DelayedRecruitOrder.cpp 128
+obj049	src/game/view/ScaleNumber.cpp	00439d60	00439f00	certain	0	src/game/view/ScaleNumber.cpp 299
+obj050	src/game/view/MapClicks.cpp	00439f00	0043a160	certain	0	src/game/view/MapClicks.cpp 488
+obj051	src/game/view/MapMouse.cpp	0043a160	0043c3d0	certain	77	src/game/view/MapMouse.cpp 4920, src/game/view/BuildPlacement.cpp 3
+obj052	src/game/view/GS_Cursor.cpp	0043c3d0	0043ca40	certain	0	src/game/view/GS_Cursor.cpp 1385
+obj053	src/game/view/HotKeyList.cpp	0043ca40	004404b0	certain	0	src/game/view/HotKeyList.cpp 13001
+obj054	src/game/view/HotkeyHook.cpp	004404b0	00440730	certain	0	src/game/view/HotkeyHook.cpp 499
+obj055	src/game/view/KeyboardController.cpp	00440730	004408c0	certain	0	src/game/view/KeyboardController.cpp 263
+obj056	src/game/view/KeyCommands.cpp	004408c0	00441860	certain	0	src/game/view/KeyCommands.cpp 2673
+obj057	src/game/view/MiniMap.cpp	00441860	00442730	certain	0	src/game/view/MiniMap.cpp 2127
+obj058	src/game/ui/MenuDebugActions.cpp	00442730	00442ab0	certain	0	src/game/ui/MenuDebugActions.cpp 640
+obj059	src/game/ui/MenuVideo.cpp	00442ab0	00442e00	certain	0	src/game/ui/MenuVideo.cpp 635
+obj060	src/game/ui/MenuFreestyle.cpp	00442e00	00443470	certain	0	src/game/ui/MenuFreestyle.cpp 1477
+obj061	src/game/ui/MenuCreateSession.cpp	00443470	004446b0	certain	10	src/game/ui/MenuCreateSession.cpp 2067
+obj062	src/game/ui/SessionMessages.cpp	004446b0	00445100	certain	0	src/game/ui/SessionMessages.cpp 2068
+obj063	src/game/ui/MenuGoalAmount.cpp	00445100	00445420	certain	0	src/game/ui/MenuGoalAmount.cpp 691
+obj064	src/game/ui/MenuHighScores.cpp	00445420	00445da0	certain	0	src/game/ui/MenuHighScores.cpp 763
+obj065	src/game/ui/SaveGameBrowserController.cpp	00445da0	004482e0	certain	0	src/game/ui/SaveGameBrowserController.cpp 5279
+obj066	src/game/ui/LoadQuestMenu.cpp	004482e0	00448c00	new	1976	src/game/ui/MenuMain.cpp 48
+obj067	src/game/ui/MenuMain.cpp	00448c00	00449330	certain	87	src/game/ui/MenuMain.cpp 974
+obj068	src/game/ui/MenuDownloadedQuests.cpp	00449330	0044a510	certain	0	src/game/ui/MenuDownloadedQuests.cpp 2079
+obj069	src/game/ui/MenuJoinSession.cpp	0044a510	0044c180	certain	253	src/game/ui/MenuJoinSession.cpp 3670
+obj070	src/game/ui/MultiplayerStagingRoomController.cpp	0044c180	00454380	certain	485	src/game/ui/MultiplayerStagingRoomController.cpp 15545
+obj071	src/game/ui/MenuPlayerName.cpp	00454380	004545f0	certain	0	src/game/ui/MenuPlayerName.cpp 515
+obj072	src/game/ui/FreestyleOptions.cpp	004545f0	00458a20	part	988	src/game/ui/FreestyleOptions.cpp 5190
+obj073	src/game/ui/MenuNetworkProvider.cpp	00458a20	0045bc80	certain	0	src/game/ui/MenuNetworkProvider.cpp 7592
+obj074	src/game/ui/MenuNextQuest.cpp	0045bc80	0045bea0	certain	0	src/game/ui/MenuNextQuest.cpp 441
+obj075	src/game/ui/MenuQuestText.cpp	0045bea0	0045c130	part	0	src/game/ui/MenuQuestText.cpp 161
+obj076	src/game/ui/MenuResolution.cpp	0045c130	0045c3e0	certain	0	src/game/ui/MenuResolution.cpp 256
+obj077	src/game/ui/MenuStates.cpp	0045c3e0	0045c790	certain	0	src/game/ui/MenuStates.cpp 185
+obj078	src/game/ui/MenuOptions.cpp	0045c790	0045cab0	certain	0	src/game/ui/MenuOptions.cpp 185
+obj079	src/game/ui/Base_BuildingController.cpp	0045cab0	0045dab0	certain	0	src/game/ui/Base_BuildingController.cpp 3593
+obj080	src/game/ui/Base_GuildController.cpp	0045dab0	0045f110	certain	31	src/game/ui/Base_GuildController.cpp 4553
+obj081	src/game/ui/Base_ResearchedBuildingController.cpp	0045f110	0045f7b0	certain	20	src/game/ui/Base_ResearchedBuildingController.cpp 1234
+obj082	src/game/ui/Base_UnitListController.cpp	0045f7b0	00460c00	certain	0	src/game/ui/Base_UnitListController.cpp 3591, src/game/ui/Base_ResearchedBuildingController.cpp 3
+obj083	src/game/ui/Base_VehicleController.cpp	00460c00	00460d70	certain	0	src/game/ui/Base_VehicleController.cpp 216
+obj084	src/game/ui/BlacksmithController.cpp	00460d70	00461130	certain	0	src/game/ui/BlacksmithController.cpp 830
+obj085	src/game/ui/BuildingListController.cpp	00461130	00462ce0	certain	32	src/game/ui/BuildingListController.cpp 5180, src/game/view/BuildPlacement.cpp 3
+obj086	src/game/ui/BuildingVisitorController.cpp	00462ce0	00463680	certain	0	src/game/ui/BuildingVisitorController.cpp 2279
+obj087	src/game/ui/CaravanController.cpp	00463680	00463860	certain	0	src/game/ui/CaravanController.cpp 346
+obj088	src/game/ui/EventMessageController.cpp	00463860	00463af0	certain	0	src/game/ui/EventMessageController.cpp 542
+obj089	src/game/ui/FairgroundController.cpp	00463af0	00464130	certain	0	src/game/ui/FairgroundController.cpp 1404
+obj090	src/game/ui/GamblingHallController.cpp	00464130	00465670	certain	20	src/game/ui/GamblingHallController.cpp 4919
+obj091	src/game/ui/GraveyardController.cpp	00465670	004658d0	certain	0	src/game/ui/GraveyardController.cpp 445
+obj092	src/game/ui/GraveyardListController.cpp	004658d0	00465ec0	part	10	src/game/ui/GraveyardListController.cpp 920, src/game/units/Morgue.cpp 49
+obj093	src/game/ui/GuardhouseController.cpp	00465ec0	00466000	certain	0	src/game/ui/GuardhouseController.cpp 196
+obj094	src/game/ui/GuildMemberController.cpp	00466000	00466740	certain	0	src/game/ui/GuildMemberController.cpp 1686
+obj095	src/game/ui/HelpController.cpp	00466740	00466a80	certain	0	src/game/ui/HelpController.cpp 716
+obj096	src/game/ui/HenchmanController.cpp	00466a80	00466c50	certain	17	src/game/ui/HenchmanController.cpp 280
+obj097	src/game/ui/HenchmenListController.cpp	00466c50	00467140	certain	0	src/game/ui/HenchmenListController.cpp 1105
+obj098	src/game/ui/HeroAttribController.cpp	00467140	00467cd0	certain	0	src/game/ui/HeroAttribController.cpp 2459
+obj099	src/game/ui/HeroController.cpp	00467cd0	004688f0	certain	0	src/game/ui/HeroController.cpp 2905
+obj100	src/game/ui/HeroItemController.cpp	004688f0	00469040	certain	0	src/game/ui/HeroItemController.cpp 1683
+obj101	src/game/ui/HeroSpellsController.cpp	00469040	00469d00	certain	0	src/game/ui/HeroSpellsController.cpp 1880
+obj102	src/game/ui/KillConfirmController.cpp	00469d00	00469fa0	certain	0	src/game/ui/KillConfirmController.cpp 559
+obj103	src/game/ui/KingdomBuildingsController.cpp	00469fa0	0046a460	certain	0	src/game/ui/KingdomBuildingsController.cpp 1071
+obj104	src/game/ui/LairController.cpp	0046a460	0046a5e0	certain	0	src/game/ui/LairController.cpp 228
+obj105	src/game/ui/LibraryController.cpp	0046a5e0	0046a700	certain	0	src/game/ui/LibraryController.cpp 164
+obj106	src/game/ui/MarketplaceController.cpp	0046a700	0046aad0	certain	0	src/game/ui/MarketplaceController.cpp 812
+obj107	src/game/ui/MonsterController.cpp	0046aad0	0046acf0	certain	0	src/game/ui/MonsterController.cpp 423
+obj108	src/game/ui/PalaceController.cpp	0046acf0	0046b1c0	certain	0	src/game/ui/PalaceController.cpp 1065
+obj109	src/game/ui/RangersGuild_Controller.cpp	0046b1c0	0046b6e0	certain	0	src/game/ui/RangersGuild_Controller.cpp 1145
+obj110	src/game/ui/ResearchController.cpp	0046b6e0	0046dfc0	certain	379	src/game/ui/ResearchController.cpp 7175
+obj111	src/game/ui/ResourceController.cpp	0046dfc0	0046e0f0	certain	0	src/game/ui/ResourceController.cpp 157
+obj112	src/game/ui/Reward1Controller.cpp	0046e0f0	0046e7b0	certain	0	src/game/ui/Reward1Controller.cpp 1555
+obj113	src/game/ui/Reward2Controller.cpp	0046e7b0	0046ef30	certain	0	src/game/ui/Reward2Controller.cpp 1704
+obj114	src/game/ui/RewardFlagMemberController.cpp	0046ef30	0046f4c0	certain	0	src/game/ui/RewardFlagMemberController.cpp 1272
+obj115	src/game/ui/RoguesGuild_Controller.cpp	0046f4c0	0046fc70	certain	0	src/game/ui/RoguesGuild_Controller.cpp 1804
+obj116	src/game/ui/SignPostController.cpp	0046fc70	0046ffe0	certain	0	src/game/ui/SignPostController.cpp 720
+obj117	src/game/ui/SpellsController.cpp	0046ffe0	00473640	certain	0	src/game/ui/SpellsController.cpp 6734
+obj118	src/game/ui/StatsWindowController.cpp	00473640	00474140	certain	0	src/game/ui/StatsWindowController.cpp 2596
+obj119	src/game/ui/SummaryChartsController.cpp	00474140	004745d0	certain	0	src/game/ui/SummaryChartsController.cpp 1044
+obj120	src/game/ui/TaxCollectorController.cpp	004745d0	00474c40	certain	0	src/game/ui/TaxCollectorController.cpp 1457
+obj121	src/game/ui/TempleToKrolm_Controller.cpp	00474c40	004754e0	certain	0	src/game/ui/TempleToKrolm_Controller.cpp 1931
+obj122	src/game/ui/Top5Controller.cpp	004754e0	00475ab0	certain	0	src/game/ui/Top5Controller.cpp 1303
+obj123	src/game/ui/TradingPostController.cpp	00475ab0	00475bf0	certain	0	src/game/ui/TradingPostController.cpp 173
+obj124	src/game/ui/WarGuildController.cpp	00475bf0	00476e30	certain	20	src/game/ui/WarGuildController.cpp 3015
+obj125	src/game/ui/WizardsGuildController.cpp	00476e30	004771e0	certain	0	src/game/ui/WizardsGuildController.cpp 805
+obj126	src/game/ui/WizardsTower_Controller.cpp	004771e0	00477ac0	certain	0	src/game/ui/WizardsTower_Controller.cpp 2066
+obj127	src/game/ui/ChatController.cpp	00477ac0	00478c50	certain	0	src/game/ui/ChatController.cpp 2131
+obj128	src/game/ui/CoverController.cpp	00478c50	00478e20	certain	0	src/game/ui/CoverController.cpp 327
+obj129	src/game/ui/DialogController.cpp	00478e20	00479270	certain	31	src/game/ui/DialogController.cpp 903
+obj130	src/game/ui/EndGameController.cpp	00479270	0047a070	certain	0	src/game/ui/EndGameController.cpp 2282
+obj131	src/game/ui/EndSummaryController.cpp	0047a070	0047a4e0	certain	0	src/game/ui/EndSummaryController.cpp 854
+obj132	src/game/ui/LoadGameController.cpp	0047a4e0	0047a710	certain	0	src/game/ui/LoadGameController.cpp 449
+obj133	src/game/ui/MainFrameController.cpp	0047a710	0047b820	certain	0	src/game/ui/MainFrameController.cpp 3044
+obj134	src/game/ui/MessageDisplayController.cpp	0047b820	0047bce0	certain	0	src/game/ui/MessageDisplayController.cpp 879
+obj135	src/game/ui/Option2MenuController.cpp	0047bce0	0047c3c0	certain	20	src/game/ui/Option2MenuController.cpp 1416
+obj136	src/game/ui/Option3MenuController.cpp	0047c3c0	0047c6f0	certain	0	src/game/ui/Option3MenuController.cpp 699
+obj137	src/game/ui/Option4MenuController.cpp	0047c6f0	0047cb50	certain	0	src/game/ui/Option4MenuController.cpp 1015
+obj138	src/game/ui/OptionMenuController.cpp	0047cb50	0047cdd0	certain	0	src/game/ui/OptionMenuController.cpp 523
+obj139	src/game/ui/QuitMenuController.cpp	0047cdd0	0047cfa0	certain	0	src/game/ui/QuitMenuController.cpp 340
+obj140	src/game/ui/SaveGameController.cpp	0047cfa0	0047e3d0	certain	156	src/game/ui/SaveGameController.cpp 3442
+obj141	src/game/ui/FastBar.cpp	0047e3d0	0047e940	certain	0	src/game/ui/FastBar.cpp 1233
+obj142	src/game/ui/DialogView.cpp	0047e940	0047f440	certain	0	src/game/ui/DialogView.cpp 2301
+obj143	src/game/ui/DialogViewManager.cpp	0047f440	0047f620	certain	0	src/game/ui/DialogViewManager.cpp 319
+obj144	src/game/ui/PointerTips.cpp	0047f620	0047fc10	certain	0	src/game/ui/PointerTips.cpp 1386
+obj145	src/game/ui/SimpleMenu.cpp	0047fc10	0047fd10	certain	0	src/game/ui/SimpleMenu.cpp 150
+obj146	src/game/ui/SMenuManager.cpp	0047fd10	00481210	certain	0	src/game/ui/SMenuManager.cpp 4664
+obj147	src/game/view/GameDrawing.cpp	00481210	00481bf0	certain	0	src/game/view/GameDrawing.cpp 2035
+obj148	src/game/units/GS_Level.cpp	00481bf0	00483770	certain	7	src/game/units/GS_Level.cpp 5763
+obj149	src/game/units/GravesRegistration.cpp	00483770	00484aa0	certain	19	src/game/units/GravesRegistration.cpp 3891
+obj150	src/game/orders/GenericMessageController.cpp	00484aa0	00484b90	certain	0	src/game/orders/GenericMessageController.cpp 124
+obj151	src/game/orders/CreateObjectMessage.cpp	00484b90	00484d30	certain	0	src/game/orders/CreateObjectMessage.cpp 269
+obj152	src/game/orders/CreateBuildingMessage.cpp	00484d30	00486650	certain	0	src/game/orders/CreateBuildingMessage.cpp 4384, src/game/orders/CheatCodeMessage.cpp 32
+obj153	src/game/orders/CheatCodeMessage.cpp	00486650	004870a0	certain	0	src/game/orders/CheatCodeMessage.cpp 1400
+obj154	src/game/orders/DestroyEventFlagMessage.cpp	004870a0	004872d0	certain	0	src/game/orders/DestroyEventFlagMessage.cpp 411
+obj155	src/game/orders/ExecutionAdjustmentMessage.cpp	004872d0	004875b0	certain	0	src/game/orders/ExecutionAdjustmentMessage.cpp 599
+obj156	src/game/orders/GuildActionMessage.cpp	004875b0	00488110	certain	0	src/game/orders/GuildActionMessage.cpp 1336
+obj157	src/game/orders/GSMessageManager.cpp	00488110	00495990	certain	780	src/game/orders/GSMessageManager.cpp 35201, src/engine/MessageManager.cpp 1267, src/game/ui/MultiplayerStagingRoomController.cpp 133, src/game/app/GSNetwork.cpp 35
+obj158	src/game/orders/GSMessageDebug.cpp	00495990	00495d00	certain	20	src/game/orders/GSMessageDebug.cpp 668
+obj159	src/game/orders/GSMessageManagerDecode.cpp	00495d00	004969a0	certain	0	src/game/orders/GSMessageManagerDecode.cpp 2564
+obj160	src/game/orders/PlayerSpellMessage.cpp	004969a0	00497b80	certain	20	src/game/orders/PlayerSpellMessage.cpp 1259
+obj161	src/game/orders/CreateRewardFlagMessage.cpp	00497b80	004982e0	certain	0	src/game/orders/CreateRewardFlagMessage.cpp 1675
+obj162	src/game/orders/SetUnitNameMessage.cpp	004982e0	00498720	certain	0	src/game/orders/SetUnitNameMessage.cpp 932
+obj163	src/game/orders/CreateVehicleMessage.cpp	00498720	00499100	certain	20	src/game/orders/CreateVehicleMessage.cpp 2286
+obj164	src/game/orders/GS_OrderProcessor.cpp	00499100	00499790	certain	30	src/game/orders/GS_OrderProcessor.cpp 1366, src/game/orders/CreateVehicleMessage.cpp 28, src/game/orders/OrderAttack.cpp 6
+obj165	src/game/orders/GS_BaseDelayedOrder.cpp	00499790	00499a40	certain	0	src/game/orders/GS_BaseDelayedOrder.cpp 473
+obj166	src/game/orders/GS_DelayedRecruitOrder.cpp	00499a40	0049a0d0	part	0	src/game/orders/GS_DelayedRecruitOrder.cpp 1110, src/engine/GameDescList.cpp 45
+obj167	src/game/orders/GS_GambleOrder.cpp	0049a0d0	0049a590	certain	0	src/game/orders/GS_GambleOrder.cpp 1025
+obj168	src/game/orders/GS_MarketDayOrder.cpp	0049a590	0049a9e0	certain	0	src/game/orders/GS_MarketDayOrder.cpp 922
+obj169	src/game/orders/OrderFollowClone.cpp	0049a9e0	0049b030	certain	0	src/game/orders/OrderFollowClone.cpp 1281
+obj170	src/game/orders/GSOrderCombatSignal.cpp	0049b030	0049b4b0	certain	0	src/game/orders/GSOrderCombatSignal.cpp 714
+obj171	src/game/orders/OrderUnitEnd.cpp	0049b4b0	0049b5e0	certain	0	src/game/orders/OrderUnitEnd.cpp 202
+obj172	src/game/orders/GS_Order_Earthquake.cpp	0049b5e0	0049b660	new	20	
+obj173	src/game/orders/GS_OrderMove.cpp	0049b660	0049b890	certain	0	src/game/orders/GS_OrderMove.cpp 401
+obj174	src/game/orders/OrderMissileEnd.cpp	0049b890	0049ba90	certain	0	src/game/orders/OrderMissileEnd.cpp 371
+obj175	src/game/orders/GSOrderStack.cpp	0049ba90	0049bb60	new	0	src/game/orders/GS_OrderProcessor.cpp 37, obj175 36
+obj176	src/game/orders/OrderPicture300.cpp	0049bb60	0049bd40	certain	0	src/game/orders/OrderPicture300.cpp 365
+obj177	src/game/orders/GS_ResearchOrder.cpp	0049bd40	0049c280	certain	0	src/game/orders/GS_ResearchOrder.cpp 944
+obj178	src/game/orders/GS_RubbleRemovalOrder.cpp	0049c280	0049c590	certain	0	src/game/orders/GS_RubbleRemovalOrder.cpp 590
+obj179	src/game/orders/GS_WizTowerEnchantOrder.cpp	0049c590	0049cbe0	certain	0	src/game/orders/GS_WizTowerEnchantOrder.cpp 1425
+obj180	src/game/app/FreestyleSettings.cpp	0049cbe0	0049dab0	certain	0	src/game/app/FreestyleSettings.cpp 3173
+obj181	src/game/app/MapSetup.cpp	0049dab0	004a5690	certain	264	src/game/app/MapSetup.cpp 18099, src/game/ui/MenuQuestText.cpp 202, src/rgs/RGSUnitChart.cpp 53, src/game/view/BuildPlacement.cpp 19, src/rgs/RGSFractalChart.cpp 14
+obj182	src/game/app/game_setup.cpp	004a5690	004a6e00	certain	31	src/game/app/game_setup.cpp 3070
+obj183	src/game/app/GS_GlobalData.cpp	004a6e00	004a6f90	new	30	obj183 208, src/game/app/GSNetwork.cpp 28
+obj184	src/game/app/GSNetwork.cpp	004a6f90	004aa4e0	certain	40	src/game/app/GSNetwork.cpp 10665
+obj185	src/game/app/GSRuntimeData.cpp	004aa4e0	004aa620	certain	0	src/game/app/GSRuntimeData.cpp 178
+obj186	src/game/app/GamePalettes.cpp	004aa620	004aa8f0	certain	0	src/game/app/GamePalettes.cpp 619
+obj187	src/game/app/UnitDetailText.cpp	004aa8f0	004ad6d0	certain	0	src/game/app/UnitDetailText.cpp 8090
+obj188	src/game/app/CacheSettings.cpp	004ad6d0	004ada30	certain	0	src/game/app/CacheSettings.cpp 635
+obj189	src/game/app/Cinematics.cpp	004ada30	004ae1a0	certain	0	src/game/app/Cinematics.cpp 1751
+obj190	src/game/app/PlayerScore.cpp	004ae1a0	004af5e0	certain	24	src/game/app/PlayerScore.cpp 3031
+obj191	src/game/app/GS_ScoringSystem.cpp	004af5e0	004b2770	certain	0	src/game/app/GS_ScoringSystem.cpp 6986
+obj192	src/game/app/UnitKinds.cpp	004b2770	004b2bb0	certain	0	src/game/app/UnitKinds.cpp 284
+obj193	src/game/app/VersionText.cpp	004b2bb0	004b2e10	certain	0	src/game/app/VersionText.cpp 505
+obj194	src/game/app/BitMasks.cpp	004b2e10	004b2fa0	certain	0	src/game/app/BitMasks.cpp 222
+obj195	src/game/app/KeyboardControllerIMP.cpp	004b2fa0	004b49e0	certain	0	src/game/app/KeyboardControllerIMP.cpp 1800
+obj196	src/game/app/NameGenerator.cpp	004b49e0	004b4f20	certain	0	src/game/app/NameGenerator.cpp 779
+obj197	src/game/app/NameGeneratorIMP.cpp	004b4f20	004b64f0	certain	10	src/game/app/NameGeneratorIMP.cpp 4645, src/game/ui/MenuDownloadedQuests.cpp 0
+obj198	src/game/app/NameGeneratorManager.cpp	004b64f0	004b85f0	certain	0	src/game/app/NameGeneratorManager.cpp 6043
+obj199	src/game/app/FourBytes.cpp	004b85f0	004b8820	certain	0	src/game/app/FourBytes.cpp 377
+obj200	src/game/app/QuestData.cpp	004b8820	004bed20	part	10478	src/game/app/QuestData.cpp 10039, src/game/ui/FreestyleOptions.cpp 1681, src/game/ui/Option3MenuController.cpp 27
+obj201	src/game/app/Items.cpp	004bed20	004c03d0	certain	10	src/game/app/Items.cpp 5034
+obj202	src/game/app/MusicEvents.cpp	004c03d0	004c0510	new	0	obj202 161, src/game/app/WinMain.cpp 28
+obj203	src/game/app/SoundStart.cpp	004c0510	004c07b0	certain	20	src/game/app/SoundStart.cpp 538
+obj204	src/game/app/WinMain.cpp	004c07b0	004c22d0	certain	1339	src/game/app/WinMain.cpp 2660
+obj205	src/cglib/CYDialogManager.cpp	004c2380	004c3cc0	certain	20	src/cglib/CYDialogManager.cpp 5847
+obj206	src/cglib/CYTTipManager.cpp	004c3cc0	004c4bd0	certain	50	src/cglib/CYTTipManager.cpp 3371
+obj207	src/cglib/ErrorLog.cpp	004c4bd0	004c5410	certain	283	src/cglib/ErrorLog.cpp 1138
+obj208	src/cglib/CYDialog.cpp	004c5410	004c9970	certain	20	src/cglib/CYDialog.cpp 12993
+obj209	src/cglib/CYString.cpp	004c9970	004ccf90	new	176	obj209 13035
+obj210	src/cglib/BLKHeader.cpp	004ccf90	004cd2e0	certain	0	src/cglib/BLKHeader.cpp 517
+obj211	src/cglib/Archives.cpp	004cd2e0	004ce140	certain	127	src/cglib/Archives.cpp 2359
+obj212	src/cglib/IdTable.cpp	004ce140	004cf6b0	certain	0	src/cglib/IdTable.cpp 5124
+obj213	src/cglib/IdSet.cpp	004cf6b0	004d0420	certain	0	src/cglib/IdSet.cpp 3199
+obj214	src/cglib/CYStrTbl.cpp	004d0420	004d27d0	certain	3318	src/cglib/CYStrTbl.cpp 4306
+obj215	src/cglib/KeyboardQueue.cpp	004d27d0	004d2b00	new	20	src/cglib/InputQueue.cpp 347
+obj216	src/cglib/CYStringFormat.cpp	004d2b00	004d3c30	new	20	obj216 1446
+obj217	src/cglib/InputQueue.cpp	004d3c30	004d4420	part	0	src/cglib/InputQueue.cpp 1501
+obj218	src/cglib/Random.cpp	004d4420	004d4590	certain	0	src/cglib/Random.cpp 215
+obj219	src/cglib/Vec3.cpp	004d4590	004d46c0	certain	0	src/cglib/Vec3.cpp 192
+obj220	src/cglib/Point3.cpp	004d46c0	004d4820	certain	0	src/cglib/Point3.cpp 235
+obj221	src/cglib/FloatToFixed.cpp	004d4820	004d49d0	certain	0	src/cglib/FloatToFixed.cpp 298
+obj222	src/cglib/fixmath.asm	004d49d0	004d4a10	certain	0	src/cglib/fixmath.asm 54
+obj222b	src/cglib/Fixed.cpp	004d4a10	004d4c10	certain	0	src/cglib/Fixed.cpp 417
+obj223	src/cglib/NativeMemory.cpp	004d4c10	004d5150	certain	0	src/cglib/NativeMemory.cpp 1025
+obj224	src/cglib/CYLibManager.cpp	004d5150	004d7b50	certain	0	src/cglib/CYLibManager.cpp 9689
+obj224b	src/cglib/CYImage.cpp	004d7b50	004d9b50	certain	0	src/cglib/CYImage.cpp 4741
+obj226	src/cglib/ImageFrame.cpp	004d9b50	004daa30	certain	0	src/cglib/ImageFrame.cpp 3166
+obj227	src/cglib/ImageHeader.cpp	004daa30	004dac30	certain	0	src/cglib/ImageHeader.cpp 390
+obj228	src/cglib/RectUnion.cpp	004dac30	004dae20	certain	0	src/cglib/RectUnion.cpp 357
+obj229	src/cglib/TextBlock.cpp	004dae20	004de3e0	certain	293	src/cglib/TextBlock.cpp 8917
+obj230	src/cglib/DrawBox.cpp	004de3e0	004deec0	certain	0	src/cglib/DrawBox.cpp 2407
+obj231	src/cglib/BitGrid.cpp	004deec0	004df320	certain	0	src/cglib/BitGrid.cpp 854
+obj232	src/cglib/BlockHeaders.cpp	004df320	004df6e0	new	0	obj232 746, src/cglib/TextTools.cpp 30
+obj233	src/cglib/memfill.asm	004df6e0	004df850	certain	0	src/cglib/memfill.asm 363
+obj233b	src/cglib/CYWinFileSystem.cpp	004df850	004e0bb0	certain	0	src/cglib/CYWinFileSystem.cpp 4169
+obj234	src/cglib/TagText.cpp	004e0bb0	004e0dc0	certain	20	src/cglib/TagText.cpp 373
+obj235	src/cglib/TextTools.cpp	004e0dc0	004e13b0	certain	20	src/cglib/TextTools.cpp 1073
+obj236	src/cglib/CYApp.cpp	004e13b0	004e18e0	certain	52	src/cglib/CYApp.cpp 841
+obj237	src/cglib/CYSndManager.cpp	004e18e0	004e33e0	certain	0	src/cglib/CYSndManager.cpp 5888, src/cglib/CYTTipManager.cpp 37
+obj238	src/cglib/DirtyRects.cpp	004e33e0	004e4880	certain	0	src/cglib/DirtyRects.cpp 3485
+obj239	src/cglib/ClipStack.cpp	004e4880	004e4c10	certain	0	src/cglib/ClipStack.cpp 771
+obj240	src/cglib/ColorConvert.cpp	004e4c10	004e6aa0	certain	0	src/cglib/ColorConvert.cpp 6042
+obj241	src/cglib/DrawCircle.cpp	004e6aa0	004e6e10	certain	0	src/cglib/DrawCircle.cpp 756
+obj242	src/cglib/RectanglePairs.cpp	004e6e10	004e7e50	certain	0	src/cglib/RectanglePairs.cpp 3455
+obj243	src/cglib/CYOffportManager.cpp	004e7e50	004e8610	certain	20	src/cglib/CYOffportManager.cpp 1669
+obj244	src/cglib/MouseQueue.cpp	004e8610	004e8bc0	new	0	obj244 1208, src/cglib/CYOffportManager.cpp 28
+obj245	src/cglib/CYCursor.cpp	004e8bc0	004ea270	certain	0	src/cglib/CYCursor.cpp 4997
+obj246	src/cglib/CYOffport.cpp	004ea270	004eb330	certain	0	src/cglib/CYOffport.cpp 3704
+obj247	src/cglib/CYWinApp.cpp	004eb330	004ec320	certain	5	src/cglib/CYWinApp.cpp 3615
+obj248	src/cglib/DirectXVersion.cpp	004ec320	004ed620	certain	0	src/cglib/DirectXVersion.cpp 3585
+obj249	src/cglib/Crc32.cpp	004ed620	004ed8a0	certain	0	src/cglib/Crc32.cpp 520
+obj250	src/cglib/CYDialogItem.cpp	004ed8a0	004f3830	certain	62	src/cglib/CYDialogItem.cpp 13624
+obj251	src/cglib/fixmathlp.asm	004f3830	004f3870	certain	0	src/cglib/fixmathlp.asm 54
+obj251b	src/cglib/FixedLP.cpp	004f3870	004f3a70	certain	0	src/cglib/FixedLP.cpp 417
+obj252	src/cglib/CYToken.cpp	004f3a70	004f4f20	certain	279	src/cglib/CYToken.cpp 2597
+obj253	src/cglib/CYDialogInfoBoxItem.cpp	004f4f20	004f6840	certain	0	src/cglib/CYDialogInfoBoxItem.cpp 4748
+obj254	src/cglib/FloatToFixedLP.cpp	004f6840	004f6930	certain	0	src/cglib/FloatToFixedLP.cpp 132
+obj255	src/cglib/CYLibDebugWindow.cpp	004f6930	004f8410	certain	0	src/cglib/CYLibDebugWindow.cpp 6081
+obj256	src/cglib/TilePicture.cpp	004f8410	004f9bd0	certain	0	src/cglib/TilePicture.cpp 5744
+obj257	src/cglib/LibraryGroups.cpp	004f9bd0	004fae30	certain	0	src/cglib/LibraryGroups.cpp 4382
+obj258	src/cglib/LibraryEntry.cpp	004fae30	004fb5f0	certain	0	src/cglib/LibraryEntry.cpp 1697
+obj259	src/cglib/LibraryIndex.cpp	004fb5f0	004fbc40	certain	0	src/cglib/LibraryIndex.cpp 1451
+obj260	src/cglib/CYPrefsManager.cpp	004fbc40	004fc090	certain	0	src/cglib/CYPrefsManager.cpp 955
+obj261	src/cglib/CYLibTileTranslator.cpp	004fc090	004fc8b0	certain	0	src/cglib/CYLibTileTranslator.cpp 1135
+obj262	src/cglib/Palette.cpp	004fc8b0	004fde70	certain	0	src/cglib/Palette.cpp 5196
+obj263	src/cglib/CYPictStdReader.cpp	004fde70	004ff150	certain	69	src/cglib/CYPictStdReader.cpp 3994
+obj264	src/cglib/CYMovie.cpp	004ff150	004ffcf0	certain	0	src/cglib/CYMovie.cpp 2146
+obj265	src/cglib/CYDSSndManager.cpp	004ffcf0	00500300	certain	0	src/cglib/CYDSSndManager.cpp 1316
+obj266	src/cglib/CYNULLSndManager.cpp	00500300	00500490	part	20	src/cglib/CYNULLSndManager.cpp 227
+obj267	src/cglib/CYCDAudio.cpp	00500490	00500820	new	143	obj267 262, src/cglib/CYWinCDAudio.cpp 50, src/cglib/CYNULLSndManager.cpp 28
+obj268	src/cglib/MemoryManager.cpp	00500820	005009e0	certain	0	src/cglib/MemoryManager.cpp 279
+obj269	src/cglib/CYWinDDApp.cpp	005009e0	00501f00	certain	0	src/cglib/CYWinDDApp.cpp 4399
+obj270	src/cglib/Blitters16.cpp	00501f00	00503460	certain	0	src/cglib/Blitters16.cpp 4018
+obj271	src/cglib/BlitterStart.cpp	00503460	00503510	certain	0	src/cglib/BlitterStart.cpp 66
+obj272	src/cglib/Cy3DObjDesc.cpp	00503510	00504ee0	certain	0	src/cglib/Cy3DObjDesc.cpp 6170
+obj273	src/cglib/CYBinkMovie.cpp	00504ee0	00505ae0	certain	0	src/cglib/CYBinkMovie.cpp 2128
+obj274	src/cglib/ImageDraw.cpp	00505ae0	005069a0	certain	0	src/cglib/ImageDraw.cpp 3173
+obj275	src/cglib/CGDebugWindow.cpp	005069a0	00507ab0	certain	0	src/cglib/CGDebugWindow.cpp 2708
+obj276	src/cglib/LibraryTypes.cpp	00507ab0	00507c20	certain	0	src/cglib/LibraryTypes.cpp 262
+obj277	src/cglib/ExecutionLog.cpp	00507c20	00507ef0	certain	0	src/cglib/ExecutionLog.cpp 580
+obj278	src/cglib/CYDialogComboboxItem.cpp	00507ef0	00509760	certain	3	src/cglib/CYDialogComboboxItem.cpp 5563
+obj279	src/cglib/CYDialogScrollbarItem.cpp	00509760	0050b460	certain	20	src/cglib/CYDialogScrollbarItem.cpp 5055
+obj280	src/cglib/CYDialogListboxItem.cpp	0050b460	0050e270	certain	20	src/cglib/CYDialogListboxItem.cpp 9802
+obj281	src/cglib/CYDialogTextboxItem.cpp	0050e270	0050f5c0	certain	0	src/cglib/CYDialogTextboxItem.cpp 4253
+obj282	src/cglib/CYDialogRadioItem.cpp	0050f5c0	0050fba0	certain	0	src/cglib/CYDialogRadioItem.cpp 1243
+obj283	src/cglib/CYDialogCheckItem.cpp	0050fba0	00510110	certain	0	src/cglib/CYDialogCheckItem.cpp 1219
+obj284	src/cglib/CYDialogButtonItem.cpp	00510110	005103c0	certain	0	src/cglib/CYDialogButtonItem.cpp 545
+obj285	src/cglib/ObjectHandle.cpp	005103c0	005105a0	certain	0	src/cglib/ObjectHandle.cpp 351
+obj286	src/cglib/ResourceHandle.cpp	005105a0	005107c0	certain	20	src/cglib/ResourceHandle.cpp 311
+obj287	src/cglib/TripleTable.cpp	005107c0	00510de0	certain	0	src/cglib/TripleTable.cpp 1309
+obj288	src/cglib/KeyNames.cpp	00510de0	00512800	certain	0	src/cglib/KeyNames.cpp 5675
+obj289	src/cglib/CYWinCDAudio.cpp	00512800	005135f0	certain	50	src/cglib/CYWinCDAudio.cpp 3202
+obj290	src/cglib/PaletteHandle.cpp	005135f0	00513840	certain	0	src/cglib/PaletteHandle.cpp 435
+obj291	src/cglib/CYDialogStyle.cpp	00513840	00513960	certain	0	src/cglib/CYDialogStyle.cpp 165
+obj292	src/cglib/DialogStream.cpp	00513960	00513cc0	certain	0	src/cglib/DialogStream.cpp 760
+obj293	src/cglib/LayoutTables.cpp	00513cc0	00513e30	certain	0	src/cglib/LayoutTables.cpp 68
+obj294	src/cglib/LayoutReader.cpp	00513e30	00515130	certain	510	src/cglib/LayoutReader.cpp 2278
+obj295	src/cglib/LayoutWords.cpp	00515130	00515530	certain	0	src/cglib/LayoutWords.cpp 825
+obj296	src/cglib/DialogHitTest.cpp	00515530	00515730	part	0	src/cglib/DialogHitTest.cpp 371, src/cglib/CYToken.cpp 35
+obj297	src/cglib/ConvertUTF.cpp	00515730	00515e90	new	0	obj297 1738, src/cglib/DialogHitTest.cpp 35
+obj298	src/cglib/ByteBuffer.cpp	00515e90	005162d0	certain	0	src/cglib/ByteBuffer.cpp 910
+obj299	src/cglib/RandomSeed.cpp	005162d0	00516370	certain	20	src/cglib/RandomSeed.cpp 17
+obj300	src/cglib/CYLibTranslator.cpp	00516370	00516be0	certain	0	src/cglib/CYLibTranslator.cpp 1842
+obj301	src/cglib/CYFontImage.cpp	00516be0	005172f0	certain	0	src/cglib/CYFontImage.cpp 1582
+obj302	src/cglib/MapLayers.cpp	005172f0	00518600	certain	15	src/cglib/MapLayers.cpp 4287
+obj303	src/cglib/RecordList.cpp	00518600	00518d00	certain	0	src/cglib/RecordList.cpp 1579
+obj304	src/cglib/PartialDecode.cpp	00518d00	00519490	certain	0	src/cglib/PartialDecode.cpp 1714
+obj305b	src/cglib/blit16.asm	00519490	00519e90	certain	0	src/cglib/blit16.asm 2556
+obj305c	src/cglib/BlendRect.cpp	00519e90	0051a150	certain	0	src/cglib/BlendRect.cpp 578
+obj306	src/cglib/BReadStream.cpp	0051a150	0051aca0	certain	20	src/cglib/BReadStream.cpp 2293
+obj307	src/cglib/findchar.asm	0051aca0	0051acc0	certain	0	src/cglib/findchar.asm 27
+obj307b	src/cglib/PixelFormat.cpp	0051acc0	0051afb0	certain	20	src/cglib/PixelFormat.cpp 587
+obj308	src/cglib/WaveFile.cpp	0051afb0	0051b430	certain	20	src/cglib/WaveFile.cpp 1009
+obj309	src/cglib/CYSndManagerDebugOutput.cpp	0051b430	0051b6d0	certain	20	src/cglib/CYSndManagerDebugOutput.cpp 482
+obj310	src/cglib/CYDIBOffport.cpp	0051b6d0	0051bfc0	certain	0	src/cglib/CYDIBOffport.cpp 2103
+obj311	src/cglib/CYDDOffport.cpp	0051bfc0	0051d950	certain	0	src/cglib/CYDDOffport.cpp 4299
+obj312	src/cglib/DirtyRectLists.cpp	0051d950	0051e180	certain	0	src/cglib/DirtyRectLists.cpp 1280
+obj313	src/cglib/CYPixSprite.cpp	0051e180	0051f7c0	certain	97	src/cglib/CYPixSprite.cpp 4519
+obj314	src/cglib/CpuInfo.cpp	0051f7c0	0051fe90	certain	0	src/cglib/CpuInfo.cpp 1567
+obj315	src/cglib/TimedValue.cpp	0051fe90	00520020	certain	0	src/cglib/TimedValue.cpp 258
+obj316	src/cglib/RectFlag.cpp	00520020	00520200	certain	0	src/cglib/RectFlag.cpp 302
+obj317	src/cglib/LibraryRecords.cpp	00520200	00520810	certain	0	src/cglib/LibraryRecords.cpp 1341
+obj318	src/cglib/CYDDTexOffport.cpp	00520810	005210f0	certain	0	src/cglib/CYDDTexOffport.cpp 1800
+obj319	src/cglib/CYPaletteArray.cpp	005210f0	005217b0	certain	0	src/cglib/CYPaletteArray.cpp 1562
+obj320	src/cglib/FlicFile.cpp	005217b0	00522890	certain	0	src/cglib/FlicFile.cpp 3307
+obj321	src/cglib/BitmapFile.cpp	00522890	00523490	new	94	obj321 2463
+obj322	src/cglib/PcxRow.cpp	00523490	00523b90	certain	0	src/cglib/PcxRow.cpp 1519
+obj323	src/cglib/LbmFile.cpp	00523b90	00524d20	certain	0	src/cglib/LbmFile.cpp 3486
+obj324	src/cglib/TgaFile.cpp	00524d20	00525470	certain	0	src/cglib/TgaFile.cpp 1728
+obj325	src/cglib/PictureKind.cpp	00525470	005255d0	certain	0	src/cglib/PictureKind.cpp 232
+obj326	src/cglib/RiffPalette.cpp	005255d0	005257f0	certain	0	src/cglib/RiffPalette.cpp 442
+obj327	src/cglib/TextParse.cpp	005257f0	00526af0	certain	0	src/cglib/TextParse.cpp 4586
+obj328	src/cglib/ComStart.cpp	00526af0	00526bc0	certain	0	src/cglib/ComStart.cpp 96
+obj329	src/cglib/CYDSSndBuffer.cpp	00526bc0	00527fd0	certain	0	src/cglib/CYDSSndBuffer.cpp 2675
+obj330	src/cglib/BlitRows16.cpp	00527fd0	00528a00	certain	0	src/cglib/BlitRows16.cpp 2428
+obj331	src/cglib/BlitRows8.cpp	00528a00	005293d0	certain	0	src/cglib/BlitRows8.cpp 2347
+obj332	src/cglib/spriteshade.asm	005293d0	005294c0	certain	0	src/cglib/spriteshade.asm 236
+obj332b	src/cglib/AdjustColor.cpp	005294c0	005299f0	certain	0	src/cglib/AdjustColor.cpp 1192
+obj333	src/cglib/BlitterTable.cpp	005299f0	00529ab0	certain	0	src/cglib/BlitterTable.cpp 89
+obj334	src/cglib/BlitterUnlock.cpp	00529ab0	00529c70	certain	0	src/cglib/BlitterUnlock.cpp 348
+obj335	src/cglib/Vertex3D.cpp	00529c70	0052a440	certain	0	src/cglib/Vertex3D.cpp 1773
+obj336	src/cglib/Convex.cpp	0052a440	0052a9c0	certain	0	src/cglib/Convex.cpp 1245
+obj337	src/cglib/Place3DArchive.cpp	0052a9c0	0052aa80	certain	0	src/cglib/Place3DArchive.cpp 99
+obj338	src/cglib/Timers.cpp	0052aa80	0052b420	certain	0	src/cglib/Timers.cpp 1896
+obj339	src/cglib/CYSoftwareShader.cpp	0052b420	00536c90	certain	0	src/cglib/CYSoftwareShader.cpp 22909
+obj340	src/cglib/SineTable.cpp	00536c90	00536d50	certain	0	src/cglib/SineTable.cpp 91
+obj341	src/cglib/CYFontPixelmap.cpp	00536d50	00538610	certain	0	src/cglib/CYFontPixelmap.cpp 3880, src/rgs/RGSRegionChart.cpp 31
+obj342	src/cglib/CYFont.cpp	00538610	005387c0	certain	0	src/cglib/CYFont.cpp 289
+obj343	src/cglib/DialogDraw.cpp	005387c0	00538e90	certain	0	src/cglib/DialogDraw.cpp 1543
+obj344	src/cglib/LayerRows.cpp	00538e90	005397b0	certain	10	src/cglib/LayerRows.cpp 2138
+obj345	src/cglib/TagList.cpp	005397b0	00539d80	new	10	obj345 1269, src/cglib/LayerRows.cpp 14
+obj346	src/cglib/Polygon.cpp	00539d80	0053a400	certain	0	src/cglib/Polygon.cpp 1468, src/cglib/SurfaceStart.cpp 6
+obj347	src/cglib/CYSndBuffer.cpp	0053a400	0053a840	certain	0	src/cglib/CYSndBuffer.cpp 580
+obj348	src/cglib/SpanLoops1.cpp	0053a840	0053af60	certain	0	src/cglib/SpanLoops1.cpp 1709
+obj349	src/cglib/SpanLoops2.cpp	0053af60	0053ba00	certain	0	src/cglib/SpanLoops2.cpp 2572
+obj350	src/cglib/SpanLoops3.cpp	0053ba00	0053bae0	certain	0	src/cglib/SpanLoops3.cpp 130
+obj351	src/cglib/MeshVertex.cpp	0053bae0	0053bc40	certain	0	src/cglib/MeshVertex.cpp 226
+obj352	src/cglib/Place3D.cpp	0053bc40	0053bd90	certain	0	src/cglib/Place3D.cpp 223
+obj353	src/cglib/VectorMath.cpp	0053bd90	0053d520	certain	0	src/cglib/VectorMath.cpp 5344
+obj354	src/cglib/LayerCell.cpp	0053d520	0053d670	certain	0	src/cglib/LayerCell.cpp 203
+obj355	src/cglib/FloatPair.cpp	0053d670	0053d7b0	certain	0	src/cglib/FloatPair.cpp 202
+obj356	src/net/CNEncryptedDataPacket.cpp	0053d7b0	0053dc70	certain	0	src/net/CNEncryptedDataPacket.cpp 1058
+obj356b	src/net/CNMasterSlaveGame.cpp	0053dc70	0053fa00	certain	0	src/net/CNMasterSlaveGame.cpp 5569
+obj356c	src/net/CNLibrary.cpp	0053fa00	005403a0	certain	0	src/net/CNLibrary.cpp 2366
+obj356d	src/net/CNDataPacket.cpp	005403a0	00541ad0	certain	0	src/net/CNDataPacket.cpp 5060
+obj356e	src/net/CNStart.cpp	00541ad0	00541af0	certain	0	src/net/CNStart.cpp 4758
+obj356e2	src/net/CNDirectPlayTransport.cpp	00541af0	00542f50	certain	0	src/net/CNStart.cpp 4758
+obj356f	src/net/CNLobbyMaker.cpp	00542f50	00542fc0	certain	0	src/net/CNLobbyMaker.cpp 112
+obj356f2	src/net/CNGame.cpp	00542fc0	00542fe0	certain	0	src/net/CNSlaveEntity.cpp 1169
+obj356g	src/net/CNSlaveEntity.cpp	00542fe0	005434f0	certain	0	src/net/CNSlaveEntity.cpp 1169
+obj356h	src/net/CNMasterEntity.cpp	005434f0	005437b0	certain	0	src/net/CNMasterEntity.cpp 557
+obj356i	src/net/CNMessages.cpp	005437b0	005437d0	certain	0	src/net/CNMessages.cpp 784
+obj356i1	src/net/CNMessagesStart.cpp	005437d0	00543820	certain	0	src/net/CNMessages.cpp 784
+obj356i2	src/net/CNInterfaces.cpp	00543820	00543860	certain	0	src/net/CNMessages.cpp 784
+obj356i3	src/net/CNDirectPlayError.cpp	00543860	00543b00	certain	0	src/net/CNMessages.cpp 784
+obj356j	src/net/CNDirectPlayService.cpp	00543b00	00545080	certain	0	src/net/CNDirectPlayService.cpp 4169
+obj356k	src/net/CNDirectPlaySession.cpp	00545080	00547a40	certain	0	src/net/CNDirectPlaySession.cpp 8566
+obj356l	src/net/CNDirectPlayLobby.cpp	00547a40	00547b80	certain	29	src/net/CNDirectPlayLobby.cpp 4717
+obj356m	src/net/CNDirectPlayPlayer.cpp	00547b80	00548e20	certain	29	src/net/CNDirectPlayLobby.cpp 4717
+obj356n	src/net/CNDirectPlayIds.cpp	00548e20	00548e20	certain	29	src/net/CNDirectPlayLobby.cpp 4717
+obj357	src/engine/CYSoftwareRenderDevice.cpp	00548eb0	005491b0	part	27	src/engine/CYSoftwareRenderDevice.cpp 422, src/engine/RenderSwitches.cpp 32
+obj358	src/engine/GE_Interface.cpp	005491b0	005496f0	certain	0	src/engine/GE_Interface.cpp 1178
+obj359	src/engine/GE_GlobalData.cpp	005496f0	00549bc0	certain	50	src/engine/GE_GlobalData.cpp 998
+obj360	src/engine/EngineData.cpp	00549bc0	0054ac70	certain	882	src/engine/EngineData.cpp 2828
+obj361	src/engine/CyXmlElement.cpp	0054ac70	0054c5f0	certain	113	src/engine/CyXmlElement.cpp 2644
+obj362	src/engine/CyXmlParser.cpp	0054c5f0	0054fb70	certain	76	src/engine/CyXmlParser.cpp 11734
+obj363	src/engine/ObjList.cpp	0054fb70	005511d0	certain	0	src/engine/ObjList.cpp 4796, src/game/view/BuildPlacement.cpp 3
+obj364	src/engine/GE_RuntimeData.cpp	005511d0	005514b0	certain	0	src/engine/GE_RuntimeData.cpp 572
+obj365	src/engine/UnitContainer.cpp	005514b0	00553680	certain	20	src/engine/UnitContainer.cpp 7592
+obj366	src/engine/NamedColors.cpp	00553680	005544a0	certain	14	src/engine/NamedColors.cpp 2624
+obj367	src/engine/GameClock.cpp	005544a0	005545a0	certain	0	src/engine/GameClock.cpp 121
+obj368	src/engine/GameDescList.cpp	005545a0	005577b0	certain	0	src/engine/GameDescList.cpp 9794
+obj369	src/engine/GE_ActionDescList.cpp	005577b0	005581a0	certain	98	src/engine/GE_ActionDescList.cpp 1928
+obj370	src/engine/ChunkReaders.cpp	005581a0	005588f0	certain	0	src/engine/ChunkReaders.cpp 1671
+obj371	src/engine/GE_UnitDescList.cpp	005588f0	005595f0	certain	0	src/engine/GE_UnitDescList.cpp 2800
+obj372	src/engine/GE_SoundManager.cpp	005595f0	0055a350	certain	0	src/engine/GE_SoundManager.cpp 3136
+obj373	src/engine/GE_LevelUnits.cpp	0055a350	0055ac40	certain	0	src/engine/GE_LevelUnits.cpp 2033
+obj374	src/engine/UnitActions.cpp	0055ac40	0055b010	certain	0	src/engine/UnitActions.cpp 785
+obj375	src/engine/GenUnit.cpp	0055b010	0055bac0	certain	0	src/engine/GenUnit.cpp 2432
+obj376	src/engine/MessageManager.cpp	0055bac0	00560560	part	24	src/engine/MessageManager.cpp 14173
+obj377	src/engine/ScriptOperationsEngine.cpp	00560560	00564a80	certain	42	src/engine/ScriptOperationsEngine.cpp 11707, src/game/app/ScriptOperations.cpp 87
+obj378	src/engine/OrderAnimate.cpp	00564a80	005655d0	certain	0	src/engine/OrderAnimate.cpp 2251
+obj379	src/engine/GE_MusicManager.cpp	005655d0	005666f0	new	453	obj379 3557
+obj380	src/engine/UnitPlace.cpp	005666f0	00567290	certain	0	src/engine/UnitPlace.cpp 2670
+obj381	src/engine/IdName.cpp	00567290	00567a50	certain	0	src/engine/IdName.cpp 1434
+obj382	src/engine/PathFinding.cpp	00567a50	00567e60	part	0	src/engine/PathFinding.cpp 909
+obj383	src/engine/IsoMap.cpp	00567e60	0056afb0	certain	0	src/engine/IsoMap.cpp 9003, src/game/view/BuildPlacement.cpp 25
+obj384	src/engine/UnitOrders.cpp	0056afb0	0056b410	certain	0	src/engine/UnitOrders.cpp 963
+obj385	src/engine/UnitSound.cpp	0056b410	0056b860	certain	0	src/engine/UnitSound.cpp 964
+obj386	src/engine/OrderAction.cpp	0056b860	0056bf80	part	61	src/engine/OrderAction.cpp 1511
+obj387	src/engine/OrderEntry.cpp	0056bf80	0056c460	part	0	src/engine/OrderEntry.cpp 972
+obj388	src/engine/UnitFreePlace.cpp	0056c460	0056c720	certain	0	src/engine/UnitFreePlace.cpp 586
+obj389	src/engine/IsoGenUnit.cpp	0056c720	0056d320	certain	0	src/engine/IsoGenUnit.cpp 2862
+obj390	src/engine/UnitSpawn.cpp	0056d320	0056d9d0	certain	0	src/engine/UnitSpawn.cpp 1558
+obj391	src/engine/UnitOrderCalls.cpp	0056d9d0	0056ddc0	certain	0	src/engine/UnitOrderCalls.cpp 788
+obj392	src/engine/UnitIMG.cpp	0056ddc0	0056f560	certain	0	src/engine/UnitIMG.cpp 4479
+obj393	src/engine/UnitDefaults.cpp	0056f560	0056f710	certain	0	src/engine/UnitDefaults.cpp 217
+obj394	src/engine/UnitCells.cpp	0056f710	0056fb80	certain	11	src/engine/UnitCells.cpp 980
+obj395	src/engine/UnitFlags.cpp	0056fb80	00570040	certain	0	src/engine/UnitFlags.cpp 967
+obj396	src/engine/OrderMove.cpp	00570040	00571090	part	20	src/engine/OrderMove.cpp 3310, src/engine/PathFinding.cpp 67
+obj397	src/engine/PathGrid.cpp	00571090	005732c0	certain	0	src/engine/PathGrid.cpp 7914
+obj398	src/engine/CommonUnitDesc_Engine.cpp	005732c0	00573aa0	certain	0	src/engine/CommonUnitDesc_Engine.cpp 1827
+obj399	src/engine/GEUnitList.cpp	00573aa0	005741a0	certain	34	src/engine/GEUnitList.cpp 1576
+obj400	src/engine/GE_Level.cpp	005741a0	005751e0	certain	16	src/engine/GE_Level.cpp 3694, src/engine/RequirementText.cpp 3
+obj401	src/engine/RequirementText.cpp	005751e0	00576c10	certain	0	src/engine/RequirementText.cpp 5202
+obj402	src/engine/FootprintRectManager.cpp	00576c10	00577470	certain	0	src/engine/FootprintRectManager.cpp 1937
+obj403	src/engine/GE_Player.cpp	00577470	00577970	certain	0	src/engine/GE_Player.cpp 1108
+obj404	src/engine/SharedPalettes.cpp	00577970	00577bb0	certain	0	src/engine/SharedPalettes.cpp 409
+obj405	src/engine/UnitDrawing.cpp	00577bb0	00578690	certain	0	src/engine/UnitDrawing.cpp 1231
+obj406	src/engine/GEPlayerColors.cpp	00578690	00578e60	certain	0	src/engine/GEPlayerColors.cpp 1802
+obj407	src/engine/UnitNumberList.cpp	00578e60	00579050	new	20	obj407 363
+obj408	src/engine/UnitChunks.cpp	00579050	00579380	certain	0	src/engine/UnitChunks.cpp 698
+obj409	src/engine/VehicleChunks.cpp	00579380	0057a500	certain	0	src/engine/VehicleChunks.cpp 1738
+obj410	src/engine/PathGridChunks.cpp	0057a500	0057ad00	certain	0	src/engine/PathGridChunks.cpp 1896
+obj411	src/engine/GE_MapIOManager.cpp	0057ad00	0057b430	certain	0	src/engine/GE_MapIOManager.cpp 960
+obj412	src/engine/ChunkFile.cpp	0057b430	0057bae0	certain	0	src/engine/ChunkFile.cpp 1498
+obj413	src/engine/ScriptFiles.cpp	0057bae0	0057be70	new	403	obj413 170
+obj414	src/engine/ScriptFilesInstance.cpp	0057be70	0057bf20	new	20	obj414 38
+obj415	src/engine/GameView.cpp	0057bf20	0057d2b0	certain	0	src/engine/GameView.cpp 4275
+obj416	src/engine/Cy3DGameView.cpp	0057d2b0	0057da60	certain	245	src/engine/Cy3DGameView.cpp 1509
+obj417	src/engine/IsoGameView.cpp	0057da60	005811d0	certain	0	src/engine/IsoGameView.cpp 10570
+obj418	src/engine/OverheadGameView.cpp	005811d0	005835f0	certain	25	src/engine/OverheadGameView.cpp 7548
+obj419	src/engine/HeightTransitions.cpp	005835f0	00585ef0	certain	0	src/engine/HeightTransitions.cpp 6354
+obj420	src/engine/PlayerResourceMessage.cpp	00585ef0	00586140	certain	0	src/engine/PlayerResourceMessage.cpp 470
+obj421	src/engine/MoveMessage.cpp	00586140	00586940	certain	0	src/engine/MoveMessage.cpp 1813
+obj422	src/engine/EnterBuildingMessage.cpp	00586940	00586df0	certain	0	src/engine/EnterBuildingMessage.cpp 1020
+obj423	src/engine/GE_Cursor.cpp	00586df0	005882b0	certain	86	src/engine/GE_Cursor.cpp 4306
+obj424	src/engine/ActionMessage.cpp	005882b0	00588710	certain	0	src/engine/ActionMessage.cpp 947
+obj425	src/engine/UnitIMGParticleSystem.cpp	00588710	005899c0	certain	85	src/engine/UnitIMGParticleSystem.cpp 4184
+obj426	src/engine/GE_ScoringSystem.cpp	005899c0	005921f0	certain	22	src/engine/GE_ScoringSystem.cpp 30036
+obj427	src/engine/GE_FilenameList.cpp	005921f0	00593040	new	972	obj427 1703, src/engine/AgentInfo.cpp 35
+obj428	src/engine/AlterAttributeMessage.cpp	00593040	00593610	certain	0	src/engine/AlterAttributeMessage.cpp 1349
+obj429	src/engine/AlterAttributeDeltaMessage.cpp	00593610	005938e0	certain	0	src/engine/AlterAttributeDeltaMessage.cpp 581
+obj430	src/engine/GS_LevelEnd.cpp	005938e0	005939a0	certain	0	src/engine/GS_LevelEnd.cpp 85
+obj431	src/engine/GS_LevelClear.cpp	005939a0	00593b70	certain	0	src/engine/GS_LevelClear.cpp 352
+obj432	src/engine/GS_LevelTerrain.cpp	00593b70	00593c50	certain	0	src/engine/GS_LevelTerrain.cpp 131
+obj433	src/engine/MemSerialBlockFront.cpp	00593c50	00593fc0	certain	0	src/engine/MemSerialBlockFront.cpp 666
+obj434	src/engine/UnitPartAnimate.cpp	00593fc0	00594240	certain	20	src/engine/UnitPartAnimate.cpp 492
+obj435	src/engine/SharedCount.cpp	00594240	00594380	certain	0	src/engine/SharedCount.cpp 201
+obj436	src/engine/AlterPlayerDictionaryMessage.cpp	00594380	00594dd0	certain	22	src/engine/AlterPlayerDictionaryMessage.cpp 2092
+obj437	src/engine/PauseGameMessage.cpp	00594dd0	005950a0	certain	0	src/engine/PauseGameMessage.cpp 575
+obj438	src/engine/AllocUnitMessage.cpp	005950a0	00595520	certain	0	src/engine/AllocUnitMessage.cpp 839
+obj439	src/engine/CompoundMessage.cpp	00595520	00598720	certain	0	src/engine/CompoundMessage.cpp 8470
+obj440	src/engine/OrderWait.cpp	00598720	00598960	part	20	src/engine/OrderWait.cpp 367
+obj441	src/engine/OrderTurn.cpp	00598960	005998d0	certain	20	src/engine/OrderTurn.cpp 3542
+obj442	src/engine/OrderPhysicsMissile.cpp	005998d0	0059a450	new	196	obj442 2058, src/engine/OrderAction.cpp 11
+obj443	src/engine/OrderMovePath.cpp	0059a450	0059b3a0	new	20	src/engine/OrderMove.cpp 2288, obj443 307, src/engine/PathFinding.cpp 32
+obj444	src/engine/OrderMoveMissile.cpp	0059b3a0	0059baa0	new	20	obj444 1029, src/engine/OrderMove.cpp 438
+obj445	src/engine/OrderFollowUnit.cpp	0059baa0	0059c3c0	certain	50	src/engine/OrderFollowUnit.cpp 3598
+obj446	src/engine/OrderFollowPath.cpp	0059c3c0	0059ca70	new	20	
+obj447	src/engine/OrderFade.cpp	0059ca70	0059cde0	certain	136	src/engine/OrderFade.cpp 587
+obj448	src/engine/UnitEndHandlers.cpp	0059cde0	0059d0c0	certain	20	src/engine/UnitEndHandlers.cpp 573
+obj449	src/engine/OrderCounter.cpp	0059d0c0	0059d550	certain	218	src/engine/OrderCounter.cpp 634
+obj450	src/engine/OrderEnterUnit.cpp	0059d550	0059d8b0	certain	20	src/engine/OrderEnterUnit.cpp 675
+obj451	src/engine/OrderInitAction.cpp	0059d8b0	0059dfd0	new	20	obj451 1029, src/engine/OrderAction.cpp 496
+obj452	src/engine/GE_OrderProcessor.cpp	0059dfd0	0059ec00	new	251	obj452 1704, src/engine/OrderStack.cpp 600
+obj453	src/engine/Directions.cpp	0059ec00	0059f190	certain	0	src/engine/Directions.cpp 1250
+obj454	src/engine/OrderHeader.cpp	0059f190	0059f800	new	41	src/engine/OrderEntry.cpp 984, obj454 322, src/engine/OrderWait.cpp 30
+obj455	src/engine/OrderStack.cpp	0059f800	005a0020	part	0	src/engine/OrderStack.cpp 1645, src/engine/OrderCounter.cpp 30
+obj456	src/engine/GE_TerrainDescList.cpp	005a0020	005a0d60	certain	168	src/engine/GE_TerrainDescList.cpp 2652
+obj457	src/engine/GEINIFile.cpp	005a0d60	005a1ac0	certain	0	src/engine/GEINIFile.cpp 1911
+obj458	src/engine/GE_UnitManager.cpp	005a1ac0	005a1d40	part	0	src/engine/GE_UnitManager.cpp 474, src/engine/CYSoftwareRenderDevice.cpp 30
+obj459	src/engine/GE_SoundDescList.cpp	005a1d40	005a2d20	certain	0	src/engine/GE_SoundDescList.cpp 3393
+obj460	src/engine/GE_FactionDescList.cpp	005a2d20	005a2fb0	certain	0	src/engine/GE_FactionDescList.cpp 343
+obj461	src/engine/GE_WeaponDescList.cpp	005a2fb0	005a35c0	certain	134	src/engine/GE_WeaponDescList.cpp 1219
+obj462	src/engine/GE_ExplosionDescList.cpp	005a35c0	005a3a90	certain	50	src/engine/GE_ExplosionDescList.cpp 979
+obj463	src/engine/GE_MoveDescList.cpp	005a3a90	005a40a0	certain	50	src/engine/GE_MoveDescList.cpp 1289
+obj464	src/engine/Camera.cpp	005a40a0	005a4460	certain	20	src/engine/Camera.cpp 806
+obj465	src/engine/PlaceSearch.cpp	005a4460	005a5990	new	138	src/engine/FreePlaceSearch.cpp 1634, src/engine/PathFinding.cpp 1229, obj465 971
+obj466	src/engine/PathSearch.cpp	005a5990	005a6f10	new	20	obj466 4799, src/engine/PathFinding.cpp 490
+obj467	src/engine/GE_LevelManager.cpp	005a6f10	005a70c0	certain	0	src/engine/GE_LevelManager.cpp 293
+obj468	src/engine/GE_SoundPhaseIDDescList.cpp	005a70c0	005a7350	certain	0	src/engine/GE_SoundPhaseIDDescList.cpp 296
+obj469	src/engine/GE_SoundGroupDescList.cpp	005a7350	005a7a90	certain	0	src/engine/GE_SoundGroupDescList.cpp 1342
+obj470	src/engine/StopWatch.cpp	005a7a90	005a7b50	certain	0	src/engine/StopWatch.cpp 86
+obj471	src/engine/CommandUnitDesc.cpp	005a7b50	005a7c90	certain	0	src/engine/CommandUnitDesc.cpp 125
+obj472	src/engine/ParticleSystemDesc.cpp	005a7c90	005a8fd0	certain	0	src/engine/ParticleSystemDesc.cpp 3742
+obj473	src/engine/OverlayDesc_Engine.cpp	005a8fd0	005a9430	certain	0	src/engine/OverlayDesc_Engine.cpp 961
+obj474	src/engine/ProjectileDesc_Engine.cpp	005a9430	005a9a60	certain	0	src/engine/ProjectileDesc_Engine.cpp 1420
+obj475	src/engine/IsoUnitIMG.cpp	005a9a60	005aae30	certain	0	src/engine/IsoUnitIMG.cpp 3968
+obj476	src/engine/MissileHandlers.cpp	005aae30	005ab170	certain	0	src/engine/MissileHandlers.cpp 626, src/engine/Targets.cpp 30
+obj477	src/engine/ArrayPool.cpp	005ab170	005ab740	certain	0	src/engine/ArrayPool.cpp 1300
+obj478	src/engine/PathGridArrayPool.cpp	005ab740	005ab8a0	certain	0	src/engine/PathGridArrayPool.cpp 222
+obj479	src/engine/Targets.cpp	005ab8a0	005abb80	certain	20	src/engine/Targets.cpp 590
+obj480	src/engine/CellBlock.cpp	005abb80	005abd90	certain	20	src/engine/CellBlock.cpp 374
+obj481	src/engine/IsoDrawList.cpp	005abd90	005ac670	certain	137	src/engine/IsoDrawList.cpp 1681
+obj482	src/engine/IsoMapDraw.cpp	005ac670	005ad370	certain	0	src/engine/IsoMapDraw.cpp 2537
+obj483	src/engine/LocalOnlyList.cpp	005ad370	005ad4c0	part	20	src/engine/LocalOnlyList.cpp 59
+obj484	src/engine/HasOrdersList.cpp	005ad4c0	005ad620	new	0	obj484 213, src/engine/LocalOnlyList.cpp 35
+obj485	src/engine/MapReader.cpp	005ad620	005addb0	certain	0	src/engine/MapReader.cpp 1806
+obj486	src/engine/MapChunk.cpp	005addb0	005ae0b0	certain	0	src/engine/MapChunk.cpp 637
+obj487	src/engine/LevelChunk.cpp	005ae0b0	005ae350	certain	0	src/engine/LevelChunk.cpp 547
+obj488	src/engine/NormalGUIView.cpp	005ae350	005ae6c0	certain	0	src/engine/NormalGUIView.cpp 747
+obj489	src/engine/Scene.cpp	005ae6c0	005af550	certain	0	src/engine/Scene.cpp 3350
+obj490	src/engine/SceneTree.cpp	005af550	005b0050	certain	0	src/engine/SceneTree.cpp 2392
+obj491	src/engine/CameraMotion.cpp	005b0050	005b0790	new	0	obj491 1673, src/engine/CY3D_ParticleSystem.cpp 28
+obj492	src/engine/CY3D_ParticleSystem.cpp	005b0790	005b37b0	certain	21	src/engine/CY3D_ParticleSystem.cpp 8620, src/engine/UnitIMGParticleSystem.cpp 73
+obj493	src/engine/ParticleGroup.cpp	005b37b0	005b3b50	certain	0	src/engine/ParticleGroup.cpp 784
+obj494	src/engine/MemSerialBlock_unserialize_Imp.cpp	005b3b50	005b4f90	certain	0	src/engine/MemSerialBlock_unserialize_Imp.cpp 4403
+obj495	src/engine/MemSerialBlock_serialize_Imp.cpp	005b4f90	005b6d80	certain	0	src/engine/MemSerialBlock_serialize_Imp.cpp 7092
+obj496	src/engine/OrderPhysics.cpp	005b6d80	005b7190	new	20	obj496 841, src/engine/OrderAnimateExtended.cpp 30
+obj497	src/engine/OrderTracker.cpp	005b7190	005b7770	new	50	obj497 1277
+obj498	src/engine/OrderAnimateExtended.cpp	005b7770	005b7a30	part	0	src/engine/OrderAnimateExtended.cpp 515, src/engine/OrderFade.cpp 7
+obj499	src/engine/PathNodeArrayPool.cpp	005b7a30	005b7b50	new	20	src/engine/FreePlaceSearch.cpp 135
+obj500	src/engine/PathOrder.cpp	005b7b50	005b7bf0	new	20	obj500 22
+obj501	src/engine/IntStack.cpp	005b7bf0	005b7d60	certain	0	src/engine/IntStack.cpp 249
+obj502	src/engine/CellFillRange.cpp	005b7d60	005b7ef0	certain	0	src/engine/CellFillRange.cpp 278
+obj503	src/engine/RegionFill.cpp	005b7ef0	005b87e0	certain	0	src/engine/RegionFill.cpp 2048
+obj504	src/engine/Map.cpp	005b87e0	005b8bb0	certain	0	src/engine/Map.cpp 851
+obj505	src/engine/StringMap.cpp	005b8bb0	005b8e20	certain	0	src/engine/StringMap.cpp 253
+obj506	src/engine/GUIView.cpp	005b8e20	005b9bf0	certain	0	src/engine/GUIView.cpp 3261
+obj507	src/engine/VisibleImage.cpp	005b9bf0	005bad90	part	0	src/engine/VisibleElementSorter.cpp 2716, src/engine/VisibleImage.cpp 35
+obj508	src/engine/PolyVisibleElement.cpp	005bad90	005baed0	certain	0	src/engine/PolyVisibleElement.cpp 200
+obj509	src/engine/MemSerialBlock.cpp	005baed0	005baf70	certain	0	src/engine/MemSerialBlock.cpp 51
+obj510	src/engine/SmallBuffer.cpp	005baf70	005bb4c0	certain	0	src/engine/SmallBuffer.cpp 593
+obj511	src/engine/CameraTrack.cpp	005bb4c0	005bbf30	new	0	obj511 2376, src/engine/LevelFont.cpp 30
+obj512	src/engine/CurveData.cpp	005bbf30	005bc0d0	part	0	src/engine/VisibleImage.cpp 237, src/engine/VisibleElementZDepthSorter.cpp 30
+obj513	src/engine/LevelFont.cpp	005bc0d0	005bc540	certain	0	src/engine/LevelFont.cpp 947, src/engine/VisibleElementTextureSorter.cpp 35
+obj514	src/rgs/RGSRandom.cpp	005bc540	005bc610	certain	0	src/rgs/RGSRandom.cpp 86
+obj515	src/rgs/RGSDistributionPattern.cpp	005bc610	005bdef0	certain	755	src/rgs/RGSDistributionPattern.cpp 4347
+obj516	src/rgs/RGSNodeReader.cpp	005bdef0	005bf160	part	641	src/rgs/RGSNodeReader.cpp 2642, src/game/app/MapSetup.cpp 227, src/rgs/RGSName.cpp 126, src/rgs/RGSLayoutPattern.cpp 30
+obj517	src/rgs/RGSDistNode.cpp	005bf160	005bf590	certain	0	src/rgs/RGSDistNode.cpp 553
+obj518	src/rgs/RGSLayoutPattern.cpp	005bf590	005c14d0	certain	42	src/rgs/RGSLayoutPattern.cpp 5938
+obj519	src/rgs/RGSData.cpp	005c14d0	005c1610	certain	0	src/rgs/RGSData.cpp 126
+obj520	src/rgs/RGSPattern.cpp	005c1610	005c1980	certain	0	src/rgs/RGSPattern.cpp 370
+obj521	src/rgs/RGSName.cpp	005c1980	005c1dc0	part	98	src/rgs/RGSName.cpp 258
+obj522	src/rgs/RGSSetOfRegions.cpp	005c1dc0	005c3a20	certain	185	src/rgs/RGSSetOfRegions.cpp 5555
+obj523	src/rgs/RGSSetOfDistPatterns.cpp	005c3a20	005c5760	certain	185	src/rgs/RGSSetOfDistPatterns.cpp 5791
+obj524	src/rgs/RGSSetOfLayoutPatterns.cpp	005c5760	005c7800	certain	197	src/rgs/RGSSetOfLayoutPatterns.cpp 5978
+obj525	src/rgs/RGSPlayer.cpp	005c7800	005c8550	certain	57	src/rgs/RGSPlayer.cpp 2615
+obj526	src/rgs/RGSNode.cpp	005c8550	005c86d0	certain	0	src/rgs/RGSNode.cpp 194
+obj527	src/rgs/RGSRecords.cpp	005c86d0	005ca790	certain	20	src/rgs/RGSRecords.cpp 5262, src/game/app/MapSetup.cpp 166
+obj528	src/rgs/RGSLayoutNode.cpp	005ca790	005cb660	certain	20	src/rgs/RGSLayoutNode.cpp 3502
+obj529	src/rgs/RGSCell.cpp	005cb660	005cb7b0	certain	0	src/rgs/RGSCell.cpp 117
+obj530	src/rgs/RGSUnitChart.cpp	005cb7b0	005cc0a0	certain	20	src/rgs/RGSUnitChart.cpp 1455
+obj531	src/rgs/RGSCellChart.cpp	005cc0a0	005cc700	certain	0	src/rgs/RGSCellChart.cpp 1182
+obj532	src/rgs/RGSRandomGrid.cpp	005cc700	005ccb30	certain	0	src/rgs/RGSRandomGrid.cpp 959
+obj533	src/rgs/RGSMobjectChart.cpp	005ccb30	005cda20	certain	0	src/rgs/RGSMobjectChart.cpp 3209
+obj534	src/rgs/RGSSurfaceChart.cpp	005cda20	005ce990	certain	0	src/rgs/RGSSurfaceChart.cpp 2789
+obj535	src/rgs/RGSFractalChart.cpp	005ce990	005cf7e0	certain	0	src/rgs/RGSFractalChart.cpp 2438
+obj536	src/rgs/RGSLandscapeChart.cpp	005cf7e0	005cfda0	certain	0	src/rgs/RGSLandscapeChart.cpp 1120
+obj537	src/rgs/RGSTerrainChart.cpp	005cfda0	005d0110	certain	0	src/rgs/RGSTerrainChart.cpp 702
+obj538	src/rgs/RGSRegionChart.cpp	005d0110	005d21d0	certain	0	src/rgs/RGSRegionChart.cpp 6404
+obj539	src/rgs/RGSForceChart.cpp	005d21d0	005d2980	certain	20	src/rgs/RGSForceChart.cpp 1418
+obj540	src/rgs/RGSRegion.cpp	005d2980	005d2e00	certain	0	src/rgs/RGSRegion.cpp 723
+obj541	src/rgs/RGSSetOfFractalSettings.cpp	005d2e00	005d4b10	certain	1056	src/rgs/RGSSetOfFractalSettings.cpp 5324, src/rgs/RGSChart.cpp 30
+obj542	src/rgs/RGSRangePair.cpp	005d4b10	005d4ee0	certain	0	src/rgs/RGSRangePair.cpp 825
+obj543	src/rgs/RGSChart.cpp	005d4ee0	005d4ff0	part	20	src/rgs/RGSChart.cpp 123
+obj544	src/rgs/RGSRange.cpp	005d4ff0	005d5230	certain	0	src/rgs/RGSRange.cpp 334
+obj545	src/rgs/RGSFractalSettings.cpp	005d5230	005d5e40	certain	4	src/rgs/RGSFractalSettings.cpp 1369
+obj546	src/rgs/RGSFractal.cpp	005d5e40	005d6db0	certain	0	src/rgs/RGSFractal.cpp 3098
+obj547	src/gpl/GplTapeStoreContainer.cpp	005d6db0	005d9430	certain	0	src/gpl/GplTapeStoreContainer.cpp 7632
+obj548	src/gpl/GplInterpreter.cpp	005d9430	005de3f0	certain	0	src/gpl/GplInterpreter.cpp 16232
+obj549	src/gpl/GplAIImplementation.cpp	005de3f0	005df540	certain	97	src/gpl/GplAIImplementation.cpp 3483
+obj550	src/gpl/GplType.cpp	005df540	005e0e20	certain	0	src/gpl/GplType.cpp 4115
+obj551	src/gpl/GplAgentRef.cpp	005e0e20	005e17a0	certain	0	src/gpl/GplAgentRef.cpp 1783
+obj552	src/gpl/GplAgent.cpp	005e17a0	005e3780	certain	0	src/gpl/GplAgent.cpp 5833
+obj553	src/gpl/GplAI.cpp	005e3780	005e4c90	certain	1388	src/gpl/GplAI.cpp 3250, src/gpl/GplType.cpp 54, src/game/app/MapSetup.cpp 52
+obj554	src/gpl/GplException.cpp	005e4c90	005e5180	certain	0	src/gpl/GplException.cpp 312
+obj555	src/gpl/GplDispatcherHandle.cpp	005e5180	005e55e0	certain	0	src/gpl/GplDispatcherHandle.cpp 877
+obj556	src/gpl/GplString.cpp	005e55e0	005e5c60	certain	0	src/gpl/GplString.cpp 430
+obj557	src/gpl/GplValuePool.cpp	005e5c60	005e7800	certain	366	src/gpl/GplValuePool.cpp 3580, src/gpl/GplFunctionSet.cpp 34
+obj558	src/gpl/GplDataSet.cpp	005e7800	005ecf20	certain	9091	src/gpl/GplDataSet.cpp 9542, src/game/orders/GSMessageManager.cpp 104
+obj559	src/gpl/GplFunctionSet.cpp	005ecf20	005ee070	certain	0	src/gpl/GplFunctionSet.cpp 3031
+obj560	src/gpl/GplScheduler.cpp	005ee070	005f0f80	certain	0	src/gpl/GplScheduler.cpp 9855
+obj561	src/gpl/GplCoord.cpp	005f0f80	005f14a0	certain	0	src/gpl/GplCoord.cpp 703
+obj562	src/gpl/GTMArgumentVector.cpp	005f14a0	005f4a80	certain	535	src/gpl/GTMArgumentVector.cpp 11256
+obj563	src/gpl/GplFunction.cpp	005f4a80	005f53f0	certain	186	src/gpl/GplFunction.cpp 1919
+obj564	src/gpl/GplList.cpp	005f53f0	005f5f90	certain	0	src/gpl/GplList.cpp 2207
+obj565	src/gpl/GplChunks.cpp	005f5f90	005f6110	certain	0	src/gpl/GplChunks.cpp 275
+obj566	src/gpl/GplTapeStore.cpp	005f6110	005f82a0	certain	68	src/gpl/GplTapeStore.cpp 6815, src/gpl/GplInterpreter.cpp 8, src/gpl/GplTapeMachineContainer.cpp 1
+obj567	src/gpl/ExpressionTypeDecoder.cpp	005f82a0	005f90c0	certain	214	src/gpl/ExpressionTypeDecoder.cpp 2693
+obj568	src/gpl/GplTapeMachineContainer.cpp	005f90c0	005fb8d0	certain	324	src/gpl/GplTapeMachineContainer.cpp 6228, src/gpl/GplDataSet.cpp 6
+obj569	src/gpl/GplSymbols.cpp	005fb8d0	005feae0	certain	346	src/gpl/GplSymbols.cpp 10617
+obj570	src/gpl/GplBoolean.cpp	005feae0	005fef80	certain	0	src/gpl/GplBoolean.cpp 656
+obj571	src/gpl/GplFloat.cpp	005fef80	005ff690	certain	0	src/gpl/GplFloat.cpp 556
+obj572	src/gpl/GplInteger.cpp	005ff690	005ffee0	certain	162	src/gpl/GplInteger.cpp 925
+obj573	src/gpl/GplSchedule.cpp	005ffee0	005fffa0	certain	0	src/gpl/GplSchedule.cpp 89
+obj574	src/gpl/GplTapeMachine.cpp	005fffa0	00601020	certain	0	src/gpl/GplTapeMachine.cpp 2904
+obj575	src/gpl/GplOperationNames.cpp	00601020	00601110	certain	0	src/gpl/GplOperationNames.cpp 61
+obj576	src/cy3d/SurfaceTools.cpp	00618630	00618830	certain	20	src/cy3d/SurfaceTools.cpp 354
+obj577	src/cy3d/LinkedList.cpp	00618830	00618ad0	certain	0	src/cy3d/LinkedList.cpp 530
+obj578	src/cy3d/IntPair.cpp	00618ad0	00618bb0	new	0	obj578 88, src/cy3d/PackedTable.cpp 35
+obj579	src/cy3d/CyIso3DObj.cpp	00618bb0	0061a440	certain	0	src/cy3d/CyIso3DObj.cpp 5571
+obj580	src/cy3d/Vec4.cpp	0061a440	0061a550	certain	0	src/cy3d/Vec4.cpp 198
+obj581	src/cy3d/Matrix3.cpp	0061a550	0061b810	certain	0	src/cy3d/Matrix3.cpp 4412
+obj582	src/cy3d/Matrix4.cpp	0061b810	0061df70	certain	0	src/cy3d/Matrix4.cpp 9253
+obj583	src/cy3d/Spline.cpp	0061df70	00621320	new	215	obj583 8665
+obj584	src/cy3d/Directions3D.cpp	00621320	00621970	certain	0	src/cy3d/Directions3D.cpp 1472
+obj585	src/cy3d/DdeServer.cpp	00621970	00621c90	certain	0	src/cy3d/DdeServer.cpp 647
+obj586	src/cy3d/Cy3DObj.cpp	00621c90	006236f0	certain	0	src/cy3d/Cy3DObj.cpp 6086
+obj587	src/cy3d/Frame3D.cpp	006236f0	006237e0	new	20	obj587 112
+obj588	src/cy3d/Light.cpp	006237e0	00623930	certain	0	src/cy3d/Light.cpp 208
+obj589	src/engine/CameraView.cpp	00623930	00623dc0	certain	20	src/engine/CameraView.cpp 935
+obj590	src/engine/VisibleElement.cpp	00623dc0	00623f50	certain	20	src/engine/VisibleElement.cpp 229
+obj591	src/engine/VisibleElementSorter.cpp	00623f50	00624080	new	20	src/engine/VisibleElementSorter.cpp 147
+obj592	src/engine/VisibleElementZDepthSorter.cpp	00624080	00624530	certain	20	src/engine/VisibleElementZDepthSorter.cpp 962
+obj593	src/engine/VisibleElementTextureSorter.cpp	00624530	00624fc0	certain	54	src/engine/VisibleElementTextureSorter.cpp 2237

@@ -1,0 +1,33 @@
+# object	kind	text	rdata	data	bss	source	what	referred to first
+radmem	c	10001000-10001150	10023170-100231dc	-	common:1003caa0-1003caa4	radmem.c	radmalloc, radfree, DllMain	
+binkfile	c	10001150-10001860	-	-	-	binkfile.c	reading the file, with a buffer ahead	
+expand	c	10001860-100055b0	100231dc-10027a7c	1002a030-1002a070	-	expand.c	unpacking a frame's planes	
+buffer	c	100055b0-10007990	10027a7c-10027c6c	-	1002ef08-1002f164	buffer.c	BinkBuffer: the blitting surfaces	
+binkread	c	10007990-1000aa80	10027c6c-10027cd8	1002a070-1002da80	1002f164-1002f680	binkread.c	the Bink file: open, frames, tracks	
+radthread	c	1000aa80-1000ab20	-	-	-	radthread.c	a thread for the sound	
+yuv	c	1000ab20-100112f0	10027cd8-10027ce8	1002da80-1002dff0	1002f680-1003c820	yuv.c	YUV to RGB in C, and which blitter	__except_list
+yuvcpu	asm	100112f0-10011370	-	-	-	yuvcpu.asm	is there MMX?	
+yuv16	asm	10011370-10011f80	-	-	-	yuv16.asm	16 bits a pixel	
+yuv24	asm	10011f80-10012cb0	-	1002dff0-1002e000	-	yuv24.asm	24 bits a pixel	
+yuv32	asm	10012cb0-100138d0	-	-	-	yuv32.asm	32 bits a pixel	
+yuy2w2	asm	100138d0-10013ac0	-	-	-	yuy2w2.asm	YUY2, twice as wide	
+uyvyw2	asm	10013ac0-10013cb0	-	-	-	uyvyw2.asm	UYVY, twice as wide	
+yuv16w2	asm	10013cb0-100148e0	-	-	-	yuv16w2.asm	16 bits a pixel, twice as wide	
+yuv24w2	asm	100148e0-10015940	-	-	-	yuv24w2.asm	24 bits a pixel, twice as wide	
+yuv32w2	asm	10015940-100165f0	-	-	-	yuv32w2.asm	32 bits a pixel, twice as wide	
+yuy2mw2	asm	100165f0-10016760	-	-	-	yuy2mw2.asm	YUY2, gray (Y only), twice as wide	
+uyvymw2	asm	10016760-100168e0	-	-	-	uyvymw2.asm	UYVY, gray (Y only), twice as wide	
+yuv16mw2	asm	100168e0-10016af0	-	-	-	yuv16mw2.asm	16 bits a pixel, gray (Y only), twice as wide	
+yuv24mw2	asm	10016af0-10016e20	-	1002e000-1002e010	-	yuv24mw2.asm	24 bits a pixel, gray (Y only), twice as wide	
+yuv32mw2	asm	10016e20-100170d0	-	1002e010-1002e020	-	yuv32mw2.asm	32 bits a pixel, gray (Y only), twice as wide	
+yuy2	asm	100170d0-10017280	-	-	-	yuy2.asm	YUY2	
+uyvy	asm	10017280-10017430	-	-	-	uyvy.asm	UYVY	
+yuv16m	asm	10017430-10017630	-	-	-	yuv16m.asm	16 bits a pixel, gray (Y only)	
+yuv24m	asm	10017630-10017900	-	1002e020-1002e030	-	yuv24m.asm	24 bits a pixel, gray (Y only)	
+yuv32m	asm	10017900-10017b30	-	1002e030-1002e040	-	yuv32m.asm	32 bits a pixel, gray (Y only)	
+yuy2m	asm	10017b30-10017c60	-	-	-	yuy2m.asm	YUY2, gray (Y only)	
+uyvym	asm	10017c60-10017db0	-	-	-	uyvym.asm	UYVY, gray (Y only)	
+audio	c	10017db0-1001a510	10027ce8-10027d08	1002e040-1002e308	-	audio.c	sound: samples from their bits	__fltused _floor __chkstk __ftol
+radmss	c	1001a510-1001abc0	10027d08-10027f78	1002e308-1002e30c	1003c820-1003c884	radmss.c	sound through Miles	
+bitplane	c	1001abc0-1001be10	10027f78-100282a8	1002e30c-1002e34c	-	bitplane.c	a block's numbers, bit plane by bit plane	
+dsound	c++	1001be10-1001c960	100282a8-100282c8	1002e34c-1002e450	1003c884-1003c8a8	dsound.cpp	sound through DirectSound	

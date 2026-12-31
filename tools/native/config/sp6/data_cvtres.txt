@@ -1,0 +1,3 @@
+# Parts of the service packs' CVTRES.EXE's .text that are data, not code (see config/data_link.txt; same file in SP3 to SP6)
+1001000 1001488   # import address table and strings
+100336c 100362a   # import descriptors and names

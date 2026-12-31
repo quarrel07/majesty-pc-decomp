@@ -1,0 +1,3 @@
+# Parts of LIB.EXE's .text that are data, not code (see data_link.txt)
+401000 401100   # import address table and strings
+40146c 401612   # import descriptors and names

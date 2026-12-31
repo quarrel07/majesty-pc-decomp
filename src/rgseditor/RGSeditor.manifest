@@ -1,0 +1,11 @@
+<!-- RGSeditor's own part of its manifest: the common controls with the look of Windows XP, a name and a description. mt.exe joins it with the manifest that LINK writes (tools/rescomp9.py does it here).
+     The name and the description (V_...) are read from the user's own program at build time. -->
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+    <assemblyIdentity version="1.0.0.0" processorArchitecture="X86" name="V_MANIFEST_NAME" type="win32"></assemblyIdentity>
+    <description>V_MANIFEST_DESCRIPTION</description>
+    <dependency>
+        <dependentAssembly>
+            <assemblyIdentity type="win32" name="Microsoft.Windows.Common-Controls" version="6.0.0.0" processorArchitecture="X86" publicKeyToken="6595b64144ccf1df" language="*"></assemblyIdentity>
+        </dependentAssembly>
+    </dependency>
+</assembly>

@@ -1,0 +1,1736 @@
+# function	class	how
+004012d0	GplDebugView_ButtonPressVisitor	ctor/dtor (stores 4 vtables)
+00401440	GplDebugView_PollingVisitor	virtual 0
+00401720	GplDebugView_InitializationVisitor	ctor/dtor (stores 2 vtables)
+004017d0	GplDebugView_InitializationVisitor	virtual 0
+00401860	GplDebugView_GetViewAboveVisitor	ctor/dtor (stores 3 vtables)
+00401ad0	GplDebugView_InitializationVisitor	ctor/dtor
+00401b00	GplDebugView_Visitor	ctor/dtor
+00401b10	GplDebugView_GetViewAboveVisitor	virtual 0
+00401b50	GplDebugView_GetViewAboveVisitor	ctor/dtor
+00401cc0	GplDebugView_GetViewAboveVisitor	ctor/dtor
+00401ff0	GplDebugView_RedrawVisitor	ctor/dtor (stores 2 vtables)
+00402090	GplDebugView_Visitor	ctor/dtor
+00402300	GplDebugView_MessageVisitor	ctor/dtor (stores 2 vtables)
+00402380	GplDebugView_MessageVisitor	virtual 0
+004023c0	GplDebugView_RedrawVisitor	virtual 0
+004023e0	GplDebugView_ButtonPressVisitor	virtual 0
+00402410	GplDebugView_Visitor	ctor/dtor
+00402420	GplDebugView_Visitor	ctor/dtor
+004034e0	LineDebugger_BreakPointCombo	ctor/dtor (stores 3 vtables)
+00403aa0	LineDebugger_ScriptNameCombo	virtual 0
+00403ac0	LineDebugger_BreakPointCombo	virtual 0
+00403ae0	LineDebugger_ObjectListCombo	virtual 0
+00403b90	GplDebugView_BaseController	ctor/dtor
+00403bb0	GplDebugView_BaseController	ctor/dtor
+00403c00	GplDebugView_BaseController	ctor/dtor
+00403c20	GplDebugView_BaseController	virtual 2
+00403c70	GplDebugView_BaseController	virtual 1
+00403d90	GplDebugView_LineDebugger	ctor/dtor
+00403e00	GplDebugView_LineDebugger	virtual 0
+00403e20	GplDebugView_LineDebugger	ctor/dtor
+00403e90	GplDebugView_LineDebugger	ctor/dtor
+00403f20	GplDebugView_LineDebugger	virtual 1
+004049a0	GplDebugView_LineDebugger	virtual 2
+00404e50	LineDebugger_ScriptNameCombo	virtual 3
+00404f40	LineDebugger_ScriptNameCombo	virtual 4
+00404f50	LineDebugger_ScriptNameCombo	ctor/dtor
+00404f60	LineDebugger_BreakPointCombo	virtual 3
+00405070	LineDebugger_BreakPointCombo	virtual 4
+00405080	LineDebugger_BreakPointCombo	ctor/dtor
+00405090	LineDebugger_ObjectListCombo	virtual 3
+00405180	LineDebugger_ObjectListCombo	virtual 4
+00405190	LineDebugger_ObjectListCombo	ctor/dtor
+004051a0	GplDebugView_CallingAgentController	ctor/dtor
+004051c0	GplDebugView_CallingAgentController	virtual 0
+004051e0	GplDebugView_CallingAgentController	ctor/dtor
+00405200	GplDebugView_CallingAgentController	ctor/dtor
+00405210	GplDebugView_CallingAgentController	virtual 1
+004053b0	GplDebugView_CallingAgentController	virtual 2
+004053d0	GplDebugView_LocalVariablesController	ctor/dtor
+004053f0	GplDebugView_LocalVariablesController	virtual 0
+00405410	GplDebugView_LocalVariablesController	ctor/dtor
+00405430	GplDebugView_LocalVariablesController	ctor/dtor
+00405440	GplDebugView_LocalVariablesController	virtual 1
+00405650	GplDebugView_LocalVariablesController	virtual 2
+00405670	GplDebugView_VariablesViewController	ctor/dtor
+00405690	GplDebugView_VariablesViewController	virtual 0
+004056b0	GplDebugView_VariablesViewController	ctor/dtor
+004056d0	GplDebugView_VariablesViewController	ctor/dtor
+004056e0	GplDebugView_VariablesViewController	virtual 1
+004056f0	GplDebugView_VariablesViewController	virtual 2
+004057b0	GplDebugView_CallStackController	ctor/dtor
+004057d0	GplDebugView_CallStackController	virtual 0
+004057f0	GplDebugView_CallStackController	ctor/dtor
+00405810	GplDebugView_CallStackController	ctor/dtor
+00405820	GplDebugView_CallStackController	virtual 1
+00405970	GplDebugView_CallStackController	virtual 2
+00406100	GplType	virtual 0
+00406120	GplType	ctor/dtor
+00406130	GplDebugView_MsgPopup	ctor/dtor
+00406150	GplDebugView_MsgPopup	virtual 0
+00406170	GplDebugView_MsgPopup	ctor/dtor
+00406190	GplDebugView_MsgPopup	ctor/dtor
+004061a0	GplDebugView_MsgPopup	virtual 1
+004061b0	GplDebugView_MsgPopup	virtual 2
+00406240	GplDebugView_Profiler	ctor/dtor
+00406370	GplDebugView_Profiler	virtual 0
+00406470	GplDebugView_Profiler	ctor/dtor
+004065b0	GplDebugView_Profiler	ctor/dtor
+00406780	GplDebugView_Profiler	virtual 1
+00406d60	RWTRegularExpression<char>	ctor/dtor
+004074b0	GplDebugView_Profiler	virtual 2
+004076a0	Profiler_ScriptNameCombo	virtual 3
+00407790	Profiler_ScriptNameCombo	virtual 4
+004077a0	Profiler_ScriptNameCombo	ctor/dtor
+004077b0	Profiler_ScriptNameCombo	virtual 0
+004078b0	RWTRegularExpression<char>	ctor/dtor (stores 2 vtables)
+00407ba0	RWTRegularExpression<char>	virtual 0
+00408050	RWTRegularExpressionImp<char>	ctor/dtor
+00408380	RWTRegularExpressionImp<char>	virtual 0
+0040af50	RWTRegularExpressionImp<char>	ctor/dtor
+0040fea0	GplDebugView_RootViewController	ctor/dtor
+0040fec0	GplDebugView_RootViewController	virtual 0
+0040fee0	GplDebugView_RootViewController	ctor/dtor
+0040ff00	GplDebugView_RootViewController	ctor/dtor
+0040ff10	GplDebugView_RootViewController	virtual 1
+0040ff20	GplDebugView_RootViewController	virtual 2
+004101f0	GplDebugView_SuperComboBase	ctor/dtor
+00410210	GplDebugView_SuperComboBase	virtual 0
+00410230	GplDebugView_SuperComboBase	ctor/dtor
+00410260	GplDebugView_SuperComboBase	ctor/dtor
+00410270	GplDebugView_SuperComboBase	virtual 1
+004102d0	GplDebugView_ButtonPressVisitor	ctor/dtor
+004104f0	GplDebugView_SuperComboBase	virtual 2
+00410750	GplDebugView_Tracker	ctor/dtor
+00410770	GplDebugView_Tracker	virtual 0
+00410790	GplDebugView_Tracker	ctor/dtor
+004107b0	GplDebugView_Tracker	ctor/dtor
+004107c0	GplDebugView_Tracker	virtual 1
+004109e0	GplDebugView_Tracker	virtual 2
+00410b10	GplDebugView_DebugOutTracker	ctor/dtor
+00410b30	GplDebugView_DebugOutTracker	virtual 0
+00410b50	GplDebugView_DebugOutTracker	ctor/dtor
+00410b60	GplDebugView_DebugOutTracker	virtual 1
+00410cd0	GplDebugView_DebugOutTracker	virtual 2
+00410e80	GplDebugView_StatsTracker	ctor/dtor
+00410ea0	GplDebugView_StatsTracker	virtual 0
+00410ec0	GplDebugView_StatsTracker	ctor/dtor
+00410ed0	GplDebugView_StatsTracker	virtual 1
+004111a0	GplDebugView_StatsTracker	virtual 2
+004111d0	GplDebugView_ScriptTracker	ctor/dtor
+004111f0	GplDebugView_ScriptTracker	virtual 0
+00411210	GplDebugView_ScriptTracker	ctor/dtor
+00411220	GplDebugView_ScriptTracker	virtual 1
+00411390	GplDebugView_ScriptTracker	virtual 2
+00411640	GplDebugView_Xml	ctor/dtor
+00411660	GplDebugView_Xml	virtual 0
+00411680	GplDebugView_Xml	ctor/dtor
+004116a0	GplDebugView_Xml	ctor/dtor
+004116b0	GplDebugView_Xml	virtual 1
+004116c0	GplDebugView_Xml	virtual 2
+004119d0	Game_ActionDesc	ctor/dtor
+00411a50	Game_ActionDesc	virtual 0
+00411ac0	Game_ActionDesc	ctor/dtor (stores 2 vtables)
+00411b50	GameDescSubPart	virtual 0
+00411b70	Game_ActionDesc	virtual 1
+00411bd0	BLKHeaderEx	ctor/dtor
+00411e40	GS_ActionDescList	virtual 10
+00411ee0	GS_ActionDescList	ctor/dtor
+00411f50	GS_ActionDescList	virtual 0
+00411f70	GS_ActionDescList	ctor/dtor
+00411fc0	GS_ActionDescList	ctor/dtor
+00412110	GameDescSubPart	virtual 3
+00412120	BuildingDesc	ctor/dtor
+00412280	BuildingDesc	virtual 0
+00412470	BuildingDesc	ctor/dtor (stores 2 vtables)
+00412730	BuildingDesc	virtual 1
+00412790	BLKHeaderEx	ctor/dtor
+00413a80	GS_OverlayDesc	ctor/dtor
+00413aa0	GS_OverlayDesc	virtual 0
+00413ad0	GS_OverlayDesc	ctor/dtor
+00413b00	GS_OverlayDesc	virtual 1
+00413b30	BLKHeaderEx	ctor/dtor
+00413e10	GS_UnitDescList	virtual 10
+00413ec0	GS_UnitDescList	ctor/dtor
+00413f30	GS_UnitDescList	virtual 0
+00413f50	GS_UnitDescList	ctor/dtor
+00413fa0	GS_UnitDescList	ctor/dtor
+004140f0	VehicleDesc	ctor/dtor
+00414200	VehicleDesc	virtual 0
+00414430	VehicleDesc	ctor/dtor (stores 2 vtables)
+00414630	VehicleDesc	virtual 1
+00414690	BLKHeaderEx	ctor/dtor
+00415ba0	GSRuntimeData	ctor/dtor
+00415c90	GSRuntimeData	virtual 0
+0041f680	GplType	ctor/dtor
+0041faa0	GplString	ctor/dtor
+00424bb0	GplType	ctor/dtor
+00424bc0	GplString	ctor/dtor (stores 2 vtables)
+00424c10	GplString	virtual 11
+00424c20	GplString	virtual 25
+00424c60	GplString	virtual 17
+00424db0	BuildingRec	virtual 113
+00424e40	BuildingRec	ctor/dtor
+00424e60	BuildingRec	virtual 0
+00424e90	BLKHeaderEx	ctor/dtor
+00424fc0	BuildingRec	virtual 122
+00425770	BuildingRec	virtual 51
+004257b0	BuildingRec	virtual 42
+004257e0	BuildingRec	virtual 50
+00425830	BuildingRec	virtual 43
+00425a50	BuildingRec	virtual 3
+00425c10	BuildingRec	virtual 11
+00425df0	BuildingRec	ctor/dtor
+00425e50	BuildingList	virtual 3
+00425e70	BuildingList	ctor/dtor
+00425f20	BuildingRec	virtual 119
+00426570	BuildingRec	virtual 80
+00426600	GSUnit	virtual 120
+00426670	BuildingRec	virtual 30
+00428700	ConstructionDummyRec	ctor/dtor
+00428770	ConstructionDummyRec	virtual 0
+004287a0	ConstructionDummyRec	ctor/dtor
+004287c0	ConstructionDummyRec	ctor/dtor
+004287f0	ConstructionDummyRec	virtual 51
+00428810	ConstructionDummyRec	virtual 42
+00428820	ConstructionDummyRec	virtual 50
+00428860	ConstructionDummyRec	virtual 43
+00428920	GSUnit	virtual 30
+00428930	GSUnit	virtual 11
+00428940	GSUnit	virtual 119
+00428d40	GS_Level	virtual 24
+00428dd0	AllUnitsList	virtual 3
+00428e00	AllUnitsList	ctor/dtor
+00428e90	GSUnit	virtual 123
+00429020	GSUnit	virtual 47
+004291e0	TerrainFeatureRec	virtual 113
+00429260	TerrainFeatureRec	ctor/dtor
+00429280	TerrainFeatureRec	virtual 0
+004292f0	TerrainFeatureRec	ctor/dtor
+00429350	TerrainFeatureList	virtual 3
+00429360	TerrainFeatureList	ctor/dtor
+00429490	GS_Player	virtual 5
+004294d0	GS_Player	virtual 6
+004297e0	Thread_DwarvesAvailable	ctor/dtor (stores 6 vtables)
+00429a20	GS_Player	virtual 0
+00429ac0	GE_Player	ctor/dtor
+00429d40	Pseudo_LowPriorityThread	virtual 2
+00429d90	Pseudo_LowPriorityThread	virtual 3
+0042a3c0	GE_Player	ctor/dtor
+0042a580	GE_Player	virtual 2
+0042a590	GE_Player	virtual 4
+0042a5a0	GE_Player	virtual 0
+0042a5c0	Pseudo_LowPriorityThread	virtual 0
+0042a5d0	Pseudo_LowPriorityThread	virtual 1
+0042a5e0	Thread_NeedHeroes	virtual 0
+0042a5f0	Thread_LowTreasury	virtual 0
+0042a610	Thread_ElvesAvailable	virtual 0
+0042a620	Thread_DwarvesAvailable	virtual 0
+0042af10	GSUnit	virtual 128
+0042b110	GSUnit	virtual 51
+0042b250	GSUnit	virtual 41
+0042b270	GSUnit	virtual 42
+0042b670	GSUnit	ctor/dtor
+0042b700	GSUnit	virtual 0
+0042b720	GSUnit	ctor/dtor
+0042b7d0	GSUnit	virtual 87
+0042b840	GSUnit	virtual 12
+0042ba90	GSUnit	virtual 2
+0042bb70	GSUnit	virtual 126
+0042bb90	GSUnit	virtual 125
+0042bbb0	GSUnit	virtual 124
+0042bc20	GSUnit	virtual 85
+0042bc70	GSUnit	virtual 27
+0042bcb0	GSUnit	virtual 86
+0042bd00	GSUnit	virtual 84
+0042bd40	GSUnit	virtual 66
+0042bda0	GSUnit	virtual 63
+0042be00	GSUnit	virtual 122
+0042c1b0	GSUnit	virtual 61
+0042c400	GSUnit	virtual 73
+0042c600	GSUnit	virtual 72
+0042c8a0	GSUnit	virtual 127
+0042cc20	GSUnit	virtual 9
+0042cc40	GSUnit	virtual 10
+0042d460	GSUnit	virtual 121
+0042d490	GSUnit	virtual 33
+0042d4d0	GSUnit	virtual 117
+0042d510	GSUnit	virtual 118
+0042d550	GSUnit	virtual 31
+0042d590	GSUnit	virtual 34
+0042d5f0	MessageFlagRec	virtual 113
+0042d670	MessageFlagRec	ctor/dtor
+0042d690	MessageFlagRec	virtual 0
+0042d700	MessageFlagRec	ctor/dtor
+0042d760	MessageFlagList	virtual 3
+0042d780	MessageFlagList	ctor/dtor
+0042d9d0	Morgue	ctor/dtor
+0042da70	Morgue	virtual 0
+0042dad0	Morgue	ctor/dtor
+0042e4f0	OffMapLairList	virtual 3
+0042e500	OffMapLairList	ctor/dtor
+0042e630	RewardFlagRec	virtual 113
+0042e6b0	RewardFlagRec	ctor/dtor
+0042e6d0	RewardFlagRec	virtual 0
+0042e740	RewardFlagRec	ctor/dtor
+0042e7a0	RewardFlagList	virtual 3
+0042e7b0	RewardFlagList	ctor/dtor
+0042e860	RewardFlagRec	virtual 50
+0042e880	RewardFlagRec	virtual 43
+0042e8a0	RewardFlagRec	virtual 127
+0042ea80	VehicleRec	virtual 113
+0042eb20	VehicleRec	ctor/dtor
+0042eb60	VehicleRec	virtual 0
+0042eb80	VehicleRec	ctor/dtor
+0042ec10	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+0042ef50	VehicleRec	virtual 51
+0042ef90	VehicleRec	virtual 42
+0042efb0	VehicleRec	virtual 50
+0042efd0	VehicleRec	virtual 43
+0042eff0	VehicleRec	ctor/dtor
+0042f080	VehicleList	virtual 3
+0042f090	VehicleList	ctor/dtor
+0042f140	VehicleRec	virtual 119
+0042f240	VehicleRec	virtual 11
+0042f3d0	VehicleRec	virtual 3
+0042f840	VehicleRec	virtual 122
+004301a0	VisibleUnitList	virtual 3
+00430200	VisibleUnitList	ctor/dtor
+004303e0	BLKHeaderEx	ctor/dtor
+00430670	GS_MapIOManager	ctor/dtor
+004306f0	GS_MapIOManager	virtual 0
+00430710	GS_MapIOManager	ctor/dtor
+00430720	GS_MapIOManager	virtual 12
+00430810	GS_MapIOManager	virtual 13
+00430920	GS_MapIOManager	virtual 3
+00430a30	GS_MapIOManager	virtual 1
+00430c30	GS_MapIOManager	ctor/dtor
+00431050	BLKHeaderEx	ctor/dtor
+00431ee0	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+00432ad0	GameviewController	ctor/dtor
+00432e50	GameviewController	virtual 0
+00432e80	GameviewController	ctor/dtor
+00433350	GSCy3DGameView	ctor/dtor
+00433390		shared by 3 classes
+004333a0		shared by 3 classes
+004333b0		shared by 3 classes
+004333c0		shared by 2 classes
+004333d0		shared by 2 classes
+004333f0		shared by 3 classes
+00433410	GSCy3DGameView	virtual 0
+00433430	GSCy3DGameView	ctor/dtor
+00433530	GSGameView	ctor/dtor
+004337e0	GSGameView	virtual 0
+004338e0	GSGameView	ctor/dtor
+00433d70	GSGameView	virtual 1
+00435520	GSIsoGameView	ctor/dtor
+00435550	GSIsoGameView	virtual 0
+00435570	GSIsoGameView	ctor/dtor
+004355d0	GSIsoGameView	virtual 29
+00435700	GSIsoGameView	virtual 28
+00435940	GSIsoGameView	virtual 27
+00435b30	GSIsoGameView	virtual 68
+00435ba0	GSIsoGameView	virtual 22
+00435c60	GSOverheadGameView	ctor/dtor
+00435ca0	GSOverheadGameView	virtual 0
+00435cc0	GSOverheadGameView	ctor/dtor
+00435d20	GSOverheadGameView	virtual 16
+00436160	GSOverheadGameView	virtual 68
+00436c80	GSOverheadGameView	virtual 48
+00436cd0	GSOverheadGameView	virtual 54
+00436d60	GSOverheadGameView	virtual 51
+00436e80	GSOverheadGameView	virtual 50
+00436fe0	GSOverheadGameView	virtual 42
+0043b240	GS_Cursor	ctor/dtor
+0043b260	GS_Cursor	virtual 16
+0043b270	GS_Cursor	virtual 27
+0043b2a0	GS_Cursor	ctor/dtor
+0043b340	GS_Cursor	virtual 18
+0043b5f0	GS_Cursor	virtual 20
+0043b920	HotKey	ctor/dtor
+0043b9f0	HotKey	ctor/dtor
+0043ba00	HotKey	ctor/dtor
+0043ba30	HotKey	virtual 0
+0043ba50	HotKey	ctor/dtor
+0043bd00	BuildingHotKeyList	ctor/dtor (stores 3 vtables)
+0043be00	HotKeyList	ctor/dtor
+0043bef0	HotKeyList	virtual 0
+0043bff0	BuildingHotKeyList	virtual 0
+0043c010	HotKeyList	ctor/dtor
+0043c1d0	BuildingHotKeyList	virtual 1
+0043c7d0	HotKey	ctor/dtor (stores 2 vtables)
+0043c9e0	HotKey	ctor/dtor
+0043ca10	SpellHotKeyList	virtual 0
+0043ca30	HotKeyList	ctor/dtor
+0043cb20	SpellHotKeyList	virtual 1
+0043cc00	FastHotKeyList	ctor/dtor
+0043cdd0	FastHotKeyList	virtual 0
+0043cdf0	HotKeyList	ctor/dtor
+0043cee0	FastHotKeyList	virtual 1
+0043d110	BuildingHotKeyList	ctor/dtor (stores 5 vtables)
+0043d320	HotKeyManager	virtual 0
+0043d340	HotKeyList	ctor/dtor (stores 2 vtables)
+0043d750	HotKey	ctor/dtor
+0043db00	HotKey	ctor/dtor
+0043f280	HotKey	ctor/dtor
+0043f590	KeyboardController	ctor/dtor
+0043f5e0	KeyboardController	ctor/dtor
+0043f650	KeyboardController	ctor/dtor
+0043f6f0	KeyboardController	virtual 0
+00444b10	LoadGameController	ctor/dtor
+004450e0	LoadGameController	ctor/dtor
+004450f0	LoadGameController	virtual 0
+00446f30	DialogController	virtual 7
+00446f40	DialogController	virtual 4
+00446f50	DialogController	virtual 5
+0045b770	Base_BuildingController	ctor/dtor
+0045b880	StatsWindowController	virtual 4
+0045b890	StatsWindowController	virtual 5
+0045b8b0	Base_BuildingController	virtual 0
+0045b8d0	Base_BuildingController	ctor/dtor
+0045bd00	Base_BuildingController	virtual 9
+0045bde0	Base_BuildingController	virtual 10
+0045bf30	Base_BuildingController	virtual 1
+0045c170	Base_BuildingController	virtual 2
+0045c3d0	Base_BuildingController	virtual 3
+0045c530	Base_BuildingController	virtual 7
+0045c730	Base_GuildController	ctor/dtor
+0045c8a0	Base_GuildController	virtual 0
+0045c8c0	Base_GuildController	ctor/dtor
+0045cb10	Base_GuildController	virtual 12
+0045cb30	Base_GuildController	virtual 13
+0045cb40	Base_GuildController	virtual 14
+0045cb80	Base_GuildController	virtual 11
+0045d120	Base_GuildController	virtual 1
+0045d140	Base_GuildController	virtual 2
+0045d650	Base_GuildController	virtual 3
+0045d810	Base_GuildController	virtual 7
+0045dea0	Base_ResearchedBuildingController	ctor/dtor
+0045dfb0	Base_ResearchedBuildingController	virtual 0
+0045dfd0	Base_ResearchedBuildingController	ctor/dtor
+0045dfe0	Base_ResearchedBuildingController	virtual 1
+0045e390	Base_ResearchedBuildingController	virtual 2
+0045e420	Base_ResearchedBuildingController	virtual 3
+0045e460	Base_ResearchedBuildingController	virtual 7
+0045e750	Base_UnitListController	ctor/dtor
+0045e7a0	Base_UnitListController	virtual 10
+0045e7b0	Base_UnitListController	virtual 11
+0045e7c0	Base_UnitListController	virtual 0
+0045e7e0	Base_UnitListController	ctor/dtor
+0045e860	Base_UnitListController	virtual 12
+0045eaf0	Base_UnitListController	virtual 1
+0045edc0	Base_UnitListController	virtual 3
+0045efe0	Base_UnitListController	virtual 7
+0045f740	Base_UnitListController	virtual 2
+0045f900	Base_VehicleController	ctor/dtor
+0045f920	Base_VehicleController	virtual 0
+0045f940	Base_VehicleController	ctor/dtor
+0045f950	Base_VehicleController	virtual 1
+0045f970	Base_VehicleController	virtual 2
+0045f990	Base_VehicleController	virtual 3
+0045f9d0	Base_VehicleController	virtual 7
+0045fa70	BlacksmithController	ctor/dtor
+0045fa90	BlacksmithController	virtual 0
+0045fab0	Base_ResearchedBuildingController	ctor/dtor
+0045fc90	BlacksmithController	virtual 1
+0045fcb0	BlacksmithController	virtual 3
+0045fcf0	BlacksmithController	virtual 7
+00460ad0	BuildingListController	ctor/dtor
+00460b90	BuildingListController	virtual 0
+00460c10	BuildingListController	ctor/dtor
+00460cd0	BuildingListController	virtual 1
+00460d50	BuildingListController	virtual 3
+00460fa0	BuildingListController	virtual 7
+00460fe0	BuildingListController	virtual 2
+00461850	BuildingVisitorController	virtual 9
+00461990	BuildingVisitorController	ctor/dtor
+00461b00	BuildingVisitorController	virtual 0
+00461b20	BuildingVisitorController	ctor/dtor
+00461b30	BuildingVisitorController	virtual 1
+00461c20	BuildingVisitorController	virtual 7
+00461e70	BuildingVisitorController	virtual 2
+00462250	CaravanController	ctor/dtor
+00462270	CaravanController	virtual 0
+00462290	CaravanController	ctor/dtor
+004622f0	CaravanController	virtual 1
+00462350	CaravanController	virtual 3
+00462390	CaravanController	virtual 7
+00462480	EventMessageController	ctor/dtor
+004624a0	EventMessageController	virtual 0
+004624c0	EventMessageController	ctor/dtor
+004624d0	EventMessageController	virtual 1
+00462560	EventMessageController	virtual 3
+00462620	EventMessageController	virtual 2
+00462710	FairgroundController	ctor/dtor
+00462730	FairgroundController	virtual 0
+00462750	Base_ResearchedBuildingController	ctor/dtor
+004629f0	FairgroundController	virtual 1
+00462a20	FairgroundController	virtual 3
+00462c80	FairgroundController	virtual 7
+00462ef0	GamblingHallController	ctor/dtor
+00463140	GamblingHallController	virtual 0
+00463bd0	GamblingHallController	virtual 1
+00463d70	GamblingHallController	virtual 3
+00463ee0	GamblingHallController	virtual 7
+00464080	GamblingHallController	virtual 2
+00464210	GraveyardController	ctor/dtor
+00464240	GraveyardController	virtual 0
+00464270	GraveyardController	virtual 1
+00464360	GraveyardController	virtual 3
+00464450	GraveyardListController	ctor/dtor
+00464480	GraveyardListController	virtual 0
+004644b0	GraveyardListController	virtual 12
+004647b0	GraveyardListController	virtual 1
+004647f0	GraveyardListController	virtual 3
+00464880	GraveyardListController	virtual 9
+00464940	GuardhouseController	ctor/dtor
+00464960	GuardhouseController	virtual 0
+00464980	Base_ResearchedBuildingController	ctor/dtor
+00464990	GuardhouseController	virtual 1
+004649a0	GuardhouseController	virtual 3
+004649e0	GuardhouseController	virtual 7
+00464a80	GuildMemberController	virtual 9
+00464be0	GuildMemberController	virtual 3
+00464c30	GuildMemberController	ctor/dtor
+00464e10	GuildMemberController	virtual 0
+00464e50	GuildMemberController	virtual 1
+00464e70	GuildMemberController	virtual 7
+004650d0	GuildMemberController	virtual 2
+004651c0	HelpController	ctor/dtor
+004651f0	HelpController	virtual 0
+00465210	HelpController	ctor/dtor
+00465220	HelpController	virtual 1
+00465300	HelpController	virtual 3
+00465410	HenchmanController	ctor/dtor
+00465430	HenchmanController	virtual 0
+00465450	Base_VehicleController	ctor/dtor
+004654f0	HenchmanController	virtual 1
+00465580	HenchmanController	virtual 3
+00465610	HenchmenListController	virtual 9
+00465790	HenchmenListController	ctor/dtor
+004657b0	HenchmenListController	virtual 0
+004657d0	HenchmenListController	ctor/dtor
+00465860	HenchmenListController	virtual 1
+004658e0	HenchmenListController	virtual 6
+00465980	HenchmenListController	virtual 7
+004659a0	HenchmenListController	virtual 3
+00465a50	HenchmenListController	virtual 11
+00465a60	HenchmenListController	virtual 10
+00465b00	HeroAttribController	ctor/dtor
+00465b20	HeroAttribController	virtual 0
+00465b40	HeroAttribController	ctor/dtor
+00465d90	HeroAttribController	virtual 1
+00465f20	HeroAttribController	virtual 3
+00465fa0	HeroAttribController	virtual 7
+004660c0	HeroController	ctor/dtor
+004660e0	HeroController	virtual 0
+00466100	HeroController	ctor/dtor
+004663a0	HeroController	virtual 1
+00466630	HeroController	virtual 3
+00466710	HeroController	virtual 7
+00466be0	HeroController	virtual 2
+00466d00	HeroItemController	ctor/dtor
+00466d20	HeroItemController	virtual 0
+00466d40	HeroItemController	ctor/dtor
+00466f80	HeroItemController	virtual 1
+00467100	HeroItemController	virtual 3
+00467190	HeroItemController	virtual 7
+00467e70	HeroSpellsController	virtual 1
+00467ee0	HeroSpellsController	virtual 3
+00467f70	HeroSpellsController	virtual 7
+00467fe0	HeroSpellsController	ctor/dtor
+004680f0	HeroSpellsController	virtual 0
+00468110	HeroSpellsController	ctor/dtor
+004681a0	KillConfirmController	ctor/dtor
+004681c0	KillConfirmController	virtual 0
+004681e0	KillConfirmController	ctor/dtor
+004681f0	KillConfirmController	virtual 1
+004682c0	KillConfirmController	virtual 3
+00468460	KingdomBuildingsController	virtual 9
+004685b0	KingdomBuildingsController	ctor/dtor
+004685d0	KingdomBuildingsController	virtual 0
+004685f0	KingdomBuildingsController	ctor/dtor
+00468680	KingdomBuildingsController	virtual 1
+00468700	KingdomBuildingsController	virtual 6
+004687b0	KingdomBuildingsController	virtual 7
+004687d0	KingdomBuildingsController	virtual 3
+00468880	KingdomBuildingsController	virtual 11
+00468890	KingdomBuildingsController	virtual 10
+00468920	LairController	ctor/dtor
+00468940	LairController	virtual 0
+00468960	LairController	ctor/dtor
+00468980	LairController	virtual 1
+004689a0	LairController	virtual 3
+004689e0	LairController	virtual 7
+00468aa0	LibraryController	ctor/dtor
+00468ac0	LibraryController	virtual 0
+00468ae0	Base_ResearchedBuildingController	ctor/dtor
+00468af0	LibraryController	virtual 1
+00468b00	LibraryController	virtual 3
+00468bc0	MarketplaceController	ctor/dtor
+00468c70	MarketplaceController	virtual 0
+00468c90	Base_ResearchedBuildingController	ctor/dtor
+00468ca0	MarketplaceController	virtual 1
+00468cc0	MarketplaceController	virtual 3
+00468d30	MarketplaceController	virtual 7
+00468da0	MarketplaceController	virtual 11
+00468f90	MonsterController	ctor/dtor
+00468fb0	MonsterController	virtual 0
+00468fd0	Base_VehicleController	ctor/dtor
+004690c0	MonsterController	virtual 1
+00469100	MonsterController	virtual 3
+00469110	MonsterController	virtual 7
+004691e0	PalaceController	ctor/dtor
+004692f0	PalaceController	virtual 0
+00469310	PalaceController	ctor/dtor
+004694d0	PalaceController	virtual 1
+004694f0	PalaceController	virtual 3
+004695e0	PalaceController	virtual 6
+00469650	PalaceController	virtual 7
+00469720	RangersGuild_Controller	ctor/dtor
+00469740	RangersGuild_Controller	virtual 0
+00469760	RangersGuild_Controller	ctor/dtor (stores 2 vtables)
+004698d0	RangersGuild_Controller	virtual 1
+004698f0	RangersGuild_Controller	virtual 2
+00469970	RangersGuild_Controller	virtual 3
+00469ac0	RangersGuild_Controller	virtual 13
+00469b10	RangersGuild_Controller	virtual 7
+0046ac00	ResearchController	ctor/dtor
+0046ad10	ResearchController	virtual 0
+0046ad30	ResearchController	ctor/dtor
+0046ad40	ResearchController	virtual 2
+0046b1f0	ResearchController	virtual 1
+0046b260	ResearchController	virtual 3
+0046b4a0	ResearchController	virtual 7
+0046c3a0	ResourceController	ctor/dtor
+0046c3c0	ResourceController	virtual 0
+0046c3e0	ResourceController	ctor/dtor
+0046c3f0	ResourceController	virtual 1
+0046c410	ResourceController	virtual 3
+0046c6f0	Reward1Controller	ctor/dtor
+0046c800	Reward1Controller	virtual 0
+0046c820	Reward1Controller	ctor/dtor
+0046c830	Reward1Controller	virtual 1
+0046c910	Reward1Controller	virtual 3
+0046cb00	Reward1Controller	virtual 7
+0046cbc0	Reward2Controller	ctor/dtor
+0046ccd0	Reward2Controller	virtual 0
+0046ccf0	Reward2Controller	ctor/dtor
+0046ce40	Reward2Controller	virtual 1
+0046d000	Reward2Controller	virtual 3
+0046d2a0	Reward2Controller	virtual 7
+0046d380	Reward2Controller	virtual 2
+0046d520	RewardFlagMemberController	virtual 9
+0046d6d0	RewardFlagMemberController	ctor/dtor
+0046d8c0	RewardFlagMemberController	virtual 0
+0046d8e0	RewardFlagMemberController	ctor/dtor
+0046d8f0	RewardFlagMemberController	virtual 1
+0046d900	RewardFlagMemberController	virtual 7
+0046dac0	RoguesGuild_Controller	ctor/dtor
+0046dae0	RoguesGuild_Controller	virtual 0
+0046db00	Base_GuildController	ctor/dtor
+0046de00	RoguesGuild_Controller	virtual 1
+0046dea0	RoguesGuild_Controller	virtual 3
+0046e150	RoguesGuild_Controller	virtual 6
+0046e260	RoguesGuild_Controller	virtual 2
+0046e370	SignPostController	ctor/dtor
+0046e390	SignPostController	virtual 0
+0046e3b0	SignPostController	ctor/dtor
+0046e3c0	SignPostController	virtual 1
+0046e600	SignPostController	virtual 3
+0046e640	SignPostController	virtual 7
+00470730	SpellsController	ctor/dtor
+004708a0	SpellsController	virtual 0
+004708c0	SpellsController	ctor/dtor
+00470920	SpellsController	virtual 2
+00470cb0	SpellsController	virtual 1
+00470cd0	SpellsController	virtual 3
+00471000	SpellsController	virtual 7
+00471df0	StatsWindowController	ctor/dtor
+00471e10	StatsWindowController	virtual 0
+00471e30	StatsWindowController	ctor/dtor
+004724c0	StatsWindowController	virtual 1
+004725d0	StatsWindowController	virtual 3
+004726b0	StatsWindowController	virtual 6
+004726d0	StatsWindowController	virtual 7
+00472710	StatsWindowController	virtual 8
+00472860	SummaryChartsController	ctor/dtor
+00472980	SummaryChartsController	virtual 0
+004729a0	SummaryChartsController	ctor/dtor
+00472ad0	SummaryChartsController	virtual 1
+00472b30	SummaryChartsController	virtual 3
+00472b70	SummaryChartsController	virtual 7
+00472bb0	SummaryChartsController	virtual 6
+00472cc0	TaxCollectorController	ctor/dtor
+00472e10	TaxCollectorController	virtual 0
+00472e30	TaxCollectorController	ctor/dtor
+00472fd0	TaxCollectorController	virtual 1
+004730e0	TaxCollectorController	virtual 3
+00473260	TaxCollectorController	virtual 7
+00473370	TempleToKrolm_Controller	ctor/dtor
+004734f0	TempleToKrolm_Controller	virtual 0
+00473510	Base_GuildController	ctor/dtor
+00473520	TempleToKrolm_Controller	virtual 10
+004737a0	TempleToKrolm_Controller	virtual 1
+004737b0	TempleToKrolm_Controller	virtual 2
+00473830	TempleToKrolm_Controller	virtual 3
+00473920	TempleToKrolm_Controller	virtual 7
+00473c10	Top5Controller	virtual 9
+00473d90	Top5Controller	ctor/dtor
+00473ea0	Top5Controller	virtual 0
+00473ec0	Top5Controller	ctor/dtor
+00473f50	Top5Controller	virtual 1
+00473fc0	Top5Controller	virtual 6
+00474070	Top5Controller	virtual 7
+00474090	Top5Controller	virtual 3
+00474140	Top5Controller	virtual 11
+00474150	Top5Controller	virtual 10
+004741e0	TradingPostController	ctor/dtor
+00474200	TradingPostController	virtual 0
+00474220	Base_ResearchedBuildingController	ctor/dtor
+00474230	TradingPostController	virtual 1
+00474320	WarGuildController	ctor/dtor
+00474340	WarGuildController	virtual 0
+00474360	Base_GuildController	ctor/dtor
+00474370	WarGuildController	virtual 14
+004746f0	WarGuildController	virtual 11
+00474eb0	WarGuildController	virtual 1
+00474f60	WarGuildController	virtual 2
+00475110	WarGuildController	virtual 3
+00475260	WarGuildController	virtual 7
+00475370	WarGuildController	virtual 12
+00475560	WizardsGuildController	ctor/dtor
+00475610	WizardsGuildController	virtual 0
+00475630	Base_GuildController	ctor/dtor
+00475640	WizardsGuildController	virtual 1
+00475660	WizardsGuildController	virtual 3
+00475750	WizardsGuildController	virtual 7
+00475920	WizardsTower_Controller	ctor/dtor
+00475a40	WizardsTower_Controller	virtual 0
+00475a60	WizardsTower_Controller	ctor/dtor
+00475e20	WizardsTower_Controller	virtual 1
+00475e40	WizardsTower_Controller	virtual 2
+00475ec0	WizardsTower_Controller	virtual 3
+00476160	WizardsTower_Controller	virtual 7
+004762b0	ChatController	ctor/dtor
+00476390	ChatController	virtual 0
+004763b0	ChatController	ctor/dtor
+00476410	ChatController	virtual 1
+00476460	ChatController	virtual 3
+00476f10	CoverController	ctor/dtor
+00476fe0	CoverController	virtual 0
+00477000	CoverController	ctor/dtor
+00477020	CoverController	virtual 1
+00477040	CoverController	virtual 2
+004770e0	DialogController	virtual 3
+004770f0	DialogController	ctor/dtor
+00477270	DialogController	virtual 0
+00477290	DialogController	ctor/dtor
+004773b0	DialogController	virtual 2
+004773d0	DialogController	virtual 6
+004774f0	DialogController	virtual 1
+00477560	EndGameController	ctor/dtor
+00477590	EndGameController	virtual 0
+004775b0	EndGameController	ctor/dtor
+00477640	EndGameController	virtual 1
+00477930	EndGameController	virtual 3
+00478440	EndSummaryController	ctor/dtor
+00478460	EndSummaryController	virtual 0
+00478480	EndSummaryController	ctor/dtor
+00478590	EndSummaryController	virtual 1
+004786e0	EndSummaryController	virtual 3
+004787f0	LoadGameController	ctor/dtor
+00478860	LoadGameController	virtual 1
+00478870	LoadGameController	virtual 3
+00478a70	MainFrameController	ctor/dtor
+00478be0	MainFrameController	virtual 0
+00478c00	MainFrameController	ctor/dtor
+00478e90	MainFrameController	virtual 1
+00479020	MainFrameController	virtual 3
+00479700	MainFrameController	virtual 7
+00479a40	MainFrameController	virtual 2
+00479b60	MessageDisplayController	ctor/dtor
+00479b90	MessageDisplayController	virtual 0
+00479bb0	MessageDisplayController	ctor/dtor
+00479bd0	MessageDisplayController	virtual 1
+00479d60	MessageDisplayController	virtual 3
+0047a0c0	Option2MenuController	ctor/dtor
+0047a0f0	Option2MenuController	virtual 0
+0047a110	Option2MenuController	ctor/dtor
+0047a120	Option2MenuController	virtual 1
+0047a4c0	Option2MenuController	virtual 3
+0047a680	Option3MenuController	ctor/dtor
+0047a6b0	Option3MenuController	virtual 0
+0047a6d0	Option3MenuController	ctor/dtor
+0047a6e0	Option3MenuController	virtual 1
+0047a8d0	Option3MenuController	virtual 3
+0047a9d0	Option4MenuController	ctor/dtor
+0047aa00	Option4MenuController	virtual 0
+0047aa20	Option4MenuController	ctor/dtor
+0047aa30	Option4MenuController	virtual 1
+0047ac30	Option4MenuController	virtual 3
+0047ae30	OptionMenuController	ctor/dtor
+0047ae60	OptionMenuController	virtual 0
+0047ae80	OptionMenuController	ctor/dtor
+0047ae90	OptionMenuController	virtual 1
+0047aef0	OptionMenuController	virtual 3
+0047b0b0	QuitMenuController	ctor/dtor
+0047b0e0	QuitMenuController	virtual 0
+0047b100	QuitMenuController	ctor/dtor
+0047b110	QuitMenuController	virtual 1
+0047b120	QuitMenuController	virtual 3
+0047b440	SaveGameController	ctor/dtor
+0047bbe0	SaveGameController	virtual 0
+0047bc00	SaveGameController	ctor/dtor
+0047bc70	SaveGameController	virtual 9
+0047bf50	SaveGameController	virtual 10
+0047c060	SaveGameController	virtual 8
+0047c280	SaveGameController	virtual 1
+0047c3d0	SaveGameController	virtual 3
+0047c6b0	SpellFastbookController	ctor/dtor
+0047c880	SpellFastbookController	virtual 0
+0047c8a0	SpellFastbookController	ctor/dtor
+0047c960	SpellFastbookController	virtual 1
+0047ca70	SpellFastbookController	virtual 2
+0047cac0	SpellFastbookController	virtual 3
+0047caf0	SpellFastbookController	virtual 7
+0047cc20	DialogView	ctor/dtor (stores 2 vtables)
+0047cdd0	GameException	virtual 1
+0047cde0	DialogViewException	virtual 0
+0047ce00	GameException	ctor/dtor
+0047ce60	GameException	virtual 0
+0047ce80	GameException	ctor/dtor
+0047cee0	DialogView	virtual 0
+0047cf10	DialogViewException	ctor/dtor
+0047cf70	GameException	ctor/dtor
+0047cfd0	DialogView	ctor/dtor
+0047cff0	DialogView	virtual 2
+0047d000	DialogView	virtual 4
+0047d0b0	DialogView	virtual 12
+0047d0d0	DialogView	virtual 13
+0047d140	DialogView	virtual 6
+0047d210	DialogView	virtual 8
+0047d280	DialogView	virtual 3
+0047d290	DialogView	virtual 7
+0047d2c0	DialogView	virtual 5
+0047d2d0	DialogView	virtual 11
+0047d2f0	DialogView	virtual 9
+0047d360	DialogView	virtual 10
+0047d460	DialogView	virtual 14
+0047d5b0	DialogView	virtual 1
+0047d5d0	DialogViewManager	ctor/dtor
+0047d620	DialogViewManager	ctor/dtor
+0047d640	DialogViewManager	virtual 0
+0047d660	DialogViewManager	virtual 1
+0047d670	DialogViewManager	virtual 2
+0047d680	DialogViewManager	virtual 3
+0047d690	DialogViewManager	virtual 4
+0047d6a0	DialogViewManager	virtual 5
+0047d6b0	DialogViewManager	virtual 7
+0047d6c0	DialogViewManager	ctor/dtor
+0047d760	DialogViewManager	virtual 6
+0047dd80	SimpleMenu	ctor/dtor
+0047dda0	SimpleMenu	virtual 0
+0047ddc0	SimpleMenu	virtual 15
+0047dde0	SimpleMenu	virtual 16
+0047de80	SMenuManager	ctor/dtor (stores 2 vtables)
+0047df90	DialogViewManagerIMP	ctor/dtor
+0047dfa0	DialogViewManagerIMP	virtual 0
+0047dfc0	SMenuManager	virtual 7
+0047dfe0	SMenuManager	virtual 0
+0047e0e0	SMenuManager	ctor/dtor (stores 2 vtables)
+0047e1c0	SMenuManager	virtual 1
+0047e2b0	SMenuManager	virtual 2
+0047e340	SMenuManager	virtual 3
+0047e390	SMenuManager	virtual 5
+0047e420	SMenuManager	virtual 6
+0047e4d0	SMenuManager	virtual 4
+0047fd90	GS_Level	virtual 44
+0047fe20	GS_Level	ctor/dtor
+00480030	GS_Level	virtual 11
+00480060	GS_Level	virtual 12
+00480080	GS_Level	virtual 0
+004802e0	GS_Level	ctor/dtor
+00480480	GS_Level	virtual 37
+004804f0	GS_Level	virtual 5
+00480b30	Thread_LowTreasury	virtual 1
+00480ba0	Thread_NeedHeroes	virtual 1
+00480c40	Thread_ElvesAvailable	virtual 1
+00480d50	Thread_DwarvesAvailable	virtual 1
+00481130	GS_Level	virtual 28
+00481940	GravesRegistration	ctor/dtor
+004819d0	GravesRegistration	virtual 0
+00481a60	GravesRegistration	ctor/dtor
+00482b60	GenericMessageController	ctor/dtor
+00482b80	GenericMessageController	virtual 0
+00482ba0	GenericMessageController	ctor/dtor
+00482bb0	GenericMessageController	virtual 1
+00482bc0	GenericMessageController	virtual 3
+00482c50	CreateObjectMessage	virtual 0
+00482d00	ManipulateObjectMessage	virtual 0
+00482f50	CreateBuildingMessage	virtual 0
+004830a0	CreateBuildingMessage	virtual 2
+00483190	CreateBuildingMessage	virtual 3
+004831c0	CreateBuildingMessage	virtual 4
+00483230	DestroyBuildingMessage	virtual 0
+00483240	DestroyBuildingMessage	virtual 2
+00483260	DestroyBuildingMessage	virtual 3
+00483270	DestroyBuildingMessage	virtual 4
+00483280	UpgradeBuildingMessage	virtual 0
+00483290	UpgradeBuildingMessage	virtual 2
+004832b0	UpgradeBuildingMessage	virtual 3
+004832c0	UpgradeBuildingMessage	virtual 4
+00483ef0	CreateBuildingMessage	ctor/dtor
+00484060	CreateObjectMessage	ctor/dtor
+004840a0	Message	ctor/dtor
+004840b0	CreateObjectMessage	virtual 1
+004840d0	CreateBuildingMessage	virtual 5
+004840e0	CreateBuildingMessage	virtual 1
+00484100	Message	ctor/dtor
+00484210	DestroyBuildingMessage	ctor/dtor (stores 2 vtables)
+00484290	ManipulateObjectMessage	virtual 1
+004842b0	Message	ctor/dtor
+004842c0	DestroyBuildingMessage	virtual 5
+004842d0	DestroyBuildingMessage	virtual 1
+004842f0	Message	ctor/dtor
+00484310	UpgradeBuildingMessage	ctor/dtor (stores 2 vtables)
+00484390	UpgradeBuildingMessage	virtual 5
+004843a0	UpgradeBuildingMessage	virtual 1
+004843c0	Message	ctor/dtor
+00484490	Message	virtual 1
+00484510	CheatCodeMessage	virtual 0
+00484570	CheatCodeMessage	virtual 2
+00484590	CheatCodeMessage	virtual 3
+004845a0	CheatCodeMessage	virtual 4
+00484b20	CheatCodeMessage	ctor/dtor (stores 2 vtables)
+00484ba0	CheatCodeMessage	virtual 5
+00484bb0	CheatCodeMessage	virtual 1
+00484bd0	Message	ctor/dtor
+00484c10	DestroyEventFlagMessage	virtual 0
+00484c20	DestroyEventFlagMessage	virtual 2
+00484c40	DestroyEventFlagMessage	virtual 3
+00484c50	DestroyEventFlagMessage	virtual 4
+00484cf0	DestroyEventFlagMessage	ctor/dtor (stores 2 vtables)
+00484d70	DestroyEventFlagMessage	virtual 5
+00484d80	DestroyEventFlagMessage	virtual 1
+00484da0	Message	ctor/dtor
+00484e40	ExecutionAdjustmentMessage	ctor/dtor (stores 2 vtables)
+00484ed0	ExecutionAdjustmentMessage	virtual 5
+00484ee0	ExecutionAdjustmentMessage	virtual 1
+00484f00	Message	ctor/dtor
+00484f20	ExecutionAdjustmentMessage	virtual 0
+00484fc0	ExecutionAdjustmentMessage	virtual 2
+00484fe0	ExecutionAdjustmentMessage	virtual 3
+00484ff0	ExecutionAdjustmentMessage	virtual 4
+00485180	GuildActionMessage	virtual 0
+00485220	GuildActionMessage	virtual 2
+00485240	GuildActionMessage	virtual 3
+00485250	GuildActionMessage	virtual 4
+00485b80	GuildActionMessage	ctor/dtor (stores 2 vtables)
+00485bf0	GuildActionMessage	virtual 5
+00485c00	GuildActionMessage	virtual 1
+00485c20	Message	ctor/dtor
+00486040	GSMessageManager	ctor/dtor (stores 2 vtables)
+00486240	MessageManager	virtual 4
+00486250	MessageManager	virtual 5
+00486260	MessageManager	virtual 6
+00486270	MessageManager	virtual 7
+00486280	MessageManager	virtual 11
+00486290	MessageManager	virtual 0
+004865a0	GSMessageManager	virtual 0
+004866a0	GSMessageManager	ctor/dtor
+00487830	GSMessageManager	virtual 1
+004880a0	GSMessageManager	virtual 2
+004884a0	GSMessageManager	virtual 10
+00488740	GSMessageManager	virtual 14
+00488820	GSMessageManager	virtual 15
+004888d0	GSMessageManager	virtual 18
+00489410	CompoundMessage	ctor/dtor
+00489490	CompoundMessage	virtual 1
+004894b0	CompoundMessage	ctor/dtor (stores 2 vtables)
+004895b0	MessageBundle	virtual 5
+004895c0	MessageBundle	virtual 1
+004895e0	CompoundMessage	ctor/dtor (stores 2 vtables)
+004896e0	GSMessageManager	virtual 19
+0048a020	MessageBundle	ctor/dtor
+0048a3f0	GSMessageManager	virtual 20
+0048a4a0	GSMessageManager	virtual 21
+0048a5f0	GSMessageManager	virtual 23
+0048c260	GSMessageManager	virtual 3
+0048c870	CheatCodeMessage	ctor/dtor (stores 9 vtables)
+0048d020	CreateObjectMessage	ctor/dtor
+0048d050	ManipulateObjectMessage	ctor/dtor
+0048d070	CreateRewardFlagMessage	virtual 5
+0048d080	CreateRewardFlagMessage	virtual 1
+0048d0a0	Message	ctor/dtor
+0048d0c0	DestroyRewardFlagMessage	virtual 5
+0048d0d0	DestroyRewardFlagMessage	virtual 1
+0048d0f0	Message	ctor/dtor
+0048d110	DestroyEventFlagMessage	ctor/dtor (stores 2 vtables)
+0048d160	CreateVehicleMessage	virtual 5
+0048d170	CreateVehicleMessage	virtual 1
+0048d190	Message	ctor/dtor
+0048d2a0	DestroyVehicleMessage	virtual 5
+0048d2b0	DestroyVehicleMessage	virtual 1
+0048d2d0	Message	ctor/dtor
+0048d2f0	SetUnitNameMessage	ctor/dtor
+0048d310	SetUnitNameMessage	virtual 5
+0048d320	SetUnitNameMessage	virtual 1
+0048d340	Message	ctor/dtor
+0048d350	PlayerSpellMessage	ctor/dtor (stores 2 vtables)
+0048d3a0	PlayerSpellMessage	virtual 5
+0048d3b0	PlayerSpellMessage	virtual 1
+0048d3d0	Message	ctor/dtor
+0048d3f0	GuildActionMessage	ctor/dtor (stores 2 vtables)
+0048d440	ExecutionAdjustmentMessage	ctor/dtor (stores 2 vtables)
+0048ed20	Message	ctor/dtor
+00491f10	GSMessageDebug_PlayerWait	ctor/dtor
+00491f70	CYLibDebugWindowEntry	ctor/dtor
+00491f80	CYLibDebugWindowEntry	virtual 4
+00491f90	CYLibDebugWindowEntry	virtual 5
+00491fa0	CYLibDebugWindowEntry	virtual 0
+00491fc0	GSMessageDebug_PlayerWait	virtual 0
+00491fe0	GSMessageDebug_PlayerWait	ctor/dtor (stores 2 vtables)
+00492040	GSMessageDebug_PlayerWait	virtual 1
+00492060	GSMessageDebug_PlayerWait	virtual 2
+004920d0	GSMessageDebug_PlayerWait	virtual 6
+004922d0	GSMessageManager	virtual 34
+00493030	PauseGameMessage	ctor/dtor (stores 2 vtables)
+00493130	PauseGameMessage	virtual 5
+00493140	PauseGameMessage	virtual 1
+00493160	Message	ctor/dtor
+004931b0	PlayerSpellMessage	virtual 0
+00493210	PlayerSpellMessage	virtual 2
+00493250	PlayerSpellMessage	virtual 3
+00493260	PlayerSpellMessage	virtual 4
+00494400	PlayerSpellMessage	ctor/dtor (stores 2 vtables)
+00494530	CreateRewardFlagMessage	virtual 0
+00494560	CreateRewardFlagMessage	virtual 2
+00494590	CreateRewardFlagMessage	virtual 3
+004945a0	CreateRewardFlagMessage	virtual 4
+004945d0	DestroyRewardFlagMessage	virtual 0
+004945e0	DestroyRewardFlagMessage	virtual 2
+00494600	DestroyRewardFlagMessage	virtual 3
+00494610	DestroyRewardFlagMessage	virtual 4
+00494a20	CreateRewardFlagMessage	ctor/dtor
+00494aa0	DestroyRewardFlagMessage	ctor/dtor (stores 2 vtables)
+00494c30	SetUnitNameMessage	virtual 0
+00494c40	SetUnitNameMessage	virtual 2
+00494cd0	SetUnitNameMessage	virtual 3
+00494d00	SetUnitNameMessage	virtual 4
+00494ef0	SetUnitNameMessage	ctor/dtor
+00494fd0	CreateVehicleMessage	virtual 0
+00495110	CreateVehicleMessage	virtual 2
+00495200	CreateVehicleMessage	virtual 3
+00495230	CreateVehicleMessage	virtual 4
+004952a0	DestroyVehicleMessage	virtual 0
+004952b0	DestroyVehicleMessage	virtual 2
+004952d0	DestroyVehicleMessage	virtual 3
+004952e0	DestroyVehicleMessage	virtual 4
+00495760	CreateVehicleMessage	ctor/dtor
+004958d0	DestroyVehicleMessage	ctor/dtor (stores 2 vtables)
+00495b80	GS_BaseDelayedOrder	ctor/dtor
+00495ba0	GS_BaseDelayedOrder	virtual 0
+00495bc0	GS_BaseDelayedOrder	ctor/dtor
+00495bd0	GS_BaseDelayedOrder	virtual 1
+00495c10	GS_BaseDelayedOrder	virtual 2
+00495c60	GS_BaseDelayedOrder	virtual 3
+00495cb0	GS_BaseDelayedOrder	virtual 4
+00495cf0	GS_BaseDelayedOrder	virtual 5
+00495d20	GS_BaseDelayedOrder	virtual 6
+00496170	GS_DelayedRecruitOrder	ctor/dtor
+00496190	GS_DelayedRecruitOrder	virtual 0
+004961b0	GS_BaseDelayedOrder	ctor/dtor
+004961c0	GS_DelayedRecruitOrder	virtual 1
+004961f0	GS_DelayedRecruitOrder	virtual 2
+00496230	GS_DelayedRecruitOrder	virtual 3
+00496260	GS_DelayedRecruitOrder	virtual 4
+004962a0	GS_DelayedRecruitOrder	virtual 5
+004966f0	GS_GambleOrder	ctor/dtor
+00496710	GS_GambleOrder	virtual 0
+00496730	GS_BaseDelayedOrder	ctor/dtor
+00496740	GS_GambleOrder	virtual 1
+00496770	GS_GambleOrder	virtual 2
+004967b0	GS_GambleOrder	virtual 3
+004967e0	GS_GambleOrder	virtual 4
+00496820	GS_GambleOrder	virtual 5
+00496af0	GS_MarketDayOrder	ctor/dtor
+00496b10	GS_MarketDayOrder	virtual 0
+00496b30	GS_BaseDelayedOrder	ctor/dtor
+00496b40	GS_MarketDayOrder	virtual 1
+00496b70	GS_MarketDayOrder	virtual 2
+00496bb0	GS_MarketDayOrder	virtual 3
+00496be0	GS_MarketDayOrder	virtual 4
+00496c20	GS_MarketDayOrder	virtual 5
+00496e50	OrderFollowClone	ctor/dtor
+00496e80	OrderFollowClone	virtual 0
+00496ea0	OrderFollowClone	ctor/dtor
+00496eb0	OrderFollowClone	virtual 1
+00496f30	OrderFollowClone	virtual 2
+00496fc0	OrderFollowClone	virtual 3
+004970f0	OrderFollowClone	virtual 4
+00497170	OrderFollowClone	virtual 5
+00497220	OrderFollowClone	virtual 6
+004974d0	GSOrderCombatSignal	ctor/dtor
+00497500	GSOrderCombatSignal	virtual 0
+00497520	GSOrderCombatSignal	ctor/dtor
+00497530	GSOrderCombatSignal	virtual 1
+00497590	GSOrderCombatSignal	virtual 2
+00497600	GSOrderCombatSignal	virtual 3
+004976b0	GSOrderCombatSignal	virtual 4
+00497710	GSOrderCombatSignal	virtual 5
+00497770	GSOrderCombatSignal	virtual 6
+00497a70	GS_OrderMove	ctor/dtor
+00497a90	GS_OrderMove	virtual 0
+00497ac0	GS_OrderMove	virtual 6
+00497ae0	GS_OrderMoveMissile	ctor/dtor
+00497b00	GS_OrderMoveMissile	virtual 0
+00497b30	GS_OrderMoveMissile	virtual 6
+00497eb0	GSOrderStack	ctor/dtor
+00497ed0	GSOrderStack	virtual 0
+00497ef0	GSOrderStack	ctor/dtor
+00497f00	GSOrderStack	virtual 6
+004985c0	GS_ResearchOrder	ctor/dtor
+004985e0	GS_ResearchOrder	virtual 0
+00498600	GS_BaseDelayedOrder	ctor/dtor
+00498610	GS_ResearchOrder	virtual 1
+00498640	GS_ResearchOrder	virtual 2
+00498680	GS_ResearchOrder	virtual 3
+004986b0	GS_ResearchOrder	virtual 4
+004986f0	GS_ResearchOrder	virtual 5
+004988e0	GS_RubbleRemovalOrder	ctor/dtor
+00498900	GS_RubbleRemovalOrder	virtual 0
+00498920	GS_BaseDelayedOrder	ctor/dtor
+00498930	GS_RubbleRemovalOrder	virtual 1
+00498960	GS_RubbleRemovalOrder	virtual 2
+004989a0	GS_RubbleRemovalOrder	virtual 3
+004989d0	GS_RubbleRemovalOrder	virtual 4
+00498a10	GS_RubbleRemovalOrder	virtual 5
+00498cc0	GS_WizTowerEnchantOrder	ctor/dtor
+00498ce0	GS_WizTowerEnchantOrder	virtual 0
+00498d00	GS_BaseDelayedOrder	ctor/dtor
+00498d10	GS_WizTowerEnchantOrder	virtual 1
+00498d40	GS_WizTowerEnchantOrder	virtual 2
+00498d80	GS_WizTowerEnchantOrder	virtual 3
+00498db0	GS_WizTowerEnchantOrder	virtual 4
+00498df0	GS_WizTowerEnchantOrder	virtual 5
+0049c2b0	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+0049c620	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+0049d030	Array2D<struct LongPoint>	ctor/dtor
+0049d3e0	Array2D<struct LongPoint>	ctor/dtor
+004a0d60	Array2D<struct LongPoint>	virtual 0
+004a2e30	GSINIFile	virtual 1
+004a35d0	GSINIFile	ctor/dtor
+004a77c0	GSRuntimeData	ctor/dtor
+004a7850	GSRuntimeData	virtual 1
+004ac850	GS_ScoringSystem	ctor/dtor
+004ac970	GS_ScoringSystem	virtual 0
+004ac990	GS_ScoringSystem	virtual 1
+004b0610	KeyboardControllerIMP	ctor/dtor
+004b0700	KeyboardControllerIMP	virtual 0
+004b0720	KeyboardControllerIMP	ctor/dtor
+004b1fa0	NameGenerator	ctor/dtor
+004b2400	NameGenerator	ctor/dtor
+004b24b0	NameGenerator	virtual 0
+004b24e0	NameGeneratorIMP	ctor/dtor
+004b2790	NameGeneratorIMP	virtual 0
+004b27b0	NameGeneratorIMP	ctor/dtor
+004b2a70	NameGeneratorIMP	ctor/dtor
+004b2d40	NameGeneratorIMP	ctor/dtor
+004b3020	NameGeneratorIMP	ctor/dtor
+004b3ac0	NameGenerator	ctor/dtor (stores 2 vtables)
+004b4380	NameGeneratorManager	virtual 0
+004b4480	NameGeneratorManager	ctor/dtor
+004b4c20	BLKHeaderEx	ctor/dtor
+004b4d80	BLKHeaderEx	ctor/dtor
+004c0230	BLKHeader	virtual 0
+004c0290	BLKHeader	virtual 1
+004c02f0	BLKHeader	virtual 2
+004c0320	BLKHeader	virtual 3
+004c03f0	BLKHeaderEx	virtual 0
+004c0480	BLKHeaderEx	virtual 1
+004c04e0	BLKHeaderEx	virtual 2
+004c0510	BLKHeaderEx	virtual 3
+004e58a0	CYLibDebugWindowEntry	virtual 1
+004e58c0	CYLibDebugWindowEntry	virtual 3
+004e5e10	CYLibDebugWindowEntry	ctor/dtor
+004f2f50	BLKHeader	ctor/dtor
+004f2fc0	BLKHeader	ctor/dtor
+00504140	CYLibDebugWindowEntry	ctor/dtor
+00538be0		shared by 8 classes
+00538c70		shared by 8 classes
+00538dc0		shared by 8 classes
+0053b190	GameDescSubPart	ctor/dtor
+0053b1a0	GameDescSubPart	ctor/dtor
+0053b1b0	GameDescSubPart	virtual 2
+0053bf20		shared by 2 classes
+0053bf50		shared by 2 classes
+0053bf80	GS_ActionDescList	virtual 11
+0053bf90		shared by 2 classes
+0053bfa0		shared by 2 classes
+0053bfd0	GS_UnitDescList	virtual 6
+0053c120		shared by 2 classes
+0053c130		shared by 2 classes
+0053c190		shared by 2 classes
+0053c2d0		shared by 2 classes
+0053c3e0	BLKHeaderEx	ctor/dtor
+0053c4f0	BLKHeaderEx	ctor/dtor
+0053c9d0	BLKHeaderEx	ctor/dtor
+0053ca90	BLKHeaderEx	ctor/dtor
+0053cb60	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+0053e1d0	GameDescSubPart	ctor/dtor
+0053e3b0	BLKHeaderEx	ctor/dtor
+0053e710	GS_ActionDescList	virtual 8
+0053e7d0	GS_ActionDescList	virtual 6
+0053e850	GS_ActionDescList	virtual 13
+0053e860	GS_ActionDescList	virtual 14
+0053f400	BLKHeaderEx	ctor/dtor
+0053f730	BLKHeaderEx	ctor/dtor
+0053f9a0	GS_UnitDescList	virtual 8
+0053fbb0	GS_UnitDescList	virtual 11
+00540de0	GS_Level	virtual 15
+00540e20	GS_Level	virtual 14
+00540f30	GS_Level	virtual 27
+00540fa0	GS_Level	virtual 26
+005410d0	GS_Level	virtual 25
+00541130	GS_Level	virtual 30
+005412b0	GS_Level	virtual 31
+00541570	GSUnit	virtual 15
+005415b0	GSUnit	virtual 16
+00541600	GSUnit	virtual 17
+00541650	GSUnit	virtual 18
+005416a0	GSUnit	virtual 19
+00541760	GSUnit	virtual 62
+005417a0	GSUnit	virtual 65
+005417b0	GSUnit	virtual 64
+00541bd0	GSUnit	virtual 114
+00541df0	GSUnit	virtual 116
+00541ea0	GSUnit	virtual 13
+00541f00	GSUnit	virtual 115
+00541f10	GSUnit	virtual 1
+00541fd0	GSUnit	virtual 105
+00542080	GSUnit	virtual 106
+00542090	GSUnit	virtual 4
+00542120	GSUnit	virtual 5
+005421d0	GSUnit	virtual 6
+005422d0	GSUnit	virtual 3
+005422f0	GSUnit	virtual 7
+00542300	GSUnit	virtual 8
+00542460	MessageBundle	ctor/dtor (stores 2 vtables)
+00542610	MessageBundle	ctor/dtor (stores 2 vtables)
+00542740	MessageBundle	virtual 0
+005427b0	MessageBundle	virtual 2
+00542b30	MessageBundle	virtual 3
+00542b60	MessageBundle	virtual 4
+00543490	Message	ctor/dtor
+005434e0	Message	ctor/dtor
+005435f0	PauseGameMessage	ctor/dtor (stores 2 vtables)
+00543670	Message	ctor/dtor
+005436f0	Message	ctor/dtor
+00543710	Message	ctor/dtor
+00543790	Message	ctor/dtor
+005437f0	Message	ctor/dtor
+00543840	Message	ctor/dtor
+00543890	Message	ctor/dtor
+005438e0	Message	ctor/dtor
+00543930	Message	ctor/dtor
+00543970	Message	ctor/dtor
+00543980	MessageBundle	virtual 6
+00543a50	MessageManager	virtual 13
+00543c70	MessageBundle	ctor/dtor
+00543ed0	MessageBundle	ctor/dtor (stores 2 vtables)
+00544400	MessageManager	virtual 8
+005445a0	MessageManager	virtual 9
+00544750	MessageManager	virtual 12
+00544930	MessageManager	virtual 24
+00544a60	MessageManager	virtual 22
+00544f10	MessageManager	virtual 16
+00544fa0	MessageManager	virtual 17
+005452d0	MessageManager	ctor/dtor
+00546fc0	Message	ctor/dtor
+00547050	Message	ctor/dtor
+005477d0	GplType	ctor/dtor
+00548bc0	GplType	ctor/dtor
+0054bb90	GSUnit	virtual 36
+0054bbd0	GSUnit	virtual 37
+0054bc10	GSUnit	virtual 38
+0054c480	GSUnit	virtual 46
+00553b40	GSUnit	virtual 103
+00553ba0	GSUnit	virtual 104
+00553c10	GSUnit	virtual 111
+00553c40	GSUnit	virtual 112
+00553cb0	BLKHeaderEx	ctor/dtor
+00553d90	BLKHeaderEx	ctor/dtor
+00553e10	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+00553fb0	GSUnit	virtual 107
+00554190	GSUnit	virtual 108
+005542a0	GSUnit	virtual 109
+00554300	GSUnit	virtual 110
+00554be0	GSUnit	virtual 99
+00554c10	GSUnit	virtual 90
+00554c40	GSUnit	virtual 89
+00554c70	GSUnit	virtual 96
+00554c90	GSUnit	virtual 94
+00554d00	GSUnit	virtual 93
+00554db0	GSUnit	virtual 92
+00554dd0	GSUnit	virtual 91
+00554e70	GSUnit	virtual 88
+00554ea0	GSUnit	virtual 95
+00554ed0	GSUnit	virtual 102
+00554f00	GSUnit	virtual 97
+00554fe0	GSUnit	virtual 100
+00555020	GSUnit	virtual 101
+005551a0	GSUnit	virtual 98
+00555370	GSUnit	virtual 83
+005553c0	GSUnit	virtual 80
+005556b0	GSUnit	virtual 113
+00555720	GSUnit	virtual 45
+00555890	GSUnit	virtual 48
+00555990	GSUnit	virtual 52
+00555a60	GSUnit	virtual 53
+00555b90	GSUnit	virtual 55
+00555cc0	GSUnit	virtual 54
+00555e50	GSUnit	virtual 81
+00556010	GSUnit	virtual 82
+005562c0	GSUnit	virtual 74
+00556480	GSUnit	virtual 75
+005564e0	GSUnit	virtual 76
+00556650	GSUnit	virtual 78
+00556750	GSUnit	virtual 77
+00556770	GSUnit	virtual 79
+00556810	GSUnit	virtual 60
+00556880	GSUnit	virtual 71
+005569d0	GSUnit	virtual 58
+00556a00	GSUnit	virtual 59
+00556a20	GSUnit	virtual 67
+00556a30	GSUnit	virtual 68
+00556a80	GSUnit	virtual 69
+00556ac0	GSUnit	virtual 70
+00557a90	GSUnit	virtual 49
+00557ab0	GSUnit	virtual 56
+00557ae0	GSUnit	virtual 57
+00557c10	GSUnit	virtual 20
+00557c20	GSUnit	virtual 21
+00557c30	GSUnit	virtual 22
+00557c80	GSUnit	virtual 50
+00557ca0	GSUnit	virtual 43
+00557cc0	GSUnit	virtual 44
+00558070	GSUnit	virtual 14
+005580a0	GSUnit	virtual 32
+005580f0	GSUnit	virtual 39
+00558110	GSUnit	virtual 40
+00558130	GSUnit	virtual 35
+00558480	GSUnit	virtual 23
+005584d0	GSUnit	virtual 24
+00558500	GSUnit	virtual 25
+00558530	GSUnit	virtual 26
+005585c0	GSUnit	virtual 28
+005585d0	GSUnit	virtual 29
+00558770	GS_OrderMove	virtual 1
+00558820	GS_OrderMove	virtual 2
+005588a0	GS_OrderMove	virtual 3
+005589d0	GS_OrderMove	virtual 4
+00558a80	GS_OrderMove	virtual 5
+00558ba0	GS_OrderMoveMissile	virtual 1
+00558c00	GS_OrderMoveMissile	virtual 2
+00558c60	GS_OrderMoveMissile	virtual 3
+00558cb0	GS_OrderMoveMissile	virtual 4
+00558d10	GS_OrderMoveMissile	virtual 5
+00559330		shared by 2 classes
+0055a010	GS_OrderMove	virtual 7
+0055a890	GS_OrderMoveMissile	virtual 7
+0055cd90	GameDescSubPart	ctor/dtor
+0055d470		shared by 8 classes
+0055d4b0		shared by 8 classes
+0055d550		shared by 8 classes
+0055d5b0		shared by 8 classes
+0055d5f0		shared by 8 classes
+0055d640		shared by 8 classes
+0055d6a0		shared by 8 classes
+0055d710		shared by 8 classes
+0055d720		shared by 8 classes
+0055d750		shared by 8 classes
+0055d7a0		shared by 8 classes
+0055db60	GS_Level	virtual 18
+0055db80	GS_Level	virtual 19
+0055db90	GS_Level	virtual 20
+0055dba0	GS_Level	virtual 21
+0055dbc0	GS_Level	virtual 22
+0055dbd0	GS_Level	virtual 23
+0055ddb0	GS_Level	virtual 16
+0055e160	GS_Level	virtual 38
+0055e1a0	GS_Level	virtual 39
+0055e260	GS_Level	virtual 40
+0055e2f0	GS_Level	virtual 41
+0055e390	GS_Level	virtual 42
+0055e3b0	GS_Level	virtual 43
+0055e720	GS_Level	virtual 36
+0055e7f0	GS_Level	virtual 13
+0055e8d0	GS_Level	virtual 6
+0055e8f0	GS_Level	virtual 7
+0055e930	GS_Level	virtual 9
+0055e940	GS_Level	virtual 10
+0055e950	GS_Level	virtual 8
+0055e960	GS_Level	virtual 1
+0055e9c0	GS_Level	virtual 29
+0055ea10	GS_Level	virtual 2
+0055ea20	GS_Level	virtual 3
+0055ea70	GS_Level	virtual 4
+00560e10	GE_Player	ctor/dtor
+00560f40	GE_Player	ctor/dtor
+00561010	GE_Player	virtual 3
+00561020	GE_Player	virtual 1
+00561030	GE_Player	virtual 5
+005610b0	GE_Player	virtual 7
+005610d0	GE_Player	virtual 8
+005610f0	GE_Player	virtual 6
+00561110	GE_Player	virtual 9
+00562b10	BLKHeaderEx	ctor/dtor
+00562bf0	BLKHeaderEx	ctor/dtor
+00562c80	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+00563890	BLKHeaderEx	ctor/dtor
+00563960	BLKHeaderEx	ctor/dtor
+00563b80	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+00563da0	BLKHeader	ctor/dtor
+005642b0	BLKHeaderEx	ctor/dtor
+005645f0	GS_MapIOManager	virtual 11
+00564600	GS_MapIOManager	virtual 10
+00564620	GS_MapIOManager	virtual 9
+00564640	GS_MapIOManager	virtual 8
+00564650	GS_MapIOManager	virtual 7
+00564670	GS_MapIOManager	virtual 6
+00564690	GS_MapIOManager	virtual 5
+005646b0	GS_MapIOManager	virtual 4
+005647f0	GS_MapIOManager	virtual 2
+00564d20	BLKHeaderEx	ctor/dtor
+00564d60	BLKHeaderEx	ctor/dtor
+00564e30	BLKHeaderEx	ctor/dtor
+00564ef0	BLKHeaderEx	ctor/dtor
+00564fb0	BLKHeaderEx	ctor/dtor
+00565270	BLKHeaderEx	ctor/dtor
+005657b0	GSCy3DGameView	virtual 36
+005657c0	GSCy3DGameView	virtual 39
+005657e0	GSCy3DGameView	virtual 37
+005657f0		shared by 2 classes
+00565800	GSCy3DGameView	virtual 38
+00565810	GSCy3DGameView	virtual 35
+00565830	GSCy3DGameView	virtual 34
+00565850	GSCy3DGameView	virtual 3
+00565860	GSCy3DGameView	virtual 4
+00565880	GSCy3DGameView	virtual 2
+005658a0	GSCy3DGameView	virtual 6
+00565950		shared by 2 classes
+005659f0	GSCy3DGameView	virtual 8
+00565a00	GSCy3DGameView	virtual 9
+00565a20		shared by 2 classes
+00565a30		shared by 2 classes
+00565a40		shared by 2 classes
+00565a50		shared by 3 classes
+00565a90	GSCy3DGameView	virtual 25
+00565aa0		shared by 3 classes
+00565ad0	GSCy3DGameView	virtual 23
+00565ae0		shared by 2 classes
+00565af0	GSCy3DGameView	virtual 17
+00565b20		shared by 2 classes
+00565b70		shared by 2 classes
+00565bd0	GSCy3DGameView	virtual 29
+00565e40		shared by 3 classes
+00565e90		shared by 2 classes
+00565ea0		shared by 2 classes
+00565eb0		shared by 2 classes
+005669e0	GSCy3DGameView	virtual 1
+00566a00	GSCy3DGameView	virtual 18
+00566a10	GSCy3DGameView	virtual 20
+00566a30	GSCy3DGameView	virtual 44
+00566aa0	GSCy3DGameView	virtual 30
+00566b30	GSCy3DGameView	virtual 32
+00566be0	GSCy3DGameView	virtual 33
+00566c20	GSCy3DGameView	virtual 7
+00566c30	GSCy3DGameView	virtual 46
+00566d00	GSCy3DGameView	virtual 45
+00566f90	GSIsoGameView	virtual 65
+00567000	GSIsoGameView	virtual 66
+00567010	GSIsoGameView	virtual 63
+00567250	GSIsoGameView	virtual 64
+00567260	GSIsoGameView	virtual 69
+00567270	GSIsoGameView	virtual 70
+00567350	GSIsoGameView	virtual 1
+00567360	GSIsoGameView	virtual 20
+00567450	GSIsoGameView	virtual 3
+00567470	GSIsoGameView	virtual 4
+005674a0	GSIsoGameView	virtual 6
+00567550	GSIsoGameView	virtual 2
+005675f0	GSIsoGameView	virtual 47
+005676b0	GSIsoGameView	virtual 8
+00567790	GSIsoGameView	virtual 9
+00567870	GSIsoGameView	virtual 17
+00567880	GSIsoGameView	virtual 7
+005678b0	GSIsoGameView	virtual 36
+00567930	GSIsoGameView	virtual 39
+00567970	GSIsoGameView	virtual 37
+005679b0	GSIsoGameView	virtual 38
+00567a10	GSIsoGameView	virtual 40
+00567a40	GSIsoGameView	virtual 35
+00567a80	GSIsoGameView	virtual 33
+00567ac0	GSIsoGameView	virtual 34
+00567b30	GSIsoGameView	virtual 25
+00567b80	GSIsoGameView	virtual 23
+00567cb0	GSIsoGameView	virtual 44
+00567e00	GSIsoGameView	virtual 46
+00567f70	GSIsoGameView	virtual 45
+005685f0	GSIsoGameView	virtual 58
+00568c50	GSIsoGameView	virtual 43
+00568c60	GSIsoGameView	virtual 59
+00568de0	GSIsoGameView	virtual 18
+005691b0	GSIsoGameView	virtual 30
+00569340	GSIsoGameView	virtual 31
+00569560	GSIsoGameView	virtual 32
+00569570	GSIsoGameView	virtual 49
+00569730	GSIsoGameView	virtual 50
+00569900	GSIsoGameView	virtual 48
+00569e10	GSIsoGameView	virtual 13
+00569e20	GSIsoGameView	virtual 14
+00569e30	GSIsoGameView	virtual 15
+00569e40	GSIsoGameView	virtual 61
+00569f80	GSIsoGameView	virtual 62
+00569fd0	GSIsoGameView	virtual 60
+0056a020	GSIsoGameView	virtual 56
+0056a0e0	GSIsoGameView	virtual 51
+0056a240	GSIsoGameView	virtual 67
+0056a2a0	GSIsoGameView	virtual 52
+0056a310	GSIsoGameView	virtual 55
+0056a320	GSIsoGameView	virtual 54
+0056a340	GSIsoGameView	virtual 53
+0056a360	GSIsoGameView	virtual 57
+0056a410	GSIsoGameView	virtual 71
+0056aaf0	GSOverheadGameView	virtual 66
+0056aba0	GSOverheadGameView	virtual 67
+0056ac20	GSOverheadGameView	virtual 63
+0056ac30	GSOverheadGameView	virtual 64
+0056ac40	GSOverheadGameView	virtual 1
+0056ac70	GSOverheadGameView	virtual 20
+0056ad20	GSOverheadGameView	virtual 3
+0056ad30	GSOverheadGameView	virtual 4
+0056ad40	GSOverheadGameView	virtual 6
+0056adf0	GSOverheadGameView	virtual 5
+0056ae90	GSOverheadGameView	virtual 2
+0056aeb0	GSOverheadGameView	virtual 7
+0056aed0	GSOverheadGameView	virtual 36
+0056af30	GSOverheadGameView	virtual 39
+0056af70	GSOverheadGameView	virtual 37
+0056afb0	GSOverheadGameView	virtual 38
+0056b030	GSOverheadGameView	virtual 35
+0056b070	GSOverheadGameView	virtual 33
+0056b0b0	GSOverheadGameView	virtual 34
+0056b120	GSOverheadGameView	virtual 25
+0056b170	GSOverheadGameView	virtual 23
+0056b290	GSOverheadGameView	virtual 17
+0056b360	GSOverheadGameView	virtual 8
+0056b3b0	GSOverheadGameView	virtual 9
+0056b4e0	GSOverheadGameView	virtual 19
+0056b560	GSOverheadGameView	virtual 46
+0056b5d0	GSOverheadGameView	virtual 18
+0056b670	GSOverheadGameView	virtual 44
+0056b6b0	GSOverheadGameView	virtual 29
+0056b6c0	GSOverheadGameView	virtual 30
+0056b6d0	GSOverheadGameView	virtual 32
+0056b6e0	GSOverheadGameView	virtual 65
+0056b8b0	GSOverheadGameView	virtual 47
+0056b900	GSOverheadGameView	virtual 49
+0056b960	GSOverheadGameView	virtual 62
+0056c100	GSOverheadGameView	virtual 52
+0056c480	GSOverheadGameView	virtual 60
+0056c570	GSOverheadGameView	virtual 61
+0056c620	GSOverheadGameView	virtual 53
+0056c690	GSOverheadGameView	virtual 57
+0056c6a0	GSOverheadGameView	virtual 56
+0056c6c0	GSOverheadGameView	virtual 55
+0056c6f0	GSOverheadGameView	virtual 58
+0056c7b0	GSOverheadGameView	virtual 59
+0056c860	GSOverheadGameView	virtual 45
+0056f3a0	MessageManager	virtual 35
+0056f450	Message	ctor/dtor
+0056f830	MessageManager	virtual 25
+0056f8c0	MessageManager	virtual 26
+0056fa10	Message	ctor/dtor
+0056fb50	Message	ctor/dtor
+0056ff20	MessageManager	virtual 28
+0056ffd0	MessageManager	virtual 29
+00570060	Message	ctor/dtor
+00570100	Message	ctor/dtor
+00570550	GS_Cursor	virtual 4
+00570580	GS_Cursor	virtual 5
+00570710	GS_Cursor	virtual 2
+00570770	GS_Cursor	virtual 3
+00570790	GS_Cursor	virtual 6
+005707b0	GS_Cursor	virtual 7
+005707d0	GS_Cursor	virtual 8
+005707f0	GS_Cursor	virtual 17
+005708c0	GS_Cursor	virtual 21
+005708e0	GS_Cursor	virtual 22
+00570920	GS_Cursor	virtual 11
+00570930	GS_Cursor	virtual 12
+00570940	GS_Cursor	virtual 13
+00570950	GS_Cursor	virtual 14
+00570960	GS_Cursor	virtual 15
+00570970	GS_Cursor	virtual 19
+00570980	GS_Cursor	virtual 23
+005709a0	GS_Cursor	virtual 9
+005709c0	GS_Cursor	virtual 10
+005709d0	GS_Cursor	virtual 0
+005709e0	GS_Cursor	virtual 1
+005709f0	GS_Cursor	virtual 24
+00570b40	GS_Cursor	virtual 25
+00570ca0	GS_Cursor	virtual 26
+005717f0	MessageManager	virtual 27
+005719b0	Message	ctor/dtor
+0057bcc0	MessageManager	virtual 32
+0057be00	Message	ctor/dtor
+0057c0f0	MessageManager	virtual 33
+0057c1a0	Message	ctor/dtor
+0057c2b0	GS_Level	virtual 35
+0057c370	GS_Level	virtual 32
+0057c3c0	GS_Level	virtual 33
+0057c3e0	GS_Level	virtual 34
+0057c540	GS_Level	virtual 17
+0057cd50	PauseGameMessage	virtual 0
+0057ceb0	PauseGameMessage	virtual 2
+0057cef0	PauseGameMessage	virtual 3
+0057cf00	PauseGameMessage	virtual 4
+0057cf40	MessageManager	virtual 34
+0057d160	MessageManager	virtual 36
+0057d270	Message	ctor/dtor
+0057db40	MessageManager	virtual 30
+0057dc70	MessageManager	virtual 31
+0057deb0	CompoundMessage	virtual 0
+0057e820	Message	ctor/dtor
+0057ebc0	CompoundMessage	ctor/dtor
+00581f50	GSOrderStack	virtual 1
+00582030	GSOrderStack	virtual 2
+005820c0	GSOrderStack	virtual 3
+00582100	GSOrderStack	virtual 4
+00582130	GSOrderStack	virtual 5
+00582160	GSOrderStack	virtual 19
+005821a0	GSOrderStack	virtual 10
+00582200	GSOrderStack	virtual 16
+00582230	GSOrderStack	virtual 18
+00582280	GSOrderStack	virtual 17
+005822d0	GSOrderStack	virtual 11
+005822f0	GSOrderStack	virtual 13
+00582320	GSOrderStack	virtual 12
+00582350	GSOrderStack	virtual 14
+00582380	GSOrderStack	virtual 15
+005823d0	GSOrderStack	virtual 9
+00582450	GSOrderStack	virtual 7
+00582480	GSOrderStack	virtual 8
+00582c60	BLKHeaderEx	ctor/dtor
+00582ef0	BLKHeaderEx	ctor/dtor
+00583070	BLKHeaderEx	ctor/dtor
+005841c0	GSINIFile	virtual 0
+005855f0	BLKHeaderEx	ctor/dtor
+005865c0	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+00586de0	BLKHeaderEx	ctor/dtor
+005872b0	BLKHeaderEx	ctor/dtor
+00587860	BLKHeaderEx	ctor/dtor
+00588ee0	BLKHeaderEx	ctor/dtor
+005893d0	BLKHeaderEx	ctor/dtor
+00589710	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+00589970	BLKHeaderEx	ctor/dtor
+005923c0	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+00592540	BLKHeaderEx	ctor/dtor
+005926e0	BLKHeaderEx	ctor/dtor
+00592970	BLKHeaderEx	ctor/dtor
+00592c30	BLKHeaderEx	ctor/dtor
+005ae020	Array2D<struct LongPoint>	ctor/dtor
+005ae0d0	Array2D<struct LongPoint>	ctor/dtor
+005ae370	Array2D<struct LongPoint>	ctor/dtor
+005ae530	Array2D<struct LongPoint>	ctor/dtor
+005af650	Array2D<struct LongPoint>	ctor/dtor
+005b1300	Array2D<struct LongPoint>	ctor/dtor
+005b19c0	Array2D<struct LongPoint>	ctor/dtor
+005b1fb0	Array2D<struct LongPoint>	ctor/dtor
+005b2fa0	Array2D<struct LongPoint>	ctor/dtor
+005b4940	BLKHeaderEx	ctor/dtor
+005b49f0	BLKHeaderEx	ctor/dtor (stores 2 vtables)
+005b4dc0	BLKHeaderEx	ctor/dtor
+005b5000	BLKHeaderEx	ctor/dtor
+005b5110	BLKHeaderEx	ctor/dtor
+005c39f0	GplType	virtual 2
+005c3a20	GplType	virtual 3
+005c3a50	GplType	virtual 8
+005c3a80	GplType	virtual 23
+005c3ae0	GplType	virtual 26
+005c3b40	GplType	virtual 24
+005c3ba0	GplType	virtual 25
+005c3c00	GplType	virtual 9
+005c3c60	GplType	virtual 10
+005c3cc0	GplType	virtual 11
+005c3d20	GplType	virtual 12
+005c3d80	GplType	virtual 13
+005c3de0	GplType	virtual 14
+005c3e40	GplType	virtual 15
+005c3ea0	GplType	virtual 16
+005c3f00	GplType	virtual 17
+005c3f60	GplType	virtual 18
+005c3fc0	GplType	virtual 19
+005c4020	GplType	virtual 20
+005c4080	GplType	virtual 21
+005c40e0	GplType	virtual 22
+005c42a0	GplType	virtual 7
+005c4940	GplType	ctor/dtor
+005c7b30	GplType	ctor/dtor
+005c7e30	GplString	ctor/dtor (stores 2 vtables)
+005c7ec0	GplString	ctor/dtor (stores 2 vtables)
+005c7f30	GplString	ctor/dtor (stores 2 vtables)
+005c7fa0	GplString	virtual 6
+005c8000	GplString	virtual 5
+005c8040	GplString	virtual 1
+005c8380	GplString	virtual 2
+005c83b0	GplString	virtual 3
+005c8400	GplString	virtual 4
+005c8420	GplString	virtual 8
+005c8430	GplString	virtual 7
+005c9720	GplString	virtual 0
+005caf40	GplType	ctor/dtor
+005caf50	GplType	ctor/dtor
+005caf60	GplType	ctor/dtor
+005caf70	GplType	ctor/dtor
+005cafb0	GplType	ctor/dtor
+005d2760	GplType	ctor/dtor
+005d2810	GplType	ctor/dtor
+005d2890	GplType	ctor/dtor
+005d3340	GplType	ctor/dtor
+005d33d0	GplType	ctor/dtor
+005d34e0	GplType	ctor/dtor
+005d40e0	BLKHeaderEx	ctor/dtor
+005e1d7d	std::basic_ios<char, struct std::char_traits<char>>	ctor/dtor
+005e1f54	std::basic_streambuf<char, struct std::char_traits<char>>	ctor/dtor
+005e1f62	std::basic_streambuf<char, struct std::char_traits<char>>	virtual 1
+005e1f68	std::basic_streambuf<char, struct std::char_traits<char>>	virtual 2
+005e1f6e	std::basic_streambuf<char, struct std::char_traits<char>>	virtual 3
+005e1f71	std::basic_streambuf<char, struct std::char_traits<char>>	virtual 4
+005e20c4	std::basic_streambuf<char, struct std::char_traits<char>>	virtual 10
+005e20c9	std::basic_streambuf<char, struct std::char_traits<char>>	virtual 11
+005e20cc	std::basic_streambuf<char, struct std::char_traits<char>>	virtual 12
+005e20cf	std::basic_filebuf<char, struct std::char_traits<char>>	ctor/dtor
+005e2fda	std::basic_ios<unsigned short, struct std::char_traits<unsigned short>>	ctor/dtor
+005e310c	std::basic_streambuf<unsigned short, struct std::char_traits<unsigned short>>	ctor/dtor
+005e311a	std::basic_streambuf<unsigned short, struct std::char_traits<unsigned short>>	virtual 1
+005e3121	std::basic_streambuf<unsigned short, struct std::char_traits<unsigned short>>	virtual 2
+005e3128	std::basic_streambuf<unsigned short, struct std::char_traits<unsigned short>>	virtual 3
+005e312b	std::basic_streambuf<unsigned short, struct std::char_traits<unsigned short>>	virtual 4
+005e32a8	std::basic_streambuf<unsigned short, struct std::char_traits<unsigned short>>	virtual 10
+005e32ad	std::basic_streambuf<unsigned short, struct std::char_traits<unsigned short>>	virtual 11
+005e32b0	std::basic_streambuf<unsigned short, struct std::char_traits<unsigned short>>	virtual 12
+005e32b3	std::basic_filebuf<unsigned short, struct std::char_traits<unsigned short>>	ctor/dtor
+005e3bba	std::runtime_error	virtual 1
+005e451f	std::locale::facet	ctor/dtor
+005e476c	std::logic_error	virtual 1
+005e4e10	std::bad_alloc	ctor/dtor
+005e5db1	ostream	ctor/dtor
+005e6cf5	strstreambuf	virtual 1
+005e7552	istream	ctor/dtor
+005e7f1f	streambuf	virtual 3
+005e8656		shared by 12 classes
+005e94ee	exception	virtual 1

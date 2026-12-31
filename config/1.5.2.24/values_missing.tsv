@@ -1,0 +1,12 @@
+# address in src/	why it is zeros in 1.5.2.24: a variable whose place in the program is not known, or that the program does not have  (by hand; tools/gen_data.py stops at every one without a row)
+v1512_006c5540	src/tls/in_game/cstring.cpp has no function in this program
+v1512_006c5544	src/tls/in_game/cstring.cpp has no function in this program
+v1512_006c5548	src/tls/in_game/cstring.cpp has no function in this program
+v1512_00685bb4	src/tls/in_game/regexp.cpp has no function in this program
+v1522_007d51a0	src/cglib/Remotery.cpp (Remotery) has no function in this program
+v1522_007d51a4	src/cglib/Remotery.cpp (Remotery) has no function in this program
+v1522_0075a6ec	src/cglib/Remotery.cpp (Remotery) has no function in this program
+v1522_0075a718	src/cglib/Remotery.cpp (Remotery) has no function in this program
+v1522_007d51a8	src/cglib/Remotery.cpp (Remotery) has no function in this program
+v1522_0075a77c	src/cglib/Remotery.cpp (Remotery) has no function in this program
+v1522_00523c61	src/cglib/Remotery.cpp (Remotery) has no function in this program

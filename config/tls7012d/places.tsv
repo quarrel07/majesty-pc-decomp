@@ -1,0 +1,7 @@
+# in tls7012d.dll	in tls7015d.dll	file	name  (places no code of src/tls shows, for tools/tlsdata.py)
+1004dec8	1006fe88	coreerr	catalog
+1004e6b0	10070830	toolerr	catalog
+1003c544	10057f74	rwerr	showAndExit
+10041e75	1005f989	rwstore	rwIncrComputeCapacity
+10076bc4	100a5780	locale	digits
+1004e838	10070a08	wtoken	blanks

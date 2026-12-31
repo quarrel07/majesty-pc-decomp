@@ -1,0 +1,9 @@
+# address	name  (the runtime library's functions the DLL's own code calls)
+1001c960	_malloc
+1001c9d4	_free
+1001ca10	__stricmp
+1001caa0	_memmove
+1001d000	__chkstk
+1001d030	__ftol
+1001d060	__CIpow
+1001ced0	__except_handler3

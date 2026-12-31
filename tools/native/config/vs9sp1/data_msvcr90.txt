@@ -1,0 +1,3 @@
+# Parts of msvcr90.dll's .text that are data
+78521000 78541a95   # import address table, strings, tables, handlers
+785ac4b0 785b6804   # exception tables, import descriptors and names, exports

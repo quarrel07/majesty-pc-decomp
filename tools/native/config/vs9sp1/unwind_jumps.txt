@@ -1,0 +1,4 @@
+# MSVCR90.DLL 9.00.30729.1: the jumps that end an unwinding (recomp.py, RECOMP_UNWIND_JUMPS)
+7857d796  # _JumpToContinuation: after a catch block
+7857da11  # _CallSETranslator
+7858f5b0  # _EH4_TransferToHandler: an __except block

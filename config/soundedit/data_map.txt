@@ -1,0 +1,2269 @@
+# start	end	kind	name  (covers .rdata, .data and .rsrc exactly)
+00436000	00436258	imports	import address table
+00436258	0043627c	unknown	
+0043627c	004362d8	functable	
+004362d8	0043632c	unknown	
+0043632c	004363d4	functable	
+004363d4	00436464	unknown	
+00436464	004364e4	functable	
+004364e4	00436514	unknown	
+00436514	00436528	functable	
+00436528	00436530	referenced	
+00436530	004365d4	functable	
+004365d4	0043660c	referenced	
+0043660c	004366b0	functable	
+004366b0	004366dc	referenced	
+004366dc	00436760	functable	
+00436760	0043679c	unknown	
+0043679c	00436800	functable	
+00436800	00436818	unknown	
+00436818	00436834	functable	
+00436834	00436840	unknown	
+00436840	0043685c	functable	
+0043685c	00436874	unknown	
+00436874	00436934	functable	
+00436934	0043695c	referenced	
+0043695c	00436a10	functable	
+00436a10	00436a28	unknown	
+00436a28	00436a64	referenced	
+00436a64	00436b1c	functable	
+00436b1c	00436b28	unknown	
+00436b28	00436c08	functable	
+00436c08	00436c2c	unknown	
+00436c2c	00436cc8	functable	
+00436cc8	00436cd4	unknown	
+00436cd4	00436cdc	functable	
+00436cdc	00436ce8	unknown	
+00436ce8	00436cf0	functable	
+00436cf0	00436d6c	referenced	
+00436d6c	00436da8	functable	
+00436da8	00436e08	unknown	
+00436e08	00436ea4	functable	
+00436ea4	00436eb0	unknown	
+00436eb0	00436f4c	functable	
+00436f4c	00436fac	unknown	
+00436fac	00436fe8	functable	
+00436fe8	004370cc	unknown	
+004370cc	00437140	functable	
+00437140	00437164	unknown	
+00437164	00437198	functable	
+00437198	004371a4	unknown	
+004371a4	004371f8	functable	
+004371f8	00437204	unknown	
+00437204	00437260	functable	
+00437260	0043726c	unknown	
+0043726c	0043727c	functable	
+0043727c	00437280	padding	
+00437280	00437290	referenced	
+00437290	004372bc	functable	
+004372bc	004372d4	unknown	
+004372d4	004372d8	rtti	RTTI pointer
+004372d8	004372dc	pointer	pointer
+004372dc	004372e0	rtti	RTTI pointer
+004372e0	004372e4	pointer	pointer
+004372e4	004372e8	rtti	RTTI pointer
+004372e8	004372ec	pointer	pointer
+004372ec	004372f0	referenced	
+004372f0	004372f4	data	undefined
+004372f4	004372f8	referenced	
+004372f8	004372fc	data	undefined
+004372fc	00437300	rtti	RTTI pointer
+00437300	00437334	functable	
+00437334	00437338	rtti	RTTI pointer
+00437338	0043736c	functable	
+0043736c	00437370	data	undefined
+00437370	00437374	rtti	RTTI pointer
+00437374	00437378	pointer	pointer
+00437378	0043737c	rtti	RTTI pointer
+0043737c	00437380	pointer	pointer
+00437380	00437384	rtti	RTTI pointer
+00437384	00437388	pointer	pointer
+00437388	0043738c	referenced	
+0043738c	00437390	data	undefined
+00437390	00437394	referenced	
+00437394	00437398	data	undefined
+00437398	0043739c	rtti	RTTI pointer
+0043739c	004373d0	functable	
+004373d0	004373d4	rtti	RTTI pointer
+004373d4	00437408	functable	
+00437408	00437410	data	undefined
+00437410	00437414	rtti	RTTI pointer
+00437414	00437418	pointer	pointer
+00437418	00437420	functable	
+00437420	00437430	library	LIBCPMT.LIB:??_C@_0BA@NGIA@ios?3?3eofbit?5set?$AA@
+00437430	00437441	library	LIBCPMT.LIB:??_C@_0BB@KPBH@ios?3?3failbit?5set?$AA@
+00437441	00437444	padding	
+00437444	00437454	library	LIBCPMT.LIB:??_C@_0BA@HGGD@ios?3?3badbit?5set?$AA@
+00437454	00437458	rtti	RTTI pointer
+00437458	00437464	functable	
+00437464	00437468	referenced	
+00437468	0043746c	rtti	RTTI pointer
+0043746c	00437470	pointer	pointer
+00437470	00437471	padding	
+00437471	00437472	unknown	
+00437472	00437474	padding	
+00437474	0043747c	referenced	
+0043747c	00437480	rtti	RTTI pointer
+00437480	00437484	pointer	pointer
+00437484	00437488	rtti	RTTI pointer
+00437488	0043748c	pointer	pointer
+0043748c	00437490	rtti	RTTI pointer
+00437490	00437494	pointer	pointer
+00437494	0043749c	functable	
+0043749c	004374ac	library	LIBCPMT.LIB:??_C@_0BA@HHMB@string?5too?5long?$AA@
+004374ac	004374b0	rtti	RTTI pointer
+004374b0	004374bc	functable	
+004374bc	004374c0	rtti	RTTI pointer
+004374c0	004374c4	pointer	pointer
+004374c4	004374cc	functable	
+004374cc	004374e4	library	LIBCPMT.LIB:??_C@_0BI@EEBE@invalid?5string?5position?$AA@
+004374e4	004374e8	padding	
+004374e8	004374ec	rtti	RTTI pointer
+004374ec	004374f0	pointer	pointer
+004374f0	004374f4	referenced	
+004374f4	004374f8	data	undefined
+004374f8	004374f9	unknown	
+004374f9	004374fc	padding	
+004374fc	004374fd	unknown	
+004374fd	00437501	padding	
+00437501	00437502	unknown	
+00437502	00437504	padding	
+00437504	00437508	rtti	RTTI pointer
+00437508	0043750c	pointer	pointer
+0043750c	00437510	rtti	RTTI pointer
+00437510	00437514	pointer	pointer
+00437514	00437518	referenced	
+00437518	00437524	data	undefined
+00437524	00437534	referenced	
+00437534	00437538	rtti	RTTI pointer
+00437538	00437564	functable	
+00437564	00437568	rtti	RTTI pointer
+00437568	00437594	functable	
+00437594	00437598	rtti	RTTI pointer
+00437598	0043759c	pointer	pointer
+0043759c	004375a0	referenced	
+004375a0	004375a4	data	undefined
+004375a4	004375a8	rtti	RTTI pointer
+004375a8	004375b4	referenced	
+004375b4	004375b8	rtti	RTTI pointer
+004375b8	004375bc	pointer	pointer
+004375bc	004375c0	referenced	
+004375c0	004375c4	data	undefined
+004375c4	004375c8	rtti	RTTI pointer
+004375c8	004375f4	functable	
+004375f4	004375f8	padding	
+004375f8	00437638	referenced	
+00437638	00437658	library	LIBCMT.LIB:.rdata
+00437658	0043765c	rtti	RTTI pointer
+0043765c	00437660	pointer	pointer
+00437660	00437664	rtti	RTTI pointer
+00437664	0043766c	functable	
+0043766c	0043767e	library	LIBCMT.LIB:??_C@_0BC@OIDF@Unknown?5exception?$AA@
+0043767e	00437680	padding	
+00437680	004376a0	referenced	
+004376a0	004376a8	functable	
+004376a8	004376ac	referenced	
+004376ac	004376b4	functable	
+004376b4	004376b8	padding	
+004376b8	004376bc	referenced	
+004376bc	004376c4	functable	
+004376c4	004376c8	padding	
+004376c8	004376f8	referenced	
+004376f8	00437751	library	LIBCMT.LIB:___lookuptable
+00437751	00437754	padding	
+00437754	00437755	unknown	
+00437755	00437756	padding	
+00437756	00437757	unknown	
+00437757	00437758	padding	
+00437758	00437759	unknown	
+00437759	0043775a	padding	
+0043775a	0043775b	unknown	
+0043775b	0043775c	padding	
+0043775c	0043775d	unknown	
+0043775d	0043775e	padding	
+0043775e	0043775f	unknown	
+0043775f	00437764	padding	
+00437764	0043776a	unknown	
+0043776a	00437770	padding	
+00437770	00437780	referenced	
+00437780	0043779a	library	LIBCMT.LIB:??_C@_0BK@JEGK@IsProcessorFeaturePresent?$AA@
+0043779a	0043779c	padding	
+0043779c	004377f0	referenced	
+004377f0	00437815	library	LIBCMT.LIB:??_C@_0CF@EANP@R6028?$AN?6?9?5unable?5to?5initialize?5he@
+00437815	00437818	padding	
+00437818	0043784d	library	LIBCMT.LIB:??_C@_0DF@ECGN@R6027?$AN?6?9?5not?5enough?5space?5for?5lo@
+0043784d	00437850	padding	
+00437850	00437885	library	LIBCMT.LIB:??_C@_0DF@FKAC@R6026?$AN?6?9?5not?5enough?5space?5for?5st@
+00437885	00437888	padding	
+00437888	004378ae	library	LIBCMT.LIB:??_C@_0CG@DPMN@R6025?$AN?6?9?5pure?5virtual?5function?5c@
+004378ae	004378b0	padding	
+004378b0	004378e5	library	LIBCMT.LIB:??_C@_0DF@CKIP@R6024?$AN?6?9?5not?5enough?5space?5for?5_o@
+004378e5	004378e8	padding	
+004378e8	00437911	library	LIBCMT.LIB:??_C@_0CJ@GGOE@R6019?$AN?6?9?5unable?5to?5open?5console?5@
+00437911	00437914	padding	
+00437914	00437935	library	LIBCMT.LIB:??_C@_0CB@LBOB@R6018?$AN?6?9?5unexpected?5heap?5error?$AN?6@
+00437935	00437938	padding	
+00437938	00437965	library	LIBCMT.LIB:??_C@_0CN@FPEG@R6017?$AN?6?9?5unexpected?5multithread?5@
+00437965	00437968	padding	
+00437968	00437994	library	LIBCMT.LIB:??_C@_0CM@OBIC@R6016?$AN?6?9?5not?5enough?5space?5for?5th@
+00437994	004379b5	library	LIBCMT.LIB:??_C@_0CB@HPAL@?$AN?6abnormal?5program?5termination?$AN?6@
+004379b5	004379b8	padding	
+004379b8	004379e4	library	LIBCMT.LIB:??_C@_0CM@JOOB@R6009?$AN?6?9?5not?5enough?5space?5for?5en@
+004379e4	00437a0e	library	LIBCMT.LIB:??_C@_0CK@OIBL@R6008?$AN?6?9?5not?5enough?5space?5for?5ar@
+00437a0e	00437a10	padding	
+00437a10	00437a35	library	LIBCMT.LIB:??_C@_0CF@LKPB@R6002?$AN?6?9?5floating?5point?5not?5load@
+00437a35	00437a38	padding	
+00437a38	00437a5d	library	LIBCMT.LIB:??_C@_0CF@JPDF@Microsoft?5Visual?5C?$CL?$CL?5Runtime?5Lib@
+00437a5d	00437a60	padding	
+00437a60	00437a64	referenced	
+00437a64	00437a7e	library	LIBCMT.LIB:??_C@_0BK@DEOK@Runtime?5Error?$CB?6?6Program?3?5?$AA@
+00437a7e	00437a80	padding	
+00437a80	00437a84	referenced	
+00437a84	00437a9b	library	LIBCMT.LIB:??_C@_0BH@NNCD@?$DMprogram?5name?5unknown?$DO?$AA@
+00437a9b	00437a9c	padding	
+00437a9c	00437acc	referenced	
+00437acc	00437adf	library	LIBCMT.LIB:??_C@_0BD@NJFP@GetLastActivePopup?$AA@
+00437adf	00437ae0	padding	
+00437ae0	00437af0	referenced	
+00437af0	00437b07	string	string
+00437b07	00437b08	padding	
+00437b08	00437b0f	unknown	
+00437b0f	00437b10	padding	
+00437b10	00437b24	library	LIBCMT.LIB:??_C@_0BE@MHI@dddd?0?5MMMM?5dd?0?5yyyy?$AA@
+00437b24	00437b2a	unknown	
+00437b2a	00437b2c	padding	
+00437b2c	00437b2e	unknown	
+00437b2e	00437b30	padding	
+00437b30	00437b32	unknown	
+00437b32	00437b34	padding	
+00437b34	00437b3c	unknown	
+00437b3c	00437b40	padding	
+00437b40	00437b48	unknown	
+00437b48	00437b4c	padding	
+00437b4c	00437b53	unknown	
+00437b53	00437b54	padding	
+00437b54	00437b5d	unknown	
+00437b5d	00437b60	padding	
+00437b60	00437b66	unknown	
+00437b66	00437b68	padding	
+00437b68	00437b6c	unknown	
+00437b6c	00437b70	padding	
+00437b70	00437b74	unknown	
+00437b74	00437b78	padding	
+00437b78	00437b7d	unknown	
+00437b7d	00437b80	padding	
+00437b80	00437b85	unknown	
+00437b85	00437b88	padding	
+00437b88	00437b90	unknown	
+00437b90	00437b94	padding	
+00437b94	00437b9b	unknown	
+00437b9b	00437b9c	padding	
+00437b9c	00437b9f	unknown	
+00437b9f	00437ba0	padding	
+00437ba0	00437ba3	unknown	
+00437ba3	00437ba4	padding	
+00437ba4	00437ba7	unknown	
+00437ba7	00437ba8	padding	
+00437ba8	00437bab	unknown	
+00437bab	00437bac	padding	
+00437bac	00437baf	unknown	
+00437baf	00437bb0	padding	
+00437bb0	00437bb3	unknown	
+00437bb3	00437bb4	padding	
+00437bb4	00437bb7	unknown	
+00437bb7	00437bb8	padding	
+00437bb8	00437bbb	unknown	
+00437bbb	00437bbc	padding	
+00437bbc	00437bbf	unknown	
+00437bbf	00437bc0	padding	
+00437bc0	00437bc3	unknown	
+00437bc3	00437bc4	padding	
+00437bc4	00437bc7	unknown	
+00437bc7	00437bc8	padding	
+00437bc8	00437bcb	unknown	
+00437bcb	00437bcc	padding	
+00437bcc	00437bd4	unknown	
+00437bd4	00437bd8	padding	
+00437bd8	00437bde	unknown	
+00437bde	00437be0	padding	
+00437be0	00437be8	unknown	
+00437be8	00437bec	padding	
+00437bec	00437bf5	unknown	
+00437bf5	00437bf8	padding	
+00437bf8	00437bff	unknown	
+00437bff	00437c00	padding	
+00437c00	00437c06	unknown	
+00437c06	00437c08	padding	
+00437c08	00437c0e	unknown	
+00437c0e	00437c10	padding	
+00437c10	00437c13	unknown	
+00437c13	00437c14	padding	
+00437c14	00437c17	unknown	
+00437c17	00437c18	padding	
+00437c18	00437c1b	unknown	
+00437c1b	00437c1c	padding	
+00437c1c	00437c1f	unknown	
+00437c1f	00437c20	padding	
+00437c20	00437c23	unknown	
+00437c23	00437c24	padding	
+00437c24	00437c27	unknown	
+00437c27	00437c28	padding	
+00437c28	00437c2b	unknown	
+00437c2b	00437c2c	padding	
+00437c2c	00437c33	string	string
+00437c33	00437c34	padding	
+00437c34	00437c3a	string	string
+00437c3a	00437c3c	padding	
+00437c3c	00437c42	string	string
+00437c42	00437c44	padding	
+00437c44	00437c4b	string	string
+00437c4b	00437c4c	padding	
+00437c4c	00437c89	library	LIBCMT.LIB:___dnames
+00437c89	00437c90	padding	
+00437c90	00437c9a	unknown	
+00437c9a	00437c9b	padding	
+00437c9b	00437caa	unknown	
+00437caa	00437cab	padding	
+00437cab	00437cac	unknown	
+00437cac	00437cad	padding	
+00437cad	00437cba	unknown	
+00437cba	00437cbb	padding	
+00437cbb	00437cca	unknown	
+00437cca	00437ccb	padding	
+00437ccb	00437ccc	unknown	
+00437ccc	00437ccd	padding	
+00437ccd	00437cda	unknown	
+00437cda	00437cdb	padding	
+00437cdb	00437cea	unknown	
+00437cea	00437ceb	padding	
+00437ceb	00437d00	unknown	
+00437d00	00437d01	padding	
+00437d01	00437d0a	unknown	
+00437d0a	00437d0b	padding	
+00437d0b	00437d0c	unknown	
+00437d0c	00437d0d	padding	
+00437d0d	00437d1a	unknown	
+00437d1a	00437d1b	padding	
+00437d1b	00437d2a	unknown	
+00437d2a	00437d2b	padding	
+00437d2b	00437d3a	unknown	
+00437d3a	00437d3b	padding	
+00437d3b	00437d4a	unknown	
+00437d4a	00437d4b	padding	
+00437d4b	00437d5a	unknown	
+00437d5a	00437d5b	padding	
+00437d5b	00437d6a	unknown	
+00437d6a	00437d6b	padding	
+00437d6b	00437d7a	unknown	
+00437d7a	00437d7b	padding	
+00437d7b	00437d8a	unknown	
+00437d8a	00437d8b	padding	
+00437d8b	00437d9a	unknown	
+00437d9a	00437d9b	padding	
+00437d9b	00437daa	unknown	
+00437daa	00437dab	padding	
+00437dab	00437dba	unknown	
+00437dba	00437dbb	padding	
+00437dbb	00437dca	unknown	
+00437dca	00437dcb	padding	
+00437dcb	00437dda	unknown	
+00437dda	00437ddb	padding	
+00437ddb	00437ddc	unknown	
+00437ddc	00437ddd	padding	
+00437ddd	00437dea	unknown	
+00437dea	00437deb	padding	
+00437deb	00437dfa	unknown	
+00437dfa	00437dfb	padding	
+00437dfb	00437e0a	unknown	
+00437e0a	00437e0b	padding	
+00437e0b	00437e1a	unknown	
+00437e1a	00437e1b	padding	
+00437e1b	00437e2a	unknown	
+00437e2a	00437e2b	padding	
+00437e2b	00437e3a	unknown	
+00437e3a	00437e3b	padding	
+00437e3b	00437e4a	unknown	
+00437e4a	00437e4b	padding	
+00437e4b	00437e5a	unknown	
+00437e5a	00437e5b	padding	
+00437e5b	00437e6a	unknown	
+00437e6a	00437e6b	padding	
+00437e6b	00437e7a	unknown	
+00437e7a	00437e7b	padding	
+00437e7b	00437e8a	unknown	
+00437e8a	00437e8b	padding	
+00437e8b	00437e9a	unknown	
+00437e9a	00437e9b	padding	
+00437e9b	00437e9c	unknown	
+00437e9c	00437e9d	padding	
+00437e9d	00437eaa	unknown	
+00437eaa	00437eab	padding	
+00437eab	00437eac	unknown	
+00437eac	00437ead	padding	
+00437ead	00437eba	unknown	
+00437eba	00437ebb	padding	
+00437ebb	00437ebc	unknown	
+00437ebc	00437ebd	padding	
+00437ebd	00437eca	unknown	
+00437eca	00437ecb	padding	
+00437ecb	00437ecc	unknown	
+00437ecc	00437ecd	padding	
+00437ecd	00437eda	unknown	
+00437eda	00437edb	padding	
+00437edb	00437edc	unknown	
+00437edc	00437edd	padding	
+00437edd	00437eea	unknown	
+00437eea	00437eeb	padding	
+00437eeb	00437eec	unknown	
+00437eec	00437eed	padding	
+00437eed	00437efa	unknown	
+00437efa	00437efb	padding	
+00437efb	00437efc	unknown	
+00437efc	00437efd	padding	
+00437efd	00437f0a	unknown	
+00437f0a	00437f0b	padding	
+00437f0b	00437f10	unknown	
+00437f10	00437f11	padding	
+00437f11	00437f1a	unknown	
+00437f1a	00437f1b	padding	
+00437f1b	00437f2a	unknown	
+00437f2a	00437f2b	padding	
+00437f2b	00437f3a	unknown	
+00437f3a	00437f3b	padding	
+00437f3b	00437f4a	unknown	
+00437f4a	00437f4b	padding	
+00437f4b	00437f4c	unknown	
+00437f4c	00437f4d	padding	
+00437f4d	00437f5a	unknown	
+00437f5a	00437f5b	padding	
+00437f5b	00437f6a	unknown	
+00437f6a	00437f6b	padding	
+00437f6b	00437f7a	unknown	
+00437f7a	00437f7b	padding	
+00437f7b	00437f8a	unknown	
+00437f8a	00437f8b	padding	
+00437f8b	00437f9a	unknown	
+00437f9a	00437f9b	padding	
+00437f9b	00437faa	unknown	
+00437faa	00437fab	padding	
+00437fab	00437fba	unknown	
+00437fba	00437fbb	padding	
+00437fbb	00437fca	unknown	
+00437fca	00437fcb	padding	
+00437fcb	00437fd1	unknown	
+00437fd1	00437fd2	padding	
+00437fd2	00437fda	unknown	
+00437fda	00437fdb	padding	
+00437fdb	00437fdc	unknown	
+00437fdc	00437fdd	padding	
+00437fdd	00437fea	unknown	
+00437fea	00437feb	padding	
+00437feb	00437fec	unknown	
+00437fec	00437fed	padding	
+00437fed	00437ffa	unknown	
+00437ffa	00437ffb	padding	
+00437ffb	00437ffc	unknown	
+00437ffc	00437ffd	padding	
+00437ffd	0043800a	unknown	
+0043800a	0043800b	padding	
+0043800b	0043800c	unknown	
+0043800c	0043800d	padding	
+0043800d	0043801a	unknown	
+0043801a	0043801b	padding	
+0043801b	0043801c	unknown	
+0043801c	0043801d	padding	
+0043801d	0043802a	unknown	
+0043802a	0043802c	padding	
+0043802c	0043803a	unknown	
+0043803a	0043803b	padding	
+0043803b	0043804a	unknown	
+0043804a	0043804b	padding	
+0043804b	0043805a	unknown	
+0043805a	0043805b	padding	
+0043805b	00438060	unknown	
+00438060	00438061	padding	
+00438061	0043806a	unknown	
+0043806a	0043806b	padding	
+0043806b	0043807a	unknown	
+0043807a	0043807b	padding	
+0043807b	0043808a	unknown	
+0043808a	0043808b	padding	
+0043808b	0043809a	unknown	
+0043809a	0043809b	padding	
+0043809b	0043809c	unknown	
+0043809c	0043809d	padding	
+0043809d	004380a0	unknown	
+004380a0	00439468	referenced	
+00439468	004394b0	rtti	RTTIBaseClassDescriptor
+004394b0	004394bc	rtti	RTTIBaseClassArray
+004394bc	004394c0	padding	
+004394c0	004394d0	rtti	RTTIClassHierarchyDescriptor
+004394d0	004394e4	rtti	RTTICompleteObjectLocator
+004394e4	004394e8	padding	
+004394e8	00439500	rtti	RTTIBaseClassDescriptor
+00439500	0043950c	rtti	RTTIBaseClassArray
+0043950c	00439510	padding	
+00439510	00439520	rtti	RTTIClassHierarchyDescriptor
+00439520	00439534	rtti	RTTICompleteObjectLocator
+00439534	00439538	padding	
+00439538	00439568	rtti	RTTIBaseClassDescriptor
+00439568	00439570	rtti	RTTIBaseClassArray
+00439570	00439578	padding	
+00439578	00439588	rtti	RTTIClassHierarchyDescriptor
+00439588	0043959c	rtti	RTTICompleteObjectLocator
+0043959c	004395a0	rtti	RTTIBaseClassArray
+004395a0	004395a8	padding	
+004395a8	004395b8	rtti	RTTIClassHierarchyDescriptor
+004395b8	004395cc	rtti	RTTICompleteObjectLocator
+004395cc	004395d0	padding	
+004395d0	00439600	rtti	RTTIBaseClassDescriptor
+00439600	00439608	rtti	RTTIBaseClassArray
+00439608	00439610	padding	
+00439610	00439620	rtti	RTTIClassHierarchyDescriptor
+00439620	00439634	rtti	RTTICompleteObjectLocator
+00439634	00439638	padding	
+00439638	00439668	rtti	RTTIBaseClassDescriptor
+00439668	00439674	rtti	RTTIBaseClassArray
+00439674	00439678	padding	
+00439678	00439688	rtti	RTTIClassHierarchyDescriptor
+00439688	0043969c	rtti	RTTICompleteObjectLocator
+0043969c	004396a0	padding	
+004396a0	004396b8	rtti	RTTIBaseClassDescriptor
+004396b8	004396c4	rtti	RTTIBaseClassArray
+004396c4	004396c8	padding	
+004396c8	004396d8	rtti	RTTIClassHierarchyDescriptor
+004396d8	004396ec	rtti	RTTICompleteObjectLocator
+004396ec	004396f0	padding	
+004396f0	00439708	rtti	RTTIBaseClassDescriptor
+00439708	00439710	rtti	RTTIBaseClassArray
+00439710	00439718	padding	
+00439718	00439728	rtti	RTTIClassHierarchyDescriptor
+00439728	0043973c	rtti	RTTICompleteObjectLocator
+0043973c	00439740	padding	
+00439740	00439758	rtti	RTTIBaseClassDescriptor
+00439758	00439760	rtti	RTTIBaseClassArray
+00439760	00439768	padding	
+00439768	00439778	rtti	RTTIClassHierarchyDescriptor
+00439778	0043978c	rtti	RTTICompleteObjectLocator
+0043978c	00439790	padding	
+00439790	004397a8	rtti	RTTIBaseClassDescriptor
+004397a8	004397ac	rtti	RTTIBaseClassArray
+004397ac	004397b0	padding	
+004397b0	004397c0	rtti	RTTIClassHierarchyDescriptor
+004397c0	004397d4	rtti	RTTICompleteObjectLocator
+004397d4	004397d8	padding	
+004397d8	00439820	rtti	RTTIBaseClassDescriptor
+00439820	0043982c	rtti	RTTIBaseClassArray
+0043982c	00439830	padding	
+00439830	00439840	rtti	RTTIClassHierarchyDescriptor
+00439840	00439854	rtti	RTTICompleteObjectLocator
+00439854	00439858	padding	
+00439858	00439860	rtti	RTTIBaseClassArray
+00439860	00439868	padding	
+00439868	00439878	rtti	RTTIClassHierarchyDescriptor
+00439878	0043988c	rtti	RTTICompleteObjectLocator
+0043988c	00439890	rtti	RTTIBaseClassArray
+00439890	00439898	padding	
+00439898	004398a8	rtti	RTTIClassHierarchyDescriptor
+004398a8	004398bc	rtti	RTTICompleteObjectLocator
+004398bc	004398c0	rtti	RTTIBaseClassArray
+004398c0	004398c8	padding	
+004398c8	004398d8	rtti	RTTIClassHierarchyDescriptor
+004398d8	004398ec	rtti	RTTICompleteObjectLocator
+004398ec	004398f0	padding	
+004398f0	00439920	rtti	RTTIBaseClassDescriptor
+00439920	00439928	rtti	RTTIBaseClassArray
+00439928	00439930	padding	
+00439930	00439940	rtti	RTTIClassHierarchyDescriptor
+00439940	00439954	rtti	RTTICompleteObjectLocator
+00439954	00439958	padding	
+00439958	00439988	rtti	RTTIBaseClassDescriptor
+00439988	00439994	rtti	RTTIBaseClassArray
+00439994	00439998	padding	
+00439998	004399a8	rtti	RTTIClassHierarchyDescriptor
+004399a8	004399bc	rtti	RTTICompleteObjectLocator
+004399bc	004399c0	padding	
+004399c0	004399c8	rtti	RTTIBaseClassArray
+004399c8	004399d0	padding	
+004399d0	004399e0	rtti	RTTIClassHierarchyDescriptor
+004399e0	004399f4	rtti	RTTICompleteObjectLocator
+004399f4	004399f8	padding	
+004399f8	00439a10	rtti	RTTIBaseClassDescriptor
+00439a10	00439a1c	rtti	RTTIBaseClassArray
+00439a1c	00439a20	padding	
+00439a20	00439a30	rtti	RTTIClassHierarchyDescriptor
+00439a30	00439a44	rtti	RTTICompleteObjectLocator
+00439a44	00439a48	padding	
+00439a48	00439a90	rtti	RTTIBaseClassDescriptor
+00439a90	00439a9c	rtti	RTTIBaseClassArray
+00439a9c	00439aa0	padding	
+00439aa0	00439ab0	rtti	RTTIClassHierarchyDescriptor
+00439ab0	00439ac4	rtti	RTTICompleteObjectLocator
+00439ac4	00439ac8	padding	
+00439ac8	00439ae0	rtti	RTTIBaseClassDescriptor
+00439ae0	00439ae4	rtti	RTTIBaseClassArray
+00439ae4	00439ae8	padding	
+00439ae8	00439af8	rtti	RTTIClassHierarchyDescriptor
+00439af8	00439b0c	rtti	RTTICompleteObjectLocator
+00439b0c	00439b10	padding	
+00439b10	00439b40	rtti	RTTIBaseClassDescriptor
+00439b40	00439b4c	rtti	RTTIBaseClassArray
+00439b4c	00439b50	padding	
+00439b50	00439b60	rtti	RTTIClassHierarchyDescriptor
+00439b60	00439b74	rtti	RTTICompleteObjectLocator
+00439b74	00439b78	padding	
+00439b78	00439ba8	rtti	RTTIBaseClassDescriptor
+00439ba8	00439bb0	rtti	RTTIBaseClassArray
+00439bb0	00439bb8	padding	
+00439bb8	00439bc8	rtti	RTTIClassHierarchyDescriptor
+00439bc8	00439bdc	rtti	RTTICompleteObjectLocator
+00439bdc	00439be0	padding	
+00439be0	00439bf8	rtti	RTTIBaseClassDescriptor
+00439bf8	00439c00	rtti	RTTIBaseClassArray
+00439c00	00439c08	padding	
+00439c08	00439c18	rtti	RTTIClassHierarchyDescriptor
+00439c18	00439c2c	rtti	RTTICompleteObjectLocator
+00439c2c	00439c30	padding	
+00439c30	00439c48	rtti	RTTIBaseClassDescriptor
+00439c48	00439c54	rtti	RTTIBaseClassArray
+00439c54	00439c58	padding	
+00439c58	00439c68	rtti	RTTIClassHierarchyDescriptor
+00439c68	00439c7c	rtti	RTTICompleteObjectLocator
+00439c7c	00439c80	padding	
+00439c80	00439c88	rtti	RTTIBaseClassArray
+00439c88	00439c90	padding	
+00439c90	00439ca0	rtti	RTTIClassHierarchyDescriptor
+00439ca0	00439cb4	rtti	RTTICompleteObjectLocator
+00439cb4	00439cb8	padding	
+00439cb8	00439cc0	rtti	RTTIBaseClassArray
+00439cc0	00439cc8	padding	
+00439cc8	00439cd8	rtti	RTTIClassHierarchyDescriptor
+00439cd8	00439cec	rtti	RTTICompleteObjectLocator
+00439cec	00439cf0	rtti	RTTIBaseClassArray
+00439cf0	00439cf8	padding	
+00439cf8	00439d08	rtti	RTTIClassHierarchyDescriptor
+00439d08	00439d1c	rtti	RTTICompleteObjectLocator
+00439d1c	00439d20	padding	
+00439d20	00439d38	rtti	RTTIBaseClassDescriptor
+00439d38	00439d3c	rtti	RTTIBaseClassArray
+00439d3c	00439d40	padding	
+00439d40	00439d50	rtti	RTTIClassHierarchyDescriptor
+00439d50	00439d64	rtti	RTTICompleteObjectLocator
+00439d64	00439d68	rtti	RTTIBaseClassArray
+00439d68	00439d70	padding	
+00439d70	00439d80	rtti	RTTIClassHierarchyDescriptor
+00439d80	00439d94	rtti	RTTICompleteObjectLocator
+00439d94	00439d98	padding	
+00439d98	00439dac	eh	FuncInfo
+00439dac	00439db8	padding	
+00439db8	00439dc0	eh	UnwindMapEntry
+00439dc0	00439dd4	eh	FuncInfo
+00439dd4	00439de0	padding	
+00439de0	00439de8	eh	UnwindMapEntry
+00439de8	00439dfc	eh	FuncInfo
+00439dfc	00439e08	padding	
+00439e08	00439e28	eh	UnwindMapEntry
+00439e28	00439e3c	eh	FuncInfo
+00439e3c	00439e48	padding	
+00439e48	00439e50	eh	UnwindMapEntry
+00439e50	00439e64	eh	FuncInfo
+00439e64	00439e70	padding	
+00439e70	00439e78	eh	UnwindMapEntry
+00439e78	00439e8c	eh	FuncInfo
+00439e8c	00439e98	padding	
+00439e98	00439ec8	eh	UnwindMapEntry
+00439ec8	00439edc	eh	FuncInfo
+00439edc	00439ee8	padding	
+00439ee8	00439f00	eh	UnwindMapEntry
+00439f00	00439f14	eh	FuncInfo
+00439f14	00439f20	padding	
+00439f20	00439f30	eh	UnwindMapEntry
+00439f30	00439f44	eh	FuncInfo
+00439f44	00439f50	padding	
+00439f50	00439f60	eh	UnwindMapEntry
+00439f60	00439f74	eh	FuncInfo
+00439f74	00439f80	padding	
+00439f80	00439f88	eh	UnwindMapEntry
+00439f88	00439f9c	eh	FuncInfo
+00439f9c	00439fa8	padding	
+00439fa8	00439fb8	eh	UnwindMapEntry
+00439fb8	00439fcc	eh	FuncInfo
+00439fcc	00439fd8	padding	
+00439fd8	00439fe8	eh	UnwindMapEntry
+00439fe8	00439ffc	eh	FuncInfo
+00439ffc	0043a008	padding	
+0043a008	0043a010	eh	UnwindMapEntry
+0043a010	0043a024	eh	FuncInfo
+0043a024	0043a030	padding	
+0043a030	0043a038	eh	UnwindMapEntry
+0043a038	0043a04c	eh	FuncInfo
+0043a04c	0043a058	padding	
+0043a058	0043a080	eh	UnwindMapEntry
+0043a080	0043a094	eh	FuncInfo
+0043a094	0043a0a0	padding	
+0043a0a0	0043a0b0	eh	UnwindMapEntry
+0043a0b0	0043a0c4	eh	FuncInfo
+0043a0c4	0043a0d0	padding	
+0043a0d0	0043a0d8	eh	UnwindMapEntry
+0043a0d8	0043a0ec	eh	FuncInfo
+0043a0ec	0043a0f8	padding	
+0043a0f8	0043a108	eh	UnwindMapEntry
+0043a108	0043a11c	eh	FuncInfo
+0043a11c	0043a128	padding	
+0043a128	0043a130	eh	UnwindMapEntry
+0043a130	0043a144	eh	FuncInfo
+0043a144	0043a150	padding	
+0043a150	0043a158	eh	UnwindMapEntry
+0043a158	0043a16c	eh	FuncInfo
+0043a16c	0043a178	padding	
+0043a178	0043a180	eh	UnwindMapEntry
+0043a180	0043a194	eh	FuncInfo
+0043a194	0043a1a0	padding	
+0043a1a0	0043a1a8	eh	UnwindMapEntry
+0043a1a8	0043a1bc	eh	FuncInfo
+0043a1bc	0043a1c8	padding	
+0043a1c8	0043a1e0	eh	UnwindMapEntry
+0043a1e0	0043a1f4	eh	TryBlockMapEntry
+0043a1f4	0043a1f8	padding	
+0043a1f8	0043a208	eh	HandlerType
+0043a208	0043a21c	eh	FuncInfo
+0043a21c	0043a228	padding	
+0043a228	0043a238	eh	UnwindMapEntry
+0043a238	0043a24c	eh	FuncInfo
+0043a24c	0043a258	padding	
+0043a258	0043a260	eh	UnwindMapEntry
+0043a260	0043a274	eh	FuncInfo
+0043a274	0043a280	padding	
+0043a280	0043a290	eh	UnwindMapEntry
+0043a290	0043a2a4	eh	FuncInfo
+0043a2a4	0043a2b0	padding	
+0043a2b0	0043a2c0	eh	UnwindMapEntry
+0043a2c0	0043a2d4	eh	FuncInfo
+0043a2d4	0043a2e0	padding	
+0043a2e0	0043a2f0	eh	UnwindMapEntry
+0043a2f0	0043a304	eh	FuncInfo
+0043a304	0043a310	padding	
+0043a310	0043a318	eh	UnwindMapEntry
+0043a318	0043a32c	eh	FuncInfo
+0043a32c	0043a338	padding	
+0043a338	0043a340	eh	UnwindMapEntry
+0043a340	0043a354	eh	FuncInfo
+0043a354	0043a360	padding	
+0043a360	0043a390	eh	UnwindMapEntry
+0043a390	0043a3a4	eh	FuncInfo
+0043a3a4	0043a3b0	padding	
+0043a3b0	0043a3b8	eh	UnwindMapEntry
+0043a3b8	0043a3cc	eh	FuncInfo
+0043a3cc	0043a3d8	padding	
+0043a3d8	0043a3e0	eh	UnwindMapEntry
+0043a3e0	0043a3f4	eh	FuncInfo
+0043a3f4	0043a400	padding	
+0043a400	0043a408	eh	UnwindMapEntry
+0043a408	0043a41c	eh	FuncInfo
+0043a41c	0043a428	padding	
+0043a428	0043a430	eh	UnwindMapEntry
+0043a430	0043a444	eh	FuncInfo
+0043a444	0043a450	padding	
+0043a450	0043a458	eh	UnwindMapEntry
+0043a458	0043a46c	eh	FuncInfo
+0043a46c	0043a478	padding	
+0043a478	0043a490	eh	UnwindMapEntry
+0043a490	0043a4a4	eh	FuncInfo
+0043a4a4	0043a4b0	padding	
+0043a4b0	0043a4b8	eh	UnwindMapEntry
+0043a4b8	0043a4cc	eh	FuncInfo
+0043a4cc	0043a4d8	padding	
+0043a4d8	0043a4e0	eh	UnwindMapEntry
+0043a4e0	0043a4f4	eh	FuncInfo
+0043a4f4	0043a500	padding	
+0043a500	0043a508	eh	UnwindMapEntry
+0043a508	0043a51c	eh	FuncInfo
+0043a51c	0043a528	padding	
+0043a528	0043a530	eh	UnwindMapEntry
+0043a530	0043a544	eh	FuncInfo
+0043a544	0043a550	padding	
+0043a550	0043a558	eh	UnwindMapEntry
+0043a558	0043a56c	eh	FuncInfo
+0043a56c	0043a578	padding	
+0043a578	0043a588	eh	UnwindMapEntry
+0043a588	0043a59c	eh	FuncInfo
+0043a59c	0043a5a8	padding	
+0043a5a8	0043a5b0	eh	UnwindMapEntry
+0043a5b0	0043a5c4	eh	FuncInfo
+0043a5c4	0043a5d0	padding	
+0043a5d0	0043a5d8	eh	UnwindMapEntry
+0043a5d8	0043a5ec	eh	FuncInfo
+0043a5ec	0043a5f8	padding	
+0043a5f8	0043a600	eh	UnwindMapEntry
+0043a600	0043a614	eh	FuncInfo
+0043a614	0043a620	padding	
+0043a620	0043a628	eh	UnwindMapEntry
+0043a628	0043a63c	eh	FuncInfo
+0043a63c	0043a648	padding	
+0043a648	0043a660	eh	UnwindMapEntry
+0043a660	0043a674	eh	FuncInfo
+0043a674	0043a680	padding	
+0043a680	0043a690	eh	UnwindMapEntry
+0043a690	0043a6a4	eh	FuncInfo
+0043a6a4	0043a6b0	padding	
+0043a6b0	0043a6b8	eh	UnwindMapEntry
+0043a6b8	0043a6cc	eh	FuncInfo
+0043a6cc	0043a6d8	padding	
+0043a6d8	0043a6e0	eh	UnwindMapEntry
+0043a6e0	0043a6f4	eh	FuncInfo
+0043a6f4	0043a700	padding	
+0043a700	0043a718	eh	UnwindMapEntry
+0043a718	0043a72c	eh	FuncInfo
+0043a72c	0043a738	padding	
+0043a738	0043a740	eh	UnwindMapEntry
+0043a740	0043a754	eh	FuncInfo
+0043a754	0043a760	padding	
+0043a760	0043a768	eh	UnwindMapEntry
+0043a768	0043a77c	eh	FuncInfo
+0043a77c	0043a788	padding	
+0043a788	0043a790	eh	UnwindMapEntry
+0043a790	0043a7a4	eh	FuncInfo
+0043a7a4	0043a7b0	padding	
+0043a7b0	0043a7b8	eh	UnwindMapEntry
+0043a7b8	0043a7cc	eh	FuncInfo
+0043a7cc	0043a7d8	padding	
+0043a7d8	0043a7e0	eh	UnwindMapEntry
+0043a7e0	0043a7f4	eh	FuncInfo
+0043a7f4	0043a800	padding	
+0043a800	0043a828	eh	UnwindMapEntry
+0043a828	0043a83c	eh	FuncInfo
+0043a83c	0043a848	padding	
+0043a848	0043a850	eh	UnwindMapEntry
+0043a850	0043a864	eh	FuncInfo
+0043a864	0043a870	padding	
+0043a870	0043a878	eh	UnwindMapEntry
+0043a878	0043a88c	eh	FuncInfo
+0043a88c	0043a898	padding	
+0043a898	0043a8a8	eh	UnwindMapEntry
+0043a8a8	0043a8bc	eh	FuncInfo
+0043a8bc	0043a8c8	padding	
+0043a8c8	0043a8d0	eh	UnwindMapEntry
+0043a8d0	0043a8e4	eh	FuncInfo
+0043a8e4	0043a8f0	padding	
+0043a8f0	0043a8f8	eh	UnwindMapEntry
+0043a8f8	0043a90c	eh	FuncInfo
+0043a90c	0043a918	padding	
+0043a918	0043a920	eh	UnwindMapEntry
+0043a920	0043a934	eh	FuncInfo
+0043a934	0043a940	padding	
+0043a940	0043a948	eh	UnwindMapEntry
+0043a948	0043a95c	eh	FuncInfo
+0043a95c	0043a968	padding	
+0043a968	0043a970	eh	UnwindMapEntry
+0043a970	0043a984	eh	FuncInfo
+0043a984	0043a990	padding	
+0043a990	0043a998	eh	UnwindMapEntry
+0043a998	0043a9ac	eh	FuncInfo
+0043a9ac	0043a9b8	padding	
+0043a9b8	0043a9c0	eh	UnwindMapEntry
+0043a9c0	0043a9d4	eh	FuncInfo
+0043a9d4	0043a9e0	padding	
+0043a9e0	0043a9e8	eh	UnwindMapEntry
+0043a9e8	0043a9fc	eh	FuncInfo
+0043a9fc	0043aa08	padding	
+0043aa08	0043aa18	eh	UnwindMapEntry
+0043aa18	0043aa2c	eh	FuncInfo
+0043aa2c	0043aa38	padding	
+0043aa38	0043aa40	eh	UnwindMapEntry
+0043aa40	0043aa54	eh	FuncInfo
+0043aa54	0043aa60	padding	
+0043aa60	0043aa68	eh	UnwindMapEntry
+0043aa68	0043aa7c	eh	FuncInfo
+0043aa7c	0043aa88	padding	
+0043aa88	0043aa98	eh	UnwindMapEntry
+0043aa98	0043aaac	eh	FuncInfo
+0043aaac	0043aab8	padding	
+0043aab8	0043aac0	eh	UnwindMapEntry
+0043aac0	0043aad4	eh	FuncInfo
+0043aad4	0043aae0	padding	
+0043aae0	0043aae8	eh	UnwindMapEntry
+0043aae8	0043aafc	eh	FuncInfo
+0043aafc	0043ab08	padding	
+0043ab08	0043ab10	eh	UnwindMapEntry
+0043ab10	0043ab24	eh	FuncInfo
+0043ab24	0043ab30	padding	
+0043ab30	0043ab38	eh	UnwindMapEntry
+0043ab38	0043ab4c	eh	FuncInfo
+0043ab4c	0043ab58	padding	
+0043ab58	0043ab60	eh	UnwindMapEntry
+0043ab60	0043ab74	eh	FuncInfo
+0043ab74	0043ab80	padding	
+0043ab80	0043ab88	eh	UnwindMapEntry
+0043ab88	0043ab9c	eh	FuncInfo
+0043ab9c	0043aba8	padding	
+0043aba8	0043abb0	eh	UnwindMapEntry
+0043abb0	0043abc4	eh	FuncInfo
+0043abc4	0043abd0	padding	
+0043abd0	0043abd8	eh	UnwindMapEntry
+0043abd8	0043abec	eh	FuncInfo
+0043abec	0043abf8	padding	
+0043abf8	0043ac08	eh	UnwindMapEntry
+0043ac08	0043ac1c	eh	FuncInfo
+0043ac1c	0043ac28	padding	
+0043ac28	0043ac60	eh	UnwindMapEntry
+0043ac60	0043ac74	eh	FuncInfo
+0043ac74	0043ac80	padding	
+0043ac80	0043ac88	eh	UnwindMapEntry
+0043ac88	0043ac9c	eh	FuncInfo
+0043ac9c	0043aca8	padding	
+0043aca8	0043acb8	eh	UnwindMapEntry
+0043acb8	0043accc	eh	FuncInfo
+0043accc	0043acd8	padding	
+0043acd8	0043ace0	eh	UnwindMapEntry
+0043ace0	0043acf4	eh	FuncInfo
+0043acf4	0043ad00	padding	
+0043ad00	0043ad10	eh	UnwindMapEntry
+0043ad10	0043ad24	eh	FuncInfo
+0043ad24	0043ad30	padding	
+0043ad30	0043ad38	eh	UnwindMapEntry
+0043ad38	0043ad4c	eh	FuncInfo
+0043ad4c	0043ad58	padding	
+0043ad58	0043ad60	eh	UnwindMapEntry
+0043ad60	0043ad74	eh	FuncInfo
+0043ad74	0043ad80	padding	
+0043ad80	0043ad88	eh	UnwindMapEntry
+0043ad88	0043ad9c	eh	FuncInfo
+0043ad9c	0043ada8	padding	
+0043ada8	0043adb8	eh	UnwindMapEntry
+0043adb8	0043adcc	eh	FuncInfo
+0043adcc	0043add8	padding	
+0043add8	0043ade0	eh	UnwindMapEntry
+0043ade0	0043adf4	eh	FuncInfo
+0043adf4	0043ae00	padding	
+0043ae00	0043ae08	eh	UnwindMapEntry
+0043ae08	0043ae1c	eh	FuncInfo
+0043ae1c	0043ae28	padding	
+0043ae28	0043ae30	eh	UnwindMapEntry
+0043ae30	0043ae44	eh	FuncInfo
+0043ae44	0043ae50	padding	
+0043ae50	0043ae58	eh	UnwindMapEntry
+0043ae58	0043ae6c	eh	FuncInfo
+0043ae6c	0043ae78	padding	
+0043ae78	0043ae80	eh	UnwindMapEntry
+0043ae80	0043ae94	eh	FuncInfo
+0043ae94	0043aea0	padding	
+0043aea0	0043aea8	eh	UnwindMapEntry
+0043aea8	0043aebc	eh	FuncInfo
+0043aebc	0043aec8	padding	
+0043aec8	0043aed8	eh	UnwindMapEntry
+0043aed8	0043aeec	eh	FuncInfo
+0043aeec	0043aef8	padding	
+0043aef8	0043af00	eh	UnwindMapEntry
+0043af00	0043af14	eh	FuncInfo
+0043af14	0043af20	padding	
+0043af20	0043af28	eh	UnwindMapEntry
+0043af28	0043af3c	eh	FuncInfo
+0043af3c	0043af48	padding	
+0043af48	0043af50	eh	UnwindMapEntry
+0043af50	0043af64	eh	FuncInfo
+0043af64	0043af70	padding	
+0043af70	0043af80	eh	UnwindMapEntry
+0043af80	0043af94	eh	FuncInfo
+0043af94	0043afa0	padding	
+0043afa0	0043afd8	eh	UnwindMapEntry
+0043afd8	0043afec	eh	FuncInfo
+0043afec	0043aff8	padding	
+0043aff8	0043b000	eh	UnwindMapEntry
+0043b000	0043b014	eh	FuncInfo
+0043b014	0043b020	padding	
+0043b020	0043b028	eh	UnwindMapEntry
+0043b028	0043b03c	eh	FuncInfo
+0043b03c	0043b048	padding	
+0043b048	0043b050	eh	UnwindMapEntry
+0043b050	0043b064	eh	FuncInfo
+0043b064	0043b070	padding	
+0043b070	0043b078	eh	UnwindMapEntry
+0043b078	0043b08c	eh	FuncInfo
+0043b08c	0043b098	padding	
+0043b098	0043b0b0	eh	UnwindMapEntry
+0043b0b0	0043b0c4	eh	FuncInfo
+0043b0c4	0043b0d0	padding	
+0043b0d0	0043b0e0	eh	UnwindMapEntry
+0043b0e0	0043b138	library	LIBCPMT.LIB:.xdata$x
+0043b138	0043b14c	eh	FuncInfo
+0043b14c	0043b158	padding	
+0043b158	0043b190	eh	UnwindMapEntry
+0043b190	0043b1a4	eh	FuncInfo
+0043b1a4	0043b1b0	padding	
+0043b1b0	0043b1b8	eh	UnwindMapEntry
+0043b1b8	0043b1cc	eh	FuncInfo
+0043b1cc	0043b1d8	padding	
+0043b1d8	0043b1e0	eh	UnwindMapEntry
+0043b1e0	0043b1f4	eh	FuncInfo
+0043b1f4	0043b200	padding	
+0043b200	0043b208	eh	UnwindMapEntry
+0043b208	0043b21c	eh	FuncInfo
+0043b21c	0043b228	padding	
+0043b228	0043b230	eh	UnwindMapEntry
+0043b230	0043b244	eh	FuncInfo
+0043b244	0043b250	padding	
+0043b250	0043b268	eh	UnwindMapEntry
+0043b268	0043b27c	eh	FuncInfo
+0043b27c	0043b288	padding	
+0043b288	0043b298	eh	UnwindMapEntry
+0043b298	0043b2b4	library	LIBCMT.LIB:__CT??_R0?AV__non_rtti_object@@@8??0__non_rtti_object@@QAE@ABV0@@Z12
+0043b2b4	0043b2bc	padding	
+0043b2bc	0043b2bf	unknown	
+0043b2bf	0043b2c4	padding	
+0043b2c4	0043b2c8	unknown	
+0043b2c8	0043b2cc	padding	
+0043b2cc	0043b2cd	unknown	
+0043b2cd	0043b2d0	padding	
+0043b2d0	0043b2d3	unknown	
+0043b2d3	0043b2dd	padding	
+0043b2dd	0043b2df	unknown	
+0043b2df	0043b2e4	padding	
+0043b2e4	0043b2e8	unknown	
+0043b2e8	0043b2ec	padding	
+0043b2ec	0043b2ed	unknown	
+0043b2ed	0043b2f0	padding	
+0043b2f0	0043b2f3	unknown	
+0043b2f3	0043b2f8	padding	
+0043b2f8	0043b2f9	unknown	
+0043b2f9	0043b2fc	padding	
+0043b2fc	0043b2ff	unknown	
+0043b2ff	0043b300	padding	
+0043b300	0043b303	unknown	
+0043b303	0043b304	padding	
+0043b304	0043b307	unknown	
+0043b307	0043b308	padding	
+0043b308	0043b318	referenced	
+0043b318	0043b32c	eh	FuncInfo
+0043b32c	0043b338	padding	
+0043b338	0043b340	eh	UnwindMapEntry
+0043b340	0043b354	eh	FuncInfo
+0043b354	0043b360	padding	
+0043b360	0043b368	eh	UnwindMapEntry
+0043b368	0043b369	unknown	
+0043b369	0043b36c	padding	
+0043b36c	0043b36f	unknown	
+0043b36f	0043b370	padding	
+0043b370	0043b373	unknown	
+0043b373	0043b378	padding	
+0043b378	0043b388	referenced	
+0043b388	0043b39c	eh	FuncInfo
+0043b39c	0043b3a8	padding	
+0043b3a8	0043b3b0	eh	UnwindMapEntry
+0043b3b0	0043b3c4	eh	FuncInfo
+0043b3c4	0043b3d0	padding	
+0043b3d0	0043b3d8	eh	UnwindMapEntry
+0043b3d8	0043b3ec	eh	FuncInfo
+0043b3ec	0043b3f8	padding	
+0043b3f8	0043b400	eh	UnwindMapEntry
+0043b400	0043b414	eh	FuncInfo
+0043b414	0043b420	padding	
+0043b420	0043b428	eh	UnwindMapEntry
+0043b428	0043b43c	eh	FuncInfo
+0043b43c	0043b448	padding	
+0043b448	0043b458	eh	UnwindMapEntry
+0043b458	0043b46c	eh	FuncInfo
+0043b46c	0043b478	padding	
+0043b478	0043b480	eh	UnwindMapEntry
+0043b480	0043b494	eh	FuncInfo
+0043b494	0043b4a0	padding	
+0043b4a0	0043b4a8	eh	UnwindMapEntry
+0043b4a8	0043b4bc	eh	FuncInfo
+0043b4bc	0043b4c8	padding	
+0043b4c8	0043b4e0	eh	UnwindMapEntry
+0043b4e0	0043b4e4	padding	
+0043b4e4	0043b4e7	unknown	
+0043b4e7	0043b4ec	padding	
+0043b4ec	0043b4f0	unknown	
+0043b4f0	0043b4f4	padding	
+0043b4f4	0043b4f5	unknown	
+0043b4f5	0043b4f8	padding	
+0043b4f8	0043b4fb	unknown	
+0043b4fb	0043b504	padding	
+0043b504	0043b507	unknown	
+0043b507	0043b50c	padding	
+0043b50c	0043b510	unknown	
+0043b510	0043b514	padding	
+0043b514	0043b515	unknown	
+0043b515	0043b518	padding	
+0043b518	0043b51b	unknown	
+0043b51b	0043b520	padding	
+0043b520	0043b521	unknown	
+0043b521	0043b525	padding	
+0043b525	0043b527	unknown	
+0043b527	0043b528	padding	
+0043b528	0043b52b	unknown	
+0043b52b	0043b52c	padding	
+0043b52c	0043b52f	unknown	
+0043b52f	0043b530	padding	
+0043b530	0043b540	referenced	
+0043b540	0043b554	eh	FuncInfo
+0043b554	0043b560	padding	
+0043b560	0043b568	eh	UnwindMapEntry
+0043b568	0043b57c	eh	FuncInfo
+0043b57c	0043b588	padding	
+0043b588	0043b590	eh	UnwindMapEntry
+0043b590	0043b591	unknown	
+0043b591	0043b594	padding	
+0043b594	0043b597	unknown	
+0043b597	0043b598	padding	
+0043b598	0043b59b	unknown	
+0043b59b	0043b5a0	padding	
+0043b5a0	0043b5b0	referenced	
+0043b5b0	0043b5c4	eh	FuncInfo
+0043b5c4	0043b5d0	padding	
+0043b5d0	0043b5d8	eh	UnwindMapEntry
+0043b5d8	0043b5ec	eh	FuncInfo
+0043b5ec	0043b5f8	padding	
+0043b5f8	0043b600	eh	UnwindMapEntry
+0043b600	0043b614	eh	FuncInfo
+0043b614	0043b620	padding	
+0043b620	0043b628	eh	UnwindMapEntry
+0043b628	0043b62c	padding	
+0043b62c	0043b62f	unknown	
+0043b62f	0043b634	padding	
+0043b634	0043b638	unknown	
+0043b638	0043b63c	padding	
+0043b63c	0043b63d	unknown	
+0043b63d	0043b640	padding	
+0043b640	0043b643	unknown	
+0043b643	0043b648	padding	
+0043b648	0043b649	unknown	
+0043b649	0043b64c	padding	
+0043b64c	0043b64f	unknown	
+0043b64f	0043b650	padding	
+0043b650	0043b653	unknown	
+0043b653	0043b654	padding	
+0043b654	0043b657	unknown	
+0043b657	0043b658	padding	
+0043b658	0043b668	referenced	
+0043b668	0043b67c	eh	FuncInfo
+0043b67c	0043b688	padding	
+0043b688	0043b690	eh	UnwindMapEntry
+0043b690	0043b6a4	eh	FuncInfo
+0043b6a4	0043b6b0	padding	
+0043b6b0	0043b6b8	eh	UnwindMapEntry
+0043b6b8	0043b6cc	eh	FuncInfo
+0043b6cc	0043b6d8	padding	
+0043b6d8	0043b6f0	eh	UnwindMapEntry
+0043b6f0	0043b704	eh	FuncInfo
+0043b704	0043b710	padding	
+0043b710	0043b728	eh	UnwindMapEntry
+0043b728	0043b73c	eh	FuncInfo
+0043b73c	0043b748	padding	
+0043b748	0043b750	eh	UnwindMapEntry
+0043b750	0043b764	eh	FuncInfo
+0043b764	0043b770	padding	
+0043b770	0043b778	eh	UnwindMapEntry
+0043b778	0043b78c	eh	FuncInfo
+0043b78c	0043b798	padding	
+0043b798	0043b7a0	eh	UnwindMapEntry
+0043b7a0	0043b7b4	eh	FuncInfo
+0043b7b4	0043b7c0	padding	
+0043b7c0	0043b7d0	eh	UnwindMapEntry
+0043b7d0	0043b7e4	eh	FuncInfo
+0043b7e4	0043b7f0	padding	
+0043b7f0	0043b7f8	eh	UnwindMapEntry
+0043b7f8	0043b80c	eh	FuncInfo
+0043b80c	0043b818	padding	
+0043b818	0043b820	eh	UnwindMapEntry
+0043b820	0043b8d4	imports	import directory
+0043b8d4	0043b8e0	imports	lookup COMCTL32.dll
+0043b8e0	0043b90c	imports	lookup GDI32.dll
+0043b90c	0043ba40	imports	lookup KERNEL32.dll
+0043ba40	0043babc	imports	lookup USER32.dll
+0043babc	0043bad4	imports	lookup WINMM.dll
+0043bad4	0043bae4	imports	lookup comdlg32.dll
+0043bae4	0043baf4	imports	lookup ole32.dll
+0043baf4	0043bb2c	imports	lookup tls7012d.dll
+0043bb2c	0043bb3e	imports	hint/name COMCTL32.dll
+0043bb3e	0043bb4c	imports	name COMCTL32.dll
+0043bb4c	0043bb5c	imports	hint/name KERNEL32.dll
+0043bb5c	0043bb6a	imports	name KERNEL32.dll
+0043bb6a	0043bd12	imports	hint/name USER32.dll
+0043bd12	0043bd1e	imports	name USER32.dll
+0043bd1e	0043bd68	imports	hint/name GDI32.dll
+0043bd68	0043bd72	imports	name GDI32.dll
+0043bd72	0043bf04	imports	hint/name tls7012d.dll
+0043bf04	0043bf12	imports	name tls7012d.dll
+0043bf12	0043bf62	imports	hint/name WINMM.dll
+0043bf62	0043bf6c	imports	name WINMM.dll
+0043bf6c	0043c48a	imports	hint/name KERNEL32.dll
+0043c48a	0043c4cc	imports	hint/name USER32.dll
+0043c4cc	0043c526	imports	hint/name GDI32.dll
+0043c526	0043c566	imports	hint/name comdlg32.dll
+0043c566	0043c574	imports	name comdlg32.dll
+0043c574	0043c580	unknown	
+0043c580	0043c582	padding	
+0043c582	0043c5b8	imports	hint/name ole32.dll
+0043c5b8	0043c5c2	imports	name ole32.dll
+0043c5c2	0043c5cb	unknown	
+0043c5cb	0043c5cc	padding	
+0043d000	0043d004	referenced	
+0043d004	0043d598	functable	
+0043d598	0043d5a0	referenced	
+0043d5a0	0043d5b0	functable	
+0043d5b0	0043d5d0	referenced	
+0043d5d0	0043d66c	referenced	
+0043d66c	0043d66e	data	undefined
+0043d66e	0043d670	padding	
+0043d670	0043d798	referenced	
+0043d798	0043d79b	data	undefined
+0043d79b	0043d79c	padding	
+0043d79c	0043daec	referenced	
+0043daec	0043daed	data	undefined
+0043daed	0043daf0	padding	
+0043daf0	0043dafd	string	string
+0043dafd	0043db00	padding	
+0043db00	0043db19	string	string
+0043db19	0043db1c	padding	
+0043db1c	0043db3e	string	string
+0043db3e	0043db40	padding	
+0043db40	0043db5a	string	string
+0043db5a	0043db5c	padding	
+0043db5c	0043db69	string	string
+0043db69	0043db6c	padding	
+0043db6c	0043db8b	string	string
+0043db8b	0043db8c	padding	
+0043db8c	0043dbe0	referenced	
+0043dbe0	0043dc8e	string	string
+0043dc8e	0043dc90	padding	
+0043dc90	0043dccd	string	string
+0043dccd	0043dcd0	padding	
+0043dcd0	0043dd38	referenced	
+0043dd38	0043dd3c	data	undefined
+0043dd3c	0043dd40	pointer	pointer
+0043dd40	0043dd44	data	undefined
+0043dd44	0043dd48	pointer	pointer
+0043dd48	0043dd4c	data	undefined
+0043dd4c	0043dd50	pointer	pointer
+0043dd50	0043dd51	unknown	
+0043dd51	0043dd54	padding	
+0043dd54	0043dd57	unknown	
+0043dd57	0043dd58	padding	
+0043dd58	0043dd59	unknown	
+0043dd59	0043dd5c	padding	
+0043dd5c	0043dd5f	unknown	
+0043dd5f	0043dd60	padding	
+0043dd60	0043dd61	unknown	
+0043dd61	0043dd63	padding	
+0043dd63	0043dd67	unknown	
+0043dd67	0043dd68	padding	
+0043dd68	0043dd69	unknown	
+0043dd69	0043dd6c	padding	
+0043dd6c	0043dd6f	unknown	
+0043dd6f	0043dd70	padding	
+0043dd70	0043dd71	unknown	
+0043dd71	0043dd74	padding	
+0043dd74	0043dd77	unknown	
+0043dd77	0043dd78	padding	
+0043dd78	0043dd79	unknown	
+0043dd79	0043dd7c	padding	
+0043dd7c	0043dd7f	unknown	
+0043dd7f	0043dd80	padding	
+0043dd80	0043dd81	unknown	
+0043dd81	0043dd84	padding	
+0043dd84	0043dd87	unknown	
+0043dd87	0043dd88	padding	
+0043dd88	0043dd89	unknown	
+0043dd89	0043dd8c	padding	
+0043dd8c	0043dd8f	unknown	
+0043dd8f	0043dd90	padding	
+0043dd90	0043dd91	unknown	
+0043dd91	0043dd94	padding	
+0043dd94	0043dd97	unknown	
+0043dd97	0043dd98	padding	
+0043dd98	0043dd99	unknown	
+0043dd99	0043dd9c	padding	
+0043dd9c	0043dd9f	unknown	
+0043dd9f	0043dda0	padding	
+0043dda0	0043dda1	unknown	
+0043dda1	0043dda4	padding	
+0043dda4	0043dda7	unknown	
+0043dda7	0043dda8	padding	
+0043dda8	0043dda9	unknown	
+0043dda9	0043ddac	padding	
+0043ddac	0043ddaf	unknown	
+0043ddaf	0043ddb0	padding	
+0043ddb0	0043ddb1	unknown	
+0043ddb1	0043ddb4	padding	
+0043ddb4	0043ddb7	unknown	
+0043ddb7	0043ddb8	padding	
+0043ddb8	0043ddb9	unknown	
+0043ddb9	0043ddbc	padding	
+0043ddbc	0043ddbf	unknown	
+0043ddbf	0043ddc0	padding	
+0043ddc0	0043ddc1	unknown	
+0043ddc1	0043ddc4	padding	
+0043ddc4	0043ddc7	unknown	
+0043ddc7	0043ddc8	padding	
+0043ddc8	0043ddc9	unknown	
+0043ddc9	0043ddcc	padding	
+0043ddcc	0043ddcf	unknown	
+0043ddcf	0043ddd0	padding	
+0043ddd0	0043ddd1	unknown	
+0043ddd1	0043ddd4	padding	
+0043ddd4	0043ddd7	unknown	
+0043ddd7	0043ddd8	padding	
+0043ddd8	0043ddd9	unknown	
+0043ddd9	0043dddc	padding	
+0043dddc	0043dddf	unknown	
+0043dddf	0043dde0	padding	
+0043dde0	0043dde1	unknown	
+0043dde1	0043dde4	padding	
+0043dde4	0043dde7	unknown	
+0043dde7	0043dde8	padding	
+0043dde8	0043dde9	unknown	
+0043dde9	0043ddec	padding	
+0043ddec	0043ddef	unknown	
+0043ddef	0043ddf0	padding	
+0043ddf0	0043ddf1	unknown	
+0043ddf1	0043ddf4	padding	
+0043ddf4	0043ddf7	unknown	
+0043ddf7	0043ddf8	padding	
+0043ddf8	0043ddf9	unknown	
+0043ddf9	0043ddfc	padding	
+0043ddfc	0043ddff	unknown	
+0043ddff	0043de00	padding	
+0043de00	0043de01	unknown	
+0043de01	0043de04	padding	
+0043de04	0043de07	unknown	
+0043de07	0043de0c	padding	
+0043de0c	0043de0f	unknown	
+0043de0f	0043de10	padding	
+0043de10	0043de14	data	undefined
+0043de14	0043de18	pointer	pointer
+0043de18	0043de1c	data	undefined
+0043de1c	0043de20	pointer	pointer
+0043de20	0043de24	data	undefined
+0043de24	0043de28	pointer	pointer
+0043de28	0043de29	unknown	
+0043de29	0043de2a	padding	
+0043de2a	0043de2f	unknown	
+0043de2f	0043de30	padding	
+0043de30	0043de31	unknown	
+0043de31	0043de32	padding	
+0043de32	0043de37	unknown	
+0043de37	0043de38	padding	
+0043de38	0043de3a	unknown	
+0043de3a	0043de3b	padding	
+0043de3b	0043de3f	unknown	
+0043de3f	0043de40	padding	
+0043de40	0043de41	unknown	
+0043de41	0043de42	padding	
+0043de42	0043de47	unknown	
+0043de47	0043de48	padding	
+0043de48	0043de49	unknown	
+0043de49	0043de4a	padding	
+0043de4a	0043de4f	unknown	
+0043de4f	0043de50	padding	
+0043de50	0043de51	unknown	
+0043de51	0043de52	padding	
+0043de52	0043de57	unknown	
+0043de57	0043de58	padding	
+0043de58	0043de59	unknown	
+0043de59	0043de5a	padding	
+0043de5a	0043de5f	unknown	
+0043de5f	0043de60	padding	
+0043de60	0043de61	unknown	
+0043de61	0043de62	padding	
+0043de62	0043de67	unknown	
+0043de67	0043de68	padding	
+0043de68	0043de69	unknown	
+0043de69	0043de6a	padding	
+0043de6a	0043de6f	unknown	
+0043de6f	0043de70	padding	
+0043de70	0043de71	unknown	
+0043de71	0043de72	padding	
+0043de72	0043de77	unknown	
+0043de77	0043de78	padding	
+0043de78	0043de79	unknown	
+0043de79	0043de7a	padding	
+0043de7a	0043de7f	unknown	
+0043de7f	0043de80	padding	
+0043de80	0043de81	unknown	
+0043de81	0043de82	padding	
+0043de82	0043de87	unknown	
+0043de87	0043de88	padding	
+0043de88	0043de89	unknown	
+0043de89	0043de8a	padding	
+0043de8a	0043de8f	unknown	
+0043de8f	0043de90	padding	
+0043de90	0043de91	unknown	
+0043de91	0043de92	padding	
+0043de92	0043de97	unknown	
+0043de97	0043de98	padding	
+0043de98	0043de99	unknown	
+0043de99	0043de9a	padding	
+0043de9a	0043de9f	unknown	
+0043de9f	0043dea0	padding	
+0043dea0	0043dea1	unknown	
+0043dea1	0043dea2	padding	
+0043dea2	0043dea7	unknown	
+0043dea7	0043dea8	padding	
+0043dea8	0043dea9	unknown	
+0043dea9	0043deaa	padding	
+0043deaa	0043deaf	unknown	
+0043deaf	0043deb0	padding	
+0043deb0	0043deb1	unknown	
+0043deb1	0043deb2	padding	
+0043deb2	0043deb7	unknown	
+0043deb7	0043deb8	padding	
+0043deb8	0043deb9	unknown	
+0043deb9	0043deba	padding	
+0043deba	0043debf	unknown	
+0043debf	0043dec0	padding	
+0043dec0	0043dec1	unknown	
+0043dec1	0043dec2	padding	
+0043dec2	0043dec7	unknown	
+0043dec7	0043dec8	padding	
+0043dec8	0043dec9	unknown	
+0043dec9	0043deca	padding	
+0043deca	0043decf	unknown	
+0043decf	0043ded0	padding	
+0043ded0	0043ded1	unknown	
+0043ded1	0043ded2	padding	
+0043ded2	0043ded7	unknown	
+0043ded7	0043ded8	padding	
+0043ded8	0043ded9	unknown	
+0043ded9	0043deda	padding	
+0043deda	0043dedf	unknown	
+0043dedf	0043dee0	padding	
+0043dee0	0043dee1	unknown	
+0043dee1	0043dee2	padding	
+0043dee2	0043dee7	unknown	
+0043dee7	0043dee8	padding	
+0043dee8	0043dee9	unknown	
+0043dee9	0043deea	padding	
+0043deea	0043deef	unknown	
+0043deef	0043def0	padding	
+0043def0	0043def1	unknown	
+0043def1	0043def2	padding	
+0043def2	0043def7	unknown	
+0043def7	0043def8	padding	
+0043def8	0043deff	unknown	
+0043deff	0043df00	padding	
+0043df00	0043df07	unknown	
+0043df07	0043df08	padding	
+0043df08	0043df0f	unknown	
+0043df0f	0043df10	padding	
+0043df10	0043df17	unknown	
+0043df17	0043df18	padding	
+0043df18	0043df1f	unknown	
+0043df1f	0043df20	padding	
+0043df20	0043df27	unknown	
+0043df27	0043df28	padding	
+0043df28	0043df2f	unknown	
+0043df2f	0043df30	padding	
+0043df30	0043df37	unknown	
+0043df37	0043df38	padding	
+0043df38	0043df3f	unknown	
+0043df3f	0043df40	padding	
+0043df40	0043df47	unknown	
+0043df47	0043df48	padding	
+0043df48	0043df4f	unknown	
+0043df4f	0043df50	padding	
+0043df50	0043df57	unknown	
+0043df57	0043df58	padding	
+0043df58	0043df5f	unknown	
+0043df5f	0043df60	padding	
+0043df60	0043df61	unknown	
+0043df61	0043df62	padding	
+0043df62	0043df67	unknown	
+0043df67	0043df68	padding	
+0043df68	0043df6f	unknown	
+0043df6f	0043df70	padding	
+0043df70	0043df77	unknown	
+0043df77	0043df78	padding	
+0043df78	0043df7f	unknown	
+0043df7f	0043df80	padding	
+0043df80	0043df87	unknown	
+0043df87	0043df88	padding	
+0043df88	0043df8f	unknown	
+0043df8f	0043df90	padding	
+0043df90	0043df97	unknown	
+0043df97	0043df98	padding	
+0043df98	0043df9f	unknown	
+0043df9f	0043dfa0	padding	
+0043dfa0	0043dfa7	unknown	
+0043dfa7	0043dfa8	padding	
+0043dfa8	0043dfaf	unknown	
+0043dfaf	0043dfb0	padding	
+0043dfb0	0043dfb7	unknown	
+0043dfb7	0043dfb8	padding	
+0043dfb8	0043dfbf	unknown	
+0043dfbf	0043dfc0	padding	
+0043dfc0	0043dfc7	unknown	
+0043dfc7	0043dfc8	padding	
+0043dfc8	0043dfcf	unknown	
+0043dfcf	0043dfd0	padding	
+0043dfd0	0043dfd7	unknown	
+0043dfd7	0043dfd8	padding	
+0043dfd8	0043dfdf	unknown	
+0043dfdf	0043dfe0	padding	
+0043dfe0	0043dfe2	unknown	
+0043dfe2	0043dfe3	padding	
+0043dfe3	0043dfe7	unknown	
+0043dfe7	0043dfe8	padding	
+0043dfe8	0043dfef	unknown	
+0043dfef	0043dff0	padding	
+0043dff0	0043dff7	unknown	
+0043dff7	0043dff8	padding	
+0043dff8	0043dfff	unknown	
+0043dfff	0043e000	padding	
+0043e000	0043e007	unknown	
+0043e007	0043e008	padding	
+0043e008	0043e00f	unknown	
+0043e00f	0043e010	padding	
+0043e010	0043e017	unknown	
+0043e017	0043e018	padding	
+0043e018	0043e01f	unknown	
+0043e01f	0043e020	padding	
+0043e020	0043e027	unknown	
+0043e027	0043e028	padding	
+0043e028	0043e02f	unknown	
+0043e02f	0043e030	padding	
+0043e030	0043e037	unknown	
+0043e037	0043e038	padding	
+0043e038	0043e03f	unknown	
+0043e03f	0043e040	padding	
+0043e040	0043e047	unknown	
+0043e047	0043e048	padding	
+0043e048	0043e04f	unknown	
+0043e04f	0043e050	padding	
+0043e050	0043e057	unknown	
+0043e057	0043e058	padding	
+0043e058	0043e05f	unknown	
+0043e05f	0043e060	padding	
+0043e060	0043e067	unknown	
+0043e067	0043e068	padding	
+0043e068	0043e06f	unknown	
+0043e06f	0043e070	padding	
+0043e070	0043e077	unknown	
+0043e077	0043e078	padding	
+0043e078	0043e07f	unknown	
+0043e07f	0043e080	padding	
+0043e080	0043e087	unknown	
+0043e087	0043e088	padding	
+0043e088	0043e08f	unknown	
+0043e08f	0043e090	padding	
+0043e090	0043e097	unknown	
+0043e097	0043e098	padding	
+0043e098	0043e09f	unknown	
+0043e09f	0043e0a0	padding	
+0043e0a0	0043e0a7	unknown	
+0043e0a7	0043e0a8	padding	
+0043e0a8	0043e0af	unknown	
+0043e0af	0043e0b0	padding	
+0043e0b0	0043e0b7	unknown	
+0043e0b7	0043e0b8	padding	
+0043e0b8	0043e0bf	unknown	
+0043e0bf	0043e0c0	padding	
+0043e0c0	0043e0c7	unknown	
+0043e0c7	0043e0c8	padding	
+0043e0c8	0043e0cf	unknown	
+0043e0cf	0043e0d0	padding	
+0043e0d0	0043e0d7	unknown	
+0043e0d7	0043e0d8	padding	
+0043e0d8	0043e0df	unknown	
+0043e0df	0043e0e0	padding	
+0043e0e0	0043e0e7	unknown	
+0043e0e7	0043e0e8	padding	
+0043e0e8	0043e0ef	unknown	
+0043e0ef	0043e0f0	padding	
+0043e0f0	0043e0f7	unknown	
+0043e0f7	0043e0f8	padding	
+0043e0f8	0043e0ff	unknown	
+0043e0ff	0043e100	padding	
+0043e100	0043e107	unknown	
+0043e107	0043e108	padding	
+0043e108	0043e10f	unknown	
+0043e10f	0043e110	padding	
+0043e110	0043e117	unknown	
+0043e117	0043e118	padding	
+0043e118	0043e11f	unknown	
+0043e11f	0043e120	padding	
+0043e120	0043e127	unknown	
+0043e127	0043e128	padding	
+0043e128	0043e12f	unknown	
+0043e12f	0043e130	padding	
+0043e130	0043e137	unknown	
+0043e137	0043e138	padding	
+0043e138	0043e13f	unknown	
+0043e13f	0043e140	padding	
+0043e140	0043e147	unknown	
+0043e147	0043e148	padding	
+0043e148	0043e14f	unknown	
+0043e14f	0043e150	padding	
+0043e150	0043e157	unknown	
+0043e157	0043e158	padding	
+0043e158	0043e15f	unknown	
+0043e15f	0043e160	padding	
+0043e160	0043e167	unknown	
+0043e167	0043e168	padding	
+0043e168	0043e16f	unknown	
+0043e16f	0043e170	padding	
+0043e170	0043e177	unknown	
+0043e177	0043e178	padding	
+0043e178	0043e17f	unknown	
+0043e17f	0043e184	padding	
+0043e184	0043e187	unknown	
+0043e187	0043e188	padding	
+0043e188	0043e980	string	string
+0043e980	0043e98a	unknown	
+0043e98a	0043e98c	padding	
+0043e98c	0043eabe	string	string
+0043eabe	0043eac0	padding	
+0043eac0	0043eada	string	string
+0043eada	0043eadc	padding	
+0043eadc	0043eaf5	string	string
+0043eaf5	0043eaf8	padding	
+0043eaf8	0043ec5a	string	string
+0043ec5a	0043ec5c	padding	
+0043ec5c	0043ec6a	string	string
+0043ec6a	0043ec6c	padding	
+0043ec6c	0043ec7d	string	string
+0043ec7d	0043ec80	padding	
+0043ec80	0043ec8a	string	string
+0043ec8a	0043ec8c	padding	
+0043ec8c	0043ec8d	data	undefined
+0043ec8d	0043ec94	string	string
+0043ec94	0043ec95	data	undefined
+0043ec95	0043ecc4	string	string
+0043ecc4	0043ecc5	data	undefined
+0043ecc5	0043ecff	string	string
+0043ecff	0043ed00	padding	
+0043ed00	0043ed13	string	string
+0043ed13	0043ed14	padding	
+0043ed14	0043ed27	string	string
+0043ed27	0043ed28	padding	
+0043ed28	0043ed5f	string	string
+0043ed5f	0043ed60	padding	
+0043ed60	0043ed62	data	undefined
+0043ed62	0043ed64	padding	
+0043ed64	0043ed70	referenced	
+0043ed70	0043ed7b	string	string
+0043ed7b	0043ed7c	padding	
+0043ed7c	0043ed7d	unknown	
+0043ed7d	0043ed80	padding	
+0043ed80	0043edcf	string	string
+0043edcf	0043edd0	padding	
+0043edd0	0043edf9	string	string
+0043edf9	0043edfc	padding	
+0043edfc	0043ee70	referenced	
+0043ee70	0043ee8a	string	string
+0043ee8a	0043ee8c	padding	
+0043ee8c	0043eeb3	string	string
+0043eeb3	0043eeb4	padding	
+0043eeb4	0043eec7	string	string
+0043eec7	0043eec8	padding	
+0043eec8	0043eee7	string	string
+0043eee7	0043eee8	padding	
+0043eee8	0043eef7	string	string
+0043eef7	0043eef8	padding	
+0043eef8	0043ef06	string	string
+0043ef06	0043ef08	padding	
+0043ef08	0043ef15	string	string
+0043ef15	0043ef18	padding	
+0043ef18	0043ef56	string	string
+0043ef56	0043ef58	padding	
+0043ef58	0043efaf	string	string
+0043efaf	0043efb0	padding	
+0043efb0	0043efc3	string	string
+0043efc3	0043efc4	padding	
+0043efc4	0043efd5	string	string
+0043efd5	0043efd8	padding	
+0043efd8	0043efe9	string	string
+0043efe9	0043efec	padding	
+0043efec	0043efff	string	string
+0043efff	0043f000	padding	
+0043f000	0043f011	string	string
+0043f011	0043f014	padding	
+0043f014	0043f025	string	string
+0043f025	0043f028	padding	
+0043f028	0043f039	string	string
+0043f039	0043f03c	padding	
+0043f03c	0043f04b	string	string
+0043f04b	0043f04c	padding	
+0043f04c	0043f05b	string	string
+0043f05b	0043f05c	padding	
+0043f05c	0043f06b	string	string
+0043f06b	0043f06c	padding	
+0043f06c	0043f07c	referenced	
+0043f07c	0043f0b3	string	string
+0043f0b3	0043f0b4	padding	
+0043f0b4	0043f0df	string	string
+0043f0df	0043f0e0	padding	
+0043f0e0	0043f10d	string	string
+0043f10d	0043f110	padding	
+0043f110	0043f1a9	string	string
+0043f1a9	0043f1ac	padding	
+0043f1ac	0043f1eb	string	string
+0043f1eb	0043f1ec	padding	
+0043f1ec	0043f207	string	string
+0043f207	0043f208	padding	
+0043f208	0043f22b	string	string
+0043f22b	0043f22c	padding	
+0043f22c	0043f22d	unknown	
+0043f22d	0043f230	padding	
+0043f230	0043f231	unknown	
+0043f231	0043f234	padding	
+0043f234	0043f235	unknown	
+0043f235	0043f238	padding	
+0043f238	0043f239	unknown	
+0043f239	0043f23c	padding	
+0043f23c	0043f23d	unknown	
+0043f23d	0043f240	padding	
+0043f240	0043f241	unknown	
+0043f241	0043f244	padding	
+0043f244	0043f245	unknown	
+0043f245	0043f248	padding	
+0043f248	0043f249	unknown	
+0043f249	0043f24c	padding	
+0043f24c	0043f24d	unknown	
+0043f24d	0043f250	padding	
+0043f250	0043f251	unknown	
+0043f251	0043f254	padding	
+0043f254	0043f255	unknown	
+0043f255	0043f258	padding	
+0043f258	0043f259	unknown	
+0043f259	0043f25c	padding	
+0043f25c	0043f25d	unknown	
+0043f25d	0043f260	padding	
+0043f260	0043f261	unknown	
+0043f261	0043f264	padding	
+0043f264	0043f265	unknown	
+0043f265	0043f26c	padding	
+0043f26c	0043f26d	unknown	
+0043f26d	0043f270	padding	
+0043f270	0043f271	unknown	
+0043f271	0043f274	padding	
+0043f274	0043f275	unknown	
+0043f275	0043f27c	padding	
+0043f27c	0043f27f	unknown	
+0043f27f	0043f280	padding	
+0043f280	0043f283	unknown	
+0043f283	0043f284	padding	
+0043f284	0043f287	unknown	
+0043f287	0043f288	padding	
+0043f288	0043f28b	unknown	
+0043f28b	0043f2a0	padding	
+0043f2a0	0043f2a3	unknown	
+0043f2a3	0043f2a4	padding	
+0043f2a4	0043f2a7	unknown	
+0043f2a7	0043f2a8	padding	
+0043f2a8	0043f2ab	unknown	
+0043f2ab	0043f2ac	padding	
+0043f2ac	0043f2af	unknown	
+0043f2af	0043f2b4	padding	
+0043f2b4	0043f2b7	unknown	
+0043f2b7	0043f2b8	padding	
+0043f2b8	0043f2bb	unknown	
+0043f2bb	0043f2c4	padding	
+0043f2c4	0043f2c7	unknown	
+0043f2c7	0043f2c8	padding	
+0043f2c8	0043f2e8	referenced	
+0043f2e8	0043f327	string	string
+0043f327	0043f328	padding	
+0043f328	0043f32b	unknown	
+0043f32b	0043f32c	padding	
+0043f32c	0043f32d	unknown	
+0043f32d	0043f330	padding	
+0043f330	0043f331	unknown	
+0043f331	0043f334	padding	
+0043f334	0043f335	unknown	
+0043f335	0043f338	padding	
+0043f338	0043f33b	unknown	
+0043f33b	0043f33c	padding	
+0043f33c	0043f33d	unknown	
+0043f33d	0043f340	padding	
+0043f340	0043f341	unknown	
+0043f341	0043f344	padding	
+0043f344	0043f345	unknown	
+0043f345	0043f348	padding	
+0043f348	0043f34b	unknown	
+0043f34b	0043f34c	padding	
+0043f34c	0043f34d	unknown	
+0043f34d	0043f350	padding	
+0043f350	0043f351	unknown	
+0043f351	0043f354	padding	
+0043f354	0043f356	unknown	
+0043f356	0043f358	padding	
+0043f358	0043f35b	unknown	
+0043f35b	0043f35c	padding	
+0043f35c	0043f35d	unknown	
+0043f35d	0043f360	padding	
+0043f360	0043f361	unknown	
+0043f361	0043f364	padding	
+0043f364	0043f365	unknown	
+0043f365	0043f368	padding	
+0043f368	0043f36b	unknown	
+0043f36b	0043f36c	padding	
+0043f36c	0043f36d	unknown	
+0043f36d	0043f370	padding	
+0043f370	0043f371	unknown	
+0043f371	0043f374	padding	
+0043f374	0043f375	unknown	
+0043f375	0043f378	padding	
+0043f378	0043f37b	unknown	
+0043f37b	0043f37c	padding	
+0043f37c	0043f37d	unknown	
+0043f37d	0043f380	padding	
+0043f380	0043f381	unknown	
+0043f381	0043f384	padding	
+0043f384	0043f385	unknown	
+0043f385	0043f388	padding	
+0043f388	0043f391	unknown	
+0043f391	0043f394	padding	
+0043f394	0043f39d	unknown	
+0043f39d	0043f3a0	padding	
+0043f3a0	0043f3ac	unknown	
+0043f3ac	0043f3b0	padding	
+0043f3b0	0043f3bb	unknown	
+0043f3bb	0043f3bc	padding	
+0043f3bc	0043f3c3	unknown	
+0043f3c3	0043f3c4	padding	
+0043f3c4	0043f3cb	unknown	
+0043f3cb	0043f3cc	padding	
+0043f3cc	0043f423	string	string
+0043f423	0043f424	padding	
+0043f424	0043f453	string	string
+0043f453	0043f454	padding	
+0043f454	0043f47b	string	string
+0043f47b	0043f47c	padding	
+0043f47c	0043f47d	unknown	
+0043f47d	0043f480	padding	
+0043f480	0043f486	string	string
+0043f486	0043f488	padding	
+0043f488	0043f48c	unknown	
+0043f48c	0043f490	padding	
+0043f490	0043f494	unknown	
+0043f494	0043f498	padding	
+0043f498	0043f49f	string	string
+0043f49f	0043f4a0	padding	
+0043f4a0	0043f4a7	string	string
+0043f4a7	0043f4a8	padding	
+0043f4a8	0043f4ac	data	undefined
+0043f4ac	0043f4e2	string	string
+0043f4e2	0043f4e4	padding	
+0043f4e4	0043f4e5	data	undefined
+0043f4e5	0043f4ee	unknown	
+0043f4ee	0043f4ef	data	undefined
+0043f4ef	0043f4f0	padding	
+0043f4f0	0043f516	string	string
+0043f516	0043f518	padding	
+0043f518	0043f519	unknown	
+0043f519	0043f51c	padding	
+0043f51c	0043f567	string	string
+0043f567	0043f568	padding	
+0043f568	0043f5ac	string	string
+0043f5ac	0043f5bc	data	undefined
+0043f5bc	0043f5fc	referenced	
+0043f5fc	0043f64b	string	string
+0043f64b	0043f64c	padding	
+0043f64c	0043f650	pointer	pointer
+0043f650	0043f658	data	undefined
+0043f658	0043f670	padding	
+0043f670	0043f678	functable	
+0043f678	0043f67c	padding	
+0043f67c	0043f67f	unknown	
+0043f67f	0043f685	padding	
+0043f685	0043f687	unknown	
+0043f687	0043f68c	padding	
+0043f68c	0043f69c	functable	
+0043f69c	0043f6a0	padding	
+0043f6a0	0043f6a3	unknown	
+0043f6a3	0043f6a8	padding	
+0043f6a8	0043f6ab	unknown	
+0043f6ab	0043f6b0	padding	
+0043f6b0	0043f6c0	functable	
+0043f6c0	0043f6c4	padding	
+0043f6c4	0043f6c7	unknown	
+0043f6c7	0043f6d4	padding	
+0043f6d4	0043f6d7	unknown	
+0043f6d7	0043f6dc	padding	
+0043f6dc	0043f6df	unknown	
+0043f6df	0043f76c	padding	
+0043f76c	0043f76f	unknown	
+0043f76f	0043f7fc	padding	
+0043f7fc	0043f7ff	unknown	
+0043f7ff	0043f868	padding	
+0043f868	0043f86c	pointer	pointer
+0043f86c	0043f88c	padding	
+0043f88c	0043f88f	unknown	
+0043f88f	0043f8b0	padding	
+0043f8b0	0043f8b3	unknown	
+0043f8b3	0043f8d4	padding	
+0043f8d4	0043f8d7	unknown	
+0043f8d7	0043f8f8	padding	
+0043f8f8	0043f8fb	unknown	
+0043f8fb	0043f988	padding	
+0043f988	0043f98b	unknown	
+0043f98b	0043fa18	padding	
+0043fa18	0043fa1b	unknown	
+0043fa1b	0043fa3c	padding	
+0043fa3c	0043fa3f	unknown	
+0043fa3f	0043fa60	padding	
+0043fa60	0043fa63	unknown	
+0043fa63	0043fa84	padding	
+0043fa84	0043faa0	functable	
+0043faa0	0043faa8	padding	
+0043faa8	0043fab0	functable	
+0043fab0	0043facc	padding	
+0043facc	0043fad4	functable	
+0043fad4	0043faf0	padding	
+0043faf0	0043faf8	functable	
+0043faf8	0043fca0	padding	
+0043fca0	0043fca3	unknown	
+0043fca3	0043fcc4	padding	
+0043fcc4	0043fccc	functable	
+0043fccc	0043fcd8	padding	
+0043fcd8	0043fcdb	unknown	
+0043fcdb	0043fce0	padding	
+0043fce0	0043fcf0	functable	
+0043fcf0	0043fcfc	padding	
+0043fcfc	0043fcff	unknown	
+0043fcff	0043fd04	padding	
+0043fd04	0043fd14	functable	
+0043fd14	0043fd28	padding	
+0043fd28	0043fd2b	unknown	
+0043fd2b	0043febc	padding	
+0043febc	0043febf	unknown	
+0043febf	0043fec0	padding	
+0043fec0	0043fec3	unknown	
+0043fec3	0043fec4	padding	
+0043fec4	0043fec8	pointer	pointer
+0043fec8	0043fed0	padding	
+0043fed0	0043fed3	unknown	
+0043fed3	0043fed4	padding	
+0043fed4	0043ffd4	referenced	
+0043ffd4	0043ffff	string	string
+0043ffff	00440000	padding	
+00440000	0044001c	data	undefined
+0044001c	0044131c	referenced	
+0044131c	00441324	data	undefined
+00441324	00441343	string	string
+00441343	00441344	padding	
+00441344	0044141f	string	string
+0044141f	00441420	padding	
+00441420	00441453	string	string
+00441453	00441454	padding	
+00441454	00441480	referenced	
+00441480	004414ae	string	string
+004414ae	004414b0	padding	
+004414b0	004414da	string	string
+004414da	004414dc	padding	
+004414dc	004414e2	string	string
+004414e2	004414e4	padding	
+004414e4	004414ec	referenced	
+004414ec	0044151d	string	string
+0044151d	00441520	padding	
+00441520	004415db	string	string
+004415db	004415dc	padding	
+004415dc	0044162b	string	string
+0044162b	0044162c	padding	
+0044162c	00441650	referenced	
+00441650	00441673	string	string
+00441673	00441674	padding	
+00441674	004416cf	string	string
+004416cf	004416d0	padding	
+004416d0	0044171a	string	string
+0044171a	0044171c	padding	
+0044171c	0044173f	string	string
+0044173f	00441740	padding	
+00441740	00441783	string	string
+00441783	00441784	padding	
+00441784	004417b5	string	string
+004417b5	004417dc	padding	
+004417dc	004417e4	functable	
+004417e4	004417f0	padding	
+004417f0	004417f3	unknown	
+004417f3	004417f8	padding	
+004417f8	00441808	functable	
+00441808	00441814	padding	
+00441814	00441817	unknown	
+00441817	0044181c	padding	
+0044181c	0044182c	functable	
+0044182c	00441840	padding	
+00441840	00441843	unknown	
+00441843	00441a0c	padding	
+00441a0c	00441a0f	unknown	
+00441a0f	00441a18	padding	
+00441a18	00441a1b	unknown	
+00441a1b	00441a30	padding	
+00441a30	00441a33	unknown	
+00441a33	00441a3c	padding	
+00441a3c	00441a3f	unknown	
+00441a3f	00441bf0	padding	
+00441bf0	00441bf1	unknown	
+00441bf1	00441bf4	padding	
+00441bf4	00441bf5	unknown	
+00441bf5	00441bf8	padding	
+00441bf8	00441bf9	unknown	
+00441bf9	00441c00	padding	
+00441c00	00441f7c	referenced	
+00441f7c	00442030	library	LIBCMT.LIB:__sys_errlist
+00442030	00442033	unknown	
+00442033	00442034	padding	
+00442034	00442035	unknown	
+00442035	00442038	padding	
+00442038	0044203b	unknown	
+0044203b	0044203c	padding	
+0044203c	0044203d	unknown	
+0044203d	00442040	padding	
+00442040	00442043	unknown	
+00442043	00442044	padding	
+00442044	00442045	unknown	
+00442045	00442048	padding	
+00442048	0044204b	unknown	
+0044204b	0044204d	padding	
+0044204d	0044204e	unknown	
+0044204e	00442050	padding	
+00442050	00442053	unknown	
+00442053	00442054	padding	
+00442054	00442056	unknown	
+00442056	00442058	padding	
+00442058	0044205b	unknown	
+0044205b	0044205c	padding	
+0044205c	0044205e	unknown	
+0044205e	00442060	padding	
+00442060	00442063	unknown	
+00442063	00442064	padding	
+00442064	00442066	unknown	
+00442066	00442068	padding	
+00442068	0044206b	unknown	
+0044206b	0044206c	padding	
+0044206c	0044206e	unknown	
+0044206e	00442070	padding	
+00442070	00442073	unknown	
+00442073	00442074	padding	
+00442074	00442076	unknown	
+00442076	00442078	padding	
+00442078	0044207b	unknown	
+0044207b	0044207c	padding	
+0044207c	0044207e	unknown	
+0044207e	00442080	padding	
+00442080	00442083	unknown	
+00442083	00442084	padding	
+00442084	00442086	unknown	
+00442086	00442088	padding	
+00442088	0044208b	unknown	
+0044208b	0044208c	padding	
+0044208c	0044208e	unknown	
+0044208e	00442090	padding	
+00442090	00442093	unknown	
+00442093	00442094	padding	
+00442094	00442096	unknown	
+00442096	00442098	padding	
+00442098	0044209b	unknown	
+0044209b	0044209c	padding	
+0044209c	0044209e	unknown	
+0044209e	004420a0	padding	
+004420a0	004420a3	unknown	
+004420a3	004420a4	padding	
+004420a4	004420a6	unknown	
+004420a6	004420a8	padding	
+004420a8	004420ab	unknown	
+004420ab	004420ac	padding	
+004420ac	004420b0	unknown	
+004420b0	004420b8	padding	
+004420b8	00442cdc	referenced	
+00442cdc	00442d19	string	string
+00442d19	00442d1c	padding	
+00442d1c	00442d43	string	string
+00442d43	00442d44	padding	
+00442d44	00442f34	referenced	
+00442f34	00442f3c	functable	
+00442f3c	00442f40	padding	
+00442f40	00442f44	unknown	
+00442f44	00442f4c	functable	
+00442f4c	00442f60	padding	
+00442f60	00442f64	referenced	
+00442f64	00442f6c	functable	
+00442f6c	00442f88	padding	
+00442f88	00442fa8	string	string
+00442fa8	00442fac	data	undefined
+00442fac	00442fb0	referenced	
+00442fb0	00442fb8	data	undefined
+00442fb8	00442fb9	unknown	
+00442fb9	00442fbc	padding	
+00442fbc	00442fc1	unknown	
+00442fc1	00442fc4	padding	
+00442fc4	00442fc9	unknown	
+00442fc9	00442fcc	padding	
+00442fcc	00442fd1	unknown	
+00442fd1	00442fd4	padding	
+00442fd4	00442fd9	unknown	
+00442fd9	00442fdc	padding	
+00442fdc	00442fe1	unknown	
+00442fe1	00442fe4	padding	
+00442fe4	00442fe9	unknown	
+00442fe9	00442fec	padding	
+00442fec	00442ff1	unknown	
+00442ff1	00442ff4	padding	
+00442ff4	00442ff9	unknown	
+00442ff9	00442ffc	padding	
+00442ffc	00443001	unknown	
+00443001	00443004	padding	
+00443004	00443009	unknown	
+00443009	0044300c	padding	
+0044300c	00443011	unknown	
+00443011	00443014	padding	
+00443014	00443019	unknown	
+00443019	0044301c	padding	
+0044301c	00443021	unknown	
+00443021	00443024	padding	
+00443024	00443029	unknown	
+00443029	0044302c	padding	
+0044302c	00443031	unknown	
+00443031	00443034	padding	
+00443034	00443039	unknown	
+00443039	0044303c	padding	
+0044303c	00443042	unknown	
+00443042	00443044	padding	
+00443044	0044304a	unknown	
+0044304a	0044304c	padding	
+0044304c	00443052	unknown	
+00443052	00443054	padding	
+00443054	0044305a	unknown	
+0044305a	0044305c	padding	
+0044305c	00443062	unknown	
+00443062	00443064	padding	
+00443064	0044306a	unknown	
+0044306a	0044306c	padding	
+0044306c	00443072	unknown	
+00443072	00443074	padding	
+00443074	0044307a	unknown	
+0044307a	0044307c	padding	
+0044307c	00443082	unknown	
+00443082	00443084	padding	
+00443084	0044308a	unknown	
+0044308a	0044308c	padding	
+0044308c	00443092	unknown	
+00443092	00443094	padding	
+00443094	0044309a	unknown	
+0044309a	0044309c	padding	
+0044309c	004430a2	unknown	
+004430a2	004430a4	padding	
+004430a4	004430aa	unknown	
+004430aa	004430ac	padding	
+004430ac	004430b2	unknown	
+004430b2	004430b4	padding	
+004430b4	004430ba	unknown	
+004430ba	004430bc	padding	
+004430bc	004430c0	unknown	
+004430c0	004430c4	referenced	
+004430c4	004430cc	functable	
+004430cc	004430d0	padding	
+004430d0	004430d4	unknown	
+004430d4	004430dc	functable	
+004430dc	004430f0	padding	
+004430f0	004430f4	referenced	
+004430f4	004430fc	functable	
+004430fc	00443118	padding	
+00443118	00443130	string	string
+00443130	00443134	data	undefined
+00443134	00443138	padding	
+00443138	00443153	library	LIBCPMT.LIB:??_R0?AVios_base@std@@@8
+00443153	00443158	padding	
+00443158	0044318e	library	LIBCPMT.LIB:??_R0?AV?$basic_ios@DU?$char_traits@D@std@@@std@@@8
+0044318e	00443190	padding	
+00443190	004431ca	library	LIBCPMT.LIB:??_R0?AV?$basic_istream@DU?$char_traits@D@std@@@std@@@8
+004431ca	004431d0	padding	
+004431d0	0044320a	library	LIBCPMT.LIB:??_R0?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@@8
+0044320a	00443210	padding	
+00443210	0044324c	library	LIBCPMT.LIB:??_R0?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@@8
+0044324c	00443250	padding	
+00443250	0044328a	library	LIBCPMT.LIB:??_R0?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@@8
+0044328a	0044328c	string	string
+0044328c	00443290	data	undefined
+00443290	004432c6	library	LIBCPMT.LIB:??_R0?AV?$basic_ios@GU?$char_traits@G@std@@@std@@@8
+004432c6	004432c8	padding	
+004432c8	00443302	library	LIBCPMT.LIB:??_R0?AV?$basic_istream@GU?$char_traits@G@std@@@std@@@8
+00443302	00443308	padding	
+00443308	00443342	library	LIBCPMT.LIB:??_R0?AV?$basic_ostream@GU?$char_traits@G@std@@@std@@@8
+00443342	00443348	padding	
+00443348	00443382	library	LIBCPMT.LIB:??_R0?AV?$basic_filebuf@GU?$char_traits@G@std@@@std@@@8
+00443382	00443388	padding	
+00443388	004433c4	library	LIBCPMT.LIB:??_R0?AV?$basic_streambuf@GU?$char_traits@G@std@@@std@@@8
+004433c4	004433c5	unknown	
+004433c5	004433c8	padding	
+004433c8	004433e0	library	LIBCMT.LIB:??_R0?AVexception@@@8
+004433e0	00443400	library	LIBCPMT.LIB:??_R0?AVruntime_error@std@@@8
+00443400	00443423	library	LIBCPMT.LIB:??_R0?AVfailure@ios_base@std@@@8
+00443423	00443428	padding	
+00443428	00443447	library	LIBCPMT.LIB:??_R0?AVfacet@locale@std@@@8
+00443447	00443448	padding	
+00443448	00443469	library	LIBCPMT.LIB:??_R0?AV_Locimp@locale@std@@@8
+00443469	00443470	padding	
+00443470	0044348e	library	LIBCPMT.LIB:??_R0?AVlogic_error@std@@@8
+0044348e	00443490	padding	
+00443490	004434af	library	LIBCPMT.LIB:??_R0?AVlength_error@std@@@8
+004434af	004434b0	padding	
+004434b0	004434cf	library	LIBCPMT.LIB:??_R0?AVout_of_range@std@@@8
+004434cf	004434d0	padding	
+004434d0	004434e2	library	LIBCIMT.LIB:??_R0?AVios@@@8
+004434e2	004434e8	padding	
+004434e8	004434fe	library	LIBCIMT.LIB:??_R0?AVostream@@@8
+004434fe	00443500	padding	
+00443500	00443517	library	LIBCIMT.LIB:??_R0?AVofstream@@@8
+00443517	00443519	padding	
+00443519	0044351a	unknown	
+0044351a	0044351c	padding	
+0044351c	00443520	unknown	
+00443520	00443536	library	LIBCIMT.LIB:??_R0?AVistream@@@8
+00443536	00443538	padding	
+00443538	0044354f	library	LIBCIMT.LIB:??_R0?AVifstream@@@8
+0044354f	00443550	padding	
+00443550	00443568	library	LIBCIMT.LIB:??_R0?AVstreambuf@@@8
+00443568	0044357e	library	LIBCIMT.LIB:??_R0?AVfilebuf@@@8
+0044357e	00443580	padding	
+00443580	0044359b	library	LIBCIMT.LIB:??_R0?AVstrstreambuf@@@8
+0044359b	004435a0	padding	
+004435a0	004435b9	library	LIBCIMT.LIB:??_R0?AVistrstream@@@8
+004435b9	004435bc	padding	
+004435bc	004435d0	referenced	
+004435d0	004435e4	library	LIBCMT.LIB:__fltused
+004435e4	004435e8	pointer	pointer
+004435e8	004435ec	data	undefined
+004435ec	004435ef	unknown	
+004435ef	004435f0	padding	
+004435f0	00443608	library	LIBCMT.LIB:??_R0?AVtype_info@@@8
+00443608	00443888	library	LIBCMT.LIB:__iob
+00443888	00443a5c	referenced	
+00443a5c	00443c66	library	LIBCMT.LIB:__pctype
+00443c66	00443c68	padding	
+00443c68	00443dd0	library	LIBCMT.LIB:.data
+00443dd0	00443dd5	data	undefined
+00443dd5	00443dd8	padding	
+00443dd8	00443dd9	unknown	
+00443dd9	00443de0	padding	
+00443de0	00443de4	referenced	
+00443de4	00443de5	data	undefined
+00443de5	00443de6	unknown	
+00443de6	00443e04	padding	
+00443e04	00443e07	unknown	
+00443e07	00443e10	padding	
+00443e10	00443e24	referenced	
+00443e24	00443e28	data	undefined
+00443e28	00443e2e	string	string
+00443e2e	00443e30	padding	
+00443e30	00443e34	data	undefined
+00443e34	00443e4c	functable	
+00443e4c	00443e50	padding	
+00443e50	00443ed8	library	LIBCMT.LIB:__XcptActTab
+00443ed8	00443f68	library	LIBCMT.LIB:.data
+00443f68	00443f70	referenced	
+00443f70	00444098	library	LIBCMT.LIB:.data
+00444098	00444158	referenced	
+00444158	00444194	library	LIBCMT.LIB:___lconv_static_decimal
+00444194	004441a0	padding	
+004441a0	00444234	library	LIBCMT.LIB:__timezone
+00444234	00444238	padding	
+00444238	00444254	library	LIBCMT.LIB:.data
+00444254	004442bc	library	LIBCMT.LIB:__lpdays
+004442bc	004442c0	padding	
+004442c0	0044457c	library	LIBCMT.LIB:__pow10pos
+0044457c	00444580	padding	
+00444580	00445000	referenced	
+00445000	00489278	bss	
+0048a000	0048b140	resources	.rsrc

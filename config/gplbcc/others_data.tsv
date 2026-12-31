@@ -1,0 +1,4 @@
+# address	object	why  (tools/data9.py: this object's code names the place, but the variable is another object's)
+00498d6c	obj284	no address: a jump over 'lea ecx, [ecx]' (75 6c 8d 49 00)
+00498ddb	obj284	no address: 'xor ebx, ebx' and 'lea ecx, [ecx]' (33 db 8d 49 00)
+004b8298	obj313	the end of its table; the type record is obj254's

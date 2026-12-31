@@ -1,0 +1,143 @@
+// The Sound Editor's resources: its version record, dialogs and texts. tools/rescomp9.py compiles this file for tools/rescomp.py; the authors' own script is not known.
+// What the program says is the original's and is not written here: every text (T_ and the number of its dialog, then the text's; or the text's own number) and the values of the
+// version record (V_) are read from the user's own program into build/gen/soundedit/rc/texts.h at build time.
+// From the program: what there is, its numbers, places and styles, and the order (that of the data). The form of the statements is INFERRED. The names of the numbers are ours.
+// Where a control or a dialog has a number only, no source file of ours names it: nothing in the program is known to show dialogs 115 and 124.
+#include "soundedit/resource_v20.h"
+#include "texts.h"
+
+LANGUAGE 9, 1
+
+1 VERSIONINFO
+FILEVERSION V_FILEVERSION
+PRODUCTVERSION V_PRODUCTVERSION
+FILEFLAGSMASK 0x3f
+FILEFLAGS 0x0
+FILEOS 0x40004
+FILETYPE 0x1
+FILESUBTYPE 0x0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", V_Comments
+            VALUE "CompanyName", V_CompanyName
+            VALUE "FileDescription", V_FileDescription
+            VALUE "FileVersion", V_FileVersion
+            VALUE "InternalName", V_InternalName
+            VALUE "LegalCopyright", V_LegalCopyright
+            VALUE "LegalTrademarks", V_LegalTrademarks
+            VALUE "OriginalFilename", V_OriginalFilename
+            VALUE "PrivateBuild", V_PrivateBuild
+            VALUE "ProductName", V_ProductName
+            VALUE "ProductVersion", V_ProductVersion
+            VALUE "SpecialBuild", V_SpecialBuild
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+IDD_SOUNDS DIALOGEX 0, 0, 392, 301
+STYLE WS_POPUP | WS_CAPTION | WS_SYSMENU | DS_MODALFRAME | DS_SETFONT | DS_CENTER
+CAPTION T_108_CAPTION
+FONT 8, T_108_FONT, 0, 0, 1
+BEGIN
+    DEFPUSHBUTTON   T_108_1, IDOK, 320, 280, 60, 14
+    CONTROL         T_108_2, DLG_LIST, "SysListView32", LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP, 7, 34, 378, 170, WS_EX_STATICEDGE
+    COMBOBOX        DLG_FILE, 7, 17, 378, 152, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           T_108_3, IDC_STATIC, 7, 7, 61, 8
+    PUSHBUTTON      T_108_4, DLG_WAVE, 320, 219, 60, 14
+    CONTROL         "", DLG_WAVE_NAME, "Static", SS_LEFTNOWORDWRAP | SS_CENTERIMAGE | SS_SUNKEN | WS_GROUP, 13, 219, 302, 14
+    GROUPBOX        T_108_5, IDC_STATIC, 7, 208, 378, 65
+    PUSHBUTTON      T_108_6, DLG_SAVE, 79, 280, 60, 14
+    PUSHBUTTON      T_108_7, DLG_MAKE_CAM, 212, 280, 60, 14
+    PUSHBUTTON      T_108_8, DLG_OPEN, 13, 280, 60, 14
+    LTEXT           T_108_9, IDC_STATIC, 14, 237, 42, 8
+    LTEXT           "", DLG_RATE, 59, 237, 46, 10, SS_SUNKEN
+    LTEXT           T_108_10, IDC_STATIC, 16, 250, 40, 8
+    LTEXT           "", DLG_BITS, 59, 250, 46, 10, SS_SUNKEN
+    LTEXT           T_108_11, IDC_STATIC, 117, 238, 30, 8
+    LTEXT           "", DLG_CHANNELS, 151, 238, 19, 10, SS_SUNKEN
+    LTEXT           T_108_12, IDC_STATIC, 115, 250, 32, 8
+    LTEXT           "", DLG_SIZE, 151, 250, 60, 10, SS_SUNKEN
+    PUSHBUTTON      T_108_13, DLG_PLAY_WAVE, 255, 236, 60, 14
+    PUSHBUTTON      T_108_14, DLG_PLAY, 255, 253, 60, 14
+    PUSHBUTTON      T_108_15, DLG_SAVE_AS, 146, 280, 60, 14
+    PUSHBUTTON      T_108_16, DLG_NO_WAVE, 320, 236, 60, 14
+END
+
+IDD_DESCRIPTIONS DIALOGEX 0, 0, 301, 258
+STYLE WS_POPUP | WS_CAPTION | WS_SYSMENU | DS_MODALFRAME | DS_SETFONT
+CAPTION T_107_CAPTION
+FONT 8, T_107_FONT, 0, 0, 1
+BEGIN
+    DEFPUSHBUTTON   T_107_1, IDOK, 125, 237, 50, 14
+    COMBOBOX        DLG_KIND, 7, 43, 287, 152, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      T_107_2, DLG_NEW, 7, 215, 50, 14
+    PUSHBUTTON      T_107_3, DLG_REMOVE, 165, 215, 50, 14
+    PUSHBUTTON      T_107_4, DLG_EDIT, 86, 215, 50, 14
+    LTEXT           T_107_5, IDC_STATIC, 7, 32, 29, 8
+    CONTROL         T_107_6, DLG_LIST, "SysListView32", LVS_REPORT | LVS_SINGLESEL | LVS_SHOWSELALWAYS | WS_BORDER | WS_TABSTOP, 7, 59, 287, 136, WS_EX_STATICEDGE
+    PUSHBUTTON      T_107_7, DLG_COPY, 244, 215, 50, 14
+    COMBOBOX        DLG_FILE, 7, 17, 287, 152, CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           T_107_8, IDC_STATIC, 7, 7, 12, 8
+    CONTROL         T_107_9, DLG_ALL_SOUNDS, "Button", BS_AUTOCHECKBOX | WS_TABSTOP, 10, 198, 95, 10
+END
+
+115 DIALOG 0, 0, 261, 84
+STYLE WS_POPUP | WS_CAPTION | WS_SYSMENU | DS_MODALFRAME | DS_SETFONT
+CAPTION T_115_CAPTION
+FONT 8, T_115_FONT
+BEGIN
+    EDITTEXT        1061, 47, 17, 47, 12, ES_AUTOHSCROLL
+    EDITTEXT        1062, 47, 34, 194, 12, ES_AUTOHSCROLL
+    EDITTEXT        1063, 47, 51, 194, 12, ES_AUTOHSCROLL
+    GROUPBOX        T_115_1, IDC_STATIC, 9, 7, 238, 64
+    LTEXT           T_115_2, 101, 17, 35, 22, 8, NOT WS_GROUP
+    LTEXT           T_115_3, 102, 17, 53, 23, 8, NOT WS_GROUP
+    LTEXT           T_115_4, 106, 17, 19, 12, 8, NOT WS_GROUP
+END
+
+124 DIALOG 0, 0, 210, 166
+STYLE WS_POPUP | WS_CAPTION | WS_SYSMENU | DS_MODALFRAME | DS_SETFONT
+CAPTION T_124_CAPTION
+FONT 8, T_124_FONT
+BEGIN
+    DEFPUSHBUTTON   T_124_1, IDOK, 43, 145, 50, 14
+    PUSHBUTTON      T_124_2, IDCANCEL, 111, 145, 50, 14
+    LISTBOX         1131, 7, 7, 196, 132, LBS_SORT | WS_VSCROLL | WS_TABSTOP
+END
+
+IDD_MAKE_CAM DIALOGEX 0, 0, 263, 133
+STYLE WS_POPUP | WS_CAPTION | DS_MODALFRAME | DS_SETFONT | DS_CENTER
+EXSTYLE WS_EX_CLIENTEDGE
+CAPTION T_101_CAPTION
+FONT 8, T_101_FONT, 0, 0, 1
+BEGIN
+    PUSHBUTTON      T_101_1, IDCANCEL, 107, 112, 50, 14
+    LTEXT           "", CAM_TYPE, 55, 18, 41, 13, SS_CENTERIMAGE | SS_SUNKEN
+    LTEXT           "", CAM_DATA, 103, 18, 41, 13, SS_CENTERIMAGE | SS_SUNKEN
+    LTEXT           T_101_2, IDC_STATIC, 9, 20, 40, 8
+    LTEXT           T_101_3, IDC_STATIC, 37, 38, 12, 8
+    LTEXT           "", CAM_FILE, 55, 35, 194, 13, SS_CENTERIMAGE | SS_SUNKEN
+    GROUPBOX        T_101_4, IDC_STATIC, 7, 9, 249, 45
+    GROUPBOX        T_101_5, IDC_STATIC, 7, 61, 249, 45
+    LTEXT           T_101_6, IDC_STATIC, 37, 73, 12, 8
+    LTEXT           "", CAM_OUTPUT, 55, 70, 194, 13, SS_CENTERIMAGE | SS_SUNKEN
+    LTEXT           T_101_7, IDC_STATIC, 35, 90, 14, 8
+    LTEXT           "", CAM_SIZE, 55, 88, 41, 13, SS_CENTERIMAGE | SS_SUNKEN
+END
+
+STRINGTABLE
+BEGIN
+    TEXT_KINDS, T_10000
+    10001, T_10001
+    10002, T_10002
+    10003, T_10003
+    10004, T_10004
+    10005, T_10005
+END

@@ -1,0 +1,131 @@
+# object	source file	code start	code end	grade	bytes of functions with no counterpart	files its paired functions come from (bytes, 600 a function at most, a quarter of an uncertain one)
+obj001	src/automenu/AutoMenuMain.cpp	00401000	00401540	new	1096	src/game/app/WinMain.cpp 57, src/game/debug/GplDebugView.cpp 0
+obj002	src/automenu/MessageWindow.cpp	00401540	00401690	new	221	
+obj003	src/automenu/AutoMenu.cpp	00401690	00401c30	new	1356	
+obj004	src/cglib/MemoryManager.cpp	00401c30	00401d70	certain	20	src/cglib/MemoryManager.cpp 163, src/game/app/WinMain.cpp 1
+obj005	src/cglib/CYApp.cpp	00401d70	00402180	certain	160	src/cglib/CYApp.cpp 588, src/cglib/CYDialogItem.cpp 5, src/cglib/CYDialogComboboxItem.cpp 3
+obj006	src/cglib/NativeMemory.cpp	00402180	00402350	part	20	src/cglib/NativeMemory.cpp 294
+obj007	src/cglib/InputQueue.cpp	00402350	004027a0	part	37	src/cglib/InputQueue.cpp 723
+obj008	src/cglib/Blitters16.cpp	004027a0	004034a0	certain	20	src/cglib/Blitters16.cpp 1560
+obj009	src/cglib/CYLibManager.cpp	004034a0	00405cd0	part	92	src/cglib/CYLibManager.cpp 6699, src/engine/GameDescList.cpp 768, src/engine/GE_Cursor.cpp 600, src/cglib/RecordList.cpp 521, src/gpl/ExpressionTypeDecoder.cpp 214
+obj010	src/cglib/CYWinApp.cpp	00405cd0	00406ca0	certain	57	src/cglib/CYWinApp.cpp 3413, src/cglib/CYWinDDApp.cpp 126
+obj011	src/cglib/ClipStack.cpp	00406ca0	00406fd0	certain	31	src/cglib/ClipStack.cpp 644
+obj012	src/cglib/TagText.cpp	00406fd0	00407110	certain	20	src/cglib/TagText.cpp 173
+obj013	src/cglib/CYDialogManager.cpp	00407110	00408a10	part	27	src/cglib/CYDialogManager.cpp 4640, src/game/units/BuildingDesc.cpp 745, src/game/app/ScriptOperations.cpp 90, src/game/debug/GplDebugView_Tracker.cpp 67
+obj014	src/cglib/CYOffport.cpp	00408a10	00409a70	certain	20	src/cglib/CYOffport.cpp 3638, src/cglib/CYDialogManager.cpp 1
+obj015	src/cglib/CYDIBOffport.cpp	00409a70	0040a0a0	certain	20	src/cglib/CYDIBOffport.cpp 1423, src/cglib/CYDialogManager.cpp 1
+obj016	src/cglib/CYOffportManager.cpp	0040a0a0	0040a530	certain	20	src/cglib/CYOffportManager.cpp 958
+obj017	src/cglib/BlitterStart.cpp	0040a530	0040a5d0	certain	20	src/cglib/BlitterStart.cpp 26
+obj018	src/cglib/LibraryTypes.cpp	0040a5d0	0040a6d0	certain	20	src/cglib/LibraryTypes.cpp 116
+obj019	src/cglib/ErrorLog.cpp	0040a6d0	0040aa70	certain	10	src/cglib/ErrorLog.cpp 592
+obj020	src/cglib/CYStrTbl.cpp	0040aa70	0040cf80	part	1391	src/cglib/CYStrTbl.cpp 3680, src/rgs/RGSLayoutPattern.cpp 688, src/game/app/MapSetup.cpp 600, src/cy3d/Cy3DObj.cpp 592, src/rgs/RGSDistributionPattern.cpp 473
+obj021	src/cglib/CYWinFileSystem.cpp	0040cf80	0040d660	certain	20	src/cglib/CYWinFileSystem.cpp 1546
+obj022	src/cglib/CYDialog.cpp	0040d660	00411940	certain	20	src/cglib/CYDialog.cpp 12260, src/game/units/VehicleDesc.cpp 167, src/game/app/MapSetup.cpp 20
+obj023	src/cglib/PixelFormat.cpp	00411940	00411be0	part	0	src/cglib/PixelFormat.cpp 519, src/cglib/BLKHeader.cpp 35
+obj024	src/cglib/Archives.cpp	00411be0	00412380	certain	0	src/cglib/Archives.cpp 1112, src/cglib/CYStrTbl.cpp 30
+obj025	src/cglib/memfill.asm	00412380	004124f0	certain	0	src/cglib/memfill.asm 363
+obj025b	src/cglib/KeyboardQueue.cpp	004124f0	00412680	part	20	src/cglib/InputQueue.cpp 811
+obj026	src/cglib/MouseQueue.cpp	00412680	00412b60	part	0	src/cglib/CYSndManager.cpp 28, src/cglib/InputQueue.cpp 1
+obj027	src/cglib/BlitRows16.cpp	00412b60	00413590	certain	616	src/cglib/BlitRows16.cpp 1777, src/cglib/CYWinCDAudio.cpp 30
+obj028	src/cglib/blit16.asm	00413590	00413f90	certain	0	src/cglib/blit16.asm 2556
+obj028b	src/cglib/BlitRows8.cpp	00413f90	00414960	certain	648	src/cglib/BlitRows8.cpp 1664, src/cglib/Vec3.cpp 28, src/cglib/Point3.cpp 6
+obj029	src/cglib/spriteshade.asm	00414960	00414a50	certain	0	src/cglib/spriteshade.asm 236
+obj029b	src/cglib/ColorConvert.cpp	00414a50	00416430	certain	0	src/cglib/ColorConvert.cpp 4863, src/cglib/Point3.cpp 28, src/cglib/FloatToFixed.cpp 1
+obj030	src/cglib/Palette.cpp	00416430	00417460	certain	0	src/cglib/Palette.cpp 3735, src/cglib/FloatToFixed.cpp 28, src/cglib/Fixed.cpp 1
+obj031	src/cglib/AdjustColor.cpp	00417460	00417990	certain	0	src/cglib/AdjustColor.cpp 1157, src/cglib/NativeMemory.cpp 30
+obj032	src/cglib/BlitterTable.cpp	00417990	00417a50	part	0	src/cglib/BlitterTable.cpp 54, src/cglib/ImageLayers.cpp 28, src/cglib/CYLibManager.cpp 1
+obj033	src/cglib/BlitterUnlock.cpp	00417a50	00417c10	part	0	src/cglib/BlitterUnlock.cpp 313, src/cglib/ImageFrame.cpp 28, src/cglib/ImageLayers.cpp 1
+obj034	src/cglib/ImageHeader.cpp	00417c10	00417dc0	certain	0	src/cglib/ImageHeader.cpp 317
+obj035	src/cglib/ExecutionLog.cpp	00417dc0	00417ea0	certain	20	src/cglib/ExecutionLog.cpp 89
+obj036	src/cglib/CYPixSprite.cpp	00417ea0	00418a80	certain	55	src/cglib/CYPixSprite.cpp 2338, src/engine/GE_Level.cpp 10
+obj037	src/cglib/CYCursor.cpp	00418a80	00418b30	part	116	src/cglib/CYCursor.cpp 28
+obj038	src/cglib/RectUnion.cpp	00418b30	00418c80	certain	0	src/cglib/RectUnion.cpp 222
+obj039	src/cglib/CYLibTranslator.cpp	00418c80	00419490	certain	0	src/cglib/CYLibTranslator.cpp 1742, src/cglib/TextBlock.cpp 30, src/cglib/BReadStream.cpp 4
+obj040	src/cglib/LibraryGroups.cpp	00419490	0041a120	certain	38	src/cglib/LibraryGroups.cpp 2874, src/cglib/DrawBox.cpp 30
+obj041	src/cglib/LibraryEntry.cpp	0041a120	0041a450	certain	20	src/cglib/LibraryEntry.cpp 576, src/cglib/BitGrid.cpp 1
+obj042	src/cglib/CpuInfo.cpp	0041a450	0041a780	certain	0	src/cglib/CpuInfo.cpp 673, src/cglib/BitGrid.cpp 28
+obj043	src/cglib/RandomSeed.cpp	0041a780	0041a820	hand	17	src/cglib/TextTools.cpp 30
+obj044	src/cglib/IdTable.cpp	0041a820	0041b120	part	0	src/cglib/IdTable.cpp 1269, src/engine/GE_ScoringSystem.cpp 543, src/game/units/BuildingDesc.cpp 214, src/game/app/ScriptOperations.cpp 60, src/cglib/CYWinFileSystem.cpp 30
+obj045	src/cglib/CYTTipManager.cpp	0041b120	0041beb0	certain	502	src/cglib/CYTTipManager.cpp 2777
+obj046	src/cglib/CYDialogItem.cpp	0041beb0	00421c20	certain	190	src/cglib/CYDialogItem.cpp 13171, src/cglib/CYLibTranslator.cpp 10, src/cglib/CYFontPixelmap.cpp 1
+obj047	src/cglib/CYDialogInfoBoxItem.cpp	00421c20	00422e00	certain	0	src/cglib/CYDialogInfoBoxItem.cpp 3577
+obj048	src/cglib/CYDialogComboboxItem.cpp	00422e00	004245b0	certain	23	src/cglib/CYDialogComboboxItem.cpp 5375
+obj049	src/cglib/CYDialogScrollbarItem.cpp	004245b0	004261c0	certain	20	src/cglib/CYDialogScrollbarItem.cpp 4811
+obj050	src/cglib/CYDialogListboxItem.cpp	004261c0	00428bc0	certain	87	src/cglib/CYDialogListboxItem.cpp 8762
+obj051	src/cglib/CYDialogTextboxItem.cpp	00428bc0	00429ec0	certain	0	src/cglib/CYDialogTextboxItem.cpp 4185
+obj052	src/cglib/CYDialogRadioItem.cpp	00429ec0	0042a4a0	certain	24	src/cglib/CYDialogRadioItem.cpp 1146
+obj053	src/cglib/CYDialogCheckItem.cpp	0042a4a0	0042a9c0	certain	0	src/cglib/CYDialogCheckItem.cpp 1129
+obj054	src/cglib/CYDialogButtonItem.cpp	0042a9c0	0042ac70	certain	0	src/cglib/CYDialogButtonItem.cpp 522
+obj055	src/cglib/ObjectHandle.cpp	0042ac70	0042ad90	part	0	src/cglib/ObjectHandle.cpp 146, src/cglib/ResourceHandle.cpp 16
+obj056	src/cglib/CYPictStdReader.cpp	0042ad90	0042bc80	part	89	src/cglib/CYPictStdReader.cpp 2909, src/engine/OrderEntry.cpp 124
+obj057	src/cglib/DirtyRects.cpp	0042bc80	0042c950	certain	20	src/cglib/DirtyRects.cpp 1564
+obj058	src/cglib/DrawBox.cpp	0042c950	0042cd00	certain	20	src/cglib/DrawBox.cpp 796
+obj059	src/cglib/TextTools.cpp	0042cd00	0042cee0	part	20	src/cglib/TextTools.cpp 330
+obj060	src/cglib/DirectXVersion.cpp	0042cee0	0042dd40	certain	20	src/cglib/DirectXVersion.cpp 2739, src/cglib/CYLibTranslator.cpp 10
+obj061	src/cglib/CYDDOffport.cpp	0042dd40	0042f450	certain	20	src/cglib/CYDDOffport.cpp 3641
+obj062	src/cglib/CYImage.cpp	0042f450	00430440	certain	20	src/cglib/CYImage.cpp 2177, src/cglib/LibraryRecords.cpp 84, src/cglib/ImageLayers.cpp 1065
+obj063	src/cglib/ImageDraw.cpp	00430440	00430c40	certain	20	src/cglib/ImageDraw.cpp 1661, src/cglib/ImageFrame.cpp 60
+obj064	src/cglib/CYLibTileTranslator.cpp	00430c40	004313d0	certain	20	src/cglib/CYLibTileTranslator.cpp 1038
+obj065	src/cglib/CYString.cpp	004313d0	00432890	new	4802	src/rgs/RGSLayoutNode.cpp 50, src/cglib/CharString.cpp 22
+obj066	src/cglib/ByteBuffer.cpp	00432890	00432910	hand	20	
+obj067	src/cglib/CYToken.cpp	00432910	00433a20	certain	224	src/cglib/CYToken.cpp 1812
+obj068	src/cglib/findchar.asm	00433a20	00433a40	certain	0	src/cglib/findchar.asm 27
+obj068b	src/cglib/TripleTable.cpp	00433a40	00433fa0	certain	0	src/cglib/TripleTable.cpp 1173
+obj069	src/cglib/KeyNames.cpp	00433fa0	004359d0	certain	30	src/cglib/KeyNames.cpp 5706, src/game/app/NameGeneratorIMP.cpp 166, src/cglib/TextBlock.cpp 102
+obj070	src/cglib/CYWinCDAudio.cpp	004359d0	004365a0	certain	20	src/cglib/CYWinCDAudio.cpp 2743
+obj071	src/cglib/CYSndManager.cpp	004365a0	00436620	hand	20	src/cglib/LayerRows.cpp 16
+obj072	src/cglib/PaletteHandle.cpp	00436620	004367f0	certain	0	src/cglib/PaletteHandle.cpp 329
+obj073	src/cglib/ResourceHandle.cpp	004367f0	004369b0	part	0	src/cglib/ResourceHandle.cpp 271
+obj074	src/cglib/CYDialogStyle.cpp	004369b0	00436ad0	certain	0	src/cglib/CYDialogStyle.cpp 165
+obj075	src/cglib/DialogStream.cpp	00436ad0	00436e30	certain	0	src/cglib/DialogStream.cpp 760
+obj076	src/cglib/LayoutTables.cpp	00436e30	00436fa0	certain	0	src/cglib/LayoutTables.cpp 68
+obj077	src/cglib/LayoutReader.cpp	00436fa0	004382e0	certain	561	src/cglib/LayoutReader.cpp 2278
+obj078	src/cglib/LayoutWords.cpp	004382e0	00438460	certain	0	src/cglib/LayoutWords.cpp 155
+obj079	src/cglib/DialogHitTest.cpp	00438460	00438660	part	0	src/cglib/DialogHitTest.cpp 371, src/cglib/CYToken.cpp 30
+obj080	src/cglib/FloatToFixed.cpp	00438660	00438720	part	0	src/cglib/FloatToFixed.cpp 54, src/cglib/DialogHitTest.cpp 28
+obj081	src/cglib/SpanLoops1.cpp	00438720	00438e40	certain	20	src/cglib/SpanLoops1.cpp 1674, src/cglib/DialogHitTest.cpp 1
+obj082	src/cglib/SpanLoops2.cpp	00438e40	004398e0	certain	20	src/cglib/SpanLoops2.cpp 2537, src/cglib/ByteBuffer.cpp 1
+obj083	src/cglib/SpanLoops3.cpp	004398e0	004399c0	part	0	src/cglib/SpanLoops3.cpp 95, src/cglib/ByteBuffer.cpp 28
+obj084	src/cglib/CYPaletteArray.cpp	004399c0	00439ec0	certain	20	src/cglib/CYPaletteArray.cpp 1114
+obj085	src/cglib/TextBlock.cpp	00439ec0	0043cd60	certain	20	src/cglib/TextBlock.cpp 8349
+obj086	src/cglib/DirtyRectLists.cpp	0043cd60	0043cde0	hand	122	
+obj087	src/cglib/LibraryRecords.cpp	0043cde0	0043d270	part	20	src/cglib/LibraryRecords.cpp 960
+obj088	src/cglib/LibraryIndex.cpp	0043d270	0043d450	certain	20	src/cglib/LibraryIndex.cpp 335
+obj089	src/cglib/TimedValue.cpp	0043d450	0043d5e0	certain	20	src/cglib/TimedValue.cpp 223
+obj090	src/cglib/PartialDecode.cpp	0043d5e0	0043dd20	certain	0	src/cglib/PartialDecode.cpp 1279, src/cglib/CYLibTranslator.cpp 30
+obj091	src/cglib/FlicFile.cpp	0043dd20	0043e550	certain	20	src/cglib/FlicFile.cpp 1118
+obj092	src/cglib/CYMovie.cpp	0043e550	0043e820	certain	20	src/cglib/CYMovie.cpp 576
+obj093	src/cglib/BitmapFile.cpp	0043e820	0043eeb0	new	1559	
+obj094	src/cglib/PcxRow.cpp	0043eeb0	0043f3e0	certain	20	src/cglib/PcxRow.cpp 1035
+obj095	src/cglib/LbmFile.cpp	0043f3e0	0043fd30	certain	20	src/cglib/LbmFile.cpp 1417
+obj096	src/cglib/TgaFile.cpp	0043fd30	00440440	certain	20	src/cglib/TgaFile.cpp 1647
+obj097	src/cglib/PictureKind.cpp	00440440	00440510	certain	20	src/cglib/PictureKind.cpp 68
+obj098	src/cglib/BReadStream.cpp	00440510	00440b20	certain	20	src/cglib/BReadStream.cpp 1103, src/cglib/CYDSSndBuffer.cpp 11
+obj099	src/cglib/RiffPalette.cpp	00440b20	00440ba0	hand	0	src/cglib/BReadStream.cpp 28
+obj100	src/cglib/BlendRect.cpp	00440ba0	00440e60	part	0	src/cglib/BlendRect.cpp 543, src/cglib/WaveFile.cpp 35
+obj101	src/cglib/TilePicture.cpp	00440e60	00441970	part	1070	src/cglib/TilePicture.cpp 974, src/cglib/MapLayers.cpp 199, src/cglib/CYSndManagerDebugOutput.cpp 35
+obj102	src/cglib/CYWinDDApp.cpp	00441970	004419f0	hand	0	src/cglib/RandomSeed.cpp 28
+obj103	src/cglib/CYFontImage.cpp	004419f0	004420d0	certain	0	src/cglib/CYFontImage.cpp 1510
+obj104	src/cglib/MapLayers.cpp	004420d0	004427a0	part	30	src/cglib/MapLayers.cpp 1472, src/engine/GE_ActionDescList.cpp 31, src/game/units/game_unit.cpp 15
+obj105	src/cglib/CYFontPixelmap.cpp	004427a0	004439c0	certain	1775	src/cglib/CYFontPixelmap.cpp 1350
+obj106	src/cglib/CYFont.cpp	004439c0	00443b00	certain	20	src/cglib/CYFont.cpp 163
+obj107	src/cglib/CYDDTexOffport.cpp	00443b00	00444310	certain	20	src/cglib/CYDDTexOffport.cpp 1573
+obj108	src/cglib/ConvertUTF.cpp	00444310	00444390	hand	20	
+obj109	src/cglib/ImageFrame.cpp	00444390	00444fb0	certain	20	src/cglib/ImageFrame.cpp 2485
+obj110	src/cglib/CYCDAudio.cpp	00444fb0	00445150	new	239	
+obj111	src/cglib/WaveFile.cpp	00445150	004451d0	hand	20	
+obj112	src/cglib/CYSndManagerDebugOutput.cpp	004451d0	00445250	hand	20	
+obj113	src/cglib/RecordList.cpp	00445250	00445730	part	0	src/cglib/RecordList.cpp 1057
+obj114	src/cglib/TextParse.cpp	00445730	004457b0	hand	0	src/cglib/CharString.cpp 28, src/cglib/PartialDecode.cpp 1
+obj115	src/cglib/RectFlag.cpp	004457b0	004458e0	certain	0	src/cglib/RectFlag.cpp 189
+obj116	src/cglib/LayerRows.cpp	004458e0	00445a80	part	10	src/cglib/LayerRows.cpp 279
+obj117	src/cglib/TagList.cpp	00445a80	00445c00	new	255	src/cglib/LayerRows.cpp 3
+obj118	src/cglib/Polygon.cpp	00445c00	00445d30	certain	0	src/cglib/Polygon.cpp 196, src/cglib/SurfaceStart.cpp 1
+obj119	src/cglib/CYLibDebugWindow.cpp	00445d30	00445db0	hand	0	src/cglib/SurfaceStart.cpp 28, src/cglib/CYSndBuffer.cpp 6
+obj120	src/cglib/LayerCell.cpp	00445db0	00445e80	certain	20	src/cglib/LayerCell.cpp 68
+obj121	src/automenu/message.cpp	00445e80	00446100	new	576	
+obj122	src/automenu/rwerr.cpp	00446100	004469b0	new	2224	
+obj122b	src/automenu/toolerr.cpp	004469b0	00446aa0	new	240	
+obj123	src/automenu/cstring.cpp	00446aa0	00449040	new	9632	
+obj123b	src/automenu/coreerr.cpp	00449040	004490b0	new	112	
+obj123c	src/automenu/rwinstance.cpp	004490b0	00449194	new	228	

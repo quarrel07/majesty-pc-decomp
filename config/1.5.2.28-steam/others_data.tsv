@@ -1,0 +1,3 @@
+# address	object	why  (tools/data9.py: this object's code names the place, but the variable is another object's)
+007d7a78	obj388	g_0064db74 of obj346, whose variables stand at 007d7a30 to 007d7a83
+007d7a7c	obj388	the same (g_0064db78)

@@ -1,0 +1,3 @@
+# Parts of CVTRES.EXE's .text that are data, not code (see data_link.txt)
+1001000 1001480   # import address table and strings
+100335c 100361a   # import descriptors and names

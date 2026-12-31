@@ -1,0 +1,3 @@
+# Parts of mspdb80.dll's .text that are data
+51401000 51409c25   # import address table, strings, tables, handlers
+51426860 5142a81d   # exception tables, import descriptors and names, exports

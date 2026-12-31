@@ -1,0 +1,13 @@
+# start	end	why  (from gog's: functions that code_map.txt cuts in two, with their real end)
+00419030	0041931b	jump
+0042f3c0	0042f617	jump
+00436180	004361cb	jump
+00436220	00436272	jump
+0043cc00	0043ccb5	falls
+0045e3c0	0045e401	jump
+0045e410	0045e456	jump
+0045ead0	0045eb0b	jump
+00466b80	00466bc3	jump
+0047dbb0	0047dbfa	jump
+0047e2a0	0047e60c	text
+00481030	004810fd	jump

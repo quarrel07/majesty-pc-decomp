@@ -1,0 +1,111 @@
+# object	source file	code start	code end	grade	bytes of functions with no counterpart	files its paired functions come from (bytes, 600 a function at most, a quarter of an uncertain one)
+obj001	src/soundedit/ScriptDefines.cpp	00401000	004013b0	new	404	src/game/debug/GplDebugView.cpp 363, src/game/units/BuildingRec.cpp 35, src/game/app/ScriptOperations.cpp 3
+obj002	src/soundedit/DescScript.cpp	004013b0	00404480	new	5897	src/game/app/GS_ScoringSystem.cpp 1417, src/gpl/GTMArgumentVector.cpp 943, src/rgs/RGSLayoutPattern.cpp 629, src/game/ui/FreestyleOptions.cpp 600, src/game/app/UnitDetailText.cpp 319
+obj003	src/soundedit/DescDialog.cpp	00404480	004056b0	new	4178	src/game/units/game_unit.cpp 104, src/game/app/NameGeneratorIMP.cpp 35, src/game/app/NameGenerator.cpp 8
+obj004	src/soundedit/SoundEditorApp.cpp	004056b0	00405780	new	54	src/game/app/NameGeneratorManager.cpp 35
+obj005	src/game/app/FourBytes.cpp	00405780	00405800	certain	0	src/game/app/FourBytes.cpp 35
+obj006	src/soundedit/ResourceText.cpp	00405800	004058b0	new	41	src/game/app/QuestData.cpp 35
+obj007	src/soundedit/HeadersOnly1.cpp	004058b0	00405930	new	0	
+obj008	src/soundedit/CommandLine.cpp	00405930	00405d50	new	0	src/game/app/WinMain.cpp 213, src/cglib/CYDialogManager.cpp 35
+obj009	src/soundedit/EngineStart.cpp	00405d50	00405de0	new	16	src/cglib/IdTable.cpp 35
+obj010	src/soundedit/SoundDialog.cpp	00405de0	004078a0	new	6299	src/engine/GameDescList.cpp 45, src/cglib/CYSndManager.cpp 30, src/cglib/DrawBox.cpp 28, src/cglib/IdSet.cpp 3, src/cglib/BitGrid.cpp 1
+obj011	src/soundedit/TextTools_soundedit.cpp	004078a0	00407bb0	certain	0	src/cglib/TextTools.cpp 588
+obj012	src/cglib/IdTable.cpp	00407bb0	00407c30	part	20	
+obj013	src/cglib/CYWinFileSystem.cpp	00407c30	00408560	certain	0	src/cglib/CYWinFileSystem.cpp 2142
+obj014	src/cglib/ErrorLog.cpp	00408560	00408d80	certain	0	src/cglib/ErrorLog.cpp 1900, src/cglib/FloatToFixedLP.cpp 35
+obj015	src/cglib/memfill.asm	00408d80	00408ef0	certain	13	src/cglib/memfill.asm 350
+obj015b	src/cglib/NativeMemory.cpp	00408ef0	00409040	part	0	src/cglib/NativeMemory.cpp 181, src/cglib/TilePicture.cpp 28, src/cglib/CYLibDebugWindow.cpp 1
+obj016	src/cglib/LibraryGroups.cpp	00409040	00409b50	certain	0	src/cglib/LibraryGroups.cpp 2576
+obj017	src/cglib/Archives.cpp	00409b50	00409fb0	certain	20	src/cglib/Archives.cpp 841
+obj018	src/cglib/LibraryEntry.cpp	00409fb0	0040a3b0	certain	0	src/cglib/LibraryEntry.cpp 835
+obj019	src/cglib/LibraryIndex.cpp	0040a3b0	0040a920	certain	0	src/cglib/LibraryIndex.cpp 1243
+obj020	src/cglib/TagText.cpp	0040a920	0040aa50	part	0	src/cglib/TagText.cpp 173, src/cglib/CYPrefsManager.cpp 35
+obj021	src/soundedit/CYPrefsManager_soundedit.cpp	0040aa50	0040aad0	certain	20	by hand: the place in the library's order, the size of .bss
+obj022	src/cglib/CYLibManager.cpp	0040aad0	0040d290	certain	92	src/cglib/CYLibManager.cpp 8750, src/gpl/ExpressionTypeDecoder.cpp 214, src/engine/GE_SoundManager.cpp 38, src/engine/GameDescList.cpp 23, src/gpl/GTMArgumentVector.cpp 12
+obj023	src/cglib/DialogDraw.cpp	0040d290	0040d310	certain	20	by hand: the place in the library's order, the size of .bss
+obj024	src/cglib/ExecutionLog.cpp	0040d310	0040d540	certain	20	src/cglib/ExecutionLog.cpp 419
+obj025	src/cglib/MemoryManager.cpp	0040d540	0040d5e0	part	20	src/cglib/MemoryManager.cpp 21
+obj026	src/cglib/CYSndManager.cpp	0040d5e0	0040ed30	certain	41	src/cglib/CYSndManager.cpp 5083
+obj027	src/cglib/CYDSSndManager.cpp	0040ed30	0040f340	certain	20	src/cglib/CYDSSndManager.cpp 1281, src/game/view/BuildPlacement.cpp 25
+obj028	src/cglib/CYWinApp.cpp	0040f340	0040f3c0	certain	20	
+obj029	src/cglib/LibraryTypes.cpp	0040f3c0	0040f4c0	certain	20	src/cglib/LibraryTypes.cpp 116
+obj030	src/soundedit/FileDialog.cpp	0040f4c0	0040fc90	new	1684	src/cglib/Cy3DObjDesc.cpp 61, src/cglib/Archives.cpp 10
+obj031	src/cglib/WaveFile.cpp	0040fc90	00410130	certain	20	src/cglib/WaveFile.cpp 1033
+obj032	src/soundedit/HeadersOnly2.cpp	00410130	004101b0	new	0	by hand: the place in the library's order, the size of .bss
+obj033	src/cglib/findchar.asm	004101b0	004101d0	certain	0	src/cglib/findchar.asm 27
+obj033b	src/cglib/LibraryRecords.cpp	004101d0	00410670	certain	20	src/cglib/LibraryRecords.cpp 996
+obj034	src/cglib/RandomSeed.cpp	00410670	00410710	certain	20	src/cglib/RandomSeed.cpp 17
+obj035	src/cglib/CYLibTranslator.cpp	00410710	00410f40	certain	20	src/cglib/CYLibTranslator.cpp 1752, src/engine/GE_SoundManager.cpp 10, src/cglib/CYSndManager.cpp 4
+obj036	src/cglib/BReadStream.cpp	00410f40	00411340	certain	20	src/cglib/BReadStream.cpp 843
+obj037	src/cglib/CYLibDebugWindow.cpp	00411340	00411f40	certain	20	src/cglib/CYLibDebugWindow.cpp 2726, src/game/orders/GSMessageDebug.cpp 42, src/game/units/BuildingDesc.cpp 1
+obj038	src/cglib/CYSndManagerDebugOutput.cpp	00411f40	004121e0	part	27	src/cglib/CYSndManagerDebugOutput.cpp 481
+obj039	src/cglib/ComStart.cpp	004121e0	004122b0	certain	20	src/cglib/ComStart.cpp 61
+obj040	src/cglib/CYDSSndBuffer.cpp	004122b0	00413670	certain	137	src/cglib/CYDSSndBuffer.cpp 2840
+obj041	src/cglib/CYApp.cpp	00413670	00413710	certain	20	src/cglib/CYOffport.cpp 6
+obj042	src/cglib/CpuInfo.cpp	00413710	00413790	certain	20	by hand: the place in the library's order, the size of .bss
+obj043	src/cglib/CYStrTbl.cpp	00413790	004145b0	certain	27	src/cglib/CYStrTbl.cpp 3280, src/engine/GameDescList.cpp 5
+obj044	src/cglib/CYLibTileTranslator.cpp	004145b0	00414c80	certain	0	src/cglib/CYLibTileTranslator.cpp 1074
+obj045	src/cglib/Palette.cpp	00414c80	00415b90	certain	0	src/cglib/Palette.cpp 3496
+obj046	src/cglib/CYImage.cpp	00415b90	004165e0	certain	20	src/cglib/CYImage.cpp 1351
+obj047	src/cglib/ImageFrame.cpp	004165e0	00416680	certain	20	src/cglib/ImageFrame.cpp 27
+obj048	src/soundedit/InputQueue_soundedit.cpp	00416680	00416700	certain	20	by hand: the place in the library's order, the size of .bss
+obj049	src/cglib/CYSndBuffer.cpp	00416700	00416b10	part	21	src/cglib/CYSndBuffer.cpp 565, src/cglib/CYMovie.cpp 36
+obj050	src/soundedit/CYOffport_soundedit.cpp	00416b10	00417b80	certain	0	src/cglib/CYOffport.cpp 3614, src/cglib/CYDSSndManager.cpp 35, src/cglib/CYNULLSndManager.cpp 33, src/cglib/CYFontImage.cpp 1
+obj051	src/cglib/PixelFormat.cpp	00417b80	00417c00	certain	0	by hand: the place in the library's order, the size of .bss
+obj052	src/cglib/CYOffportManager.cpp	00417c00	00417f50	certain	0	src/cglib/CYOffportManager.cpp 682, src/cglib/MemoryManager.cpp 35
+obj053	src/cglib/CYDDTexOffport.cpp	00417f50	00418760	certain	0	src/cglib/CYDDTexOffport.cpp 1543, src/cglib/CYWinDDApp.cpp 42
+obj054	src/cglib/CYPixSprite.cpp	00418760	00418f10	certain	20	src/cglib/CYPixSprite.cpp 1592
+obj055	src/cglib/CYPaletteArray.cpp	00418f10	00419410	certain	20	src/cglib/CYPaletteArray.cpp 1114
+obj056	src/cglib/ColorConvert.cpp	00419410	00419c00	certain	20	src/cglib/ColorConvert.cpp 1844
+obj057	src/cglib/Blitters16.cpp	00419c00	0041a2a0	certain	0	src/cglib/Blitters16.cpp 834, src/cglib/ImageDraw.cpp 18, src/cglib/Cy3DObjDesc.cpp 9
+obj058	src/cglib/TilePicture.cpp	0041a2a0	0041ad80	part	1070	src/cglib/TilePicture.cpp 1232, src/cglib/MapLayers.cpp 199, src/cglib/CYSndManagerDebugOutput.cpp 30
+obj059	src/cglib/CYFontImage.cpp	0041ad80	0041b450	certain	0	src/cglib/CYFontImage.cpp 1517, src/cglib/MapLayers.cpp 8
+obj060	src/cglib/RectUnion.cpp	0041b450	0041b530	certain	20	src/cglib/RectUnion.cpp 83
+obj061	src/cglib/ClipStack.cpp	0041b530	0041b740	certain	20	src/cglib/ClipStack.cpp 370
+obj062	src/cglib/ImageHeader.cpp	0041b740	0041b8c0	certain	20	src/cglib/ImageHeader.cpp 247
+obj063	src/cglib/MapLayers.cpp	0041b8c0	0041bf90	part	0	src/cglib/MapLayers.cpp 1411
+obj064	src/cglib/KeyboardQueue.cpp	0041bf90	0041c010	certain	0	by hand: the place in the library's order, the size of .bss
+obj065	src/cglib/MouseQueue.cpp	0041c010	0041c090	certain	0	by hand: the place in the library's order, the size of .bss
+obj066	src/cglib/DrawBox.cpp	0041c090	0041c220	part	0	src/cglib/DrawBox.cpp 270, src/cglib/PartialDecode.cpp 35
+obj067	src/cglib/blit16.asm	0041c220	0041cc20	certain	0	src/cglib/blit16.asm 2556
+obj067b	src/cglib/CYDIBOffport.cpp	0041cc20	0041d250	certain	0	src/cglib/CYDIBOffport.cpp 1458
+obj068	src/cglib/CYDDOffport.cpp	0041d250	0041e910	certain	0	src/cglib/CYDDOffport.cpp 3676
+obj069	src/cglib/CYWinDDApp.cpp	0041e910	0041e990	certain	0	by hand: the place in the library's order, the size of .bss
+obj070	src/cglib/BlitRows16.cpp	0041e990	0041f3c0	certain	0	src/cglib/BlitRows16.cpp 2428
+obj071	src/cglib/BlitRows8.cpp	0041f3c0	0041fd90	certain	0	src/cglib/BlitRows8.cpp 2347
+obj072	src/cglib/spriteshade.asm	0041fd90	0041fe80	certain	0	src/cglib/spriteshade.asm 236
+obj072b	src/cglib/AdjustColor.cpp	0041fe80	0041ff00	part	0	
+obj073	src/cglib/BlitterTable.cpp	0041ff00	0041ff80	certain	0	src/cglib/BlitterTable.cpp 35
+obj074	src/cglib/BlitterUnlock.cpp	0041ff80	00420000	certain	0	src/cglib/BlitterUnlock.cpp 35
+obj075	src/cglib/RectFlag.cpp	00420000	00420130	part	0	src/cglib/RectFlag.cpp 154, src/cglib/Vertex3D.cpp 35
+obj076	src/cglib/CYFont.cpp	00420130	00420270	certain	0	src/cglib/CYFont.cpp 191
+obj077	src/cglib/ImageDraw.cpp	00420270	00420310	part	0	src/cglib/DialogDraw.cpp 28, src/cglib/ImageDraw.cpp 5, src/cglib/CYOffport.cpp 3
+obj078	src/cglib/LayerRows.cpp	00420310	004204c0	certain	0	src/cglib/LayerRows.cpp 310
+obj079	src/cglib/TagList.cpp	004204c0	00420640	certain	20	obj079 245
+obj080	src/cglib/Polygon.cpp	00420640	00420770	certain	0	src/cglib/Polygon.cpp 203
+obj081	src/cglib/BlendRect.cpp	00420770	004207f0	certain	0	by hand: the place in the library's order, the size of .bss
+obj082	src/cglib/CYCursor.cpp	004207f0	00420880	part	0	src/cglib/CYSndBuffer.cpp 30, src/cglib/CYCursor.cpp 1
+obj083	src/cglib/SpanLoops1.cpp	00420880	00420fa0	certain	0	src/cglib/SpanLoops1.cpp 1709
+obj084	src/cglib/SpanLoops2.cpp	00420fa0	00421a40	certain	0	src/cglib/SpanLoops2.cpp 2572
+obj085	src/cglib/SpanLoops3.cpp	00421a40	00421ac0	certain	0	src/cglib/SpanLoops3.cpp 35
+obj086	src/cglib/CYFontPixelmap.cpp	00421ac0	00421b40	certain	0	by hand: the place in the library's order, the size of .bss
+obj087	src/cglib/TextBlock.cpp	00421b40	00421bc0	certain	0	by hand: the place in the library's order, the size of .bss
+obj088	src/cglib/LayerCell.cpp	00421bc0	00421c90	certain	0	src/cglib/LayerCell.cpp 103
+obj089	src/soundedit/DirtyRectLists_soundedit.cpp	00421c90	00421d10	certain	0	by hand: the place in the library's order, the size of .bss
+obj090	src/soundedit/CYString_soundedit.cpp	00421d10	00421d90	certain	0	by hand: the place in the library's order, the size of .bss
+obj091	src/cglib/RecordList.cpp	00421d90	00421e10	certain	0	by hand: the place in the library's order, the size of .bss
+obj092	src/cglib/PartialDecode.cpp	00421e10	00421e90	certain	0	by hand: the place in the library's order, the size of .bss
+obj093	src/cglib/CharString.cpp	00421e90	00421f10	certain	0	by hand: the place in the library's order, the size of .bss
+obj094	src/cglib/LayoutTables.cpp	00421f10	00422080	certain	0	src/cglib/LayoutTables.cpp 35
+obj095	src/engine/GameDescList.cpp	00422080	00424290	certain	0	src/engine/GameDescList.cpp 6748, src/game/ui/BuildingListController.cpp 70, src/game/units/GS_ActionDescList.cpp 32
+obj096	src/soundedit/BLKHeader_soundedit.cpp	00424290	00424330	part	20	src/game/units/vehicles.cpp 28
+obj097	src/engine/GE_FilenameList.cpp	00424330	00424440	certain	79	src/engine/EngineData.cpp 17
+obj098	src/engine/GE_SoundPhaseIDDescList.cpp	00424440	00424650	part	0	src/engine/GE_ActionDescList.cpp 199, src/engine/GE_SoundPhaseIDDescList.cpp 46
+obj099	src/engine/GE_SoundGroupDescList.cpp	00424650	00424c10	part	29	src/engine/GE_SoundGroupDescList.cpp 928, src/engine/ChunkReaders.cpp 30, src/engine/NormalGUIView.cpp 19
+obj100	src/engine/GE_SoundDescList.cpp	00424c10	00425880	part	0	src/engine/GE_SoundDescList.cpp 2364, src/engine/GE_UnitDescList.cpp 207, src/engine/GE_SoundGroupDescList.cpp 7
+obj101	src/engine/GE_SoundManager.cpp	00425880	00426340	certain	0	src/engine/GE_SoundManager.cpp 2536, src/engine/VehicleChunks.cpp 47, src/game/units/vehicles.cpp 24
+obj102	src/engine/ChunkFile.cpp	00426340	004265a0	certain	0	src/engine/ChunkFile.cpp 471
+obj103	src/engine/ChunkReaders.cpp	004265a0	00426a70	part	0	src/engine/ChunkReaders.cpp 899, src/engine/ParticleGroup.cpp 164, src/engine/MemSerialBlock_unserialize_Imp.cpp 10
+obj104	src/cglib/Crc32.cpp	00433ff0	004340b0	part	0	src/cglib/Crc32.cpp 62, src/cy3d/LinkedList.cpp 35
+obj105	src/cglib/BLKHeader.cpp	004340b0	00434380	part	0	src/cglib/BLKHeader.cpp 371, src/cy3d/PackedTable.cpp 35
+obj106	src/cglib/Random.cpp	00434380	004344a0	part	2669	src/cglib/Random.cpp 122, src/cy3d/Point2Archive.cpp 35, src/cy3d/CyIso3DObj.cpp 0

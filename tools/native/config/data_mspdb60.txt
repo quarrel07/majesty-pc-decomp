@@ -1,0 +1,3 @@
+# Parts of MSPDB60.DLL's .text that are data, not code (see data_link.txt)
+10301000 10304c40   # import address table, strings and tables
+10325a1c 103275c8   # import descriptors and names, exports

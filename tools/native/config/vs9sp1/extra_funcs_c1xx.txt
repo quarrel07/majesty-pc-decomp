@@ -1,0 +1,19 @@
+# Pieces of functions that Ghidra's passes left out: jumps from known code go there (flow_gaps.py shows them; setup9.py's outside_tables
+# drops them, because a table lies before them). Each was read: whole instructions, no pointer inside one, a real branch as its source.
+5034c7f1
+5035fddf
+5035fe7a
+5035fe85
+5035fe93
+503723dc
+503723e4
+5037cc3d
+5037ccb6
+5037ccf7  # C1XX stopped here with src/game/debug/GplDebugView.cpp
+503891de
+503891ee
+50389204
+5038e558
+5038e56c
+5038e58e
+5037cdcf  # from 5029864e je

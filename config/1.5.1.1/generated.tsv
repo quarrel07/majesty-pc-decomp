@@ -1,0 +1,6 @@
+# address	source file	name  (tools/genplaces.py writes this: functions the compiler makes on its own whose place nothing else in this program leads to; it was found through the version before)
+005234b0	src/cglib/FloatToFixedLP.cpp	_$E30
+005234d0	src/cglib/FloatToFixedLP.cpp	_$E17
+005234f0	src/cglib/FloatToFixedLP.cpp	_$E15
+00523500	src/cglib/FloatToFixedLP.cpp	_$E23
+00523520	src/cglib/FloatToFixedLP.cpp	_$E21

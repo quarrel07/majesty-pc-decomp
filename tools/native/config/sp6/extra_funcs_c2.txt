@@ -1,0 +1,21 @@
+# Function starts of sp6's C2.DLL that only pointers reach (hex): config/extra_funcs_c2.txt's starts (build 8168),
+# found here by the bytes around them; the passes find the rest
+10710eff  # 1070c711 in build 8168
+10744580  # 10733d28 in build 8168
+10722f30  # 1073616c in build 8168
+10727be1  # 1073c3e5 in build 8168
+1072a331  # 1073e362 in build 8168
+1072a516  # 1073e8de in build 8168
+10737b43  # 10740d22 in build 8168
+1074c045  # 1074b669 in build 8168
+1074fd74  # 1075057f in build 8168
+10753ebb  # 107535fc in build 8168
+1077763a  # 1077738a in build 8168
+1077e41e  # 1077e12e in build 8168
+10780b44  # 10780854 in build 8168
+107875fa  # 107872da in build 8168
+10787620  # 10787300 in build 8168
+1078762a  # 1078730a in build 8168
+1078763e  # 1078731e in build 8168
+1078d173  # 1078cebb in build 8168
+1078ddc8  # 1078dac6 in build 8168

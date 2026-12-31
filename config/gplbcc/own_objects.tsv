@@ -1,0 +1,27 @@
+# object	code start	file of src/gplbcc	why  (the program's own objects, in LINK's order, which is the alphabetical order of the files' names: LIKELY)
+obj001_aparser	00401000	aparser	the parser's run-time part
+obj001_ast	00401cc0	ast	the tree's node; the string class's small functions begin here
+obj001_astbase	00402010	astbase	run-time part
+obj001_atokenbuffer	004022b0	atokenbuffer	run-time part
+obj001_datafilelexer	004027a0	datafilelexer	the first lexer, written by the lexer generator
+obj001_datafileparsers	00402cc0	datafileparsers	the parser class's own file: constructor and what the class has inline
+obj001_datafile	00402d30	datafile	the rules of the data files
+obj001_defaultparser	00405360	defaultparser	GplParser's empty actions
+obj001_dlglexerbase	00405700	dlglexerbase	run-time part
+obj001_bytecode	00405aa0	bytecodecompiler	the tree walker's rules
+obj001_gplbytecodecompiler	00411cb0	gplbytecodecompiler	the tree walker's constructor
+obj001_gplerrors	004123c0	gplerrors	the tree walker's messages and destructor (angle.h's numbers and the text pointer stand between: MEASURED; the name FITTED)
+obj001_gplgrammar	00412630	gplparser	the rules of the script language
+obj001_gplparser	00419fc0	gplparserclass	the parser class's own file: the constructor alone
+obj001_myparser	00419ff0	myparser	what the script's parser takes down
+obj001_pathtable	0041c6b0	pathtable	the names of the files
+obj001_grlexer	0041dc70	grlexer	the second lexer
+obj001_io_utility	0041e4e0	io_utility	messages on the console
+obj001_jobcontroller	0041e5f0	jobcontroller	the work
+obj001_main	0041ebd0	main	the main function (an object of its own: a library pointer between the two, MEASURED)
+obj001_parserpipeline	0041ee60	parserpipeline	lexer, buffer and parser one behind the other: the data files
+obj001_parserpipeline_scripts	0041f6a0	parserpipeline_scripts	the same for the scripts (a library pointer in front of its class names, MEASURED)
+obj001_pccts_ast	0041fd60	pccts_ast	run-time part
+obj001_defaultexception	00420c50	defaultexception	the exception the rules throw
+obj001_gplcommon	00420cc0	gplcommon	no code: the headers' data of one more file (a second pointer and a second set of numbers: MEASURED; the name is ours)
+obj001_streeparser	00420cc0	streeparser	the tree walker's run-time part

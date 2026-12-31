@@ -1,0 +1,19 @@
+; The functions that src/ calls in steam_api.dll, as in the library that its maker gives (not at hand). Names only: tools/build9.py reads their hints from the program.
+LIBRARY steam_api.dll
+EXPORTS
+    SteamAPI_Init
+    SteamAPI_RegisterCallResult
+    SteamAPI_RegisterCallback
+    SteamAPI_RunCallbacks
+    SteamAPI_SetMiniDumpComment
+    SteamAPI_Shutdown
+    SteamAPI_UnregisterCallResult
+    SteamAPI_UnregisterCallback
+    SteamAPI_WriteMiniDump
+    SteamFriends
+    SteamMatchmaking
+    SteamMatchmakingServers
+    SteamNetworking
+    SteamUGC
+    SteamUser
+    SteamUtils

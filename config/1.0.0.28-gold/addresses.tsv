@@ -1,0 +1,3480 @@
+# 1.0.0.4 address	address in 1.0.0.28-gold	kind	evidence  (tools/veraddr.py; functions are in pairs.txt)
+00409060	00409270	carried	00409270, in its object
+004113c0	00411830	carried	00411830, in its object
+00416830	00416b50	carried	00416b50, in its object
+0041eeb0	0041f380	carried	0041f380, in its object
+0041ef70	0041f440	carried	0041f440, in its object
+0041f3b0	0041f8c0	carried	0041f8c0, in its object
+0041f8a0	0041ff90	carried	0041ff90, in its object
+0041f950	0041ffd0	carried	0041ffd0, in its object
+00422300	00422140	carried	00422140, in its object
+004224d0	004222c0	carried	004222c0, in its object
+00423a50	00423b50	carried	00423b50, in its object
+00424d30	004241c0	carried	004241c0, in its object
+00424f10	00425880	carried	00425880, in its object
+00426600	004256b0	carried	004256b0, in its object
+0042dc90	0042e680	carried	0042e670, in its object
+004300b0	00423d60	carried	00423d60, in its object
+00431570	00432510	carried	00432590, in its object
+00431ee0	00432510	carried	00432590, in its object
+004333d0	0057a700	carried	0057a730, in its object
+004333f0	0057a720	carried	0057a750, in its object
+00435ba0	004366a0	carried	00436720, in its object
+00438900	004854b0	carried	00485440, in its object
+0044a780	0044bb40	carried	0044bbc0, in its object
+00453b50	004547a0	carried	00454820, in its object
+0045cb40	0045d1e0	carried	0045d230, certain
+004622a0	00462ab0	carried	00462b30, in its object
+004622f0	00462ae0	carried	00462b60, in its object
+00465460	00465ed0	carried	00465f50, in its object
+004654f0	00465fa0	carried	00466020, in its object
+0046e3c0	0046efd0	carried	0046f050, in its object
+00472e40	004737b0	carried	00473830, in its object
+0048d2f0	0048f0c0	carried	0048f050, in its object
+0048d6f0	00439030	carried	004390b0, in its object
+00494c30	00497230	carried	004971c0, in its object
+00494c40	00497240	carried	004971d0, in its object
+00496490	00498f30	carried	00498ec0, in its object
+00497370	00499dc0	carried	00499d50, in its object
+00499460	0049bd40	carried	0049bcd0, in its object
+00499640	0049be80	carried	0049be10, in its object
+00499860	0049c040	carried	0049bfd0, in its object
+00499a40	0049c180	carried	0049c110, in its object
+004a0c30	005e1b80	carried	005e1850, in its object
+004a0e90	004a2b00	carried	004a2b10, in its object
+004aa120	004abb80	carried	004abad0, in its object
+004b4d80	004b61f0	carried	004b6140, in its object
+004c5220	004e6ec0	carried	004e6f50, in its object
+004c5700	004e71b0	carried	004e7240, in its object
+004c5fc0	004e0450	carried	004e04e0, in its object
+004c5fd0	004e0460	carried	004e04f0, in its object
+004c5fe0	004e0470	carried	004e0500, in its object
+004c6030	004e04c0	carried	004e0550, in its object
+004c6170	004e0600	carried	004e0690, in its object
+004c65b0	004e0a50	carried	004e0ae0, in its object
+004c6b60	004e0f20	carried	004e0fb0, in its object
+004c6bf0	004e0fb0	carried	004e1040, in its object
+004c6c00	004e0fc0	carried	004e1050, in its object
+004c6ec0	004e1280	carried	004e1310, in its object
+004c6f40	004e1300	carried	004e1390, in its object
+004c7480	004e1920	carried	004e19b0, in its object
+004c7fd0	00511930	carried	005117b0, in its object
+004cf120	004d9a20	carried	004d98a0, in its object
+004d4290	004c26a0	carried	004c2520, in its object
+004d42b0	004c26c0	carried	004c2540, in its object
+004d4680	004c2a90	carried	004c2910, in its object
+004d4c10	004c3390	carried	004c3210, in its object
+004d4d90	004c3510	carried	004c3390, in its object
+004de100	004dfc00	carried	004dfc90, in its object
+004de2b0	004dfdb0	carried	004dfe40, in its object
+004de2c0	004dfdc0	carried	004dfe50, in its object
+004de2d0	004dfdd0	carried	004dfe60, in its object
+004de2e0	004dfde0	carried	004dfe70, in its object
+004de2f0	004dfdf0	carried	004dfe80, in its object
+004de300	004dfe00	carried	004dfe90, in its object
+004de310	004dfe10	carried	004dfea0, in its object
+004de320	004dfe20	carried	004dfeb0, in its object
+004de330	004dfe30	carried	004dfec0, in its object
+004de340	004dfe40	carried	004dfed0, in its object
+004de360	004dfe60	carried	004dfef0, in its object
+004de3b0	004dfeb0	carried	004dff40, in its object
+004de3d0	004dfed0	carried	004dff60, in its object
+004de3e0	004dfee0	carried	004dff70, in its object
+004de3f0	004dfef0	carried	004dff80, in its object
+004de400	004dff00	carried	004dff90, in its object
+004de450	004dff70	carried	004e0000, in its object
+004de480	004dffa0	carried	004e0030, in its object
+004de7b0	004ec530	carried	004ec3b0, in its object
+004debe0	004ec9a0	carried	004ec820, in its object
+004e0d50	004eec10	carried	004eea90, in its object
+004e0db0	004eed90	carried	004eec10, in its object
+004e0e90	004eefb0	carried	004eee30, in its object
+004e0f00	004ef070	carried	004eeef0, in its object
+004e8500	004f75f0	carried	004f7470, in its object
+004e8730	004f7810	carried	004f7690, in its object
+004e8960	004f7a30	carried	004f78b0, in its object
+004f1020	005010e0	carried	00500f60, in its object
+004f75f0	00508110	carried	00507f90, in its object
+004f7610	00508130	carried	00507fb0, in its object
+004f9ec0	0050ac50	carried	0050aad0, in its object
+004fcff0	0050dd70	carried	0050dbf0, in its object
+004fd4d0	0050e230	carried	0050e0b0, in its object
+00500d50	00512b10	carried	00512990, in its object
+00500db0	00512b70	carried	005129f0, in its object
+00500f60	00512ee0	carried	00512d60, in its object
+00500fa0	00512f30	carried	00512db0, in its object
+00501000	00512f90	carried	00512e10, in its object
+00502850	004f3860	carried	004f36e0, in its object
+00502870	004f3880	carried	004f3700, in its object
+00502880	004f3890	carried	004f3710, in its object
+005028a0	004f38b0	carried	004f3730, in its object
+005028b0	004f38c0	carried	004f3740, in its object
+00502a50	005140b0	carried	00513f30, in its object
+00502a70	005140d0	carried	00513f50, in its object
+00502a80	005140e0	carried	00513f60, in its object
+00502aa0	00514100	carried	00513f80, in its object
+00502ab0	00514110	carried	00513f90, in its object
+00503ab0	00518ef0	carried	00518d70, in its object
+00503bd0	00519050	carried	00518ed0, in its object
+00503d20	005192f0	carried	00519170, in its object
+00503d40	00519210	carried	00519090, in its object
+00503d60	00519400	carried	00519280, in its object
+0050ab40	0051cfb0	carried	0051ce30, in its object
+0050abb0	0051d080	carried	0051cf00, in its object
+0050ac20	0051d150	carried	0051cfd0, in its object
+0050aca0	0051d250	carried	0051d0d0, in its object
+0050ad20	0051d350	carried	0051d1d0, in its object
+0050ad80	0051d3f0	carried	0051d270, in its object
+0050b2b0	0051d9e0	carried	0051d860, in its object
+0050b480	0051dbe0	carried	0051da60, in its object
+00512c10	00526360	carried	005261e0, in its object
+00512c50	005263a0	carried	00526220, in its object
+00522300	00536440	carried	005362c0, in its object
+00522360	005364c0	carried	00536340, in its object
+005223a0	00536530	carried	005363b0, in its object
+00522420	005365d0	carried	00536450, in its object
+005224c0	00536670	carried	005364f0, in its object
+00524750	00539160	carried	00538fe0, in its object
+00533f20	00549b00	carried	00549890, in its object
+00533f40	00549b10	carried	005498a0, in its object
+00533f50	00549b20	carried	005498b0, in its object
+0053b3c0	00553290	carried	00553020, in its object
+0053b3e0	00553390	carried	00553120, in its object
+0053b440	005533c0	carried	00553150, in its object
+00541760	005597d0	carried	00559560, in its object
+0054b0d0	005633a0	carried	00563130, in its object
+0054c6f0	0054ffe0	carried	0054fd70, in its object
+0054c700	0054fff0	carried	0054fd80, in its object
+0054c730	00550020	carried	0054fdb0, in its object
+0054c760	00550050	carried	0054fde0, in its object
+0054fa10	005a4020	carried	005a3cf0, in its object
+0054fb70	005a41c0	carried	005a3e90, in its object
+0054fc10	005a4230	carried	005a3f00, in its object
+0054fcf0	005a4290	carried	005a3f60, in its object
+0054fdb0	005a44a0	carried	005a4170, in its object
+00550200	005a4910	carried	005a45e0, in its object
+00550290	005a49b0	carried	005a4680, in its object
+005503c0	005a4b00	carried	005a47d0, in its object
+00550420	005a4ca0	carried	005a4970, in its object
+005526e0	00568130	carried	00567e00, in its object
+00553c80	00569910	carried	005695e0, in its object
+00554470	0059d3c0	carried	0059d090, in its object
+00554510	0059d450	carried	0059d120, in its object
+00554f00	0056aaf0	carried	0056a7c0, in its object
+005569d0	0056c3f0	carried	0056c0c0, in its object
+00556a00	0056c420	carried	0056c0f0, in its object
+00556a20	0056c440	carried	0056c110, in its object
+00559ce0	00599360	carried	00599030, in its object
+00559d00	00599380	carried	00599050, in its object
+0055a4a0	0056f400	carried	0056f0d0, in its object
+0055a580	0056f530	carried	0056f200, in its object
+0055a880	005998a0	carried	00599570, in its object
+00567a40	0057ca60	carried	0057ca90, in its object
+00569500	0057dc60	carried	0057dc90, in its object
+00569520	0057dc80	carried	0057dcb0, in its object
+00569530	0057dc90	carried	0057dcd0, in its object
+00569550	0057dcb0	carried	0057dcf0, in its object
+0056aba0	0057fb50	carried	0057fb80, in its object
+0056b4e0	00580470	carried	005804a0, in its object
+0057b9d0	00590e90	carried	00590b60, in its object
+0057b9f0	00590eb0	carried	00590b80, in its object
+0057ba00	00590ec0	carried	00590b90, in its object
+0057ba20	00590ee0	carried	00590bb0, in its object
+0057ba30	00590f70	carried	00590c40, in its object
+005817b0	0059b150	carried	0059ae20, in its object
+00581a40	00596b10	carried	005967e0, in its object
+00581a70	00596b40	carried	00596810, in its object
+00582680	0059b380	carried	0059b050, in its object
+00582980	0059b670	carried	0059b340, in its object
+005844e0	0059b8c0	carried	0059b590, in its object
+00584b80	00547a40	carried	00547800, in its object
+00584c90	005a0e70	carried	0059fb60, in its object
+00584cb0	005a0e90	carried	0059fb80, in its object
+00584cc0	005a0ea0	carried	0059fb90, in its object
+00584ce0	005a0ec0	carried	0059fbb0, in its object
+00584cf0	005a0ed0	carried	0059fbc0, in its object
+00586f10	005a1fe0	carried	005a1cb0, in its object
+00586fb0	005a2080	carried	005a1d50, in its object
+00587000	005a20d0	carried	005a1da0, in its object
+005871a0	005a1790	carried	005a1460, in its object
+005871f0	005a17e0	carried	005a14b0, in its object
+005873e0	005a19d0	carried	005a16a0, in its object
+00587480	005a1a70	carried	005a1740, in its object
+005874d0	005a1ac0	carried	005a1790, in its object
+005879b0	005a1500	carried	005a11d0, in its object
+00587a50	005a15a0	carried	005a1270, in its object
+00587aa0	005a15f0	carried	005a12c0, in its object
+00589be0	0059acb0	carried	0059a980, in its object
+00589c00	0059acd0	carried	0059a9a0, in its object
+00589c10	0059ace0	carried	0059a9b0, in its object
+00589c60	0059ad20	carried	0059a9f0, in its object
+00589d20	0059add0	carried	0059aaa0, in its object
+00589e80	0059af30	carried	0059ac00, in its object
+00589fd0	00599d50	carried	00599a20, in its object
+00589fe0	00599db0	carried	00599a80, in its object
+0058a070	00599e30	carried	00599b00, in its object
+0058a370	0059a5d0	carried	0059a2a0, in its object
+0058a3c0	0059a650	carried	0059a320, in its object
+0058a3d0	0059a670	carried	0059a340, in its object
+0058a460	0059a6f0	carried	0059a3c0, in its object
+0058ae80	005a2880	carried	005a2550, in its object
+0058b5b0	005a3180	carried	005a2e50, in its object
+0058bfb0	005a9080	carried	005a8d50, in its object
+0058c140	005a9210	carried	005a8ee0, in its object
+0058cfe0	0056a090	carried	00569d60, in its object
+0058d030	0056a0e0	carried	00569db0, in its object
+0058d040	0056a0f0	carried	00569dc0, in its object
+0058d0b0	0056a150	carried	00569e20, in its object
+0058d3f0	0059bb70	carried	0059b840, in its object
+0058dde0	005a7c40	carried	005a7910, in its object
+00591b50	005ab460	carried	005ab130, in its object
+00599140	005b2910	carried	005b25e0, in its object
+0059b480	005b55f0	carried	005b52c0, in its object
+0059b4a0	005b5610	carried	005b52e0, in its object
+0059b5d0	005b5730	carried	005b5400, in its object
+005a0ae0	005bc270	carried	005bbf40, in its object
+005a0b80	005bc320	carried	005bbff0, in its object
+005a12d0	004a2af0	carried	004a2b00, in its object
+005a36b0	005be1a0	carried	005bde70, in its object
+005a3dd0	005be950	carried	005be620, in its object
+005a4c90	005bf5a0	carried	005bf270, in its object
+005a4cd0	005bf5d0	carried	005bf2a0, in its object
+005a5680	005bfaf0	carried	005bf7c0, in its object
+005a5690	005bfb00	carried	005bf7d0, in its object
+005a56a0	005bca90	carried	005bc760, in its object
+005a6ef0	005c0950	carried	005c0620, in its object
+005ab4f0	005c5720	carried	005c53f0, in its object
+005ab510	005c5730	carried	005c5400, in its object
+005acde0	005c8f50	carried	005c8c20, in its object
+005ace30	005c8f60	carried	005c8c30, in its object
+005ad0a0	005c9a90	carried	005c9760, in its object
+005ad160	005c9af0	carried	005c97c0, in its object
+005ad180	005c9b10	carried	005c97e0, in its object
+005ad190	005c9b20	carried	005c97f0, in its object
+005ad1b0	005c9b40	carried	005c9810, in its object
+005ad1c0	005c9b50	carried	005c9820, in its object
+005b12b0	004a0c40	carried	004a0c50, in its object
+005b12e0	005cd0e0	carried	005ccdb0, in its object
+005b1570	005cd2d0	carried	005ccfa0, in its object
+005b19a0	005cd680	carried	005cd350, in its object
+005b1b50	005cd810	carried	005cd4e0, in its object
+005b5580	005c7300	carried	005c6fd0, in its object
+005b5590	005c7310	carried	005c6fe0, in its object
+005b55b0	005c7330	carried	005c7000, in its object
+005b55c0	005c7340	carried	005c7010, in its object
+005b57d0	005c73d0	carried	005c70a0, in its object
+005b57e0	005c73e0	carried	005c70b0, in its object
+005b57f0	005c73f0	carried	005c70c0, in its object
+005b5800	005c7400	carried	005c70d0, in its object
+005b5a90	005c7660	carried	005c7330, in its object
+005b5ab0	005c7680	carried	005c7350, in its object
+005b5ae0	005c76a0	carried	005c7370, in its object
+005b5b00	005c76b0	carried	005c7380, in its object
+005b5b20	005c76d0	carried	005c73a0, in its object
+005b5d70	005c7920	carried	005c75f0, in its object
+005b5db0	005c7960	carried	005c7630, in its object
+005b5de0	005c7990	carried	005c7660, in its object
+005b5e00	005c79a0	carried	005c7670, in its object
+005b5e10	005c79b0	carried	005c7680, in its object
+005b5e30	005c79c0	carried	005c7690, in its object
+005b6030	005c7a40	carried	005c7710, in its object
+005b6040	005c7a50	carried	005c7720, in its object
+005b6050	005c7a60	carried	005c7730, in its object
+005b6060	005c7a70	carried	005c7740, in its object
+005b6070	005c7a80	carried	005c7750, in its object
+005b6080	005c7a90	carried	005c7760, in its object
+005b60e0	005c7af0	carried	005c77c0, in its object
+005b60f0	005c7b00	carried	005c77d0, in its object
+005b6610	005d0310	carried	005cffe0, in its object
+005b6630	005d0320	carried	005cfff0, in its object
+005b6920	005d2640	carried	005d2310, in its object
+005b7770	005d30f0	carried	005d2dc0, in its object
+005b7a80	005d33d0	carried	005d30a0, in its object
+005b7ae0	005d3480	carried	005d3150, in its object
+005b7b00	005d34a0	carried	005d3170, in its object
+005b7b10	005d34b0	carried	005d3180, in its object
+005b7b30	005d34c0	carried	005d3190, in its object
+005b8c40	005d0660	carried	005d0330, in its object
+005bb5b0	005d5280	carried	005d4f50, in its object
+005bb670	005d51b0	carried	005d4e80, in its object
+005bb690	005d51d0	carried	005d4ea0, in its object
+005bb6a0	005d51e0	carried	005d4f20, in its object
+005bb6c0	005d5200	carried	005d4f40, in its object
+005c0740	005d9fe0	carried	005d9cb0, in its object
+005c07b0	005da050	carried	005d9d20, in its object
+005c8400	005e2f20	carried	005e2bf0, in its object
+005c8820	005e3300	carried	005e2fd0, in its object
+005c89d0	005e3380	carried	005e3050, in its object
+005c8d20	005e36d0	carried	005e33a0, in its object
+005d2e20	005f2240	carried	005f1f10, in its object
+005d2ec0	005f2260	carried	005f1f30, in its object
+005d3220	005f2500	carried	005f21d0, in its object
+005d3f70	00424e20	carried	00424e20, in its object
+005d6710	005e4f50	carried	005e4c20, in its object
+005d6720	005e4f60	carried	005e4c30, in its object
+005d6a10	005e5790	carried	005e5460, in its object
+005d6d90	005e5bc0	carried	005e5890, in its object
+005d6da0	005e5bd0	carried	005e58a0, in its object
+005d6fa0	005e5dd0	carried	005e5aa0, in its object
+005d6fb0	005e5de0	carried	005e5ab0, in its object
+005d6fd0	005e5e00	carried	005e5ad0, in its object
+005d7590	005e6b10	carried	005e67e0, in its object
+005da080	005f9810	carried	005f94e0, in its object
+005da420	005f9c20	carried	005f98f0, in its object
+005db2f0	005faa80	carried	005fa750, in its object
+005dc400	005f3340	carried	005f3010, in its object
+005dc440	005f3380	carried	005f3050, in its object
+005dc480	005f33c0	carried	005f3090, in its object
+005dc4c0	005f3400	carried	005f30d0, in its object
+005dc500	005f3440	carried	005f3110, in its object
+005dc5a0	005f34e0	carried	005f31b0, in its object
+005dc5c0	005f3500	carried	005f31d0, in its object
+005dc5d0	005f3510	carried	005f31e0, in its object
+005dc5e0	005f3520	carried	005f31f0, in its object
+005dc5f0	005f3530	carried	005f3200, in its object
+005dcda0	005f3ce0	carried	005f39b0, in its object
+005dcdb0	005f3cf0	carried	005f39c0, in its object
+005dcdc0	005f3d00	carried	005f39d0, in its object
+005dcde0	005f3d20	carried	005f39f0, in its object
+005dce10	005f3d50	carried	005f3a20, in its object
+005de3e0	005f5430	carried	005f5100, in its object
+005de3f0	005f5440	carried	005f5110, in its object
+005de410	005f5460	carried	005f5130, in its object
+005de470	005f54c0	carried	005f5190, in its object
+005de950	005f59b0	carried	005f5680, in its object
+005e0580	005fcdd0	carried	005fcaa0, in its object
+005ea630	006111b0	library	the one row of its name
+005f0d5c	006062e8	library	the one row of its name
+005f0dcb	00606357	library	the one row of its name
+005f8e50	006173b0	carried	00616870, in its object
+00614098	00639084	data	votes 205/205
+0061409c	00639088	data	votes 127/127
+006140cc	006390c4	data	votes 4/4
+006144ec	0063945c	data	votes 11/11
+006144f4	00639464	data	votes 3/3
+006144fc	0063946c	data	votes 1/1
+00614504	00639474	data	votes 2/2
+0061450c	0063947c	data	votes 3/3
+00614514	00639484	data	votes 3/3
+0061451c	0063948c	data	votes 1/1
+00614530	006394a0	data	votes 2/2
+00614548	006394b8	data	votes 2/2
+00614560	006394d0	data	votes 2/2
+00614584	006394f4	data	votes 3/3
+006145a0	00639510	data	votes 3/3
+006145b0	00639520	data	votes 3/3
+006145c0	00639530	data	votes 26/26
+00614630	006395a0	data	votes 3/3
+00614640	006395b0	data	votes 3/3
+00614650	006395c0	data	votes 3/3
+0061466c	006395dc	data	votes 3/3
+00614688	006395f8	data	votes 3/3
+006146a4	00639614	data	votes 6/6
+006146ac	0063961c	data	votes 1/1
+006146c4	00639634	data	votes 4/4
+006146d8	00639648	data	votes 3/3
+006146f4	00639664	data	votes 3/3
+00614718	00639688	data	votes 3/3
+00614728	00639698	data	votes 2/2
+00614738	006396a8	data	votes 2/2
+00614748	006396b8	data	votes 2/2
+00614764	006396d4	data	votes 3/3
+00614780	006396f0	data	votes 3/3
+00614794	00639704	data	votes 7/7
+006147a8	00639718	data	votes 65/65
+006147bc	0063972c	data	votes 3/3
+00614808	00639778	data	votes 2/2
+00614828	00639798	data	votes 3/3
+00614848	006397b8	data	votes 3/3
+0061488c	006397fc	data	votes 2/2
+006148ac	0063981c	data	votes 2/2
+006148c8	00639838	data	votes 1/1
+00614900	00639870	data	votes 6/6
+0061497c	006398f8	data	votes 3/3
+00614b84	00639b18	data	votes 1/1
+00614bdc	00639b70	data	votes 3/3
+00614df0	00639d9c	data	votes 1/1
+00614e3c	00639de8	data	votes 3/3
+00615044	0063a008	data	votes 1/1
+00615090	0063a054	data	votes 1/1
+006150bc	0063a084	data	votes 1/1
+006150d0	0063a098	data	votes 1/1
+006150e4	0063a0ac	data	votes 1/1
+006150f8	0063a0c0	data	votes 1/1
+0061510c	0063a0d4	data	votes 4/4
+00615120	0063a0e8	data	votes 4/4
+00615160	0063a12c	data	votes 60/60
+00615168	0063a130	data	votes 78/78
+00615170	0063a138	data	votes 40/40
+00615188	0063a150	data	votes 2/2
+006153c0	0063a3a0	data	votes 3/3
+006155c8	0063a5c0	data	votes 1/1
+00615614	0063a60c	data	votes 2/2
+00615628	0063a620	data	votes 1/1
+00615674	0063a66c	data	votes 3/3
+0061587c	0063a88c	data	votes 1/1
+006158c8	0063a8d8	data	votes 4/4
+00615ad0	0063aaf8	data	votes 14/14
+00615ae4	0063ab0c	data	votes 1/1
+00615b30	0063ab58	data	votes 1/1
+00615b7c	0063aba4	data	votes 3/3
+00615bdc	0063ac1c	data	votes 3/3
+00615bf0	0063ac30	data	votes 2/2
+00615cbc	0063ad28	data	votes 2/2
+00615cd4	0063ad40	data	votes 2/2
+00615e04	0063ae94	data	votes 2/2
+00615f60	0063b014	data	votes 2/2
+00615fe0	0063b094	data	votes 21/21
+00615fe8	0063b09c	data	votes 2/2
+00615ff4	0063b0a8	data	votes 9/9
+00616000	0063b0b4	data	votes 1/1
+0061600c	0063b0c0	data	votes 2/2
+00616018	0063b0cc	data	votes 2/2
+00616038	0063b0ec	data	votes 4/4
+006160b4	0063b168	data	votes 2/2
+006160bc	0063b170	data	votes 3/3
+00616118	0063b1d8	data	votes 2/2
+00616134	0063b1f4	data	votes 2/2
+00616148	0063b208	data	votes 1/1
+006161a4	0063b264	data	votes 2/2
+006161e0	0063b2a4	data	votes 7/7
+0061622c	0063b2f4	data	votes 8/8
+00616268	0063b334	data	votes 2/2
+006162ac	0063b37c	data	votes 4/4
+006162e0	0063b3b4	data	votes 1/1
+0061631c	0063b3f4	data	votes 2/2
+00616350	0063b42c	data	votes 2/2
+00616394	0063b474	data	votes 2/2
+006163c8	0063b4ac	data	votes 2/2
+006163fc	0063b4e4	data	votes 1/1
+00616438	0063b524	data	votes 1/1
+0061646c	0063b55c	data	votes 1/1
+006164a0	0063b594	data	votes 1/1
+006164e4	0063b5dc	data	votes 1/1
+00616520	0063b61c	data	votes 1/1
+00616564	0063b664	data	votes 2/2
+00616598	0063b69c	data	votes 1/1
+006165cc	0063b6d4	data	votes 2/2
+00616610	0063b71c	data	votes 2/2
+00616644	0063b754	data	votes 2/2
+00616678	0063b78c	data	votes 2/2
+006166ac	0063b7c4	data	votes 2/2
+006166e0	0063b7fc	data	votes 2/2
+00616714	0063b834	data	votes 2/2
+00616758	0063b87c	data	votes 2/2
+0061678c	0063b8b4	data	votes 1/1
+006167c8	0063b8f4	data	votes 1/1
+00616808	0063b938	data	votes 1/1
+0061683c	0063b970	data	votes 2/2
+00616878	0063b9b0	data	votes 2/2
+006168c4	0063ba00	data	votes 2/2
+006168f8	0063ba38	data	votes 2/2
+0061692c	0063ba70	data	votes 2/2
+00616960	0063baa8	data	votes 2/2
+00616994	0063bae0	data	votes 2/2
+006169d8	0063bb28	data	votes 1/1
+00616a24	0063bb78	data	votes 2/2
+00616a58	0063bbb0	data	votes 2/2
+00616a8c	0063bbe8	data	votes 2/2
+00616ac0	0063bc20	data	votes 2/2
+00616af4	0063bc58	data	votes 2/2
+00616b28	0063bc90	data	votes 1/1
+00616b74	0063bce0	data	votes 2/2
+00616bb8	0063bd28	data	votes 1/1
+00616bf4	0063bd68	data	votes 1/1
+00616c40	0063bdb8	data	votes 1/1
+00616c8c	0063be08	data	votes 2/2
+00616cc8	0063be48	data	votes 2/2
+00616cf8	0063be78	data	votes 2/2
+00616d28	0063bea8	data	votes 2/2
+00616d58	0063bed8	data	votes 2/2
+00616d88	0063bf08	data	votes 2/2
+00616dc4	0063bf44	data	votes 2/2
+00616df4	0063bf74	data	votes 2/2
+00616e24	0063bfa4	data	votes 2/2
+00616e54	0063bfd4	data	votes 2/2
+00616e84	0063c004	data	votes 2/2
+00616eb4	0063c034	data	votes 2/2
+00616ee4	0063c064	data	votes 2/2
+00616f14	0063c094	data	votes 2/2
+00616f50	0063c0d0	data	votes 2/2
+00616f80	0063c100	data	votes 2/2
+00616f8c	0063c10c	data	votes 2/2
+00616fcc	0063c188	data	votes 3/3
+00616fe4	0063c1a0	data	votes 4/4
+00617020	0063c1dc	data	votes 1/1
+00617074	0063c26c	data	votes 2/2
+00617098	0063c290	data	votes 4/4
+006170d4	0063c2cc	data	votes 2/2
+00617198	0063c390	data	votes 2/2
+006171ac	0063c3a4	data	votes 2/2
+006171e8	0063c3e4	data	votes 2/2
+00617204	0063c400	data	votes 2/2
+00617220	0063c41c	data	votes 61/61
+0061723c	0063c438	data	votes 2/2
+00617258	0063c454	data	votes 7/7
+00617274	0063c470	data	votes 2/2
+0061729c	0063c498	data	votes 2/2
+006172c4	0063c4c0	data	votes 2/2
+006172ec	0063c4e8	data	votes 2/2
+00617314	0063c510	data	votes 2/2
+0061733c	0063c538	carried	0063b534, data
+006173d4	0063c5d8	data	votes 1/1
+0061746c	0063c678	data	votes 8/8
+0061748c	0063c698	data	votes 8/8
+006174a8	0063c6b4	data	votes 2/2
+006174c4	0063c6d0	data	votes 2/2
+006174e0	0063c6ec	data	votes 2/2
+006174fc	0063c708	data	votes 2/2
+00617518	0063c724	between	006174fc and 00617534
+00617534	0063c740	data	votes 2/2
+0061755c	0063c768	data	votes 2/2
+0061757c	0063c788	data	votes 5/5
+006175a8	0063c7b4	data	votes 2/2
+0061760c	0063c8a8	data	votes 8/8
+00617638	0063c8d4	data	votes 1/1
+00617664	0063c900	data	votes 1/1
+00617690	0063c92c	data	votes 1/1
+006176bc	0063c958	data	votes 2/2
+006176e8	0063c984	data	votes 2/2
+00617720	0063c9c8	data	votes 1/1
+00617748	0063c9f0	data	votes 1/1
+00617788	0063ca30	data	votes 2/2
+006177f4	0063caa8	data	votes 1/1
+00617820	0063cad4	data	votes 1/1
+0061784c	0063cb00	data	votes 1/1
+00617890	0063cb38	carried	0063bb38, data
+00617898	0063cb40	data	votes 1/1
+006178a4	0063cb54	data	votes 9/9
+006178b8	0063cb70	data	votes 1/1
+00617924	0063cbf4	data	votes 1/1
+0061796c	0063cc30	data	votes 2/2
+00617980	0063cc44	data	votes 34/34
+00617994	0063cc58	data	votes 5/5
+006179a8	0063cc6c	data	votes 2/2
+00617a10	0063ccf0	data	votes 5/5
+00617a20	0063cd00	data	votes 4/4
+00617a50	0063cd30	data	votes 1/1
+00617a60	0063cd40	data	votes 1/1
+00617df0	0063d0d0	data	votes 1/1
+006185a0	0063d880	data	votes 2/2
+006185b0	0063d890	data	votes 1/1
+006185d0	0063d8b0	data	votes 4/4
+006185e0	0063d8c0	data	votes 2/2
+006185f0	0063d8d0	data	votes 2/2
+00618660	0063d940	data	votes 2/2
+00618670	0063d950	data	votes 1/1
+006186d0	0063d9b0	data	votes 1/1
+00618730	0063da10	data	votes 1/1
+00618770	0063da50	data	votes 1/1
+00618790	0063da70	data	votes 1/1
+00619248	0063e554	data	votes 2/2
+0061932c	0063e638	data	votes 5/5
+00619540	0063ea70	data	votes 2/2
+006197c4	0063eb6c	data	votes 5/5
+00619858	0063ec0c	data	votes 3/3
+0061989c	0063ec50	data	votes 3/3
+00619944	0063e90c	data	votes 5/5
+00619c68	0063f004	data	votes 4/4
+00619e9c	0063f264	data	votes 2/2
+00619f34	0063f324	data	votes 4/4
+00619fbc	0063f3ac	data	votes 2/2
+0061a130	0063f5a0	data	votes 2/2
+0061a1b8	0063f630	data	votes 6/6
+0061a700	0063fbc8	data	votes 2/2
+0061a930	0063fe20	data	votes 3/3
+0061ab60	00640078	data	votes 5/5
+0061ad80	006402c0	data	votes 5/5
+0061b238	0063efe8	data	votes 3/3
+0061b328	006408dc	data	votes 2/2
+0061b3ac	006409a4	data	votes 2/2
+0061b508	00640b00	data	votes 7/7
+0061b600	00640bec	data	votes 6/6
+0061b684	00640c80	data	votes 3/3
+0061b7c4	00640dbc	data	votes 1/1
+0061b7e8	00640de0	data	votes 1/1
+0061b80c	00640e04	data	votes 1/1
+0061b830	00640e28	data	votes 1/1
+0061b870	00640e68	between	0061b860 and 0061b8b8
+0061bf00	00641508	data	votes 1/1
+0061bf10	00641518	data	votes 1/1
+0061bf2c	006415e0	data	votes 1/1
+0061c0e0	006417d8	data	votes 2/2
+0061c118	00641810	data	votes 2/2
+0061c134	0064182c	data	votes 3/3
+0061c1d0	006418d4	data	votes 3/3
+0061c274	00641978	data	votes 3/3
+0061c298	00641998	data	votes 3/3
+0061c2e8	006419ec	data	votes 2/2
+0061c4c8	00641bdc	data	votes 4/4
+0061c4e0	00641bf4	data	votes 3/3
+0061c4f8	00641c0c	data	votes 3/3
+0061c510	00641c24	data	votes 3/3
+0061c528	00641c3c	data	votes 3/3
+0061c540	00641c54	data	votes 3/3
+0061c558	00641c6c	data	votes 3/3
+0061c570	00641c84	data	votes 3/3
+0061c588	00641c9c	data	votes 2/2
+0061c5a0	00641cb4	data	votes 3/3
+0061c5b8	00641ccc	data	votes 3/3
+0061c6b8	00641e20	data	votes 2/2
+0061ca40	00642190	data	votes 2/2
+0061ca5c	006421ac	data	votes 2/2
+0061caa4	006421f4	data	votes 3/3
+0061cb58	006422a8	data	votes 1/1
+0061cbac	006422fc	data	votes 1/1
+0061cbe4	00641688	data	votes 1/1
+0061cc2c	0064234c	data	votes 5/5
+0061ccd0	00642408	data	votes 2/2
+0061ce88	00642628	data	votes 2/2
+0061cfbc	00642780	data	votes 5/5
+0061cfc0	00642784	data	votes 4/4
+0061cfc4	00642788	data	votes 2/2
+0061d114	006428fc	data	votes 3/3
+0061d19c	00642984	data	votes 4/4
+0061d1b4	0064299c	data	votes 3/3
+0061d1f4	006429e0	data	votes 2/2
+0061d60c	00643094	data	votes 4/4
+0061d61c	006430a4	data	votes 3/3
+0061d678	00642fb0	data	votes 2/2
+0061d6c8	00642f60	data	votes 2/2
+0061d718	00642f10	data	votes 4/4
+0061d768	00643100	data	votes 2/2
+0061d784	0064311c	data	votes 2/2
+0061d7a0	00643138	data	votes 3/3
+0061d7bc	00643154	data	votes 3/3
+0061d800	00642b78	data	votes 1/1
+0061d81c	00642ba0	carried	00641b94, data
+0061d844	0064300c	data	votes 2/2
+0061d8e0	00643170	data	votes 1/1
+0061d918	006431d8	data	votes 2/2
+0061d9d4	00642ebc	data	votes 5/5
+0061d9f4	00643290	data	votes 2/2
+0061db98	006434a8	data	votes 3/3
+0061dbb4	006434c4	data	votes 2/2
+0061dc1c	00643534	data	votes 2/2
+0061dd78	006436fc	data	votes 3/3
+0061de58	0064379c	data	votes 2/2
+0061def8	00645574	data	votes 2/2
+0061df10	0064558c	data	votes 3/3
+0061df14	00645590	data	votes 2/2
+0061df2c	006455a8	data	votes 2/2
+0061df44	006455c0	data	votes 2/2
+0061df74	00643860	data	votes 3/3
+0061df88	00643890	data	votes 3/3
+0061dfe8	006438e0	data	votes 4/4
+0061e008	00643900	data	votes 3/3
+0061e07c	0064397c	carried	0064296c, data
+0061e09c	0064399c	data	votes 3/3
+0061e0ac	006439ac	data	votes 1/1
+0061e12c	00643a30	data	votes 3/3
+0061e158	00643a4c	data	votes 2/2
+0061e168	00643a5c	data	votes 3/3
+0061e20c	00643b6c	data	votes 1/1
+0061e218	00643b78	data	votes 2/2
+0061e268	00643bc8	data	votes 1/1
+0061e368	00643c70	data	votes 3/3
+0061e3e0	00643ce8	data	votes 3/3
+0061e480	00643db0	data	votes 2/2
+0061e4bc	00643d88	data	votes 13/13
+0061e4e4	00643dd8	data	votes 2/2
+0061e55c	00643e50	data	votes 3/3
+0061e5d4	00643ec8	data	votes 4/4
+0061e658	00643f4c	data	votes 3/3
+0061e66c	00643f60	data	votes 3/3
+0061e674	00643f68	data	votes 3/3
+0061e67c	00643f70	data	votes 5/5
+0061e694	00643f88	data	votes 3/3
+0061e6cc	00643fc0	data	votes 3/3
+0061e708	00643ffc	data	votes 3/3
+0061e710	00644004	data	votes 3/3
+0061e718	0064400c	data	votes 5/5
+0061e730	00644024	data	votes 3/3
+0061e768	0064405c	data	votes 3/3
+0061e7ac	0064409c	data	votes 3/3
+0061e7f0	006440e0	data	votes 4/4
+0061e804	006440f4	data	votes 1/1
+0061e838	00644124	data	votes 2/2
+0061e840	0064412c	data	votes 4/4
+0061e848	00644134	data	votes 2/2
+0061e868	00644154	data	votes 5/5
+0061e878	00644164	data	votes 2/2
+0061e8b4	006441a0	data	votes 3/3
+0061e8d0	006441bc	data	votes 4/4
+0061e8d8	006441c4	data	votes 5/5
+0061e8e4	006441d0	data	votes 16/17
+0061e900	006441ec	data	votes 4/4
+0061e934	00644220	data	votes 4/4
+0061e944	00644230	data	votes 3/3
+0061e958	00644244	data	votes 5/5
+0061e968	00644274	data	votes 6/6
+0061e998	006442a4	data	votes 3/3
+0061e9a8	006442b4	data	votes 3/3
+0061e9b8	006442c4	data	votes 3/3
+0061e9d0	00644254	data	votes 4/4
+0061e9e0	00644264	data	votes 3/3
+0061e9f0	006442dc	data	votes 3/3
+0061ea20	0064430c	data	votes 4/4
+0061ea38	00644324	data	votes 2/2
+0061ea90	00644390	data	votes 4/4
+0061f934	006453d8	data	votes 2/2
+0061fa28	006454c0	data	votes 3/3
+00627268	0064d060	data	votes 82/85
+0063f3e0	00667610	data	votes 86/86
+0063f690	00667940	data	votes 2/2
+0063f6c0	00667970	data	votes 2/2
+0063f6d8	00667988	between	0063f6c0 and 0063f800
+0063f734	006679e4	between	0063f6c0 and 0063f800
+0063f800	00667ab0	data	votes 2/2
+0063f830	00667ae0	data	votes 2/2
+0063f8f4	00667ba4	data	votes 1/1
+006417bc	00669b1c	carried	00668b04, data
+006417c0	00669b20	data	votes 1/1
+00641bb0	00669f10	data	votes 13/18
+00641c58	00669fb8	data	votes 2/2
+00641d38	0066a0a8	data	votes 2/2
+00641d78	0066a0e8	data	votes 2/2
+00641efc	0066a2b8	data	votes 4/4
+006421c4	0066a584	data	votes 2/2
+006421c8	0066a588	data	votes 2/2
+006421cc	0066a58c	data	votes 2/2
+00642284	0066a644	between	00642274 and 006422ac
+006422c0	0066a680	carried	00669668, between
+00642474	0066a830	data	votes 9/9
+006424bc	0066a878	data	votes 2/2
+006424e0	0066a89c	data	votes 1/1
+00642588	0066a944	data	votes 3/3
+0064258c	0066a948	data	votes 1/1
+0064259c	0066a958	data	votes 16/16
+006425ac	0066a968	data	votes 6/6
+006425bc	0066a978	data	votes 5/5
+006425cc	0066a988	data	votes 2/2
+00642ef0	0066b2d0	data	votes 3/3
+00642ef4	0066b2d4	data	votes 4/4
+00642ef8	0066b2d8	data	votes 4/4
+00642efc	0066b2dc	data	votes 2/2
+00642f00	0066b2e0	data	votes 2/2
+00642f04	0066b2e4	data	votes 2/3
+00642f08	0066b2e8	data	votes 3/3
+00642f0c	0066b2ec	data	votes 4/4
+00642f10	0066b2f0	data	votes 4/4
+00642f14	0066b2f4	data	votes 4/4
+00642f18	0066b2f8	data	votes 1/1
+00642f1c	0066b2fc	data	votes 1/1
+00642f20	0066b300	data	votes 1/1
+00642f24	0066b304	data	votes 4/4
+00642f28	0066b308	data	votes 2/2
+00642f2c	0066b30c	data	votes 2/2
+00642f30	0066b310	data	votes 3/3
+00642f34	0066b314	data	votes 4/4
+00642f38	0066b318	data	votes 2/2
+00642f3c	0066b31c	data	votes 2/2
+006431e0	0066b5c0	data	votes 2/2
+006433a8	0066b780	data	votes 4/4
+00643798	0066bbf0	between	00643788 and 0064385c
+00643d14	0066c16c	data	votes 12/12
+00643d18	0066c170	data	votes 2/2
+006442e4	0066c754	between	006442b8 and 0064430c
+00644484	0066c8e4	data	votes 7/7
+00644488	0066c8e8	data	votes 2/2
+00644af4	0066cebc	data	votes 2/2
+00644af8	0066cec0	data	votes 3/3
+00644afc	0066cec4	data	votes 2/2
+00644b00	0066cec8	data	votes 3/3
+00644b04	0066cecc	data	votes 3/3
+00644b08	0066ced0	data	votes 2/2
+00644b0c	0067feec	data	votes 1/1
+00644b10	0066ced8	data	votes 2/2
+00645aa0	0066de88	carried	0066ce70, data
+006460a8	0066e4d0	data	votes 1/1
+006460ac	0066e4d4	data	votes 4/4
+006460b0	0066e4d8	data	votes 4/4
+006460b4	0066e4dc	data	votes 4/4
+006460b8	0066e4e0	data	votes 5/5
+006460bc	0066e4e4	data	votes 5/5
+00646310	0066e810	data	votes 1/1
+00646428	0066e930	data	votes 3/3
+00646668	0066eb70	data	votes 56/56
+00646be8	0066f164	data	votes 7/8
+00646dd8	0066f358	data	votes 1/1
+00646e18	0066f398	data	votes 1/1
+00646e1c	0066f39c	data	votes 5/5
+00646f28	0066f648	data	votes 3/3
+00646f2c	0066f64c	data	votes 2/2
+00646f30	0066f650	data	votes 5/5
+00647298	0066fad8	data	votes 2/2
+00647370	0066fbb0	data	votes 2/2
+0064822c	00670aa0	data	votes 1/1
+00648260	00670b18	data	votes 1/1
+00648290	00670b18	between	0064828c and 006482b4
+00648294	00670b1c	between	0064828c and 006482b4
+0064829c	00670b24	between	0064828c and 006482b4
+006482a4	00670b2c	between	0064828c and 006482b4
+006482bc	00670b84	data	votes 6/6
+006485bc	00670ba8	data	votes 2/2
+006489bc	00670fa8	data	votes 3/3
+00648dbc	006713a8	data	votes 1/1
+00648e3c	00671428	data	votes 1/1
+00648e68	00671454	data	votes 1/1
+00648f30	006718b8	data	votes 1/1
+00648f34	006718bc	data	votes 2/2
+00648f40	00671520	data	votes 10/10
+006492b8	00671ac8	data	votes 5/5
+006492bc	00671acc	data	votes 10/10
+006492c0	00671ad0	data	votes 3/3
+006492c4	00671ad4	data	votes 3/3
+0064932c	00671b6c	data	votes 1/1
+006493c0	00671c00	data	votes 3/3
+0064940c	00671c4c	data	votes 1/1
+00649458	00671c98	data	votes 4/4
+00649648	00671eb0	data	votes 4/4
+00649a80	006722ec	carried	006712cc, data
+00649aa8	00672318	carried	006712f8, between
+00649ab8	00672328	carried	00671308, between
+00649ac8	00672338	carried	00671318, between
+00649ad8	00672348	carried	00671328, between
+00649ae8	00672358	carried	00671338, between
+00649af8	00672368	carried	00671348, between
+00649ccc	006724a4	data	votes 2/2
+00649d08	006724e0	data	votes 1/1
+00649f10	006726e8	data	votes 1/1
+00649f3c	00672714	data	votes 1/1
+0064a048	00672820	data	votes 2/2
+0064a264	00672a3c	data	votes 2/2
+0064a480	00672c58	between	0064a264 and 0064a69c
+0064a69c	00672e74	data	votes 1/1
+0064a8b8	00673090	carried	00672070, data
+0064a8d0	006730c0	data	votes 1/1
+0064aa00	00673314	data	votes 7/7
+0064aa08	00673318	data	votes 2/2
+0064aa18	00673328	data	votes 2/2
+0064aa28	00673338	data	votes 2/2
+0064aa38	00673348	data	votes 2/2
+0064aa48	00673358	data	votes 2/2
+0064ab60	006734d8	data	votes 1/1
+0064ac20	00673598	data	votes 1/1
+0064ac38	006735b0	data	votes 1/1
+0064ac70	006735e8	data	votes 1/1
+0064acf8	00673670	data	votes 1/1
+0064ad20	00673698	data	votes 1/1
+0064ad58	006736d0	data	votes 1/1
+0064adb0	00673728	data	votes 1/1
+0064ae28	006737a0	data	votes 1/1
+0064b018	006739a0	data	votes 1/1
+0064b050	006739d8	data	votes 1/1
+0064b098	00673a20	data	votes 1/1
+0064b0e8	00673a70	data	votes 1/1
+0064b1f8	00673b80	data	votes 1/1
+0064b248	00673bd0	data	votes 1/1
+0064b7ac	0067414c	carried	0067312c, data
+0064bc9c	00674750	data	votes 1/1
+0064bca0	00674754	data	votes 4/4
+0064bca4	00674758	data	votes 8/8
+0064bca8	0067475c	data	votes 9/9
+0064bcac	00674760	data	votes 2/2
+0064bcb0	00674764	data	votes 2/2
+0064bcb4	00674768	data	votes 2/2
+0064bcb8	0067476c	data	votes 3/3
+0064bcbc	00674770	data	votes 1/1
+0064bcc0	00674774	data	votes 1/1
+0064ccc0	00675774	data	votes 2/2
+0064cdc0	00675874	data	votes 2/2
+0064cec0	00675974	data	votes 2/2
+0064cfc0	00675a74	data	votes 6/6
+0064cfc4	00675a78	data	votes 18/18
+0064d574	00676084	data	votes 1/1
+0064d590	006760a4	data	votes 2/2
+0064d5b0	006760c4	data	votes 4/5
+0064d668	0067617c	data	votes 1/1
+0064d884	00676398	data	votes 1/1
+0064dadc	006765f0	data	votes 1/1
+0064dae0	006765f8	data	votes 1/1
+0064db08	00676620	data	votes 1/1
+0064db28	00676648	data	votes 2/2
+0064db2c	0067664c	data	votes 4/4
+0064db30	00676650	data	votes 16/16
+0064db34	00676654	data	votes 3/3
+0064db38	00676658	data	votes 13/14
+0064db3c	0067665c	data	votes 13/14
+0064db40	00676660	data	votes 5/5
+0064db44	00676664	between	0064db40 and 0064db50
+0064db50	00676670	data	votes 3/3
+0064db54	00676674	between	0064db50 and 0064db74
+0064db58	00676678	between	0064db50 and 0064db74
+0064db5c	0067667c	between	0064db50 and 0064db74
+0064db60	00676680	between	0064db50 and 0064db74
+0064db74	00676694	data	votes 1/1
+0064db78	00676698	data	votes 1/1
+0064db7c	0067669c	data	votes 1/1
+0064db80	006766a0	between	0064db7c and 0064db84
+0064db84	006766a4	data	votes 2/2
+0064dc88	00677eb4	data	votes 2/2
+0064ddf8	006768b8	data	votes 2/2
+0064dfd8	00676b58	data	votes 2/2
+0064e008	00676b88	data	votes 2/2
+0064e030	00676bb0	data	votes 2/2
+0064e060	00676be0	data	votes 2/2
+0064e088	00676c08	data	votes 2/2
+0064e094	00676c14	data	votes 6/6
+0064ecc4	00677984	data	votes 4/4
+0064eee8	00678090	carried	00676fe8, data
+0064eeec	00678094	carried	00676fec, data
+0064f1e4	00677c3c	between	0064f1c4 and 0064f1e8
+0064f1f4	00677c44	data	votes 1/1
+0064f260	00677cb0	data	votes 3/3
+0064f2b0	00677d00	data	votes 3/3
+0064f314	00677d64	data	votes 2/2
+0064f50c	00677fb8	data	votes 1/1
+0064f568	00678528	data	votes 2/2
+0064f5b8	00678578	data	votes 2/2
+0064f5f8	006785b8	data	votes 2/2
+0064f720	006786f8	carried	00677650, data
+0064f750	00678728	carried	00677680, data
+0064f788	00678760	carried	006776b8, data
+0064f7b0	00678788	carried	006776e0, data
+0064f7c8	006787a0	data	votes 6/6
+0064f9ec	00678370	data	votes 3/3
+0064fa30	00678a00	data	votes 2/2
+0064fb48	00678b18	data	votes 4/4
+0064fb78	00678b48	data	votes 2/2
+0064fbb8	00678b88	data	votes 2/2
+0064fbe8	00678bb8	data	votes 2/2
+0064fc10	00678d08	data	votes 2/2
+0064fc40	00678d38	data	votes 2/2
+0064fc68	00678d60	data	votes 2/2
+0064fc98	00678d90	data	votes 2/2
+0064fce0	00678c90	carried	00677be8, data
+0064fd10	00678cc0	carried	00677c18, data
+0064fd58	00678c38	carried	00677b90, data
+0064fd88	00678c68	carried	00677bc0, data
+0064fdb0	00678be0	carried	00677b38, data
+0064fde0	00678c10	carried	00677b68, data
+00650038	00678dd8	data	votes 1/1
+00650294	00679118	data	votes 9/11
+00650298	006790b8	data	votes 5/5
+006502f8	00679144	data	votes 8/8
+00650314	0067911c	data	votes 10/11
+00650318	00679120	carried	00678078, data
+00650340	00679160	data	votes 1/1
+00650348	00679168	data	votes 1/1
+00650418	006791c0	data	votes 3/3
+0065050c	006792f8	data	votes 7/8
+00650f40	00679cdc	data	votes 48/48
+0065101c	00679e04	data	votes 2/2
+00651038	00679e20	data	votes 4/4
+006512a8	00679fe0	data	votes 3/3
+006517c4	0067a5c4	data	votes 1/1
+00652500	0067b310	data	votes 5/5
+00652540	0067b350	carried	0067a2a0, data
+006540d0	0067ef00	data	votes 6/6
+006540d4	0067ef04	data	votes 39/39
+006540da	0067ef1c	data	votes 2/2
+006540e0	0067ef10	data	votes 5/5
+006540f8	0067ef20	data	votes 25/25
+0065411a	0067ef43	data	votes 2/2
+00654120	0067ef48	data	votes 43/43
+00654128	0067ef54	data	votes 2/2
+006541a8	0067efd8	data	votes 3/3
+006541ac	0067efe5	data	votes 2/2
+006541b0	0067efe8	data	votes 38/38
+006541b8	0067f000	data	votes 3/3
+006541bc	0067eff1	carried	0067df41, data
+006541c0	0067eff4	data	votes 3/3
+006541c6	0067eff0	data	votes 2/2
+006541c8	0067effc	data	votes 6/6
+006541cc	0067f00c	data	votes 6/6
+006541d0	0067f010	data	votes 39/39
+006541d4	0067f014	data	votes 8/8
+006541d8	0067f018	data	votes 43/43
+006541dc	0067f01c	data	votes 12/12
+006541e0	0067f020	data	votes 57/57
+006541e4	0067f024	data	votes 30/30
+006541e8	0067f028	data	votes 38/38
+006541f0	0067f030	data	votes 3/3
+00654270	0067f0b0	data	votes 2/2
+0065433c	0067f17c	between	00654339 and 006543bc
+006543bc	0067f1fc	data	votes 3/3
+0065443c	0067f27c	data	votes 6/6
+006544bc	0067f2fc	data	votes 11/11
+006544c4	0067f30c	data	votes 261/261
+006544c8	0067f300	data	votes 47/47
+006544cc	0067f310	data	votes 3/3
+006544d2	0067f314	data	votes 1/1
+006544d4	0067f304	data	votes 115/119
+006544dc	0067f31c	data	votes 8/8
+006544e0	0067f320	data	votes 57/57
+006544e4	0067f324	data	votes 114/114
+006544f8	0067f338	data	votes 2/2
+006544f9	0067f339	data	votes 2/2
+006544fa	0067f34c	data	votes 3/3
+006544fc	0067f350	data	votes 16/16
+00654530	0067f358	data	votes 2/2
+00654534	0067f35c	data	votes 2/2
+00654538	0067f360	data	votes 2/2
+0065453c	0067f364	data	votes 3/3
+00654540	0067f368	data	votes 34/34
+00654548	0067f370	data	votes 1/1
+0065454c	0067f374	data	votes 1/1
+00654550	0067f378	data	votes 1/1
+00654554	0067f37c	data	votes 1/1
+00654558	0067f380	data	votes 1/1
+0065455c	0067f384	data	votes 1/1
+00654560	0067f388	data	votes 1/1
+00654564	0067f38c	data	votes 1/1
+00654568	0067f390	data	votes 1/1
+0065456c	0067f394	data	votes 1/1
+00654570	0067f398	data	votes 1/1
+00654574	0067f39c	data	votes 1/1
+00654578	0067f3a0	data	votes 1/1
+0065457c	0067f3a4	data	votes 1/1
+00654580	0067f3a8	data	votes 1/1
+00654584	0067f3ac	data	votes 1/1
+00654588	0067f3b0	data	votes 1/1
+0065458c	0067f3b4	data	votes 1/1
+00654590	0067f3b8	data	votes 1/1
+00654594	0067f3bc	data	votes 1/1
+00654598	0067f3c0	data	votes 1/1
+0065459c	0067f3c4	data	votes 1/1
+006545a0	0067f3c8	data	votes 1/1
+006545a4	0067f3cc	data	votes 1/1
+006545a8	0067f3d0	data	votes 1/1
+006545ac	0067f3d4	data	votes 1/1
+006545b0	0067f3d8	data	votes 1/1
+006545b4	0067f3dc	data	votes 1/1
+006545b8	0067f3e0	data	votes 1/1
+006545bc	0067f3e4	data	votes 1/1
+006545c0	0067f3e8	data	votes 1/1
+006545c4	0067f3ec	data	votes 1/1
+006545c8	0067f3f0	data	votes 1/1
+006545cc	0067f3f4	data	votes 1/1
+006545d0	0067f3f8	data	votes 1/1
+006545d4	0067f3fc	data	votes 1/1
+006545d8	0067f400	data	votes 1/1
+006545dc	0067f404	data	votes 1/1
+006545e0	0067f408	data	votes 1/1
+006545e4	0067f40c	data	votes 1/1
+006545e8	0067f410	data	votes 1/1
+006545ec	0067f414	data	votes 1/1
+006545f0	0067f418	data	votes 1/1
+006545f4	0067f41c	data	votes 1/1
+006545f8	0067f420	data	votes 1/1
+006545fc	0067f424	data	votes 1/1
+00654600	0067f428	data	votes 1/1
+00654604	0067f42c	data	votes 1/1
+00654608	0067f430	data	votes 1/1
+0065460c	0067f434	data	votes 1/1
+00654610	0067f438	data	votes 1/1
+00654614	0067f43c	data	votes 1/1
+00654618	0067f440	data	votes 1/1
+0065461c	0067f444	data	votes 1/1
+00654620	0067f448	data	votes 1/1
+00654624	0067f44c	data	votes 1/1
+00654628	0067f450	data	votes 1/1
+0065462c	0067f454	data	votes 1/1
+00654630	0067f458	data	votes 1/1
+00654634	0067f45c	data	votes 1/1
+00654638	0067f460	data	votes 1/1
+0065463c	0067f464	data	votes 1/1
+00654640	0067f468	data	votes 1/1
+00654644	0067f46c	data	votes 1/1
+00654648	0067f470	data	votes 1/1
+0065464c	0067f474	data	votes 1/1
+00654650	0067f478	data	votes 1/1
+00654654	0067f47c	data	votes 1/1
+00654658	0067f480	data	votes 1/1
+0065465c	0067f484	data	votes 1/1
+00654660	0067f488	data	votes 1/1
+00654664	0067f48c	data	votes 1/1
+00654668	0067f490	data	votes 1/1
+0065466c	0067f494	data	votes 1/1
+00654670	0067f498	data	votes 1/1
+00654674	0067f49c	data	votes 1/1
+00654678	0067f4a0	data	votes 1/1
+0065467c	0067f4a4	data	votes 1/1
+00654680	0067f4a8	data	votes 1/1
+00654688	0067f4b4	data	votes 1/1
+0065468c	0067f4b8	data	votes 1/1
+00654690	0067f4bc	data	votes 1/1
+00654694	0067f4c0	data	votes 1/1
+00654698	0067f4c4	data	votes 1/1
+0065469c	0067f4c8	data	votes 1/1
+006546a0	0067f4cc	data	votes 1/1
+006546a4	0067f4d0	data	votes 1/1
+006546a8	0067f4d4	data	votes 1/1
+006546ac	0067f4d8	data	votes 1/1
+006546b0	0067f4dc	data	votes 1/1
+006546b4	0067f4e0	data	votes 1/1
+006546b8	0067f4e4	data	votes 1/1
+006546bc	0067f4e8	data	votes 1/1
+006546c0	0067f4ec	data	votes 1/1
+006546c4	0067f4f0	data	votes 1/1
+006546c8	0067f4f4	data	votes 1/1
+006546cc	0067f4f8	data	votes 1/1
+006546d0	0067f4fc	data	votes 1/1
+006546d4	0067f500	data	votes 1/1
+006546dc	0067f504	data	votes 1/1
+006546e0	0067f508	data	votes 1/1
+006546e4	0067f50c	data	votes 1/1
+006546e8	0067f510	data	votes 1/1
+006546ec	0067f514	data	votes 1/1
+006546f0	0067f518	data	votes 1/1
+006546f4	0067f51c	data	votes 1/1
+006546f8	0067f520	data	votes 1/1
+006546fc	0067f524	data	votes 1/1
+00654700	0067f528	data	votes 1/1
+00654704	0067f52c	data	votes 1/1
+00654708	0067f530	data	votes 1/1
+0065470c	0067f534	data	votes 1/1
+00654710	0067f538	data	votes 1/1
+00654714	0067f53c	data	votes 1/1
+00654718	0067f540	data	votes 1/1
+0065471c	0067f544	data	votes 1/1
+00654720	0067f548	data	votes 1/1
+00654724	0067f54c	data	votes 1/1
+00654728	0067f550	data	votes 1/1
+0065472c	0067f558	data	votes 1/1
+00654730	0067f55c	data	votes 1/1
+00654734	0067f560	data	votes 1/1
+00654738	0067f564	data	votes 1/1
+0065473c	0067f568	data	votes 1/1
+00654740	0067f56c	data	votes 1/1
+00654744	0067f570	data	votes 1/1
+00654748	0067f574	data	votes 1/1
+0065474c	0067f578	data	votes 1/1
+00654750	0067f57c	data	votes 1/1
+00654754	0067f580	data	votes 1/1
+00654758	0067f584	data	votes 1/1
+0065475c	0067f588	data	votes 1/1
+00654760	0067f58c	data	votes 1/1
+00654764	0067f590	data	votes 1/1
+00654768	0067f594	data	votes 1/1
+0065476c	0067f598	data	votes 1/1
+00654770	0067f59c	data	votes 1/1
+00654774	0067f5a0	data	votes 1/1
+00654778	0067f5a4	data	votes 1/1
+0065477c	0067f5a8	data	votes 1/1
+00654780	0067f5ac	data	votes 1/1
+00654784	0067f5b0	data	votes 1/1
+00654788	0067f5b4	data	votes 1/1
+0065478c	0067f5b8	data	votes 1/1
+00654790	0067f5bc	data	votes 1/1
+00654794	0067f5c0	data	votes 1/1
+00654798	0067f5c4	data	votes 1/1
+0065479c	0067f5c8	data	votes 1/1
+006547a0	0067f5cc	data	votes 1/1
+006547a4	0067f5d0	data	votes 1/1
+006547a8	0067f5d4	data	votes 1/1
+006547ac	0067f5d8	data	votes 1/1
+006547b0	0067f5dc	data	votes 1/1
+006547b4	0067f5e0	data	votes 1/1
+006547b8	0067f5e4	data	votes 1/1
+006547bc	0067f5e8	data	votes 1/1
+006547c0	0067f5ec	data	votes 1/1
+006547c4	0067f5f0	data	votes 1/1
+006547c8	0067f5f8	data	votes 1/1
+006547cc	0067f5fc	data	votes 1/1
+006547d0	0067f600	data	votes 1/1
+006547d4	0067f604	data	votes 1/1
+006547d8	0067f608	data	votes 1/1
+006547dc	0067f60c	data	votes 1/1
+006547e0	0067f610	data	votes 1/1
+006547e4	0067f614	data	votes 1/1
+006547e8	0067f618	data	votes 1/1
+006547ec	0067f61c	data	votes 1/1
+006547f0	0067f620	data	votes 1/1
+006547f4	0067f624	data	votes 1/1
+006547f8	0067f628	data	votes 1/1
+006547fc	0067f62c	data	votes 1/1
+00654800	0067f630	data	votes 1/1
+00654804	0067f634	data	votes 1/1
+00654808	0067f638	data	votes 1/1
+0065480c	0067f63c	data	votes 1/1
+00654810	0067f640	data	votes 1/1
+00654814	0067f644	data	votes 1/1
+00654818	0067f648	data	votes 1/1
+0065481c	0067f64c	data	votes 1/1
+00654820	0067f650	data	votes 1/1
+00654824	0067f654	data	votes 1/1
+00654828	0067f658	data	votes 1/1
+00654830	0067f6d8	data	votes 1/1
+00654831	0067f6d9	data	votes 1/1
+00654834	0067f6dc	between	00654831 and 00654838
+00654838	0067f6e0	data	votes 4/4
+0065483c	0067f65c	data	votes 2/2
+00654840	0067f6e4	data	votes 1/1
+00654844	0067f6ec	data	votes 2/2
+0065484c	0067f664	data	votes 2/2
+00654850	0067f668	data	votes 2/2
+00654858	0067f6f8	data	votes 1/1
+00654868	0067f708	data	votes 3/3
+0065486c	0067f70c	data	votes 3/3
+00654870	0067f710	carried	0067e660, data
+00654874	0067f71c	data	votes 4/4
+00654878	0067f720	carried	0067e670, data
+0065487c	0067f66c	data	votes 6/6
+006548e0	0067f730	data	votes 1/1
+006548e4	0067f748	data	votes 3/3
+006548ec	00680698	data	votes 13/13
+006548f0	0067f6d4	data	votes 52/52
+006548f8	0067f778	data	votes 9/9
+00654908	0067f780	data	votes 8/8
+00654920	0067f798	data	votes 7/7
+00654930	0067f7a8	data	votes 4/4
+00654934	0067f7ac	data	votes 4/4
+00654938	0067f7b0	data	votes 31/31
+00654952	0067f7ca	data	votes 6/6
+00654970	0067f7f8	data	votes 1/1
+0065499c	0067f7e8	data	votes 3/3
+006549a0	0067f7ec	data	votes 3/3
+006549a8	0067f804	data	votes 5/5
+00654a28	0067f828	data	votes 1/1
+00654b28	0067f928	data	votes 2/2
+00654b30	0067f930	data	votes 12/12
+00654b40	0067f940	data	votes 12/14
+00654b60	0067f974	data	votes 4/4
+00654b64	0067f978	data	votes 1/1
+00654b68	0067f97c	carried	0067e8cc, data
+00654b84	0067f998	data	votes 1/1
+00654ba0	0067f9bc	data	votes 95/95
+00654ba4	0067f9c0	data	votes 8/8
+00654c10	0067f9cc	data	votes 13/13
+00654c16	0067f9d2	data	votes 3/3
+00654c54	0067f9d6	data	votes 6/6
+00654c58	0067f9d8	data	votes 16/16
+00654c5c	0067f9dc	data	votes 1/1
+00654c60	0067f9e0	data	votes 2/2
+00654c68	0067f9ec	data	votes 2/2
+00654c72	0067f9f6	data	votes 3/3
+00654c73	0067f9f7	data	votes 3/3
+00654c76	0067f9fa	data	votes 3/3
+00654c78	0067f9fc	data	votes 4/4
+00654c80	0067fa04	data	votes 7/7
+00654c84	0067fa08	data	votes 20/20
+00654c88	0067fa0c	data	votes 62/62
+00654c8c	0067fa10	data	votes 10/10
+00654c90	0067fa14	data	votes 48/48
+00654c9a	0067fa18	data	votes 4/4
+00654ca0	0067fa20	data	votes 3/3
+00654cc4	0067fa48	data	votes 31/31
+00654cd0	0067fa54	data	votes 4/4
+00654cdc	0067fa60	data	votes 5/5
+00654ce0	0067fa64	data	votes 2/2
+00654ce8	0067fa70	data	votes 3/3
+00654d68	0067fa7c	data	votes 28/30
+00654d6c	0067fa80	data	votes 65/69
+00654d70	0067fa84	data	votes 68/68
+00654e80	0067fa90	data	votes 8/8
+00655088	0067fa93	data	votes 10/10
+00655090	0067fa98	data	votes 4/4
+00655098	0067faa0	data	votes 9/9
+006550b4	0067fac4	data	votes 12/12
+006550c4	0067fadc	data	votes 4/4
+006550c8	0067fae0	data	votes 1/1
+00655158	0067fb70	data	votes 1/1
+0065515c	0067fb74	data	votes 3/3
+00655160	0067fb78	data	votes 2/2
+00655164	0067fb7c	data	votes 18/18
+00655168	0067fb80	data	votes 6/6
+00655170	0067fb88	data	votes 6/6
+00655174	0067fb8c	data	votes 9/10
+00655178	0067fb90	data	votes 2/2
+0065517c	0067fb94	data	votes 3/3
+00655180	0067fb98	data	votes 8/8
+006551d4	0067fbec	data	votes 3/3
+006551d8	0067fbf0	data	votes 49/49
+006551dc	0067fbf4	data	votes 14/16
+006551e0	0067fbf8	data	votes 75/78
+006551e8	0067fc10	data	votes 29/30
+006551ec	0067fc34	data	votes 2/2
+006551f4	0067fc36	data	votes 2/2
+006551f8	0067fc38	carried	0067eb88, data
+006551fc	0067fc3c	carried	0067eb8c, data
+00655200	0067fc40	carried	0067eb90, data
+00655204	006806a0	data	votes 13/13
+00655208	0067fc44	data	votes 41/41
+0065520c	0067fc48	data	votes 8/8
+00655210	0067fc4c	data	votes 10/10
+00655214	0067fc50	data	votes 52/52
+00655218	0067fc54	data	votes 6/6
+0065521c	0067fc58	data	votes 41/41
+00655228	0067fc64	data	votes 3/3
+00655234	0067fc70	data	votes 8/8
+00655250	0067fc88	data	votes 3/3
+00655350	0067fc96	data	votes 3/3
+00655354	0067fc98	data	votes 14/14
+00655358	0067fc9c	data	votes 6/6
+0065535c	0067fca0	data	votes 8/8
+00655360	0067fca4	data	votes 8/8
+00655364	0067fca8	data	votes 4/4
+00655370	0067fcb8	data	votes 2/2
+00655372	0067fccc	data	votes 5/5
+00655374	0067fcd0	data	votes 14/14
+00655378	0067fcd4	data	votes 2/2
+0065537c	0067fcd8	data	votes 3/3
+00655390	0067fcec	data	votes 2/2
+00655394	0067fcf0	data	votes 1/1
+0065539c	0067fcf8	between	00655394 and 006553a0
+006553a0	0067fcfc	data	votes 1/1
+006553a4	0067fd00	data	votes 2/2
+006553a8	0067fd04	data	votes 2/2
+006553b4	0067fd18	data	votes 2/2
+0065547c	0067fd24	data	votes 8/8
+0065549c	0067fd44	between	00655499 and 006554ce
+006554e4	0067fd8c	data	votes 2/2
+006554ea	0067fd92	data	votes 2/2
+0065551e	0067fd9a	between	0065551d and 00655520
+00655524	0067fda0	data	votes 4/5
+00655528	0067fda8	data	votes 4/4
+0065552c	0067fdac	data	votes 2/2
+00655530	0067fdb0	data	votes 18/18
+00655540	0067fdc0	data	votes 9/9
+00655544	0067fdc4	data	votes 4/4
+00655548	0067fdc8	data	votes 41/41
+0065556c	0067fdd4	data	votes 18/18
+00655570	0067fdd8	data	votes 15/16
+00655574	0067fddc	data	votes 2/2
+006555e0	0067fde4	data	votes 2/2
+00655680	0067fdf8	data	votes 43/43
+00655690	0067fe08	data	votes 2/2
+00655692	0067fe0a	data	votes 10/10
+00655694	0067fe0c	data	votes 4/4
+00655698	0067fe10	data	votes 38/38
+006556a0	0067fe18	between	0065569d and 006556a4
+006556a4	0067fe1c	data	votes 2/2
+006556a8	0067fe20	data	votes 4/4
+006556ac	0067fe24	data	votes 4/4
+006556b0	0067fe28	data	votes 2/2
+006556b4	0067fe2c	data	votes 15/15
+006556c0	0067fe38	data	votes 5/5
+006556c4	0067fe3c	data	votes 3/3
+006556c8	0067fe40	data	votes 3/3
+006556cc	0067fe44	data	votes 2/2
+006556d0	0067fe48	data	votes 2/2
+00655708	0067fe4c	data	votes 1/1
+00655718	0067fe58	data	votes 2/2
+0065571c	0067fe5c	data	votes 2/2
+00655758	0067fe6c	carried	0067edbc, data
+0065575c	0067fe70	data	votes 2/2
+00655762	0067fe76	data	votes 2/2
+00655764	0067fe78	data	votes 2/2
+00655768	0067fe7c	data	votes 2/2
+00655770	0067fe84	data	votes 3/3
+00655774	0067fe88	data	votes 3/3
+00655778	0067fe8c	data	votes 2/2
+00655784	0067fe98	data	votes 9/9
+006557be	0067feb6	between	006557bd and 006557c0
+006557c0	0067feb8	data	votes 5/5
+006557c4	0067febc	data	votes 3/3
+006557c8	0067fec0	data	votes 12/12
+006557d4	0067fecc	data	votes 11/11
+006557dc	0067fed4	data	votes 39/39
+006557e0	0067fed8	data	votes 3/3
+006557e1	0067fed9	data	votes 5/5
+006557e4	0067fedc	between	006557e1 and 006557ec
+006557e8	0067fee0	between	006557e1 and 006557ec
+006557ec	0067fee4	data	votes 2/2
+006557f4	0067feec	data	votes 38/38
+00655810	0067ff0c	data	votes 2/2
+00655818	0067ff14	data	votes 3/3
+0065581c	0067ff18	data	votes 3/3
+00655a10	006c3370	data	votes 1/1
+00655c60	0067ff48	data	votes 10/10
+00655c64	0067ff4c	data	votes 4/4
+00655c68	0067ff50	data	votes 3/3
+00655c70	0067ff58	data	votes 3/3
+00655c7a	0067ff60	data	votes 2/2
+00655c80	0067ff68	data	votes 4/4
+00655c88	0067ff70	data	votes 6/6
+00655c8c	0067ff74	data	votes 39/39
+00655c90	0067ff78	data	votes 2/2
+00655c98	0067ff80	data	votes 79/79
+00655c9c	0067ff84	data	votes 9/9
+00655ca0	0067ff88	data	votes 8/8
+00655ca4	0067ff8c	data	votes 10/10
+00655cac	0067ff94	data	votes 8/8
+00655cb0	0067ff98	data	votes 43/43
+00655cbc	0067ffa4	data	votes 10/10
+00655cc4	0067ffb4	data	votes 2/2
+00655cc8	0067ffbc	data	votes 1/1
+00655ccc	0067ffc4	data	votes 3/3
+00655cd0	0067ffb8	carried	0067ef08, data
+00655cd4	0067ffcc	data	votes 2/2
+00655d3e	0067ffd2	between	00655d3d and 00655d40
+00655d50	0067ffe4	data	votes 2/2
+00655d78	0068000c	data	votes 4/4
+00655d7c	00680010	data	votes 23/24
+00655d80	00680014	between	00655d7c and 00655d88
+00655d84	00680018	between	00655d7c and 00655d88
+00655d88	0068001c	data	votes 4/7
+00655d8c	00680020	data	votes 2/3
+00655d90	00680024	data	votes 3/4
+00655d94	00680028	data	votes 3/3
+00655d98	0068002c	data	votes 20/20
+00655d9c	00680030	data	votes 5/5
+00655da0	00680034	data	votes 4/4
+00655da4	00680038	data	votes 4/4
+00655da8	0068003c	data	votes 4/4
+00655dac	00680040	data	votes 4/4
+00655db0	00680044	data	votes 35/37
+00655db4	00680048	data	votes 6/10
+00655db8	0068004c	data	votes 39/47
+00655dbc	00680050	data	votes 6/6
+00655dc0	00680054	data	votes 33/33
+00655dc4	00680058	data	votes 40/40
+00655dc8	0068005c	data	votes 35/35
+00655dcc	00680060	data	votes 4/4
+00656268	00680088	data	votes 1/1
+0065629c	0068008e	data	votes 2/2
+006562a4	00680094	data	votes 1/1
+006562a8	00680098	data	votes 2/2
+006562cc	006800c0	data	votes 1/1
+006562d2	006800c6	data	votes 2/2
+006562d4	006800c8	data	votes 2/2
+006562dc	006800d0	data	votes 4/4
+006562e0	006800d4	data	votes 4/4
+006562e8	006800d8	data	votes 2/2
+006562f0	006800e0	data	votes 26/26
+00656328	00680120	data	votes 4/4
+0065632c	00680124	data	votes 16/16
+00656330	00680128	data	votes 81/81
+00656339	00680144	data	votes 2/2
+00656348	00680150	data	votes 2/2
+00656358	00680138	carried	0067f088, data
+00656360	00680160	data	votes 2/2
+00656368	00680170	data	votes 3/3
+0065646c	00680190	data	votes 19/19
+00656470	00680194	data	votes 2/2
+00656474	00680198	data	votes 8/8
+00656478	0068019c	data	votes 4/4
+00656484	006801a8	data	votes 4/4
+00656488	006801ac	data	votes 5/5
+0065648c	006801b0	data	votes 4/4
+00656498	006801b8	data	votes 2/2
+0065649a	006801ba	data	votes 2/2
+006564a0	006801c0	data	votes 3/3
+006564e0	00680200	data	votes 42/42
+006564e4	00680204	data	votes 8/8
+006564e8	00680208	data	votes 34/34
+006564ec	0068020c	data	votes 8/8
+006564f8	00680218	data	votes 8/8
+006564fc	0068021c	data	votes 9/9
+00656500	00680220	data	votes 3/3
+00656508	00680228	data	votes 32/32
+0065650c	0068022c	data	votes 2/2
+00656510	00680230	data	votes 50/50
+00656514	00680234	data	votes 12/12
+00656520	00680240	data	votes 2/2
+00656524	00680250	data	votes 2/2
+0065652c	00680260	data	votes 2/2
+00656530	00680270	data	votes 2/2
+00656538	00680280	data	votes 2/2
+00656570	006802ba	data	votes 2/2
+00656573	006802bb	data	votes 1/1
+00656574	006802bc	data	votes 4/4
+0065657c	006802c8	data	votes 1/1
+00656780	006802f8	data	votes 4/4
+00656781	006802d8	data	votes 2/2
+00656788	006802e0	data	votes 4/4
+006567a0	006802fc	data	votes 6/6
+006567a4	00680300	data	votes 43/43
+006567b0	00680340	data	votes 4/5
+006567c4	00680360	data	votes 2/2
+006567c8	00680339	data	votes 4/4
+006567d0	00680378	data	votes 4/4
+00656884	006806a8	data	votes 6/6
+00656888	006806ac	data	votes 46/46
+00656894	006c3504	data	votes 25/26
+00656899	006806cf	data	votes 2/2
+0065689a	006806d0	data	votes 1/1
+0065689b	006806d1	data	votes 1/1
+006568a4	006806dc	data	votes 1/1
+006568a8	006c327c	data	votes 35/35
+006568b0	006806e4	data	votes 1/1
+006568b4	006806e8	data	votes 2/2
+006568b8	006806ec	data	votes 2/2
+006568bc	006806f0	data	votes 2/2
+006568c0	006806f4	data	votes 2/2
+006568c4	006806fc	data	votes 2/2
+006568cc	0068070c	data	votes 6/6
+006568d0	00680710	data	votes 7/7
+006568d8	00680720	data	votes 4/4
+006569d8	00680820	data	votes 2/2
+006569dc	00680824	data	votes 110/110
+006569e0	00680828	data	votes 3/3
+006569e4	0068082c	data	votes 6/6
+00656afc	00680954	data	votes 2/2
+00656b00	006809c4	data	votes 2/2
+00656b08	006c0c48	data	votes 6/6
+00656c98	00680964	data	votes 7/7
+00656cec	006809b8	data	votes 11/11
+00656cf0	006809bc	data	votes 23/23
+00656cf4	006809cc	data	votes 11/11
+00656cf8	006c0de0	data	votes 5/5
+00656cfc	006c0de4	data	votes 8/8
+00656d00	006c0de8	data	votes 3/3
+00656d04	006809d0	data	votes 4/4
+00656d0c	006809d4	data	votes 3/3
+00656d14	00680be8	data	votes 55/55
+00656d18	006809da	data	votes 2/2
+00656d20	006809e0	data	votes 2/2
+00656d2a	006c11cc	data	votes 2/2
+00656d44	006809fc	data	votes 4/4
+00656d48	00680a00	data	votes 2/2
+00656d4c	00680a04	data	votes 2/2
+00656d50	00680a08	data	votes 2/2
+00656d54	00680a0c	data	votes 9/9
+00656d58	00680a10	data	votes 2/2
+00656d68	00680a20	data	votes 46/46
+00656d80	00680a38	data	votes 5/5
+00656d84	00680a3c	data	votes 30/30
+00656d90	00680a48	data	votes 19/19
+00656da0	00680a58	data	votes 3/3
+00656da4	00680a5c	data	votes 52/52
+00656da8	00680a60	data	votes 8/8
+00656dac	00680a64	data	votes 4/4
+00656db0	00680a68	data	votes 40/40
+00656db8	00680a70	data	votes 4/4
+00656dbc	00680a74	data	votes 32/32
+00656dce	00680a86	data	votes 3/3
+00656dec	00680718	data	votes 6/9
+00656df8	00680bf0	data	votes 13/13
+00656e00	00680bf8	data	votes 12/12
+00656e04	00680bfc	data	votes 12/12
+00656e08	00680c00	data	votes 34/34
+00656e18	00680c10	data	votes 12/12
+00656e1c	00680c14	data	votes 4/4
+00656e20	00680c18	data	votes 9/9
+00656e24	00680c1c	data	votes 11/11
+0066d730	00697528	between	00656e24 and 00676e24
+0066d734	0069752c	between	00656e24 and 00676e24
+0066d738	00697530	between	00656e24 and 00676e24
+0066debc	00697cb4	between	00656e24 and 00676e24
+00670424	0069a21c	between	00656e24 and 00676e24
+00670434	0069a22c	between	00656e24 and 00676e24
+00671ad0	0069b8c8	between	00656e24 and 00676e24
+00671ad4	0069b8cc	between	00656e24 and 00676e24
+00671ad8	0069b8d0	between	00656e24 and 00676e24
+00671b58	0069b950	between	00656e24 and 00676e24
+006724b4	0069c2ac	between	00656e24 and 00676e24
+00674088	0069de80	between	00656e24 and 00676e24
+006741cc	0069dfc4	between	00656e24 and 00676e24
+006741d0	0069dfc8	between	00656e24 and 00676e24
+006741d4	0069dfcc	between	00656e24 and 00676e24
+006741d8	0069dfd0	between	00656e24 and 00676e24
+006741dc	0069dfd4	between	00656e24 and 00676e24
+006741e0	0069dfd8	between	00656e24 and 00676e24
+006741e4	0069dfdc	between	00656e24 and 00676e24
+006741e8	0069dfe0	between	00656e24 and 00676e24
+006741ec	0069dfe4	between	00656e24 and 00676e24
+006741f0	0069dfe8	between	00656e24 and 00676e24
+006741f4	0069dfec	between	00656e24 and 00676e24
+006755d0	0069f3c8	between	00656e24 and 00676e24
+006755e8	0069f3e0	between	00656e24 and 00676e24
+006756e8	0069f4e0	between	00656e24 and 00676e24
+00676e28	006a0c20	data	votes 12/12
+00677620	006a1418	between	00676e28 and 00696e2c
+00678f90	006a2d88	between	00676e28 and 00696e2c
+00678f94	006a2d8c	between	00676e28 and 00696e2c
+00678fe8	006a2de0	between	00676e28 and 00696e2c
+00678fec	006a2de4	between	00676e28 and 00696e2c
+00678ff0	006a2de8	between	00676e28 and 00696e2c
+0067913c	006a2f34	between	00676e28 and 00696e2c
+006792cc	006a30c4	between	00676e28 and 00696e2c
+006792f8	006a30f0	between	00676e28 and 00696e2c
+0067de24	006a7c1c	between	00676e28 and 00696e2c
+006840e8	006adee0	between	00676e28 and 00696e2c
+006840e9	006adee1	between	00676e28 and 00696e2c
+00696e30	006c0c28	data	votes 4/4
+00696e34	006c0c2c	data	votes 37/37
+00696e38	006c0c30	data	votes 2/2
+00696e40	006c0c38	data	votes 8/8
+00696e44	006c0c3c	data	votes 9/9
+00696e48	006c0c40	data	votes 7/7
+00696e4c	006c0c44	data	votes 8/8
+00696e54	006c0df0	data	votes 1/1
+00696e58	006c0df4	data	votes 4/4
+00696e5c	006c0df8	data	votes 4/4
+00696e60	006c0dfc	data	votes 3/3
+00696e64	006c0e00	data	votes 16/16
+00696e68	006c0e04	data	votes 12/12
+00696e6c	006c0e08	data	votes 15/15
+00696e70	006c0e0c	data	votes 35/35
+00696e74	006c0e10	data	votes 1/1
+00696e78	006c0e14	data	votes 1/1
+00696e7c	006c0e18	data	votes 1/1
+00696e84	006c0e20	between	00696e81 and 00696e8c
+00696e88	006c0e24	between	00696e81 and 00696e8c
+00696e8c	006c0e28	data	votes 1/1
+00696e90	006c0e2c	data	votes 43/43
+00696e94	006c0e30	data	votes 70/72
+00696e98	006c0e34	data	votes 36/36
+00696e9c	006c0e34	data	votes 3/3
+00696ea0	006c0e38	data	votes 2/2
+00696ec8	006c0e60	data	votes 6/7
+00696ed0	006c0e68	data	votes 4/4
+00696fd0	006c0f68	data	votes 31/31
+00696fe8	006c0f80	data	votes 3/3
+006970e8	006c1080	data	votes 2/2
+006970ec	006c1084	data	votes 2/2
+00697138	006c10d0	data	votes 14/14
+0069713c	006c10d4	data	votes 4/4
+00697140	006c10d8	data	votes 34/35
+00697144	006c10dc	data	votes 6/6
+00697148	006c10e0	data	votes 6/6
+0069714c	006c10e4	data	votes 1/1
+00697150	006c10e8	data	votes 5/5
+00697154	006c10ec	data	votes 6/6
+0069715c	006c10f4	data	votes 3/3
+00697168	00680ba8	data	votes 4/4
+0069716c	00680bac	data	votes 4/4
+00697170	00680bb0	data	votes 4/4
+00697174	00680bb4	data	votes 11/11
+0069717c	00680bbc	data	votes 4/4
+00697180	00680bc0	data	votes 15/15
+00697184	00680bc4	data	votes 16/16
+00697188	00680bc8	data	votes 5/5
+0069718c	00680bcc	data	votes 4/4
+00697190	00680bd0	data	votes 2/2
+00697194	00680bd4	data	votes 18/18
+00697198	00680bd8	data	votes 1/1
+0069719c	00680bdc	data	votes 13/13
+006971a0	00680be0	data	votes 7/7
+006971b8	006c1120	between	006971b5 and 006971bc
+006971bc	006c1124	data	votes 3/3
+006971c0	006c1128	data	votes 23/23
+006971c4	006c112c	data	votes 1/1
+006971c8	006c1130	data	votes 6/6
+006971cc	006c1134	data	votes 8/8
+006971d0	006c1138	data	votes 4/4
+006971d4	006c113c	data	votes 41/41
+006971ee	006c1156	data	votes 2/2
+006971f4	006c115c	data	votes 21/21
+006971fa	006c1162	data	votes 3/3
+00697200	006c1168	data	votes 4/4
+0069723c	006c11a4	data	votes 11/11
+00697244	006c11ac	data	votes 1/1
+00697248	006c11b0	data	votes 1/1
+00697250	006c11b8	data	votes 19/19
+00697254	006c11bc	data	votes 14/14
+00697264	006c11d8	data	votes 40/45
+00697268	006c11dc	data	votes 36/38
+0069726c	006c11e0	data	votes 39/40
+00697270	006c11e4	data	votes 13/14
+00697274	006c11e8	data	votes 11/11
+00697280	006c11f8	data	votes 1/1
+00697284	006c11fc	data	votes 1/1
+00697288	006c1200	between	00697284 and 00697290
+0069728c	006c1204	between	00697284 and 00697290
+00697290	006c1208	data	votes 5/5
+006972a0	006c1218	data	votes 4/4
+006972b0	006c1228	data	votes 2/2
+006972cc	006c1448	data	votes 4/4
+006972ec	006c1468	data	votes 9/9
+0069730c	006c18c0	carried	006c0810, between
+00697b0c	006c22dc	carried	006c122c, data
+00697b10	006c22e0	data	votes 5/5
+00697b14	006c22e4	data	votes 6/6
+00697b18	006c22e8	data	votes 4/4
+00697b1c	006c22ec	data	votes 4/4
+00697b20	006c22f0	data	votes 4/4
+00697b24	006c22f4	data	votes 4/4
+00697b2c	006c22f8	data	votes 6/6
+00697b34	006c2304	data	votes 19/19
+00697b38	006c2308	data	votes 19/19
+00697b44	006c2314	data	votes 3/3
+00697b4c	006c231c	carried	006c126c, data
+00697b54	006c2328	data	votes 5/5
+00697b58	006c232c	data	votes 4/4
+00697b5c	006c2330	data	votes 7/7
+00697b60	006c2334	data	votes 7/7
+00697b64	006c2338	data	votes 6/6
+00697b6c	006c2340	data	votes 2/2
+00697b70	006c2344	data	votes 11/11
+00697b7c	006c2350	data	votes 1/1
+00697b80	006c2354	data	votes 11/11
+00697b84	006c2358	data	votes 6/6
+00697b88	006c235c	data	votes 9/9
+00697bb0	006c2388	data	votes 6/6
+00697bb4	006c238c	data	votes 41/41
+00697bb8	006c2390	data	votes 2/2
+00697bcc	006c23a4	data	votes 7/7
+00697bd0	006c23a8	data	votes 3/3
+00697bd4	006c23ac	data	votes 3/3
+00697bd8	006c23b0	data	votes 3/3
+00697bdc	006c23b4	data	votes 3/3
+00697be4	006c23bc	data	votes 4/4
+00697be8	006c23c0	data	votes 1/1
+00697bec	006c23c4	data	votes 6/6
+00697bf0	006c23c8	data	votes 2/2
+00697bf4	006c23cc	data	votes 20/20
+00697bf8	006c23d0	data	votes 2/2
+00697bfc	006c23d4	data	votes 7/7
+00697c00	006c23d8	data	votes 1/1
+00697c04	006c23dc	data	votes 80/80
+00697c08	006c23e0	data	votes 4/4
+00697c24	006c2414	data	votes 4/4
+00697c58	006c2448	data	votes 6/6
+00697c6c	006c245c	data	votes 3/3
+00697c70	006c2460	data	votes 3/3
+00697c78	006c2468	data	votes 3/3
+00697c80	006c2470	data	votes 3/3
+00697c88	006c2478	data	votes 10/10
+00697f08	006c26f8	data	votes 15/15
+00697f14	006c2704	data	votes 9/9
+00697f3a	006c272a	data	votes 7/7
+00697f3b	006c272b	data	votes 4/4
+00697f40	006c2730	data	votes 3/3
+00697f44	006c2734	data	votes 2/2
+00697f4c	006c273c	data	votes 2/2
+00697f50	006c2740	data	votes 5/5
+00697f64	006c2754	data	votes 1/1
+00697f68	006c2758	data	votes 5/5
+00697f7c	006c276c	data	votes 4/4
+00697f84	006c2774	data	votes 5/5
+00697f9c	006c278c	data	votes 1/1
+006981cc	006c29bc	data	votes 8/8
+006981d0	006c29c0	data	votes 3/3
+006981d4	006c29c4	data	votes 6/6
+006981d8	006c29c8	data	votes 35/35
+006981e0	006c29d0	data	votes 8/8
+006981e4	006c29d4	data	votes 19/19
+006981e8	006c29d8	data	votes 5/5
+006985f0	006c2de0	data	votes 7/7
+006989fc	006c31ec	data	votes 2/2
+00698a04	006c31f4	data	votes 4/4
+00698a14	006c11f4	data	votes 2/2
+00698a3c	006c3228	data	votes 24/24
+00698a40	006c322c	data	votes 69/69
+00698a44	006c3230	data	votes 6/6
+00698a48	006c3238	data	votes 6/6
+00698a58	006c3248	data	votes 4/4
+00698a5c	006c324c	data	votes 30/30
+00698a6c	006c35b4	data	votes 1/1
+00698b70	006c36b8	data	votes 1/1
+00698c74	006c3284	data	votes 4/4
+00698c78	006c3288	data	votes 6/6
+00698c7c	006c328c	between	00698c78 and 00698c80
+00698c80	006c3290	data	votes 4/4
+00698c84	006c37bc	data	votes 10/10
+00698d88	006c3294	data	votes 114/114
+00698d8c	006c3298	data	votes 52/53
+00698d98	006c32a8	data	votes 4/4
+00698dac	006c32f0	data	votes 3/3
+00698db0	006c32d8	data	votes 3/3
+00698db4	006c32e4	data	votes 4/4
+00698db8	006c32e8	data	votes 3/3
+00698dbc	006c32ec	data	votes 3/3
+006fa848	006c3300	data	votes 2/2
+006fa86c	006c335c	data	votes 2/2
+006fa870	006c3364	data	votes 6/6
+006fa874	006c3368	data	votes 2/2
+006fa87c	006c3370	data	votes 153/153
+006fa884	006c337c	data	votes 8/8
+006fa888	006c3380	data	votes 20/21
+006fa88c	006c3384	data	votes 2/2
+006fa894	006c338c	data	votes 57/57
+006fa898	006c3390	data	votes 6/6
+006fa8a0	006c3398	data	votes 13/13
+006fa8a8	006c33a0	data	votes 26/26
+006fa8b4	006c33ac	data	votes 47/47
+006fa8bc	006c33b4	data	votes 46/46
+006fa92c	006c33c8	data	votes 22/22
+006fa930	006c33cc	between	006fa92c and 006fa938
+006fa934	006c33d0	between	006fa92c and 006fa938
+006fa938	006c33d4	data	votes 2/2
+006fa93c	006c33d8	data	votes 2/2
+006fa9a8	006c33dc	data	votes 3/3
+006fa9ac	006c33e0	data	votes 3/3
+006fa9cc	006c3408	data	votes 2/2
+006fa9f8	006c3424	data	votes 2/2
+006faa14	006c3440	data	votes 8/8
+006faa1a	006c3446	data	votes 8/8
+006faa2c	006c3458	data	votes 1/1
+006faa38	006c3470	data	votes 20/20
+006faa44	006c3278	data	votes 24/24
+006faa50	006c3480	data	votes 2/2
+006faa90	006c34c0	data	votes 8/8
+006faa94	006c34c4	data	votes 2/2
+006faa98	006c34c8	data	votes 1/1
+006faa9c	006c34cc	data	votes 2/2
+006faaa0	006c34d0	data	votes 1/1
+006faaa4	006c34d4	between	006faaa0 and 006faaa8
+006faab0	006c34e0	data	votes 28/28
+006faac4	006c34f8	data	votes 16/16
+006faada	006c3516	data	votes 1/1
+006faaf0	006c352c	data	votes 7/7
+006faaf4	006c3530	data	votes 8/8
+006faaf8	006c3534	data	votes 38/38
+006fab02	006c353e	data	votes 1/1
+006fab03	006c353f	data	votes 10/10
+006fab08	006c3540	data	votes 2/2
+006fab10	006c3548	data	votes 24/24
+006fab20	006c3558	data	votes 17/17
+006fab24	006c355c	data	votes 4/4
+006fab28	006c3560	data	votes 37/37
+006fab2c	006c3564	data	votes 100/100
+006fab30	006c3568	data	votes 37/37
+006fab34	006c356c	data	votes 6/6
+006fab38	006c3570	data	votes 12/12
+006fab3c	006c3574	data	votes 66/66
+006fab40	006c3578	data	votes 20/20
+006fab44	006c357c	data	votes 81/81
+006fab48	006c3580	data	votes 22/22
+006fab4c	006c3588	carried	006c2440, data
+006fab70	006c38d8	data	votes 1/1
+006fabf8	006c3912	data	votes 2/2
+006fabf9	006c3910	data	votes 2/2
+006fac00	006c3918	data	votes 3/3
+006fac18	006c3968	data	votes 3/3
+006fac1c	006c396c	data	votes 4/4
+006fac28	006c3974	data	votes 9/9
+006fac2c	006c3978	data	votes 10/10
+006fac30	006c397c	between	006fac2c and 006fac34
+006fac48	006c3988	data	votes 14/14
+006fac50	006c3998	data	votes 7/7
+006fac58	006c39cc	data	votes 6/6
+006fac60	006c39d4	data	votes 8/8
+006fac68	006c39dc	data	votes 14/14
+006fac74	006c39b0	data	votes 8/8
+006fac7c	006c39a8	data	votes 8/8
+006fac84	006c39a0	data	votes 6/6
+006fac98	006c39f0	data	votes 1/1
+006facd8	006c3990	data	votes 8/8
+006fad10	006c3a40	data	votes 2/2
+006fb4e8	006c4218	data	votes 1/1
+006fd428	006c6158	data	votes 2/2
+006fd4a8	006c6258	data	votes 2/2
+006fd4b0	006c61d8	data	votes 1/1
+006fd530	006c4210	data	votes 2/2
+006fd534	006c625c	data	votes 2/2
+006fdd08	006c6a38	data	votes 3/3
+006fde48	006c6b78	data	votes 12/12
+006fde58	006c6b88	data	votes 2/2
+006fde60	006c6b90	data	votes 2/2
+006fde68	006c6b98	data	votes 12/12
+006fde80	006c6bc0	data	votes 6/6
+006fde92	006c6bd2	data	votes 2/2
+006fdea0	006ca9a8	data	votes 2/2
+006fdea8	006ca998	data	votes 13/13
+006fdeac	006ca99c	data	votes 13/13
+006fdeb0	006ca9a0	data	votes 8/8
+006fdeb4	006ca9a4	data	votes 14/14
+006fded8	006c6c20	data	votes 2/2
+006fdee0	006c6c18	data	votes 2/2
+006fdef0	006c6c78	data	votes 12/12
+006fdf00	006c6c4d	data	votes 2/2
+006fdf08	006c6c30	data	votes 3/3
+006fdf20	006c6c4c	data	votes 2/2
+006fdf28	006c6c50	data	votes 3/3
+006fdf4a	006c6c90	data	votes 2/2
+006fdf50	006c6c98	data	votes 3/3
+006fe008	006c6d58	data	votes 3/3
+006fe124	006c6c93	data	votes 2/2
+006fe148	00680124	carried	0067f074, data
+006fe14c	006c6e98	data	votes 6/6
+006fe150	006c6e9c	data	votes 57/57
+006fe154	006c6ea0	data	votes 2/2
+006fe158	006c6ea4	data	votes 6/6
+006fe15c	006c6ea8	data	votes 58/58
+006fe160	006c6eac	data	votes 2/2
+006fe164	006c6eb0	data	votes 6/6
+006fe168	006c6eb4	data	votes 64/64
+006fe170	006c6f28	data	votes 2/2
+006fe171	006c6eb8	data	votes 2/2
+006fe178	006c6ec0	data	votes 4/4
+006fe21c	006c6f88	data	votes 2/2
+006fe3b8	006c7454	data	votes 1/1
+006fe3c0	006c745c	carried	006c639c, data
+006fe3c4	006c6f6c	data	votes 4/4
+006fe3c8	006c6f70	data	votes 53/53
+006fe3d0	006c7462	data	votes 2/2
+006fe3d4	006c7464	data	votes 10/10
+006fe3d8	006c7468	data	votes 10/10
+006fe3dc	006c746c	data	votes 2/2
+006fe3e0	006c7470	data	votes 4/4
+006fe3e4	006c7474	data	votes 4/4
+006fe3e8	006c7478	data	votes 6/6
+006fe3ec	006c747c	data	votes 24/24
+006fe3f0	006c7480	data	votes 6/6
+006fe3f4	006c7484	data	votes 47/47
+006fe3f8	006c7488	data	votes 2/2
+006fe3fc	006c748c	data	votes 16/16
+006fe400	006c7492	data	votes 4/4
+006fe401	006c7493	data	votes 2/2
+006fe402	006c7491	data	votes 2/2
+006fe403	006c7494	data	votes 2/2
+006fe404	006c7490	data	votes 2/2
+006fe408	006c7498	data	votes 11/11
+006fe40c	006c749c	data	votes 3/3
+006fe410	006c74b0	data	votes 9/9
+006fe420	006c75e8	data	votes 13/13
+006fe430	006c74a0	data	votes 3/3
+006fe440	006c7608	data	votes 8/8
+006fe454	006c74c4	data	votes 18/18
+006fe458	006c74c8	data	votes 4/4
+006fe45c	006c74cc	data	votes 4/4
+006fe460	006c74d0	data	votes 8/8
+006fe464	006c74d4	data	votes 9/9
+006fe470	006c75f8	data	votes 4/4
+006fe480	006c74e0	data	votes 8/8
+006fe584	006c7618	data	votes 1/1
+006fe588	006c761c	data	votes 7/7
+006fe58c	006c7620	data	votes 4/4
+006fe590	006c7624	data	votes 37/37
+006fe594	006c7628	data	votes 4/4
+006fe598	006c762c	data	votes 4/4
+006fe59c	006c7630	data	votes 76/76
+006fe5a0	006c7634	data	votes 20/20
+006fe5a4	006c7638	data	votes 38/38
+006fe5a8	006c7644	data	votes 4/4
+006fe5ac	006c7648	data	votes 20/20
+006fe5f8	006c764c	data	votes 14/14
+006fe5fd	006c7650	data	votes 2/2
+006fe604	006c7654	data	votes 17/17
+006fe608	006c7658	data	votes 2/2
+006fe60c	006c765c	data	votes 2/2
+006fe610	006c7660	data	votes 4/4
+006fe614	006c7664	data	votes 2/2
+006fe618	006c7668	between	006fe615 and 006fe67c
+006fe680	006c76d0	data	votes 5/5
+006ffa0c	006c8a60	data	votes 2/2
+006ffa10	006c8a64	between	006ffa0d and 006ffa74
+006ffa80	006c8ad0	data	votes 2/2
+006ffa84	006c8b00	data	votes 6/6
+006ffa88	006c8b04	data	votes 40/40
+006ffa8c	006c8b08	data	votes 2/2
+006ffa90	006c8b0c	data	votes 6/6
+006ffa94	006c8b10	data	votes 41/41
+006ffa98	006c8b14	data	votes 6/6
+006ffaa0	006c8b18	data	votes 2/2
+006ffadc	006c8b20	data	votes 2/2
+006ffae0	006c8b24	between	006ffadd and 006ffae4
+006ffae4	006c8b28	data	votes 4/4
+006ffae8	006c8b24	data	votes 2/2
+006ffaec	006c8b2c	data	votes 2/2
+006ffaf0	006c8b30	data	votes 2/2
+006ffb00	006c8b68	data	votes 4/4
+006ffb01	006c8b69	data	votes 2/2
+006ffb08	006c8c00	data	votes 2/2
+006ffb14	006c8b7c	data	votes 2/2
+006ffb18	006c8b80	data	votes 2/2
+006ffb98	006c8c20	data	votes 5/5
+006ffba8	006c8b70	data	votes 2/3
+006ffbb4	006c8c34	data	votes 2/2
+006ffbb8	006c8c38	data	votes 4/4
+006ffbbc	006c8c3c	data	votes 35/35
+006ffbc0	006c8c40	data	votes 6/6
+006ffbc4	006c8ae8	data	votes 2/2
+006ffbc8	006c8aec	data	votes 20/20
+006ffbcc	006c8af0	data	votes 70/72
+006ffbd0	006c8af4	data	votes 18/20
+006ffbd8	006c8c44	data	votes 4/4
+006ffbdc	006c8c48	data	votes 36/36
+006ffbe0	006c8c4c	data	votes 2/2
+006ffbf0	006c8b48	data	votes 2/2
+006ffc04	006c8b5c	between	006ffbfc and 006ffc08
+006ffc08	006c8b60	data	votes 25/25
+006ffc24	006c8c64	between	006ffc21 and 006ffca4
+006ffca4	006c8ce4	data	votes 4/4
+00701060	006ca070	data	votes 2/2
+00701520	006ca530	data	votes 1/1
+00701900	006ca924	data	votes 2/2
+0070191c	006ca960	data	votes 6/6
+00701924	006ca968	data	votes 9/9
+00701928	006ca96c	data	votes 3/3
+0070192c	006ca970	data	votes 4/4
+00701930	006ca974	data	votes 6/6
+00701934	006ca978	data	votes 4/4
+00701938	006ca97c	data	votes 2/2
+0070193e	006ca9b6	data	votes 1008/1008
+v26_0059b1e0	-	gone	1.0.0.28 does not have it: no room: 00599050 ends at 00599110, where v26_0059b200 begins
+v26_0059dd00	-	gone	1.0.0.28 does not have it: no room: only padding from 0059bbb5 to v26_0059dd20 at 0059bbc0
+v26_005b7770	-	gone	1.0.0.28 does not have it: no room: its neighbors 005b7750 and 005b77a0 stand at 005b5280 and 005b52a0, which touch
+v107_006de668	006c3268	later	data
+v26_00416220	00415fd0	later	in its object
+v26_00416e50	00416ad0	later	in its object
+v26_00417e50	0054f050	later	in its object
+v26_0041ee20	0041ea00	later	in its object
+v26_0041f4c0	0041f0b0	later	in its object
+v26_0041f510	0041f100	later	in its object
+v26_004202d0	0041fed0	later	in its object
+v26_00420b10	00420700	later	in its object
+v26_00421030	00420bb0	later	in its object
+v26_00422240	00421dd0	later	in its object
+v26_00422710	00422280	later	in its object
+v26_004228f0	00422450	later	in its object
+v26_00422ae0	00422630	later	in its object
+v26_00424470	00423f50	later	in its object
+v26_004247a0	00424240	later	in its object
+v26_004247d0	00424270	later	in its object
+v26_00425080	00424b40	later	in its object
+v26_00425110	00424bd0	later	in its object
+v26_00425160	00424c20	later	in its object
+v26_00425170	00424c30	later	in its object
+v26_00425310	00424dd0	later	in its object
+v26_00425350	00424e10	later	in its object
+v26_00425360	00424e60	later	in its object
+v26_004255b0	004250b0	later	in its object
+v26_00425650	00425150	later	in its object
+v26_00425860	00425360	later	in its object
+v26_00425880	00425380	later	in its object
+v26_004258b0	004253b0	later	in its object
+v26_004258e0	004253e0	later	in its object
+v26_00425920	00425420	later	in its object
+v26_00425a60	00425560	later	in its object
+v26_00425aa0	004255a0	later	in its object
+v26_00425bb0	004256b0	later	in its object
+v26_00425be0	004256e0	later	in its object
+v26_00427010	00426ac0	later	in its object
+v26_00427460	00426f00	later	in its object
+v26_004295a0	00428f80	later	in its object
+v26_00429f50	00429900	later	in its object
+v26_0042a490	00429e40	later	in its object
+v26_0042a5e0	00429f90	later	in its object
+v26_0042abd0	0042a580	later	certain
+v26_0042ac80	0042a650	later	in its object
+v26_0042e4f0	0042de70	later	in its object
+v26_0042e580	0042df00	later	in its object
+v26_0042e5b0	0042df30	later	in its object
+v26_0042ed00	0042e680	later	in its object
+v26_00431160	00430a60	later	in its object
+v26_00431640	00430f40	later	in its object
+v26_00431650	00430f50	later	in its object
+v26_00431aa0	004313a0	later	certain
+v26_00431e80	004316f0	later	in its object
+v26_00431ee0	00431750	later	in its object
+v26_00431f30	004317a0	later	in its object
+v26_00431f90	00431800	later	in its object
+v26_00431fe0	00431850	later	in its object
+v26_004321b0	00431a20	later	in its object
+v26_00432b20	00432390	later	in its object
+v26_00432bb0	00432420	later	in its object
+v26_00432ca0	00432510	later	in its object
+v26_00433160	004329d0	later	in its object
+v26_00433330	00432ba0	later	in its object
+v26_00433750	00432fc0	later	in its object
+v26_00433780	00432ff0	later	in its object
+v26_00434350	00421db0	later	in its object
+v26_004346e0	00433f30	later	in its object
+v26_004346f0	00433f40	later	in its object
+v26_00434700	00433f50	later	in its object
+v26_00434710	00433f60	later	in its object
+v26_00434720	00433f70	later	in its object
+v26_00436860	00435ff0	later	in its object
+v26_00436870	00436000	later	in its object
+v26_00436880	00436010	later	in its object
+v26_00436890	00436020	later	in its object
+v26_0043c3a0	004854b0	later	in its object
+v26_0043c440	0043ba20	later	in its object
+v26_00444750	00443a70	later	in its object
+v26_00444870	00443b90	later	in its object
+v26_004482e0	00447600	later	in its object
+v26_004482f0	00447610	later	in its object
+v26_00448300	00447620	later	in its object
+v26_00448310	00447630	later	in its object
+v26_004484c0	004477e0	later	in its object
+v26_004485a0	004478c0	later	in its object
+v26_00448820	00447b40	later	in its object
+v26_004488d0	00447bf0	later	in its object
+v26_00449ba0	00448ec0	later	in its object
+v26_0044c580	0044b860	later	in its object
+v26_00454650	004539d0	later	in its object
+v26_004556a0	00454a20	later	in its object
+v26_00455720	00454aa0	later	in its object
+v26_00458680	00457a00	later	in its object
+v26_004586f0	00457a70	later	in its object
+v26_00458750	00457ad0	later	in its object
+v26_004587b0	00457b30	later	in its object
+v26_004587e0	00457b60	later	in its object
+v26_00458810	00457b90	later	in its object
+v26_00458870	00457bf0	later	in its object
+v26_00458980	00457d00	later	in its object
+v26_004589b0	00457d30	later	in its object
+v26_00461b80	00460e80	later	in its object
+v26_00466870	00465c70	later	in its object
+v26_00467580	00466960	later	in its object
+v26_004676e0	00466ac0	later	in its object
+v26_00467900	00466ce0	later	in its object
+v26_0046d080	0046c3d0	later	in its object
+v26_0046d340	0046c670	later	in its object
+v26_0046d8d0	0046cc00	later	in its object
+v26_00473710	00472770	later	in its object
+v26_00474570	004735d0	later	in its object
+v26_00477a40	00476b10	later	in its object
+v26_00477b20	00476bf0	later	in its object
+v26_00477cd0	00476da0	later	in its object
+v26_00477d00	00476dd0	later	in its object
+v26_00477d40	00476e10	later	in its object
+v26_004781d0	004772a0	later	in its object
+v26_00479800	00478930	later	in its object
+v26_0047ba30	0047abe0	later	in its object
+v26_0047baa0	0047ac50	later	in its object
+v26_0047bb80	0047ad30	later	in its object
+v26_0047cba0	0047bd50	later	paired, certain, certain
+v26_0047d000	0047c1b0	later	in its object
+v26_0047d0b0	0047c260	later	in its object
+v26_0047ec10	0047ddd0	later	in its object
+v26_0047f1d0	0047e390	later	in its object
+v26_0047f1f0	0047e3b0	later	in its object
+v26_0047f210	0047e3d0	later	in its object
+v26_0047f230	0047e3f0	later	in its object
+v26_0047f250	0047e410	later	in its object
+v26_0047f270	0047e430	later	in its object
+v26_0047f290	0047e450	later	in its object
+v26_0047f2b0	0047e470	later	in its object
+v26_0047f2e0	0047e4a0	later	in its object
+v26_0047f300	0047e4c0	later	in its object
+v26_0047f320	0047e4e0	later	in its object
+v26_0047f340	0047e500	later	in its object
+v26_0047f360	0047e520	later	in its object
+v26_0047f380	0047e540	later	in its object
+v26_0047f3a0	0047e560	later	in its object
+v26_0047fc10	0047edd0	later	in its object
+v26_00482400	00481580	later	in its object
+v26_00482420	004815a0	later	in its object
+v26_00482f10	00482080	later	in its object
+v26_00483740	004828b0	later	in its object
+v26_0048a500	00489560	later	in its object
+v26_0048a530	00489590	later	in its object
+v26_0048ac40	00489c80	later	in its object
+v26_0048adc0	00489e00	later	in its object
+v26_0048f0d0	0048e020	later	in its object
+v26_00490630	0048f550	later	in its object
+v26_004909d0	0048f930	later	in its object
+v26_00490a80	0048f9e0	later	in its object
+v26_00495d60	00494c50	later	in its object
+v26_00498350	00497240	later	in its object
+v26_00498490	00497380	later	in its object
+v26_00498550	00497440	later	in its object
+v26_00498660	00497550	later	in its object
+v26_00498720	00497610	later	in its object
+v26_00499160	00498040	later	in its object
+v26_004991d0	004980b0	later	in its object
+v26_004991e0	004980c0	later	in its object
+v26_00499260	00498140	later	in its object
+v26_00499290	00498170	later	in its object
+v26_004992b0	00498190	later	in its object
+v26_00499710	004985f0	later	in its object
+v26_0049af90	00499e60	later	in its object
+v26_0049b370	0049a250	later	in its object
+v26_0049b5e0	0049a4c0	later	in its object
+v26_0049ba90	0049a970	later	in its object
+v26_0049bad0	0049a9b0	later	in its object
+v26_0049bae0	0049a9c0	later	in its object
+v26_0049cc80	0049bb70	later	in its object
+v26_0049cce0	0049bbd0	later	in its object
+v26_0049cd40	0049bc30	later	in its object
+v26_0049ce30	0049bd20	later	in its object
+v26_0049ce40	0049bd30	later	in its object
+v26_0049ce50	0049bd40	later	in its object
+v26_0049cf70	0049be60	later	in its object
+v26_0049cf80	0049be70	later	in its object
+v26_0049cf90	0049be80	later	in its object
+v26_0049d130	0049c020	later	in its object
+v26_0049d140	0049c030	later	in its object
+v26_0049d150	0049c040	later	in its object
+v26_0049d270	0049c160	later	in its object
+v26_0049d280	0049c170	later	in its object
+v26_0049d290	0049c180	later	in its object
+v26_0049d360	0049c250	later	in its object
+v26_0049d370	0049c260	later	in its object
+v26_0049d390	0049c280	later	in its object
+v26_0049d3a0	0049c290	later	in its object
+v26_0049d3e0	0049c2d0	later	in its object
+v26_0049d3f0	0049c2e0	later	in its object
+v26_0049d460	0049c350	later	in its object
+v26_0049d470	0049c360	later	in its object
+v26_0049d540	0049c430	later	in its object
+v26_0049d560	0049c450	later	in its object
+v26_0049d640	0049c530	later	in its object
+v26_0049d650	0049c540	later	in its object
+v26_0049db70	0049ca60	later	in its object
+v26_0049f0b0	0049df90	later	in its object
+v26_0049f360	0049e240	later	in its object
+v26_0049f6f0	0049e5d0	later	in its object
+v26_004a08b0	0049f7a0	later	in its object
+v26_004a0c30	0049fb20	later	in its object
+v26_004a1030	0049fee0	later	in its object
+v26_004a1310	004a0180	later	in its object
+v26_004a1510	004a0380	later	in its object
+v26_004a1ff0	004a0de0	later	in its object
+v26_004a3550	004a2310	later	in its object
+v26_004a3800	004a25c0	later	in its object
+v26_004a38c0	004a2680	later	in its object
+v26_004a3a60	004a2820	later	in its object
+v26_004a3ac0	004a2880	later	in its object
+v26_004a6190	004a4ef0	later	in its object
+v26_004a6e00	004a5b50	later	in its object
+v26_004a6e40	004a5b90	later	in its object
+v26_004a6e50	004a5c60	later	in its object
+v26_004a6ec0	004a5cd0	later	in its object
+v26_004a6ee0	004a5cf0	later	in its object
+v26_004a6f10	004a5d20	later	in its object
+v26_004a7020	004a5e30	later	in its object
+v26_004a7c30	004a6a10	later	in its object
+v26_004a8020	004a6df0	later	in its object
+v26_004a8090	004a6e60	later	in its object
+v26_004a8270	004a7040	later	in its object
+v26_004a8400	004a71d0	later	in its object
+v26_004a8d20	004a7af0	later	in its object
+v26_004a8db0	004a7b80	later	in its object
+v26_004aef10	004ada90	later	in its object
+v26_004b8ef0	004b78b0	later	in its object
+v26_004b8fd0	004b7990	later	in its object
+v26_004b9030	004b79f0	later	in its object
+v26_004b9050	004b7a10	later	in its object
+v26_004b9060	004b7a20	later	in its object
+v26_004b9090	004b7a50	later	in its object
+v26_004b90f0	004b7ab0	later	in its object
+v26_004b9150	004b7b10	later	in its object
+v26_004b9450	004b7e10	later	in its object
+v26_004b99b0	004b8370	later	in its object
+v26_004b9c00	004b85c0	later	in its object
+v26_004b9eb0	004b8870	later	in its object
+v26_004ba010	004b89d0	later	in its object
+v26_004ba0a0	004b8a60	later	in its object
+v26_004ba2d0	004b8c80	later	in its object
+v26_004ba3a0	004b8d40	later	in its object
+v26_004ba470	004b8e00	later	in its object
+v26_004ba4e0	004b8e70	later	in its object
+v26_004ba520	004b8eb0	later	in its object
+v26_004ba5c0	004b8f40	later	in its object
+v26_004ba5e0	004b8f60	later	in its object
+v26_004ba600	004b8f80	later	in its object
+v26_004ba700	004b9080	later	in its object
+v26_004ba790	004b9110	later	in its object
+v26_004ba820	004b91a0	later	in its object
+v26_004ba8b0	004b9230	later	in its object
+v26_004ba940	004b92c0	later	in its object
+v26_004ba990	004b9310	later	in its object
+v26_004bacb0	004b9620	later	in its object
+v26_004baf40	004b98b0	later	in its object
+v26_004bb130	004b9aa0	later	in its object
+v26_004bb150	004b9ac0	later	in its object
+v26_004bb170	004b9ae0	later	in its object
+v26_004bb280	004b9c00	later	in its object
+v26_004bb430	004b9db0	later	in its object
+v26_004bb5e0	004b9f60	later	in its object
+v26_004bb660	004b9fe0	later	in its object
+v26_004bb770	004ba0e0	later	in its object
+v26_004bb810	004ba180	later	in its object
+v26_004bb920	004ba280	later	in its object
+v26_004bd720	004bc060	later	in its object
+v26_004bec10	004bd4a0	later	in its object
+v26_004c03d0	004beca0	later	in its object
+v26_004c0410	004bece0	later	certain
+v26_004c0440	004bed20	later	uncertain
+v26_004c0480	004bee30	later	in its object
+v26_004c0490	004bee40	later	in its object
+v26_004c0d60	004bf710	later	in its object
+v26_004c0ff0	004bf9b0	later	in its object
+v26_004c1050	004bfa10	later	in its object
+v26_004c3ce0	004c26c0	later	in its object
+v26_004c42e0	004c2cc0	later	in its object
+v26_004c4690	004c3070	later	in its object
+v26_004c4950	004c3330	later	in its object
+v26_004c4b30	004c3510	later	in its object
+v26_004c4db0	004c3790	later	in its object
+v26_004c6b40	004c5520	later	in its object
+v26_004c6b80	004c5560	later	in its object
+v26_004c9970	004c8350	later	in its object
+v26_004c99d0	004c83b0	later	in its object
+v26_004c9a40	004c8420	later	in its object
+v26_004c9ab0	004c8490	later	in its object
+v26_004c9b10	004c84f0	later	in its object
+v26_004c9b70	004c8550	later	in its object
+v26_004c9bc0	004c85a0	later	in its object
+v26_004c9c10	004c85f0	later	in its object
+v26_004c9c30	004c8610	later	in its object
+v26_004c9d80	004c8760	later	in its object
+v26_004c9de0	004c87c0	later	in its object
+v26_004c9e00	004c87e0	later	in its object
+v26_004c9f00	004c88e0	later	in its object
+v26_004c9fd0	004c89b0	later	in its object
+v26_004ca030	004c8a10	later	in its object
+v26_004ca0c0	004c8aa0	later	in its object
+v26_004ca110	004c8af0	later	in its object
+v26_004ca190	004c8b70	later	in its object
+v26_004ca1e0	004c8bc0	later	in its object
+v26_004ca270	004c8c50	later	in its object
+v26_004ca360	004c8d40	later	in its object
+v26_004ca3f0	004c8dd0	later	in its object
+v26_004ca4b0	004c8e90	later	in its object
+v26_004ca580	004c8f60	later	in its object
+v26_004ca650	004c9030	later	in its object
+v26_004ca700	004c90e0	later	in its object
+v26_004ca790	004c9170	later	in its object
+v26_004ca880	004c9260	later	in its object
+v26_004ca900	004c92e0	later	in its object
+v26_004ca9e0	004c93c0	later	in its object
+v26_004cab00	004c94e0	later	in its object
+v26_004cabc0	004c95a0	later	in its object
+v26_004cac70	004c9650	later	in its object
+v26_004cad70	004c9750	later	in its object
+v26_004cae60	004c9840	later	in its object
+v26_004caf10	004c98f0	later	in its object
+v26_004cb0a0	004c9a80	later	in its object
+v26_004cb1d0	004c9bb0	later	in its object
+v26_004cb2f0	004c9cd0	later	in its object
+v26_004cb420	004c9e00	later	in its object
+v26_004cb550	004c9f30	later	in its object
+v26_004cb5b0	004c9f90	later	in its object
+v26_004cb610	004c9ff0	later	in its object
+v26_004cb680	004ca060	later	in its object
+v26_004cb6e0	004ca0c0	later	in its object
+v26_004cb910	004ca2f0	later	in its object
+v26_004cba70	004ca450	later	in its object
+v26_004cbca0	004ca680	later	in its object
+v26_004cbe30	004ca810	later	in its object
+v26_004cbee0	004ca8c0	later	in its object
+v26_004cbff0	004ca9d0	later	in its object
+v26_004cc260	004cac40	later	in its object
+v26_004cc500	004caee0	later	in its object
+v26_004cc520	004caf00	later	in its object
+v26_004cc550	004caf30	later	in its object
+v26_004cc5f0	004cafd0	later	in its object
+v26_004cc650	004cb030	later	in its object
+v26_004cc750	004cb130	later	in its object
+v26_004cc970	004cb350	later	in its object
+v26_004ccaf0	004cb4d0	later	in its object
+v26_004ccb10	004cb4f0	later	in its object
+v26_004ccb40	004cb520	later	in its object
+v26_004ccb60	004cb540	later	in its object
+v26_004ccb90	004cb570	later	in its object
+v26_004ccbb0	004cb590	later	in its object
+v26_004ccbd0	004cb5b0	later	in its object
+v26_004ccbf0	004cb5d0	later	in its object
+v26_004ccc70	004cb650	later	in its object
+v26_004ccce0	004cb6c0	later	in its object
+v26_004ccd60	004cb740	later	in its object
+v26_004ccdd0	004cb7b0	later	in its object
+v26_004ccde0	004cb7c0	later	in its object
+v26_004ccdf0	004cb7d0	later	in its object
+v26_004cce90	004cb870	later	in its object
+v26_004ccf10	004cb8f0	later	in its object
+v26_004cd470	004cbe50	later	in its object
+v26_004cd560	004cbf40	later	in its object
+v26_004cd660	004cc040	later	in its object
+v26_004cd6b0	004cc090	later	in its object
+v26_004cdb20	004cc500	later	in its object
+v26_004cdb40	004cc520	later	in its object
+v26_004cdbc0	004cc5a0	later	in its object
+v26_004cdc10	004cc5f0	later	in its object
+v26_004cdc60	004cc640	later	in its object
+v26_004cdcb0	004cc690	later	in its object
+v26_004cdd00	004cc6e0	later	in its object
+v26_004cde00	004cc7e0	later	in its object
+v26_004cdef0	004cc8d0	later	in its object
+v26_004cdf20	004cc900	later	in its object
+v26_004cdf30	004cc910	later	in its object
+v26_004cdf50	004cc930	later	in its object
+v26_004cdfa0	004cc980	later	in its object
+v26_004ce030	004cca10	later	in its object
+v26_004ce0b0	004cca90	later	in its object
+v26_004ce140	004ccb20	later	in its object
+v26_004d06d0	004cf0b0	later	in its object
+v26_004d0710	004cf0f0	later	in its object
+v26_004d07a0	004cf180	later	in its object
+v26_004d0a00	004cf3e0	later	in its object
+v26_004d0a40	004cf420	later	in its object
+v26_004d0ce0	004cf6c0	later	in its object
+v26_004d0f50	004cf930	later	in its object
+v26_004d1020	004cfa00	later	in its object
+v26_004d1220	004cfc00	later	in its object
+v26_004d1290	004cfc70	later	in its object
+v26_004d1550	004cff30	later	in its object
+v26_004d1570	004cff50	later	in its object
+v26_004d15f0	004cffd0	later	in its object
+v26_004d1630	004d0010	later	in its object
+v26_004d16f0	004d00d0	later	in its object
+v26_004d1700	004d00e0	later	in its object
+v26_004d1740	004d0120	later	in its object
+v26_004d1770	004d0150	later	in its object
+v26_004d17c0	004d01a0	later	in its object
+v26_004d1af0	004d04d0	later	in its object
+v26_004d2a80	004d1460	later	in its object
+v26_004d2b00	004d14e0	later	in its object
+v26_004d32c0	004d1ca0	later	in its object
+v26_004d3a90	004d2470	later	in its object
+v26_004d3ae0	004d24c0	later	in its object
+v26_004d3b50	004d2530	later	in its object
+v26_004d3b70	004d2550	later	in its object
+v26_004d3bb0	004d2590	later	in its object
+v26_004d3d60	004d2740	later	in its object
+v26_004d3ed0	004d28b0	later	in its object
+v26_004d3f00	004d28e0	later	in its object
+v26_004d3f40	004d2920	later	in its object
+v26_004d3f50	004d2930	later	in its object
+v26_004d3f80	004d2960	later	in its object
+v26_004d4100	004d2ae0	later	in its object
+v26_004d4120	004d2b00	later	in its object
+v26_004d4710	004d30f0	later	in its object
+v26_004d4750	004d3130	later	in its object
+v26_004d5690	004d4070	later	in its object
+v26_004d6570	004d4f50	later	in its object
+v26_004d69b0	004d5390	later	in its object
+v26_004d7fc0	004d69a0	later	in its object
+v26_004d8130	004d6b10	later	in its object
+v26_004d8cc0	004d76a0	later	in its object
+v26_004db040	004d9a20	later	in its object
+v26_004db210	004d9bf0	later	in its object
+v26_004db760	004da140	later	in its object
+v26_004db8b0	004da290	later	in its object
+v26_004dbe50	004da830	later	in its object
+v26_004dbfa0	004da980	later	in its object
+v26_004dc470	004dae50	later	in its object
+v26_004dc790	004db170	later	in its object
+v26_004de0a0	004dca80	later	in its object
+v26_004de370	004dcd50	later	in its object
+v26_004df320	004ddd00	later	in its object
+v26_004df350	004ddd30	later	in its object
+v26_004df3e0	004dddc0	later	in its object
+v26_004df400	004ddde0	later	in its object
+v26_004df430	004dde10	later	in its object
+v26_004df460	004dde40	later	in its object
+v26_004df4e0	004ddec0	later	in its object
+v26_004df520	004ddf00	later	in its object
+v26_004df550	004ddf30	later	in its object
+v26_004df5b0	004ddf90	later	in its object
+v26_004df600	004ddfe0	later	in its object
+v26_004df620	004de000	later	in its object
+v26_004df660	004de040	later	in its object
+v26_004df850	004de230	later	in its object
+v26_004e0090	004dea70	later	in its object
+v26_004e0bb0	004eab10	later	in its object
+v26_004e0df0	004df5c0	later	in its object
+v26_004e0e20	004df5f0	later	in its object
+v26_004e0ef0	004df6c0	later	in its object
+v26_004e0f20	004df6f0	later	in its object
+v26_004e1740	004dff10	later	in its object
+v26_004e1750	004dff20	later	in its object
+v26_004e17f0	004dffc0	later	in its object
+v26_004e1820	004dfff0	later	in its object
+v26_004e2280	004e0a50	later	in its object
+v26_004e22d0	004e0aa0	later	in its object
+v26_004e26a0	004e0e70	later	in its object
+v26_004e2ab0	004e1280	later	in its object
+v26_004e2b30	004e1300	later	in its object
+v26_004e2bb0	004e1380	later	in its object
+v26_004e2cf0	004e14c0	later	in its object
+v26_004e2eb0	004e1680	later	in its object
+v26_004e2ed0	004e16a0	later	in its object
+v26_004e2f00	004e16d0	later	in its object
+v26_004e2f20	004e16f0	later	in its object
+v26_004e2f40	004e1710	later	in its object
+v26_004e2f60	004e1730	later	in its object
+v26_004e2f70	004e1740	later	in its object
+v26_004e5840	004e4030	later	in its object
+v26_004e5c10	004e4400	later	in its object
+v26_004e5d70	004e4560	later	in its object
+v26_004e5f90	004e4780	later	in its object
+v26_004e6190	004e4980	later	in its object
+v26_004e62b0	004e4aa0	later	in its object
+v26_004e8610	004e6e00	later	in its object
+v26_004e8640	004e6e30	later	in its object
+v26_004e86d0	004e6ec0	later	in its object
+v26_004e86f0	004e6ee0	later	in its object
+v26_004e8b40	004e7330	later	in its object
+v26_004ebda0	004ea590	later	paired, certain, certain
+v26_004ebdc0	004ea5b0	later	paired, certain, certain
+v26_004ebe60	004ea650	later	in its object
+v26_004ebe70	004ea660	later	in its object
+v26_004edde0	004ec7e0	later	in its object
+v26_004ee5c0	004ecfc0	later	in its object
+v26_004ee600	004ed000	later	in its object
+v26_004ee640	004ed040	later	in its object
+v26_004f0210	004eec10	later	in its object
+v26_004f02d0	004eecd0	later	in its object
+v26_004f0390	004eed90	later	in its object
+v26_004f0460	004eee60	later	in its object
+v26_004f05b0	004eefb0	later	in its object
+v26_004f0620	004ef020	later	in its object
+v26_004f0670	004ef070	later	in its object
+v26_004f06b0	004ef0b0	later	in its object
+v26_004f1d20	004f0720	later	in its object
+v26_004f1d40	004f0740	later	in its object
+v26_004f1d50	004f0750	later	in its object
+v26_004f1f70	004f0970	later	in its object
+v26_004f1f90	004f0990	later	in its object
+v26_004f3b70	004f2570	later	in its object
+v26_004f3b90	004f2590	later	in its object
+v26_004f3bb0	004f25b0	later	in its object
+v26_004f3c20	004f2620	later	in its object
+v26_004f3cd0	004f26d0	later	in its object
+v26_004f3de0	004f27e0	later	in its object
+v26_004f3ec0	004f28c0	later	in its object
+v26_004f3f20	004f2920	later	in its object
+v26_004f3f60	004f2960	later	in its object
+v26_004f3f80	004f2980	later	in its object
+v26_004f4020	004f2a20	later	in its object
+v26_004f4050	004f2a50	later	in its object
+v26_004f4070	004f2a70	later	in its object
+v26_004f4100	004f2b00	later	in its object
+v26_004f4910	004f3310	later	in its object
+v26_004f4990	004f3390	later	in its object
+v26_004f4e50	004f3850	later	in its object
+v26_004f4ee0	004f38e0	later	in its object
+v26_004f5840	004f4240	later	in its object
+v26_004f9250	004f7c50	later	in its object
+v26_004f95a0	004f7fa0	later	in its object
+v26_004fa680	004f9080	later	in its object
+v26_004faa20	004f9420	later	in its object
+v26_004fc790	004fb190	later	in its object
+v26_004fec90	004fd690	later	in its object
+v26_004fecc0	004fd6c0	later	in its object
+v26_004fed80	004fd780	later	in its object
+v26_004fee20	004fd820	later	in its object
+v26_004fef70	004fd970	later	in its object
+v26_004ff010	004fda10	later	in its object
+v26_004ff090	004fda90	later	in its object
+v26_004ff130	004fdb30	later	in its object
+v26_00500490	004fee90	later	in its object
+v26_005004e0	004feee0	later	in its object
+v26_005004f0	004feef0	later	in its object
+v26_00500500	004fef00	later	in its object
+v26_00500510	004fef10	later	in its object
+v26_00500520	004fef20	later	in its object
+v26_00500530	004fef30	later	in its object
+v26_00500540	004fef40	later	in its object
+v26_00500550	004fef50	later	in its object
+v26_00500560	004fef60	later	in its object
+v26_00500570	004fef70	later	in its object
+v26_00500580	004fef80	later	in its object
+v26_00500590	004fef90	later	in its object
+v26_005005a0	004fefa0	later	in its object
+v26_005005b0	004fefb0	later	in its object
+v26_005005c0	004fefc0	later	in its object
+v26_005005d0	004fefd0	later	in its object
+v26_005005e0	004fefe0	later	in its object
+v26_005005f0	004feff0	later	in its object
+v26_00500600	004ff000	later	in its object
+v26_00500610	004ff010	later	in its object
+v26_00500620	004ff020	later	in its object
+v26_00500630	004ff030	later	in its object
+v26_00500650	004ff050	later	in its object
+v26_00500670	004ff070	later	in its object
+v26_005006a0	004ff0a0	later	in its object
+v26_005006d0	004ff0d0	later	in its object
+v26_00500720	004ff120	later	in its object
+v26_00500750	004ff150	later	in its object
+v26_00500790	004ff190	later	in its object
+v26_005007a0	004ff1a0	later	in its object
+v26_00501c60	00500660	later	in its object
+v26_00501d20	00500720	later	in its object
+v26_005022f0	00500cf0	later	in its object
+v26_005026e0	005010e0	later	in its object
+v26_00504f10	00503910	later	in its object
+v26_00505800	00504200	later	in its object
+v26_005059c0	005043c0	later	in its object
+v26_00505a30	00504430	later	in its object
+v26_005063b0	00504db0	later	in its object
+v26_00506560	00504f60	later	in its object
+v26_00506750	00505150	later	in its object
+v26_00506850	00505250	later	in its object
+v26_0050b660	0050a060	later	in its object
+v26_0050b760	0050a160	later	in its object
+v26_0050b7e0	0050a1e0	later	in its object
+v26_0050b8b0	0050a2b0	later	in its object
+v26_0050c300	0050ad00	later	in its object
+v26_0050f1b0	0050dbb0	later	in its object
+v26_00510640	0050f040	later	in its object
+v26_00512930	00511330	later	in its object
+v26_00512f20	00511920	later	in its object
+v26_00512f30	00511930	later	in its object
+v26_00513070	00511a70	later	in its object
+v26_00513500	00511f00	later	in its object
+v26_00513510	00511f10	later	in its object
+v26_00514110	00512b10	later	in its object
+v26_00514170	00512b70	later	in its object
+v26_005144e0	00512ee0	later	in its object
+v26_00514530	00512f30	later	in its object
+v26_00514590	00512f90	later	in its object
+v26_00514940	00513340	later	in its object
+v26_00514ce0	005136e0	later	in its object
+v26_005151e0	00513be0	later	in its object
+v26_005152e0	00513ce0	later	in its object
+v26_005153c0	00513dc0	later	in its object
+v26_00515730	00514130	later	in its object
+v26_005157e0	005141e0	later	in its object
+v26_00515870	00514270	later	in its object
+v26_005159f0	005143f0	later	in its object
+v26_00515b40	00514540	later	in its object
+v26_00515cc0	005146c0	later	in its object
+v26_00515e10	00514810	later	in its object
+v26_00517980	00516380	later	in its object
+v26_00517bb0	005165b0	later	in its object
+v26_00517c80	00516680	later	in its object
+v26_0051a150	00518b50	later	in its object
+v26_0051a220	00518c20	later	in its object
+v26_0051a260	00518c60	later	in its object
+v26_0051a270	00518c70	later	in its object
+v26_0051a3a0	00518da0	later	in its object
+v26_0051a3f0	00518df0	later	in its object
+v26_0051a5a0	00518fa0	later	in its object
+v26_0051a640	00519040	later	in its object
+v26_0051a830	00519230	later	in its object
+v26_0051a860	00519260	later	in its object
+v26_0051a890	00519290	later	in its object
+v26_0051a8c0	005192c0	later	in its object
+v26_0051a910	00519310	later	in its object
+v26_0051a940	00519340	later	in its object
+v26_0051a970	00519370	later	in its object
+v26_0051a9a0	005193a0	later	in its object
+v26_0051a9d0	005193d0	later	in its object
+v26_0051aa40	00519440	later	in its object
+v26_0051aa60	00519460	later	in its object
+v26_0051aa90	00519490	later	in its object
+v26_0051aac0	005194c0	later	in its object
+v26_0051aaf0	005194f0	later	in its object
+v26_0051b1b0	00519bb0	later	in its object
+v26_0051b560	00519f60	later	in its object
+v26_0051bf00	0051a900	later	in its object
+v26_0051e500	0051cf00	later	in its object
+v26_0051f1b0	0051dbb0	later	in its object
+v26_0051f670	0051e070	later	in its object
+v26_0051f680	0051e080	later	in its object
+v26_0051f760	0051e160	later	in its object
+v26_00522200	00520c00	later	in its object
+v26_00522390	00520d90	later	in its object
+v26_00522410	00520e10	later	in its object
+v26_00522510	00520f10	later	in its object
+v26_00522710	00521110	later	in its object
+v26_00522890	00521290	later	in its object
+v26_00522910	00521310	later	in its object
+v26_00522990	00521390	later	in its object
+v26_00522c10	00521610	later	in its object
+v26_00522cd0	005216d0	later	in its object
+v26_00523060	00521a60	later	in its object
+v26_00523320	00521d20	later	in its object
+v26_00523410	00521e10	later	in its object
+v26_00536d50	00535750	later	in its object
+v26_00536dd0	005357d0	later	in its object
+v26_00536de0	005357e0	later	in its object
+v26_00536e10	00535810	later	in its object
+v26_00537500	00535f00	later	in its object
+v26_005381c0	00536bc0	later	in its object
+v26_00538210	00536c10	later	in its object
+v26_00538260	00536c60	later	in its object
+v26_005384b0	00536eb0	later	in its object
+v26_005397b0	005381b0	later	in its object
+v26_00539820	00538220	later	in its object
+v26_00539880	00538280	later	in its object
+v26_005398a0	005382a0	later	in its object
+v26_005398f0	005382f0	later	in its object
+v26_00539950	00538350	later	in its object
+v26_005399b0	005383b0	later	in its object
+v26_00539a50	00538450	later	in its object
+v26_00539af0	005384f0	later	in its object
+v26_00539b20	00538520	later	in its object
+v26_00539b50	00538550	later	in its object
+v26_00539c50	00538650	later	in its object
+v26_00539d00	00538700	later	in its object
+v26_00542370	00540d70	later	in its object
+v26_00548e00	00547810	later	in its object
+v26_00548e20	00547830	later	certain
+v26_00548e26	00547836	later	certain
+v26_00548e2c	0054783c	later	certain
+v26_00548e32	00547842	later	certain
+v26_00548e38	00547848	later	certain
+v26_00548e3e	0054784e	later	certain
+v26_00548fc0	005479d0	later	in its object
+v26_005496f0	00548220	later	in its object
+v26_005497e0	00548310	later	in its object
+v26_00549890	005483c0	later	in its object
+v26_00549970	005484a0	later	in its object
+v26_005499b0	005484e0	later	in its object
+v26_005499f0	00548520	later	in its object
+v26_00549a80	005485b0	later	in its object
+v26_00549af0	00548620	later	in its object
+v26_00549b10	00548640	later	in its object
+v26_0054a1b0	00548d80	later	certain
+v26_0054a410	00549000	later	in its object
+v26_0054a5a0	00549190	later	in its object
+v26_0054a760	00549350	later	in its object
+v26_0054a7b0	005493a0	later	in its object
+v26_0054a800	005493f0	later	in its object
+v26_0054c510	0054b100	later	in its object
+v26_0054f4e0	0054e0d0	later	in its object
+v26_005514e0	00550010	later	in its object
+v26_00554830	00553310	later	in its object
+v26_005548b0	00553390	later	in its object
+v26_00554960	00553440	later	in its object
+v26_00555400	00553ed0	later	in its object
+v26_005554f0	00553fe0	later	in its object
+v26_00556420	00554f10	later	in its object
+v26_00558190	00556b50	later	in its object
+v26_0055a120	00558ac0	later	in its object
+v26_0055ae30	005597d0	later	in its object
+v26_0055d110	0055ba80	later	in its object
+v26_0055d130	0055baa0	later	in its object
+v26_0055d170	0055bae0	later	in its object
+v26_0055d190	0055bb00	later	in its object
+v26_0055d1a0	0055bb10	later	in its object
+v26_0055d1b0	0055bb20	later	in its object
+v26_0055dc70	0055c5e0	later	in its object
+v26_0055e340	0055cc70	later	in its object
+v26_00561d60	00560610	later	in its object
+v26_00562c40	005614e0	later	in its object
+v26_005633c0	00561c40	later	in its object
+v26_005633f0	00561c70	later	in its object
+v26_00563520	00561da0	later	in its object
+v26_00563550	00561dd0	later	in its object
+v26_00564a60	005632e0	later	in its object
+v26_00564b20	005633a0	later	in its object
+v26_00565370	00563c10	later	in its object
+v26_005655d0	00563e70	later	certain
+v26_00565670	00563f30	later	in its object
+v26_005656a0	00563f60	later	certain
+v26_005658e0	005642f0	later	in its object
+v26_00565900	00564310	later	in its object
+v26_00565910	00564320	later	in its object
+v26_00565950	00564360	later	in its object
+v26_00565a00	00564480	later	in its object
+v26_00565c10	00564690	later	in its object
+v26_00565d00	00564780	later	in its object
+v26_00565d10	00564790	later	in its object
+v26_00565d20	005647a0	later	in its object
+v26_00565d30	005647b0	later	in its object
+v26_00565d40	005647c0	later	in its object
+v26_00565d50	005647d0	later	in its object
+v26_00565fc0	00564a40	later	certain
+v26_005660a0	00564b20	later	in its object
+v26_005660e0	00564b60	later	in its object
+v26_00566100	00564b80	later	certain
+v26_005662c0	00564cd0	later	certain
+v26_005664f0	00564e30	later	in its object
+v26_00566520	00564e60	later	in its object
+v26_00566540	00564f00	later	uncertain
+v26_00566600	00564f70	later	in its object
+v26_00566620	00564f90	later	in its object
+v26_00566650	00564fc0	later	in its object
+v26_00566910	00565210	later	in its object
+v26_005672b0	00565b70	later	in its object
+v26_005673e0	00565ca0	later	in its object
+v26_00567430	00565cf0	later	in its object
+v26_005674b0	00565d70	later	in its object
+v26_005674f0	00565db0	later	in its object
+v26_00567560	00565e20	later	in its object
+v26_00567580	00565e40	later	in its object
+v26_00567640	00565f00	later	in its object
+v26_005677a0	00566060	later	in its object
+v26_00567860	00566120	later	in its object
+v26_00567a50	00566310	later	in its object
+v26_00567ab0	00566370	later	in its object
+v26_00569000	00567860	later	in its object
+v26_0056bb60	0056a3a0	later	in its object
+v26_0056bda0	0056a5e0	later	in its object
+v26_0056bee0	0056a730	later	in its object
+v26_0056c390	0056abe0	later	in its object
+v26_0056c3c0	0056ac10	later	in its object
+v26_0056da20	0056c240	later	in its object
+v26_0056dc80	0056c4a0	later	in its object
+v26_0056de90	0056c6b0	later	in its object
+v26_0056dee0	0056c700	later	in its object
+v26_0056df40	0056c760	later	paired, certain, certain
+v26_0056dfa0	0056c7c0	later	in its object
+v26_0056e0b0	0056c8d0	later	in its object
+v26_0056e0f0	0056c910	later	in its object
+v26_0056e190	0056c9b0	later	in its object
+v26_0056e220	0056ca40	later	in its object
+v26_0056e240	0056ca60	later	in its object
+v26_0056e270	0056ca90	later	in its object
+v26_0056e280	0056caa0	later	in its object
+v26_0056e2a0	0056cac0	later	in its object
+v26_0056e2f0	0056cb10	later	in its object
+v26_0056e330	0056cb50	later	in its object
+v26_0056e4d0	0056ccf0	later	in its object
+v26_0056e530	0056cd50	later	in its object
+v26_0056e550	0056cd70	later	in its object
+v26_0056e610	0056ce20	later	in its object
+v26_0056e660	0056ce70	later	in its object
+v26_0056e8a0	0056d0b0	later	in its object
+v26_0056ebe0	0056d3f0	later	in its object
+v26_0056f0e0	0056d8f0	later	in its object
+v26_0056f2c0	0056dad0	later	in its object
+v26_0056fa90	0056e2a0	later	in its object
+v26_00570040	0056e850	later	in its object
+v26_005700d0	0056e8e0	later	in its object
+v26_00570130	0056e940	later	in its object
+v26_005701c0	0056e9d0	later	in its object
+v26_00570220	0056ea30	later	in its object
+v26_00570350	0056eb60	later	in its object
+v26_00570400	0056ec10	later	in its object
+v26_005704f0	0056ed00	later	in its object
+v26_00570530	0056ed40	later	in its object
+v26_00570580	0056ed90	later	in its object
+v26_00570700	0056eef0	later	in its object
+v26_00570c50	0056f400	later	in its object
+v26_00570d50	0056f500	later	in its object
+v26_00570d70	0056f520	later	in its object
+v26_00570d80	0056f530	later	in its object
+v26_00570ee0	0056f690	later	in its object
+v26_00571080	0056f830	later	in its object
+v26_00571280	0056fa30	later	in its object
+v26_005741d0	00572900	later	in its object
+v26_005741e0	00572910	later	in its object
+v26_00577870	00575f60	later	in its object
+v26_00577e20	00576510	later	in its object
+v26_00578e60	00577530	later	in its object
+v26_00578ed0	005775a0	later	in its object
+v26_00578fd0	00577680	later	in its object
+v26_0057a400	00578ab0	later	in its object
+v26_0057a440	00578af0	later	in its object
+v26_0057bae0	00590120	later	in its object
+v26_0057bb10	00590150	later	in its object
+v26_0057bb80	005901b0	later	in its object
+v26_0057bc00	00590230	later	in its object
+v26_0057bc20	00590250	later	in its object
+v26_0057bc40	00590270	later	in its object
+v26_0057bcc0	005902f0	later	in its object
+v26_0057bcd0	00590300	later	in its object
+v26_0057bce0	00590310	later	in its object
+v26_0057bd70	00590390	later	in its object
+v26_0057bd80	00590390	later	in its object
+v26_0057bd90	005903a0	later	in its object
+v26_0057be20	00590430	later	in its object
+v26_0057be70	0057a190	later	in its object
+v26_0057bea0	0057a1c0	later	in its object
+v26_0057c3a0	0057a700	later	in its object
+v26_0057c3c0	0057a720	later	in its object
+v26_0057c6c0	0057aa20	later	in its object
+v26_0057c6d0	0057aa30	later	in its object
+v26_0057d8d0	0057bc30	later	in its object
+v26_0057d910	0057bc70	later	in its object
+v26_0057d960	0057bcc0	later	in its object
+v26_0057d9b0	0057bd10	later	in its object
+v26_00580200	0057e550	later	in its object
+v26_00582d50	00581170	later	in its object
+v26_00587ea0	00586240	later	in its object
+v26_00588740	00586ad0	later	in its object
+v26_00589450	005877a0	later	in its object
+v26_005898e0	00587c30	later	in its object
+v26_00592240	005904d0	later	in its object
+v26_005922d0	00590560	later	in its object
+v26_00592310	005905a0	later	in its object
+v26_00592370	00590600	later	in its object
+v26_005923d0	00590660	later	in its object
+v26_00592620	005908b0	later	in its object
+v26_00592670	00590900	later	in its object
+v26_00592c00	00590e90	later	in its object
+v26_00592d00	00590f90	later	in its object
+v26_00592f80	00591210	later	in its object
+v26_00594a40	00592c90	later	in its object
+v26_00598870	00596b40	later	in its object
+v26_005989c0	00596c90	later	in its object
+v26_00598a80	00596d50	later	in its object
+v26_00599020	00597300	later	in its object
+v26_00599070	00597340	later	in its object
+v26_00599090	00597360	later	in its object
+v26_00599250	00597500	later	in its object
+v26_00599260	00597510	later	in its object
+v26_00599360	00597610	later	in its object
+v26_00599380	00597630	later	in its object
+v26_00599520	005977b0	later	in its object
+v26_00599550	005977e0	later	in its object
+v26_005998d0	00597b70	later	in its object
+v26_005998e0	00597b80	later	in its object
+v26_00599930	00597bd0	later	in its object
+v26_00599940	00597be0	later	in its object
+v26_005999a0	00597c40	later	in its object
+v26_005999f0	00597c90	later	in its object
+v26_00599ae0	00597d80	later	in its object
+v26_00599b40	00597de0	later	in its object
+v26_00599bd0	00597e80	later	in its object
+v26_00599c80	00597f30	later	in its object
+v26_0059a090	00598300	later	in its object
+v26_0059a0b0	00598320	later	in its object
+v26_0059a0d0	00598340	later	in its object
+v26_0059a0f0	00598360	later	in its object
+v26_0059a110	00598380	later	in its object
+v26_0059a250	005984d0	later	in its object
+v26_0059a2d0	00598550	later	in its object
+v26_0059a330	005985b0	later	in its object
+v26_0059a390	00598610	later	in its object
+v26_0059a3e0	00598660	later	in its object
+v26_0059a450	005986d0	later	in its object
+v26_0059a4b0	00598730	later	in its object
+v26_0059a4d0	00598750	later	in its object
+v26_0059a620	005988a0	later	in its object
+v26_0059a6e0	00598960	later	in its object
+v26_0059a8e0	00598b60	later	in its object
+v26_0059aa10	00598c90	later	in its object
+v26_0059ab00	00598da0	later	in its object
+v26_0059b090	00599310	later	in its object
+v26_0059b0e0	00599360	later	in its object
+v26_0059b100	00599380	later	in its object
+v26_0059b200	00599440	later	in its object
+v26_0059b2e0	00599520	later	in its object
+v26_0059b300	00599540	later	in its object
+v26_0059b320	00599560	later	in its object
+v26_0059b3a0	005995e0	later	in its object
+v26_0059b3e0	00599620	later	in its object
+v26_0059b3f0	00599630	later	in its object
+v26_0059b440	00599680	later	in its object
+v26_0059b480	005996c0	later	in its object
+v26_0059b4d0	00599710	later	in its object
+v26_0059b530	00599770	later	in its object
+v26_0059b560	005997b0	later	in its object
+v26_0059b5c0	00599810	later	in its object
+v26_0059b5e0	00599830	later	in its object
+v26_0059b650	005998a0	later	in its object
+v26_0059b660	005998b0	later	in its object
+v26_0059b6d0	00599920	later	in its object
+v26_0059b800	00599a50	later	in its object
+v26_0059b820	00599a70	later	in its object
+v26_0059b8d0	00599b20	later	in its object
+v26_0059b9f0	00599c40	later	in its object
+v26_0059bef0	0059a130	later	in its object
+v26_0059c070	0059a2a0	later	in its object
+v26_0059c0b0	0059a2e0	later	in its object
+v26_0059c230	0059a440	later	in its object
+v26_0059c240	0059a450	later	in its object
+v26_0059c420	0059a630	later	in its object
+v26_0059c890	0059aab0	later	in its object
+v26_0059c960	0059ab80	later	in its object
+v26_0059c9f0	0059ac10	later	in its object
+v26_0059ca90	0059acb0	later	in its object
+v26_0059cab0	0059acd0	later	in its object
+v26_0059cac0	0059ace0	later	in its object
+v26_0059cb00	0059ad20	later	in its object
+v26_0059cc40	0059ae70	later	in its object
+v26_0059cd00	0059af30	later	in its object
+v26_0059cf50	0059b150	later	in its object
+v26_0059cf70	0059b170	later	in its object
+v26_0059d180	0059b380	later	in its object
+v26_0059d390	0059b5a0	later	in its object
+v26_0059d460	0059b670	later	in its object
+v26_0059d5f0	0059b800	later	in its object
+v26_0059d750	0059b960	later	in its object
+v26_0059d8b0	0059bab0	later	in its object
+v26_0059d900	0059bb00	later	in its object
+v26_0059d910	0059bb10	later	in its object
+v26_0059d970	0059bb70	later	in its object
+v26_0059d9c0	0059bbc0	later	in its object
+v26_0059da90	0059bc90	later	in its object
+v26_0059db00	0059bd00	later	in its object
+v26_0059db70	0059bd70	later	in its object
+v26_0059db90	0059bd90	later	in its object
+v26_0059dd20	0059bef0	later	in its object
+v26_0059df30	0059c100	later	in its object
+v26_0059df50	0059c120	later	in its object
+v26_0059dfd0	0059c1a0	later	in its object
+v26_0059e230	0059c400	later	in its object
+v26_0059e280	0059c450	later	in its object
+v26_0059e2b0	0059c480	later	in its object
+v26_0059e490	0059c660	later	in its object
+v26_0059e6d0	0059c8a0	later	in its object
+v26_0059e700	0059c8d0	later	in its object
+v26_0059e720	0059c8f0	later	in its object
+v26_0059eac0	0059cc90	later	in its object
+v26_0059f190	0059d350	later	in its object
+v26_0059f1e0	0059d3a0	later	in its object
+v26_0059f200	0059d3c0	later	in its object
+v26_0059f290	0059d450	later	in its object
+v26_0059f310	0059d4d0	later	in its object
+v26_0059f470	0059d630	later	in its object
+v26_0059f520	0059d6e0	later	in its object
+v26_0059f5d0	0059d7a0	later	in its object
+v26_0059f620	0059d7f0	later	in its object
+v26_0059f640	0059d810	later	in its object
+v26_0059f670	0059d840	later	in its object
+v26_0059f6a0	0059d870	later	in its object
+v26_0059f6c0	0059d890	later	in its object
+v26_0059f700	0059d8d0	later	in its object
+v26_0059f720	0059d8f0	later	in its object
+v26_0059f740	0059d910	later	in its object
+v26_0059f760	0059d930	later	in its object
+v26_0059f780	0059d950	later	in its object
+v26_0059fea0	0059e070	later	in its object
+v26_0059fef0	0059e0c0	later	in its object
+v26_0059ff30	0059e100	later	in its object
+v26_0059ff60	0059e130	later	in its object
+v26_005a4460	005a2680	later	in its object
+v26_005a45c0	005a27e0	later	in its object
+v26_005a4840	005a2a50	later	in its object
+v26_005a4f90	005a3180	later	in its object
+v26_005a4fa0	005a3190	later	in its object
+v26_005a50e0	005a32d0	later	in its object
+v26_005a5140	005a3330	later	in its object
+v26_005a51d0	005a33c0	later	in its object
+v26_005a5990	005a3b50	later	in its object
+v26_005a59c0	005a3b80	later	in its object
+v26_005a5a10	005a3bd0	later	in its object
+v26_005a5a70	005a3c30	later	in its object
+v26_005a5a90	005a3c50	later	in its object
+v26_005a5ac0	005a3c80	later	in its object
+v26_005a5ad0	005a3c90	later	in its object
+v26_005a5b10	005a3cd0	later	in its object
+v26_005a5d10	005a3ed0	later	in its object
+v26_005a5e60	005a4020	later	in its object
+v26_005a5fd0	005a4190	later	in its object
+v26_005a6000	005a41c0	later	in its object
+v26_005a6070	005a4230	later	in its object
+v26_005a60d0	005a4290	later	in its object
+v26_005a62e0	005a44a0	later	in its object
+v26_005a6380	005a4530	later	in its object
+v26_005a6420	005a45d0	later	in its object
+v26_005a6530	005a46e0	later	in its object
+v26_005a6700	005a48b0	later	in its object
+v26_005a6730	005a48e0	later	in its object
+v26_005a6760	005a4910	later	in its object
+v26_005a6800	005a49b0	later	in its object
+v26_005a6950	005a4b00	later	in its object
+v26_005a6af0	005a4ca0	later	in its object
+v26_005a6b40	005a4cf0	later	in its object
+v26_005a6b90	005a4d40	later	in its object
+v26_005a6c50	005a4e00	later	in its object
+v26_005a6cc0	005a4e70	later	in its object
+v26_005a6d30	005a4ee0	later	in its object
+v26_005a9b40	005a7d20	later	in its object
+v26_005aaef0	005a9080	later	in its object
+v26_005ab090	005a9210	later	in its object
+v26_005abd90	005a9f10	later	in its object
+v26_005abdb0	005a9f30	later	in its object
+v26_005abdd0	005a9f50	later	in its object
+v26_005abe10	005a9f90	later	in its object
+v26_005abe30	005a9fb0	later	in its object
+v26_005abe40	005a9fc0	later	in its object
+v26_005abfc0	005aa140	later	in its object
+v26_005ac000	005aa180	later	in its object
+v26_005ac010	005aa190	later	in its object
+v26_005ac220	005aa3a0	later	in its object
+v26_005ac4e0	005aa660	later	in its object
+v26_005ac530	005aa6b0	later	in its object
+v26_005ad370	005ab460	later	in its object
+v26_005ad4c0	005ab5b0	later	in its object
+v26_005ad4f0	005ab5e0	later	in its object
+v26_005ad5a0	005ab690	later	in its object
+v26_005b0050	005ae150	later	in its object
+v26_005b0070	005ae170	later	in its object
+v26_005b0150	005ae230	later	in its object
+v26_005b0170	005ae250	later	in its object
+v26_005b02b0	005ae350	later	in its object
+v26_005b02d0	005ae370	later	in its object
+v26_005b03e0	005ae460	later	in its object
+v26_005b0400	005ae480	later	in its object
+v26_005b0590	005ae610	later	in its object
+v26_005b05b0	005ae630	later	in its object
+v26_005b0710	005ae790	later	in its object
+v26_005b3130	005b0ff0	later	in its object
+v26_005b6d80	005b4c20	later	in its object
+v26_005b6dd0	005b4c70	later	in its object
+v26_005b6de0	005b4c80	later	in its object
+v26_005b6e30	005b4cd0	later	in its object
+v26_005b6e70	005b4d10	later	in its object
+v26_005b6fa0	005b4e40	later	in its object
+v26_005b7000	005b4ea0	later	in its object
+v26_005b70d0	005b4f70	later	in its object
+v26_005b7110	005b4fb0	later	in its object
+v26_005b7190	005b5030	later	in its object
+v26_005b7200	005b50a0	later	in its object
+v26_005b7260	005b5100	later	in its object
+v26_005b7270	005b5110	later	in its object
+v26_005b7280	005b5120	later	in its object
+v26_005b72a0	005b5140	later	in its object
+v26_005b72d0	005b5170	later	in its object
+v26_005b72e0	005b5180	later	in its object
+v26_005b74d0	005b5360	later	in its object
+v26_005b76e0	005b5540	later	in its object
+v26_005b76f0	005b5550	later	in its object
+v26_005b77c0	005b55f0	later	in its object
+v26_005b77e0	005b5610	later	in its object
+v26_005b7900	005b5730	later	in its object
+v26_005b7ad0	005b5910	later	in its object
+v26_005b7b50	005b5990	later	in its object
+v26_005b7b70	005b59b0	later	in its object
+v26_005ba4c0	005b82c0	later	in its object
+v26_005bb1f0	005b8ff0	later	in its object
+v26_005bb260	005b9060	later	in its object
+v26_005bb4c0	005b92c0	later	in its object
+v26_005bb4e0	005b92e0	later	in its object
+v26_005bb570	005b9370	later	in its object
+v26_005bb590	005b9390	later	in its object
+v26_005bb5c0	005b93c0	later	in its object
+v26_005bb5d0	005b93d0	later	in its object
+v26_005bb5e0	005b93e0	later	in its object
+v26_005bb6b0	005b94b0	later	in its object
+v26_005bb6d0	005b94d0	later	in its object
+v26_005bb700	005b9500	later	in its object
+v26_005bb740	005b9540	later	in its object
+v26_005bb790	005b9590	later	in its object
+v26_005bb7d0	005b95d0	later	in its object
+v26_005bb810	005b9610	later	in its object
+v26_005bb860	005b9660	later	in its object
+v26_005bba90	005b9890	later	in its object
+v26_005bbd00	005b9ae0	later	in its object
+v26_005bbd30	005b9b10	later	in its object
+v26_005bbdf0	005b9bd0	later	in its object
+v26_005bbe80	005b9c60	later	in its object
+v26_005bbf30	005b9d10	later	in its object
+v26_005bbf40	005b9d20	later	in its object
+v26_005bbf50	005b9d30	later	in its object
+v26_005bbf70	005b9d50	later	in its object
+v26_005bbfa0	005b9d80	later	in its object
+v26_005bbfc0	005b9da0	later	in its object
+v26_005bc050	005b9e30	later	in its object
+v26_005bd660	005bb440	later	in its object
+v26_005bda80	005bb860	later	in its object
+v26_005c17d0	005bf5a0	later	in its object
+v26_005c1800	005bf5d0	later	in its object
+v26_005c1980	005bf750	later	in its object
+v26_005c19f0	005bf7c0	later	in its object
+v26_005c1a80	005bf850	later	in its object
+v26_005c1d20	005bfaf0	later	in its object
+v26_005c1d30	005bfb00	later	in its object
+v26_005c2c90	005c09f0	later	in its object
+v26_005c64b0	005c4140	later	in its object
+v26_005c6900	005c4550	later	in its object
+v26_005c7b20	005c5720	later	in its object
+v26_005c9790	005c7360	later	in its object
+v26_005c9e60	005c79d0	later	in its object
+v26_005c9fa0	005c7b10	later	in its object
+v26_005ca0b0	005c7c10	later	in its object
+v26_005ca110	005c7c70	later	in its object
+v26_005ca3f0	005c7f50	later	in its object
+v26_005ca720	005c8280	later	in its object
+v26_005cc480	005c9f00	later	in its object
+v26_005d2e90	005d0660	later	in its object
+v26_005d3830	005d1010	later	in its object
+v26_005d3d30	005d14c0	later	in its object
+v26_005de370	005db870	later	in its object
+v26_005de3d0	005db8d0	later	in its object
+v26_005de7c0	005dbcc0	later	in its object
+v26_005def10	005dc410	later	in its object
+v26_005def80	005dc480	later	in its object
+v26_005df450	005dc950	later	in its object
+v26_005e25f0	005dfb10	later	in its object
+v26_005e36e0	005e0b60	later	in its object
+v26_005e3720	005e0ba0	later	in its object
+v26_005e37a0	005e0c20	later	in its object
+v26_005e3940	005e0ce0	later	in its object
+v26_005e3df0	005e1180	later	in its object
+v26_005e3eb0	005e1240	later	in its object
+v26_005e4140	005e1500	later	in its object
+v26_005e41e0	005e15b0	later	certain
+v26_005e42b0	005e1680	later	in its object
+v26_005e43c0	005e1790	later	in its object
+v26_005e4510	005e18e0	later	in its object
+v26_005e45f0	005e19c0	later	in its object
+v26_005e46d0	005e1aa0	later	in its object
+v26_005e4710	005e1ae0	later	in its object
+v26_005e4890	00548750	later	in its object
+v26_005e48a0	005e1c50	later	in its object
+v26_005e4b30	005e1ea0	later	in its object
+v26_005e4b90	005e1f00	later	in its object
+v26_005e4bf0	005e1f60	later	in its object
+v26_005e4c90	005e2000	later	in its object
+v26_005e54f0	005e2860	later	in its object
+v26_005e5550	005e28c0	later	in its object
+v26_005e5e20	005e3190	later	in its object
+v26_005e5ea0	005e3210	later	in its object
+v26_005e5f40	005e32b0	later	in its object
+v26_005e5f60	005e32d0	later	in its object
+v26_005e5f80	005e32f0	later	in its object
+v26_005e5f90	005e3300	later	in its object
+v26_005e6010	005e3380	later	in its object
+v26_005e77d0	005e4b40	later	in its object
+v26_005e7800	005e4b70	later	in its object
+v26_005e7a20	005e4d90	later	in its object
+v26_005e7ee0	005e5270	later	in its object
+v26_005e80c0	005e5450	later	in its object
+v26_005e83c0	005e5790	later	in its object
+v26_005e8470	005e5840	later	in its object
+v26_005e8a30	005e5de0	later	in its object
+v26_005e8d80	005e60e0	later	in its object
+v26_005e8ee0	005e6240	later	in its object
+v26_005e8fa0	005e6300	later	in its object
+v26_005e9120	005e6480	later	in its object
+v26_005e9130	005e6490	later	in its object
+v26_005e9140	005e64a0	later	in its object
+v26_005e9260	005e65b0	later	in its object
+v26_005e9270	005e65c0	later	in its object
+v26_005e92c0	005e6610	later	in its object
+v26_005e93a0	005e66f0	later	in its object
+v26_005e93b0	005e6700	later	in its object
+v26_005e93d0	005e6720	later	in its object
+v26_005e9b30	005e6e30	later	in its object
+v26_005e9db0	005e7080	later	in its object
+v26_005e9e60	005e7130	later	in its object
+v26_005e9f00	005e71d0	later	in its object
+v26_005ea240	005e74e0	later	in its object
+v26_005eb020	005e8290	later	in its object
+v26_005eb150	005e83c0	later	in its object
+v26_005ebf00	005e9170	later	in its object
+v26_005ebfc0	005e9230	later	in its object
+v26_005ec3e0	005e9650	later	in its object
+v26_005ec4e0	005e9750	later	in its object
+v26_005ec540	005e97b0	later	in its object
+v26_005ec5a0	005e9810	later	in its object
+v26_005ec600	005e9870	later	in its object
+v26_005ec620	005e9890	later	in its object
+v26_005ec820	005e9a90	later	in its object
+v26_005ec880	005e9af0	later	in its object
+v26_005ec8e0	005e9b50	later	in its object
+v26_005ec940	005e9bb0	later	in its object
+v26_005ec960	005e9bd0	later	in its object
+v26_005eca10	005e9c80	later	in its object
+v26_005ecc20	005e9e90	later	in its object
+v26_005f1760	005ee920	later	in its object
+v26_005f18d0	005eea90	later	in its object
+v26_005f36f0	005f08b0	later	in its object
+v26_005f4420	005f15e0	later	in its object
+v26_005f4be0	005f1da0	later	in its object
+v26_005f9b10	005f6ca0	later	in its object
+v26_005fa040	005f71d0	later	in its object
+v26_005fa0d0	005f7260	later	in its object
+v26_005fa100	005f7290	later	in its object
+v26_005fa110	005f72a0	later	in its object
+v26_005fa400	005f7580	later	in its object
+v26_005fa460	005f75e0	later	in its object
+v26_005fa470	005f75f0	later	in its object
+v26_005fa480	005f7600	later	in its object
+v26_005fa970	005f7af0	later	in its object
+v26_005fb870	005f89c0	later	in its object
+v26_005ff670	005fc6e0	later	in its object
+v26_005fffa0	005fd020	later	in its object
+v26_00601110	005fe190	later	certain
+v26_00604781	00601801	later	certain
+v26_0060493d	006019bd	later	certain
+v26_00604b0c	00601b8c	later	certain
+v26_006050f2	00602172	later	certain
+v26_00605216	00602296	later	certain
+v26_0060591c	0060299c	later	certain
+v26_00606106	00603186	later	certain
+v26_00606111	00603191	later	certain
+v26_0060611c	0060319c	later	certain
+v26_00607af1	00604b71	later	certain
+v26_0060806d	006050ed	later	certain
+v26_00608170	006051f0	later	certain
+v26_006087d7	006058f7	later	certain
+v26_00609252	00606422	later	certain
+v26_00609420	006065f0	later	certain
+v26_00609596	00606766	later	certain
+v26_00609684	00606854	later	certain
+v26_006099f8	00606bc8	later	certain
+v26_00618ad0	00617350	later	in its object
+v26_00618b00	00617380	later	in its object
+v26_00618b30	006173b0	later	in its object
+v26_0061b650	00619ed0	later	in its object
+v26_0061b6f0	00619f70	later	in its object
+v26_0061db50	0061c3d0	later	in its object
+v26_0061dc60	0061c4e0	later	in its object
+v26_0061dc90	0061c510	later	in its object
+v26_0061dd90	0061c610	later	in its object
+v26_0061df70	0061c7f0	later	in its object
+v26_0061dfc0	0061c840	later	in its object
+v26_0061dfd0	0061c850	later	in its object
+v26_0061e040	0061c8c0	later	in its object
+v26_0061e0b0	0061c930	later	in its object
+v26_0061e0c0	0061c940	later	in its object
+v26_0061e0d0	0061c950	later	in its object
+v26_0061e130	0061c9b0	later	in its object
+v26_0061e190	0061ca10	later	in its object
+v26_0061e1a0	0061ca20	later	in its object
+v26_0061e1b0	0061ca30	later	in its object
+v26_0061e260	0061cae0	later	in its object
+v26_0061e3a0	0061cc20	later	in its object
+v26_0061e560	0061cde0	later	in its object
+v26_0061e5b0	0061ce30	later	in its object
+v26_0061e880	0061d100	later	in its object
+v26_0061e8f0	0061d170	later	in its object
+v26_0061ea10	0061d290	later	in its object
+v26_0061ea20	0061d2a0	later	in its object
+v26_0061ea60	0061d2e0	later	in its object
+v26_0061ebf0	0061d470	later	in its object
+v26_0061ef30	0061d7b0	later	in its object
+v26_0061efc0	0061d840	later	in its object
+v26_0061f0c0	0061d940	later	in its object
+v26_0061f2b0	0061db30	later	in its object
+v26_0061f3e0	0061dc60	later	in its object
+v26_0061f5c0	0061de40	later	in its object
+v26_0061f7c0	0061e040	later	in its object
+v26_0061f7f0	0061e070	later	in its object
+v26_0061f9a0	0061e220	later	in its object
+v26_0061f9c0	0061e240	later	in its object
+v26_0061fc70	0061e4f0	later	in its object
+v26_0061fcd0	0061e550	later	in its object
+v26_0061fd80	0061e600	later	in its object
+v26_0061fe30	0061e6b0	later	in its object
+v26_0061fea0	0061e720	later	in its object
+v26_0061fee0	0061e760	later	in its object
+v26_0061ff10	0061e790	later	in its object
+v26_0061ff40	0061e7c0	later	in its object
+v26_0061ff60	0061e7e0	later	in its object
+v26_0061ff80	0061e800	later	in its object
+v26_006200a0	0061e920	later	in its object
+v26_00621030	0061f8b0	later	in its object
+v26_006210a0	0061f920	later	in its object
+v26_00621170	0061f9f0	later	in its object
+v26_006212c0	0061fb40	later	in its object
+v26_006212f0	0061fb70	later	in its object
+v26_006236f0	00621f10	later	in its object
+v26_00623760	00621f80	later	in its object
+v26_00624000	00622820	later	in its object
+v26_0063a530	00639530	later	data
+v26_0063d450	0063c454	later	data
+v26_0063d720	0063c724	later	data
+v26_0063db48	0063cb48	later	data
+v26_0063db5c	0063cb5c	later	data
+v26_0063f6d8	0063e6d8	later	data
+v26_0063f734	0063e734	later	data
+v26_0063f984	0063e978	later	data
+v26_006402f0	0063f2f0	later	data
+v26_00640304	0063f304	later	data
+v26_00641954	00640954	later	data
+v26_00642284	00641284	later	between
+v26_00642680	00641680	later	data
+v26_00642688	00641688	later	data
+v26_006426b4	006416b4	later	data
+v26_00643f60	00642f70	later	data
+v26_006442c8	006432d8	later	data
+v26_006442d4	006432e4	later	data
+v26_006442f4	00643304	later	data
+v26_00644a50	00643a60	later	data
+v26_006451c0	006441d0	later	data
+v26_0066b668	0066a680	later	between
+v26_0066b884	0066a89c	later	data
+v26_0066d730	0066c748	later	data
+v26_0066d734	0066c74c	later	data
+v26_0066d738	0066c750	later	data
+v26_0066d73c	0066c754	later	data
+v26_0066debc	0066ced4	later	data
+v26_00670424	0066f43c	later	data
+v26_00670434	0066f44c	later	data
+v26_00671ad0	00670af0	later	data
+v26_00671ad4	00670af4	later	data
+v26_00671ad8	00670af8	later	data
+v26_00671b58	00670b78	later	data
+v26_006724b4	006714d4	later	data
+v26_006728a4	006718c4	later	data
+v26_00674088	006730a8	later	data
+v26_006741cc	006731ec	later	data
+v26_006741d0	006731f0	later	data
+v26_006741d4	006731f4	later	data
+v26_006741d8	006731f8	later	data
+v26_006741dc	006731fc	later	data
+v26_006741e0	00673200	later	data
+v26_006741e4	00673204	later	data
+v26_006741e8	00673208	later	data
+v26_006741ec	0067320c	later	data
+v26_006741f0	00673210	later	data
+v26_006741f4	00673214	later	data
+v26_006755d0	006745f0	later	data
+v26_006755e8	00674608	later	data
+v26_006756e8	00674708	later	data
+v26_0067709c	006760bc	later	data
+v26_00677620	00676640	later	data
+v26_00678f10	00677fb8	later	data
+v26_00678f90	00678038	later	data
+v26_00678f94	0067803c	later	data
+v26_00678fe8	00678090	later	data
+v26_00678fec	00678094	later	data
+v26_00678ff0	00678098	later	data
+v26_0067913c	006781e4	later	data
+v26_006792cc	00678374	later	data
+v26_0067b41c	0067a4c4	later	data
+v26_0067c260	0067b310	later	data
+v26_0067de24	0067eef0	later	data
+v26_0067e230	0067f304	later	data
+v26_0067e270	0067f340	later	data
+v26_0067e280	0067f350	later	data
+v26_0067e3e0	0067f4b0	later	data
+v26_0067e484	0067f554	later	data
+v26_0067e524	0067f5f4	later	data
+v26_0067e618	0067f6e8	later	data
+v26_0067e622	0067f6f2	later	data
+v26_0067e670	0067f740	later	data
+v26_0067e67c	0067f74c	later	data
+v26_0067e690	0067f760	later	data
+v26_0067e728	0067f7f8	later	data
+v26_0067e7e4	0067f8b4	later	data
+v26_0067e8dc	0067f9ac	later	data
+v26_0067e914	0067f9e4	later	data
+v26_0067ea0c	0067facc	later	data
+v26_0067eb40	0067fc00	later	data
+v26_0067eb4c	0067fc0c	later	data
+v26_0067eb58	0067fc18	later	data
+v26_0067eb68	0067fc28	later	data
+v26_0067ebc8	0067fc88	later	data
+v26_0067ec00	0067fcc0	later	data
+v26_0067ed94	0067fe54	later	data
+v26_0067edd2	0067fe92	later	data
+v26_0067ede8	0067fea8	later	data
+v26_0067edf8	0067feb8	later	data
+v26_0067ee14	0067fed4	later	data
+v26_0067ee58	0067ff18	later	data
+v26_0067ee68	0067ff28	later	data
+v26_0067ee78	0067ff38	later	data
+v26_0067eec0	0067ff80	later	data
+v26_0067eeec	0067ffac	later	data
+v26_0067eef0	0067ffb0	later	data
+v26_0067eef8	0067ffb8	later	data
+v26_0067ef00	0067ffc0	later	data
+v26_0067ef08	0067ffc8	later	data
+v26_0067f090	00680150	later	data
+v26_0067f0c0	00680180	later	data
+v26_0067f0cc	0068018c	later	between
+v26_0067f290	00680350	later	data
+v26_0067f480	00680538	later	data
+v26_0067f5d9	00680690	later	data
+v26_0067f600	006806b8	later	data
+v26_0067f61c	006806d4	later	data
+v26_0067f620	006806d8	later	data
+v26_0067f640	006806f8	later	data
+v26_0067f648	00680700	later	data
+v26_0067f64c	00680704	later	data
+v26_0067f894	0068094c	later	data
+v26_0067f898	00680950	later	data
+v26_0067f8a0	00680958	later	data
+v26_0067f8a4	0068095c	later	data
+v26_0067f8a8	00680960	later	data
+v26_0067f9dc	00680a94	later	data
+v26_0067faf0	00680ba0	later	data
+v26_006bfd2c	006c0ddc	later	data
+v26_006bfd40	006c0df0	later	data
+v26_006bfd5c	006c0e0c	later	data
+v26_006c0050	006c1108	later	data
+v26_006c0058	006c1110	later	data
+v26_006c0110	006c11c8	later	data
+v26_006c0114	006c11cc	later	data
+v26_006c013c	006c11f4	later	data
+v26_006c0170	006c1228	later	data
+v26_006c03d0	006c1488	later	data
+v26_006c05ec	006c16a4	later	data
+v26_006c1008	006c20c0	later	data
+v26_006c1244	006c22fc	later	data
+v26_006c1248	006c2300	later	data
+v26_006c1268	006c2320	later	data
+v26_006c132c	006c23e4	later	data
+v26_006c1330	006c23e8	later	data
+v26_006c1334	006c23ec	later	data
+v26_006c133c	006c23f4	later	data
+v26_006c1340	006c23f8	later	data
+v26_006c2220	006c32f0	later	data
+v26_006c231c	006c33ec	later	data
+v26_006c2320	006c33fc	later	data
+v26_006c2378	006c3458	later	data
+v26_006c2430	006c3598	later	data
+v26_006c244c	006c3504	later	data
+v26_006c2874	006c3954	later	between
+v26_006c2878	006c3958	later	data
+v26_006c28dc	006c39bc	later	data
+v26_006c28e4	006c39c4	later	data
+v26_006c5b10	006c6bf0	later	data
+v26_006c5b24	006c6c04	later	data
+v26_006c6558	006c7640	later	data
+v26_006c7970	006c8a58	later	data
+v26_006c79e4	006c8acc	later	data
+v26_006c79ec	006c8ad4	later	data
+v26_006c79f0	006c8ad8	later	data
+v26_006c79f4	006c8adc	later	data
+v26_006c7a3c	006c8b24	later	data
+v26_006c9840	006ca938	later	data
+v26_006c9850	006ca948	later	data
+v26_00523020	00521a20	hand	the call of FUN_004ed520, as in 1.0.0.28
+v111_0068328c	00668da8	later	data
+005ea668	006078cb	hand	the call of Class_005df600::v3, as in 1.0.0.28
+v26_00565720	00563ff0	hand	the slot of the table of GE_MusicManager
+v26_005659c0	005643d0	hand	the slot of the table of GE_MusicManager
+v111_004b5340	004a5ba0	hand	the call of the map loader and of the map maker
+v28_005c9780	005c9ab0	hand	its object is the same there

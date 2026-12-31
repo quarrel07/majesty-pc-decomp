@@ -1,0 +1,2 @@
+# address	object	why  (tools/data9.py: this object's code names the place, but the variable is another object's)
+0061c5dc	obj313	the end of its table 0061c5a4, which its loop compares with; the type name there is obj254's

@@ -1,0 +1,43 @@
+// The program's three resources: the version record, the icon and the icon's group. tools/rescomp.py compiles this file; the
+// original's script is not known. What the resources hold is the original's data and is not written here: the build reads it
+// from the user's own program into build/gen/<version>/rc/ (Majesty.ico, and majesty_values.h with a #define for each value).
+// From the program: the types, numbers, language, the order of the records and the names of the values (Visual C++'s own
+// form of a version record). INFERRED: the order in this file (the order of the data), the file names, the #define names.
+#include "majesty_values.h"
+
+LANGUAGE 9, 1
+
+1 VERSIONINFO
+ FILEVERSION V_FILEVERSION
+ PRODUCTVERSION V_PRODUCTVERSION
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", V_Comments
+            VALUE "CompanyName", V_CompanyName
+            VALUE "FileDescription", V_FileDescription
+            VALUE "FileVersion", V_FileVersion
+            VALUE "InternalName", V_InternalName
+            VALUE "LegalCopyright", V_LegalCopyright
+            VALUE "LegalTrademarks", V_LegalTrademarks
+            VALUE "OriginalFilename", V_OriginalFilename
+            VALUE "PrivateBuild", V_PrivateBuild
+            VALUE "ProductName", V_ProductName
+            VALUE "ProductVersion", V_ProductVersion
+            VALUE "SpecialBuild", V_SpecialBuild
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+101 ICON "Majesty.ico"

@@ -1,0 +1,5 @@
+# The player's own game files (tools/getgame.py), build output, and compilers: never committed.
+/game
+/build/
+/reference/
+__pycache__/

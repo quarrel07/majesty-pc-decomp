@@ -1,0 +1,103 @@
+# source file	start in tls7012d.dll	start in tls7015d.dll	where the name comes from  (source files of both DLLs, in the order of the link; the places are where the block of a file starts)
+bintree	10001020	10008940	its own messages
+dllfact	100048d0	1000dda0	guessed
+auditbuf	1000afd0	100170d0	guessed
+bench	1000b7b0	10017ac0	guessed
+bintrio	1000c1e0	10018760	guessed
+bintrit	1000c300	100188c0	its own messages
+bitvec	1000c8a0	10018fc0	its own messages
+bitvecio	1000d720	1001a2a0	guessed
+bstream	1000dee0	1001ac50	its own messages
+btrdict	10010750	1001e230	its own messages
+bufpage	10011650	1001f8a0	its own messages
+cacheman	10011fd0	100205d0	its own messages
+coreerr	100124a0	10020c30	guessed
+cstring	10012510	10020cc0	its own messages
+cstrngio	10014860	10023de0	its own messages
+cstrio2	100151c0	100249e0	its own messages
+ct	10015400	10024d20	its own messages
+ctass	10015840	10025330	its own messages
+ctassio	10015e50	10025b40	guessed
+ctclass	10015fc0	10025d00	its own messages
+ctclaio	10016470	10026360	guessed
+ctdate	10016800	100267d0	guessed
+ctdatio	10016bc0	10026c70	guessed
+ctint	10016cc0	10026da0	its own messages
+ctintio	10017030	10027240	guessed
+ctio	10017130	10027370	its own messages
+ctoken	100195d0	1002a3c0	its own messages
+ctqueue	100199e0	1002a960	guessed
+ctstack	10019c90	1002acc0	guessed
+ctstaio	10019f40	1002b020	guessed
+ctstr	1001a180	1002b2f0	guessed
+ctstrio	1001a560	1002b7c0	guessed
+cttime	1001a660	1002b8f0	its own messages
+cttimio	1001aa00	1002bdc0	guessed
+diskpage	1001ab00	1002bef0	its own messages
+disktree	1001b3d0	1002cc00	its own messages
+dlist	1001e840	10030fd0	its own messages
+dlistcol	1001eee0	100319c0	guessed
+dlistit	1001f410	10032040	its own messages
+estream	1001f610	10032340	guessed
+factory	10021aa0	100351f0	guessed
+filemgr	10022f50	10036e30	its own messages
+gcvector	10024b00	10039220	guessed
+hashdict	10024fc0	10039810	its own messages
+hashdit	10025d30	1003aa70	guessed
+hashtbio	10025fb0	1003ad90	guessed
+hashtab	100261b0	1003b010	its own messages
+hashtit	10027190	1003c560	guessed
+idendict	100278a0	1003ce80	guessed
+idenset	10027cc0	1003d3a0	its own messages
+idlist	100280c0	1003d8e0	its own messages
+idlistit	10028680	1003e270	its own messages
+islist	10028880	1003e580	its own messages
+islistit	10028f30	1003f190	its own messages
+iterator	100290d0	1003f430	guessed
+locale	100290f0	1003f450	guessed
+localedf	1002d2e0	100446f0	guessed
+localeof	1002e820	10046180	guessed
+makepat	1002e8b0	10046230	guessed
+mempool	1002f580	10047220	guessed
+message	1002f700	10047270	its own messages
+model	1002f930	10047600	guessed
+orditer	1002fca0	10047ad0	guessed
+ordcltn	1002fe50	10047ce0	its own messages
+pstream	10030930	10048aa0	its own messages
+ptrvec	10032650	1004b230	guessed
+restring	10032b40	1004b860	guessed
+ref	1003a200	10055340	guessed
+regexp	1003a2f0	10055460	guessed
+rwbag	1003a790	10055a30	its own messages
+rwbagit	1003b170	100566f0	guessed
+rwdate	1003b3f0	10056a00	its own messages
+rwdateio	1003bdc0	10057730	guessed
+rwerr	1003c0b0	10057ae0	guessed
+rwfile	1003c700	10058300	guessed
+rwint	1003d630	100595f0	guessed
+rwset	1003d720	10059720	guessed
+rwstore	1003dde0	10059f90	its own messages
+rwtime	1003e6a0	1005ab60	its own messages
+rwtimeio	1003f1b0	1005bc00	guessed
+sequence	1003f490	1005bfa0	guessed
+slist	1003f620	1005c190	its own messages
+slistcol	1003fd10	1005cc70	guessed
+slistit	10040240	1005d2f0	its own messages
+sortvec	10040490	1005d620	its own messages
+strngcv	10040c60	1005e1b0	its own messages
+timer	10041880	1005f2e0	guessed
+toolerr	10041990	1005f430	guessed
+toolmisc	10041a80	1005f550	its own messages
+generic	10041f60	1005fbb0	guessed
+spare	10042080	1005fd10	guessed
+vref	10042080	1005fd10	its own messages
+vstream	10042a60	100609e0	guessed
+wstring	10042da0	10060df0	its own messages
+wstrngio	10045480	10064570	its own messages
+wtoken	10045d70	10065100	its own messages
+zone	10046190	100656b0	guessed
+rwalloc	100471b0	10066ad0	guessed
+instmgr	10047280	10066bd0	its own messages
+readtmgr	10047340	10066ce0	guessed
+stortmgr	10047580	10066fc0	guessed
+btree	100477a0	10067260	guessed

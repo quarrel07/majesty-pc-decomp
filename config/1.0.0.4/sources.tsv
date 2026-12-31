@@ -1,0 +1,586 @@
+# object	source file	code start	code end	edges	classes with functions here (a reading aid)  (link order)
+obj001	src/game/debug/GplDebugView.cpp	00401000	004034b0	guess	GplDebugView_GetViewAboveVisitor 4, GplDebugView_Visitor 4, GplDebugView_InitializationVisitor 3, GplDebugView_ButtonPressVisitor 2, GplDebugView_MessageVisitor 2, GplDebugView_RedrawVisitor 2, GplDebugView_PollingVisitor 1
+obj002	src/game/debug/GplDebugViewInstance.cpp	004034b0	00403b90	guess	LineDebugger_BreakPointCombo 2, LineDebugger_ObjectListCombo 1, LineDebugger_ScriptNameCombo 1
+obj003	src/game/debug/GplDebugView_BaseController.cpp	00403b90	00403d90	guess	GplDebugView_BaseController 5
+obj004	src/game/debug/GplDebugView_LineDebugger.cpp	00403d90	00406130	guess	GplDebugView_CallStackController 6, GplDebugView_CallingAgentController 6, GplDebugView_LineDebugger 6, GplDebugView_LocalVariablesController 6, GplDebugView_VariablesViewController 6, LineDebugger_BreakPointCombo 3, LineDebugger_ObjectListCombo 3, LineDebugger_ScriptNameCombo 3
+obj005	src/game/debug/GplDebugView_MsgPopup.cpp	00406130	00406240	guess	GplDebugView_MsgPopup 6, GplType 2
+obj006	src/game/debug/GplDebugView_Profiler.cpp	00406240	0040fea0	guess	GplDebugView_Profiler 6, Profiler_ScriptNameCombo 4, RWTRegularExpression<char> 3, RWTRegularExpressionImp<char> 3
+obj007	src/game/debug/GplDebugView_RootViewController.cpp	0040fea0	004101f0	guess	GplDebugView_RootViewController 6
+obj008	src/game/debug/GplDebugView_SuperComboBase.cpp	004101f0	00410750	guess	GplDebugView_SuperComboBase 6, GplDebugView_ButtonPressVisitor 1
+obj009	src/game/debug/GplDebugView_Tracker.cpp	00410750	00411640	guess	GplDebugView_Tracker 6, GplDebugView_DebugOutTracker 5, GplDebugView_ScriptTracker 5, GplDebugView_StatsTracker 5
+obj010	src/game/debug/GplDebugView_Xml.cpp	00411640	004119d0	guess	GplDebugView_Xml 6
+obj011	src/game/units/GS_ActionDescList.cpp	004119d0	00412110	guess	GS_ActionDescList 5, Game_ActionDesc 4, BLKHeaderEx 1, GameDescSubPart 1
+obj012	src/game/units/BuildingDesc.cpp	00412110	00413a80	guess	BuildingDesc 4, BLKHeaderEx 1, GameDescSubPart 1
+obj013	src/game/units/GS_OverlayDesc.cpp	00413a80	00413d70	guess	GS_OverlayDesc 4, BLKHeaderEx 1
+obj014	src/game/units/GS_UnitDescList.cpp	00413d70	004140f0	guess	GS_UnitDescList 5
+obj015	src/game/units/VehicleDesc.cpp	004140f0	004156e0	likely	VehicleDesc 4, BLKHeaderEx 1
+obj016	src/game/app/GameStates.cpp	004156e0	00416960	proven	GSRuntimeData 2
+obj017	src/game/app/GameStart.cpp	00416960	00417700	proven	
+obj018	src/game/app/GamePanels.cpp	00417700	004180c0	proven	
+obj019	src/game/app/ScriptAttributeNames.cpp	004180c0	0041dd40	proven	
+obj020	src/game/app/ScriptOperations.cpp	0041dd40	00424db0	guess	BuildingRec 10, GplString 5, GplType 2, BLKHeaderEx 1
+obj021	src/game/units/BuildingRec.cpp	00424db0	00426600	guess	BuildingRec 3, BuildingList 2
+obj022	src/game/units/BuildingRequirements.cpp	00426600	00428700	guess	BuildingRec 1, GSUnit 1
+obj023	src/game/units/ConstructionDummyRec.cpp	00428700	00428920	guess	ConstructionDummyRec 8
+obj024	src/game/units/game_unit.cpp	00428920	004291e0	guess	GSUnit 5, AllUnitsList 2, GS_Level 1
+obj025	src/game/units/TerrainFeatureRec.cpp	004291e0	00429490	guess	TerrainFeatureRec 4, TerrainFeatureList 2
+obj026	src/game/units/GS_Player.cpp	00429490	0042a5c0	guess	GE_Player 5, GS_Player 3, Pseudo_LowPriorityThread 2, Thread_DwarvesAvailable 1
+obj027	src/game/units/AIThreads.cpp	0042a5c0	0042a9a0	guess	Pseudo_LowPriorityThread 2, Thread_DwarvesAvailable 1, Thread_ElvesAvailable 1, Thread_LowTreasury 1, Thread_NeedHeroes 1
+obj028	src/game/units/GSUnitDraw.cpp	0042a9a0	0042b660	guess	GSUnit 4
+obj029	src/game/units/GSUnit.cpp	0042b660	0042bb70	guess	GSUnit 6
+obj030	src/game/units/GSUnitBounds.cpp	0042bb70	0042beb0	guess	GSUnit 10
+obj031	src/game/units/gs_unitimg.cpp	0042beb0	0042c3a0	guess	GSUnit 1
+obj032	src/game/units/GSUnitActions.cpp	0042c3a0	0042d5f0	guess	GSUnit 11
+obj033	src/game/units/MessageFlagRec.cpp	0042d5f0	0042d9a0	guess	MessageFlagRec 4, MessageFlagList 2
+obj034	src/game/units/Morgue.cpp	0042d9a0	0042e4f0	guess	Morgue 3
+obj035	src/game/units/OffMapLairList.cpp	0042e4f0	0042e630	guess	OffMapLairList 2
+obj036	src/game/units/RewardFlagRec.cpp	0042e630	0042ea20	guess	RewardFlagRec 7, RewardFlagList 2
+obj037	src/game/units/vehicles.cpp	0042ea20	004301a0	guess	VehicleRec 13, VehicleList 2, BLKHeaderEx 1
+obj038	src/game/units/VisibleUnitList.cpp	004301a0	00430320	guess	VisibleUnitList 2
+obj039	src/game/app/game_io.cpp	00430320	00430d40	likely	GS_MapIOManager 8, BLKHeaderEx 2
+obj040	src/game/app/GameMusic.cpp	00430d40	00431400	likely	
+obj041	src/game/app/SaveGameDescription.cpp	00431400	00432a00	guess	BLKHeaderEx 1, GameviewController 1
+obj042	src/game/view/GameviewController.cpp	00432a00	00433350	guess	GameviewController 2
+obj043	src/game/view/GSCy3DGameView.cpp	00433350	00433510	guess	GSCy3DGameView 3
+obj044	src/game/view/GSGameView.cpp	00433510	00435520	guess	GSGameView 4
+obj045	src/game/view/GSIsoGameView.cpp	00435520	00435c60	guess	GSIsoGameView 8
+obj046	src/game/view/GSOverheadGameView.cpp	00435c60	00437210	guess	GSOverheadGameView 10
+obj047	src/game/view/BuildPlacement.cpp	00437210	00438c20	guess	
+obj048	src/game/view/ScaleNumber.cpp	00438c20	00438e20	guess	
+obj049	src/game/view/MapClicks.cpp	00438e20	00439080	guess	
+obj050	src/game/view/MapMouse.cpp	00439080	0043b240	guess	
+obj051	src/game/view/GS_Cursor.cpp	0043b240	0043b8a0	guess	GS_Cursor 6
+obj052	src/game/view/HotKeyList.cpp	0043b8a0	0043f310	guess	HotKey 10, HotKeyList 6, BuildingHotKeyList 4, FastHotKeyList 3, SpellHotKeyList 2, HotKeyManager 1
+obj053	src/game/view/HotkeyHook.cpp	0043f310	0043f590	guess	
+obj054	src/game/view/KeyboardController.cpp	0043f590	0043f720	guess	KeyboardController 3
+obj055	src/game/view/KeyCommands.cpp	0043f720	00440610	guess	KeyboardController 1
+obj056	src/game/view/MiniMap.cpp	00440610	004414a0	guess	
+obj057	src/game/ui/MenuDebugActions.cpp	004414a0	00441820	guess	
+obj058	src/game/ui/MenuVideo.cpp	00441820	00441b70	guess	
+obj059	src/game/ui/MenuFreestyle.cpp	00441b70	004421f0	likely	
+obj060	src/game/ui/MenuCreateSession.cpp	004421f0	004433c0	guess	
+obj061	src/game/ui/SessionMessages.cpp	004433c0	00443ee0	guess	
+obj062	src/game/ui/MenuGoalAmount.cpp	00443ee0	004442d0	guess	
+obj063	src/game/ui/MenuHighScores.cpp	004442d0	00444b10	likely	
+obj064	src/game/ui/SaveGameBrowserController.cpp	00444b10	00446f30	guess	LoadGameController 3
+obj065	src/game/ui/MenuMain.cpp	00446f30	00447680	guess	DialogController 3
+obj066	src/game/ui/MenuDownloadedQuests.cpp	00447680	00448730	likely	
+obj067	src/game/ui/MenuJoinSession.cpp	00448730	0044a290	likely	
+obj068	src/game/ui/MultiplayerStagingRoomController.cpp	0044a290	00452720	guess	
+obj069	src/game/ui/MenuPlayerName.cpp	00452720	00452990	guess	
+obj070	src/game/ui/FreestyleOptions.cpp	00452990	00457410	guess	
+obj071	src/game/ui/MenuNetworkProvider.cpp	00457410	0045a600	guess	
+obj072	src/game/ui/MenuNextQuest.cpp	0045a600	0045a880	likely	
+obj073	src/game/ui/MenuQuestText.cpp	0045a880	0045adf0	likely	
+obj074	src/game/ui/MenuResolution.cpp	0045adf0	0045b0c0	proven	
+obj075	src/game/ui/MenuStates.cpp	0045b0c0	0045b450	likely	
+obj076	src/game/ui/MenuOptions.cpp	0045b450	0045b770	guess	
+obj077	src/game/ui/Base_BuildingController.cpp	0045b770	0045c730	guess	Base_BuildingController 9, StatsWindowController 2
+obj078	src/game/ui/Base_GuildController.cpp	0045c730	0045de90	guess	Base_GuildController 11
+obj079	src/game/ui/Base_ResearchedBuildingController.cpp	0045de90	0045e560	guess	Base_ResearchedBuildingController 7
+obj080	src/game/ui/Base_UnitListController.cpp	0045e560	0045f900	guess	Base_UnitListController 10
+obj081	src/game/ui/Base_VehicleController.cpp	0045f900	0045fa70	guess	Base_VehicleController 7
+obj082	src/game/ui/BlacksmithController.cpp	0045fa70	0045fdd0	guess	BlacksmithController 5, Base_ResearchedBuildingController 1
+obj083	src/game/ui/BuildingListController.cpp	0045fdd0	00461850	likely	BuildingListController 7
+obj084	src/game/ui/BuildingVisitorController.cpp	00461850	00462250	guess	BuildingVisitorController 7
+obj085	src/game/ui/CaravanController.cpp	00462250	00462480	guess	CaravanController 6
+obj086	src/game/ui/EventMessageController.cpp	00462480	00462710	guess	EventMessageController 6
+obj087	src/game/ui/FairgroundController.cpp	00462710	00462d60	guess	FairgroundController 5, Base_ResearchedBuildingController 1
+obj088	src/game/ui/GamblingHallController.cpp	00462d60	00464210	guess	GamblingHallController 6
+obj089	src/game/ui/GraveyardController.cpp	00464210	00464450	guess	GraveyardController 4
+obj090	src/game/ui/GraveyardListController.cpp	00464450	00464940	guess	GraveyardListController 6
+obj091	src/game/ui/GuardhouseController.cpp	00464940	00464a80	guess	GuardhouseController 5, Base_ResearchedBuildingController 1
+obj092	src/game/ui/GuildMemberController.cpp	00464a80	004651c0	guess	GuildMemberController 7
+obj093	src/game/ui/HelpController.cpp	004651c0	00465410	guess	HelpController 5
+obj094	src/game/ui/HenchmanController.cpp	00465410	00465610	guess	HenchmanController 4, Base_VehicleController 1
+obj095	src/game/ui/HenchmenListController.cpp	00465610	00465b00	guess	HenchmenListController 10
+obj096	src/game/ui/HeroAttribController.cpp	00465b00	004660c0	guess	HeroAttribController 6
+obj097	src/game/ui/HeroController.cpp	004660c0	00466d00	guess	HeroController 7
+obj098	src/game/ui/HeroItemController.cpp	00466d00	004674b0	guess	HeroItemController 6
+obj099	src/game/ui/HeroSpellsController.cpp	004674b0	004681a0	guess	HeroSpellsController 6
+obj100	src/game/ui/KillConfirmController.cpp	004681a0	00468460	guess	KillConfirmController 5
+obj101	src/game/ui/KingdomBuildingsController.cpp	00468460	00468920	guess	KingdomBuildingsController 10
+obj102	src/game/ui/LairController.cpp	00468920	00468aa0	guess	LairController 6
+obj103	src/game/ui/LibraryController.cpp	00468aa0	00468bc0	guess	LibraryController 4, Base_ResearchedBuildingController 1
+obj104	src/game/ui/MarketplaceController.cpp	00468bc0	00468f90	guess	MarketplaceController 6, Base_ResearchedBuildingController 1
+obj105	src/game/ui/MonsterController.cpp	00468f90	004691e0	guess	MonsterController 5, Base_VehicleController 1
+obj106	src/game/ui/PalaceController.cpp	004691e0	00469720	guess	PalaceController 7
+obj107	src/game/ui/RangersGuild_Controller.cpp	00469720	00469c70	guess	RangersGuild_Controller 8
+obj108	src/game/ui/ResearchController.cpp	00469c70	0046c3a0	guess	ResearchController 7
+obj109	src/game/ui/ResourceController.cpp	0046c3a0	0046c4d0	guess	ResourceController 5
+obj110	src/game/ui/Reward1Controller.cpp	0046c4d0	0046cbc0	guess	Reward1Controller 6
+obj111	src/game/ui/Reward2Controller.cpp	0046cbc0	0046d520	guess	Reward2Controller 7
+obj112	src/game/ui/RewardFlagMemberController.cpp	0046d520	0046dac0	guess	RewardFlagMemberController 6
+obj113	src/game/ui/RoguesGuild_Controller.cpp	0046dac0	0046e370	guess	RoguesGuild_Controller 6, Base_GuildController 1
+obj114	src/game/ui/SignPostController.cpp	0046e370	0046e700	guess	SignPostController 6
+obj115	src/game/ui/SpellsController.cpp	0046e700	00471df0	guess	SpellsController 7, StatsWindowController 3
+obj116	src/game/ui/StatsWindowController.cpp	00471df0	00472860	guess	StatsWindowController 5
+obj117	src/game/ui/SummaryChartsController.cpp	00472860	00472cc0	guess	SummaryChartsController 7
+obj118	src/game/ui/TaxCollectorController.cpp	00472cc0	00473370	likely	TaxCollectorController 6
+obj119	src/game/ui/TempleToKrolm_Controller.cpp	00473370	00473c10	guess	TempleToKrolm_Controller 7, Base_GuildController 1
+obj120	src/game/ui/Top5Controller.cpp	00473c10	004741e0	guess	Top5Controller 10
+obj121	src/game/ui/TradingPostController.cpp	004741e0	00474320	guess	TradingPostController 3, Base_ResearchedBuildingController 1
+obj122	src/game/ui/WarGuildController.cpp	00474320	00475560	guess	WarGuildController 9, Base_GuildController 1
+obj123	src/game/ui/WizardsGuildController.cpp	00475560	00475920	guess	WizardsGuildController 5, Base_GuildController 1
+obj124	src/game/ui/WizardsTower_Controller.cpp	00475920	00476250	guess	WizardsTower_Controller 7
+obj125	src/game/ui/ChatController.cpp	00476250	00476f10	likely	ChatController 5
+obj126	src/game/ui/CoverController.cpp	00476f10	004770e0	guess	CoverController 5
+obj127	src/game/ui/DialogController.cpp	004770e0	004774f0	guess	DialogController 6
+obj128	src/game/ui/EndGameController.cpp	004774f0	00478440	guess	EndGameController 5, EndSummaryController 4, DialogController 1
+obj129	src/game/ui/EndSummaryController.cpp	00478440	004787f0	guess	EndSummaryController 1
+obj130	src/game/ui/LoadGameController.cpp	004787f0	00478a10	guess	LoadGameController 3
+obj131	src/game/ui/MainFrameController.cpp	00478a10	00479b60	likely	MainFrameController 7
+obj132	src/game/ui/MessageDisplayController.cpp	00479b60	00479f40	guess	MessageDisplayController 5
+obj133	src/game/ui/Option2MenuController.cpp	00479f40	0047a620	guess	Option2MenuController 5
+obj134	src/game/ui/Option3MenuController.cpp	0047a620	0047a9d0	guess	Option3MenuController 5
+obj135	src/game/ui/Option4MenuController.cpp	0047a9d0	0047ae30	guess	Option4MenuController 5
+obj136	src/game/ui/OptionMenuController.cpp	0047ae30	0047b0b0	guess	OptionMenuController 5
+obj137	src/game/ui/QuitMenuController.cpp	0047b0b0	0047b280	guess	QuitMenuController 5
+obj138	src/game/ui/SaveGameController.cpp	0047b280	0047c6b0	likely	SaveGameController 8
+obj139	src/game/ui/FastBar.cpp	0047c6b0	0047cc20	guess	SpellFastbookController 7
+obj140	src/game/ui/DialogView.cpp	0047cc20	0047d5b0	guess	DialogView 16, GameException 5, DialogViewException 2
+obj141	src/game/ui/DialogViewManager.cpp	0047d5b0	0047d790	guess	DialogViewManager 10, DialogView 1
+obj142	src/game/ui/PointerTips.cpp	0047d790	0047dd80	guess	DialogViewManager 1
+obj143	src/game/ui/SimpleMenu.cpp	0047dd80	0047de80	guess	SimpleMenu 4
+obj144	src/game/ui/SMenuManager.cpp	0047de80	0047f380	guess	SMenuManager 10, DialogViewManagerIMP 2
+obj145	src/game/view/GameDrawing.cpp	0047f380	0047fd30	likely	
+obj146	src/game/units/GS_Level.cpp	0047fd30	00481940	guess	GS_Level 9, Thread_DwarvesAvailable 1, Thread_ElvesAvailable 1, Thread_LowTreasury 1, Thread_NeedHeroes 1
+obj147	src/game/units/GravesRegistration.cpp	00481940	00482b60	guess	GravesRegistration 3
+obj148	src/game/orders/GenericMessageController.cpp	00482b60	00482c50	guess	GenericMessageController 5
+obj149	src/game/orders/CreateObjectMessage.cpp	00482c50	00482df0	guess	CreateObjectMessage 1, ManipulateObjectMessage 1
+obj150	src/game/orders/CreateBuildingMessage.cpp	00482df0	004844b0	guess	CreateBuildingMessage 7, DestroyBuildingMessage 7, UpgradeBuildingMessage 7, Message 5, CreateObjectMessage 2, ManipulateObjectMessage 1
+obj151	src/game/orders/CheatCodeMessage.cpp	004844b0	00484c10	guess	CheatCodeMessage 7, Message 2
+obj152	src/game/orders/DestroyEventFlagMessage.cpp	00484c10	00484e40	guess	DestroyEventFlagMessage 7, Message 1
+obj153	src/game/orders/ExecutionAdjustmentMessage.cpp	00484e40	00485120	guess	ExecutionAdjustmentMessage 7, Message 1
+obj154	src/game/orders/GuildActionMessage.cpp	00485120	00485c60	proven	GuildActionMessage 7, Message 1
+obj155	src/game/orders/GSMessageManager.cpp	00485c60	00491f10	likely	GSMessageManager 14, Message 7, GSMessageDebug_PlayerWait 6, MessageManager 6, CYLibDebugWindowEntry 4, CompoundMessage 4, MessageBundle 3, PlayerSpellMessage 3, SetUnitNameMessage 3, CreateRewardFlagMessage 2, CreateVehicleMessage 2, DestroyRewardFlagMessage 2, DestroyVehicleMessage 2, CheatCodeMessage 1, CreateObjectMessage 1, DestroyEventFlagMessage 1, ExecutionAdjustmentMessage 1, GuildActionMessage 1, ManipulateObjectMessage 1
+obj156	src/game/orders/GSMessageDebug.cpp	00491f10	00492270	likely	
+obj157	src/game/orders/GSMessageManagerDecode.cpp	00492270	004931b0	guess	PauseGameMessage 3, GSMessageManager 1, Message 1
+obj158	src/game/orders/PlayerSpellMessage.cpp	004931b0	004944d0	guess	PlayerSpellMessage 5
+obj159	src/game/orders/CreateRewardFlagMessage.cpp	004944d0	00494c30	guess	CreateRewardFlagMessage 5, DestroyRewardFlagMessage 5
+obj160	src/game/orders/SetUnitNameMessage.cpp	00494c30	00494fd0	guess	SetUnitNameMessage 5
+obj161	src/game/orders/CreateVehicleMessage.cpp	00494fd0	004959d0	guess	CreateVehicleMessage 5, DestroyVehicleMessage 5
+obj162	src/game/orders/OrderAttack.cpp	004959d0	00495b80	guess	
+obj163	src/game/orders/GS_BaseDelayedOrder.cpp	00495b80	00495e60	guess	GS_BaseDelayedOrder 9
+obj164	src/game/orders/GS_DelayedRecruitOrder.cpp	00495e60	00496510	likely	GS_DelayedRecruitOrder 7, GS_BaseDelayedOrder 1
+obj165	src/game/orders/GS_GambleOrder.cpp	00496510	00496a00	guess	GS_GambleOrder 7, GS_BaseDelayedOrder 1
+obj166	src/game/orders/GS_MarketDayOrder.cpp	00496a00	00496e50	guess	GS_MarketDayOrder 7, GS_BaseDelayedOrder 1
+obj167	src/game/orders/OrderFollowClone.cpp	00496e50	004974a0	guess	OrderFollowClone 9
+obj168	src/game/orders/GSOrderCombatSignal.cpp	004974a0	00497950	guess	GSOrderCombatSignal 9
+obj169	src/game/orders/OrderUnitEnd.cpp	00497950	00497a70	guess	
+obj170	src/game/orders/GS_OrderMove.cpp	00497a70	00497cb0	guess	GS_OrderMove 3, GS_OrderMoveMissile 3
+obj171	src/game/orders/OrderMissileEnd.cpp	00497cb0	00497eb0	guess	
+obj172	src/game/orders/GS_OrderProcessor.cpp	00497eb0	00498240	guess	GSOrderStack 4
+obj173	src/game/orders/OrderPicture300.cpp	00498240	00498400	guess	
+obj174	src/game/orders/GS_ResearchOrder.cpp	00498400	004988c0	guess	GS_ResearchOrder 7, GS_BaseDelayedOrder 1
+obj175	src/game/orders/GS_RubbleRemovalOrder.cpp	004988c0	00498bd0	guess	GS_RubbleRemovalOrder 7, GS_BaseDelayedOrder 1
+obj176	src/game/orders/GS_WizTowerEnchantOrder.cpp	00498bd0	00499240	guess	GS_WizTowerEnchantOrder 7, GS_BaseDelayedOrder 1
+obj177	src/game/app/FreestyleSettings.cpp	00499240	0049a290	guess	
+obj178	src/game/app/MapSetup.cpp	0049a290	004a2b00	guess	Array2D<struct LongPoint> 3, BLKHeaderEx 2
+obj179	src/game/app/game_setup.cpp	004a2b00	004a4240	proven	GSINIFile 2
+obj180	src/game/app/GSNetwork.cpp	004a4240	004a77c0	guess	
+obj181	src/game/app/GSRuntimeData.cpp	004a77c0	004a78f0	guess	GSRuntimeData 2
+obj182	src/game/app/GamePalettes.cpp	004a78f0	004a7bc0	likely	
+obj183	src/game/app/UnitDetailText.cpp	004a7bc0	004aa820	guess	
+obj184	src/game/app/CacheSettings.cpp	004aa820	004aab80	guess	
+obj185	src/game/app/Cinematics.cpp	004aab80	004ab300	guess	
+obj186	src/game/app/PlayerScore.cpp	004ab300	004ac850	guess	
+obj187	src/game/app/GS_ScoringSystem.cpp	004ac850	004afae0	guess	GS_ScoringSystem 3
+obj188	src/game/app/SoundStart.cpp	004afae0	004afd80	guess	
+obj189	src/game/app/UnitKinds.cpp	004afd80	004b0160	guess	
+obj190	src/game/app/VersionText.cpp	004b0160	004b03d0	guess	
+obj191	src/game/app/BitMasks.cpp	004b03d0	004b0560	guess	
+obj192	src/game/app/KeyboardControllerIMP.cpp	004b0560	004b1fa0	guess	KeyboardControllerIMP 3
+obj193	src/game/app/NameGenerator.cpp	004b1fa0	004b24e0	guess	NameGenerator 2
+obj194	src/game/app/NameGeneratorIMP.cpp	004b24e0	004b3a70	guess	NameGeneratorIMP 6, NameGenerator 1
+obj195	src/game/app/NameGeneratorManager.cpp	004b3a70	004b5b70	guess	BLKHeaderEx 2, NameGeneratorManager 2, NameGenerator 1
+obj196	src/game/app/FourBytes.cpp	004b5b70	004b5da0	guess	
+obj197	src/game/app/QuestData.cpp	004b5da0	004b71c0	guess	
+obj198	src/game/app/Items.cpp	004b71c0	004b8850	guess	
+obj199	src/game/app/WinMain.cpp	004b8850	004b9a30	guess	
+obj200	src/cglib/CYDialogManager.cpp	004b9af0	004bb400	guess	
+obj201	src/cglib/ErrorLog.cpp	004bb400	004bbe00	guess	
+obj202	src/cglib/CYDialog.cpp	004bbe00	004c0230	guess	
+obj203	src/cglib/BLKHeader.cpp	004c0230	004c0610	guess	BLKHeader 4, BLKHeaderEx 4
+obj204	src/cglib/Archives.cpp	004c0610	004c1070	guess	
+obj205	src/cglib/IdTable.cpp	004c1070	004c2600	guess	
+obj206	src/cglib/IdSet.cpp	004c2600	004c33a0	guess	
+obj207	src/cglib/CYStrTbl.cpp	004c33a0	004c49a0	guess	
+obj208	src/cglib/InputQueue.cpp	004c49a0	004c5c30	guess	
+obj209	src/cglib/CYSndManager.cpp	004c5c30	004c7710	guess	
+obj210	src/cglib/Random.cpp	004c7710	004c7880	guess	
+obj211	src/cglib/CYWinCDAudio.cpp	004c7880	004c86d0	guess	
+obj212	src/cglib/Vec3.cpp	004c86d0	004c8800	guess	
+obj213	src/cglib/Point3.cpp	004c8800	004c88d0	guess	
+obj214	src/cglib/FloatToFixed.cpp	004c88d0	004c8a80	guess	
+obj215	src/cglib/fixmath.asm	004c8a80	004c8ac0	guess	
+obj215b	src/cglib/Fixed.cpp	004c8ac0	004c8cc0	guess	
+obj216	src/cglib/NativeMemory.cpp	004c8cc0	004c9200	guess	
+obj217	src/cglib/CYLibManager.cpp	004c9200	004cba80	guess	
+obj217b	src/cglib/CYImage.cpp	004cba80	004cdc50	guess	
+obj219	src/cglib/ImageFrame.cpp	004cdc50	004ceb30	guess	
+obj220	src/cglib/ImageHeader.cpp	004ceb30	004ced30	guess	
+obj221	src/cglib/RectUnion.cpp	004ced30	004cef20	guess	
+obj222	src/cglib/TextBlock.cpp	004cef20	004d19c0	guess	
+obj223	src/cglib/DrawBox.cpp	004d19c0	004d24a0	guess	
+obj224	src/cglib/BitGrid.cpp	004d24a0	004d2900	guess	
+obj225	src/cglib/TextTools.cpp	004d2900	004d2e70	guess	
+obj226	src/cglib/memfill.asm	004d2e70	004d2fe0	guess	
+obj226b	src/cglib/CYWinFileSystem.cpp	004d2fe0	004d4290	guess	
+obj227	src/cglib/CYTTipManager.cpp	004d4290	004d4e30	guess	
+obj228	src/cglib/DirtyRects.cpp	004d4e30	004d62d0	guess	
+obj229	src/cglib/ClipStack.cpp	004d62d0	004d6660	guess	
+obj230	src/cglib/ColorConvert.cpp	004d6660	004d7740	guess	
+obj231	src/cglib/DrawCircle.cpp	004d7740	004d7ab0	guess	
+obj232	src/cglib/RectanglePairs.cpp	004d7ab0	004d8af0	guess	
+obj233	src/cglib/CYOffportManager.cpp	004d8af0	004d92b0	guess	
+obj234	src/cglib/CYCursor.cpp	004d92b0	004da900	guess	
+obj235	src/cglib/CYOffport.cpp	004da900	004db980	guess	
+obj236	src/cglib/CYWinApp.cpp	004db980	004dc900	guess	
+obj237	src/cglib/TagText.cpp	004dc900	004dcb10	guess	
+obj238	src/cglib/DirectXVersion.cpp	004dcb10	004dde10	guess	
+obj239	src/cglib/Crc32.cpp	004dde10	004de080	guess	
+obj240	src/cglib/CYApp.cpp	004de080	004de520	guess	
+obj241	src/cglib/CYDialogItem.cpp	004de520	004e3ce0	guess	
+obj242	src/cglib/fixmathlp.asm	004e3ce0	004e3d20	guess	
+obj242b	src/cglib/FixedLP.cpp	004e3d20	004e3f20	guess	
+obj243	src/cglib/CYDialogInfoBoxItem.cpp	004e3f20	004e57b0	guess	
+obj244	src/cglib/FloatToFixedLP.cpp	004e57b0	004e58a0	guess	
+obj245	src/cglib/CYLibDebugWindow.cpp	004e58a0	004e7d30	guess	CYLibDebugWindowEntry 3
+obj246	src/cglib/TilePicture.cpp	004e7d30	004e9240	guess	
+obj247	src/cglib/LibraryGroups.cpp	004e9240	004ea2b0	guess	
+obj248	src/cglib/LibraryEntry.cpp	004ea2b0	004eaa90	guess	
+obj249	src/cglib/LibraryIndex.cpp	004eaa90	004eb0e0	guess	
+obj250	src/cglib/CYPrefsManager.cpp	004eb0e0	004eb3c0	guess	
+obj251	src/cglib/CYLibTileTranslator.cpp	004eb3c0	004ebaf0	guess	
+obj252	src/cglib/Palette.cpp	004ebaf0	004ed0b0	guess	
+obj253	src/cglib/CYPictStdReader.cpp	004ed0b0	004edeb0	guess	
+obj254	src/cglib/CYMovie.cpp	004edeb0	004eea50	guess	
+obj255	src/cglib/CYDSSndManager.cpp	004eea50	004ef060	guess	
+obj256	src/cglib/CYNULLSndManager.cpp	004ef060	004ef1f0	guess	
+obj257	src/cglib/MemoryManager.cpp	004ef1f0	004ef3b0	guess	
+obj258	src/cglib/CYWinDDApp.cpp	004ef3b0	004f06c0	guess	
+obj259	src/cglib/Blitters16.cpp	004f06c0	004f1c90	guess	
+obj260	src/cglib/BlitterStart.cpp	004f1c90	004f1d40	guess	
+obj261	src/cglib/Cy3DObjDesc.cpp	004f1d40	004f36d0	guess	BLKHeader 2
+obj262	src/cglib/CYBinkMovie.cpp	004f36d0	004f40d0	guess	
+obj263	src/cglib/ImageDraw.cpp	004f40d0	004f4de0	guess	
+obj264	src/cglib/CGDebugWindow.cpp	004f4de0	004f5de0	guess	
+obj265	src/cglib/LibraryTypes.cpp	004f5de0	004f5f50	guess	
+obj266	src/cglib/ExecutionLog.cpp	004f5f50	004f6220	guess	
+obj267	src/cglib/CYDialogComboboxItem.cpp	004f6220	004f76a0	guess	
+obj268	src/cglib/CYDialogScrollbarItem.cpp	004f76a0	004f9380	guess	
+obj269	src/cglib/CYDialogListboxItem.cpp	004f9380	004fbf60	guess	
+obj270	src/cglib/CYDialogTextboxItem.cpp	004fbf60	004fd260	guess	
+obj271	src/cglib/CYDialogRadioItem.cpp	004fd260	004fd840	guess	
+obj272	src/cglib/CYDialogCheckItem.cpp	004fd840	004fddb0	guess	
+obj273	src/cglib/CYDialogButtonItem.cpp	004fddb0	004fe060	guess	
+obj274	src/cglib/ObjectHandle.cpp	004fe060	004fe240	guess	
+obj275	src/cglib/TripleTable.cpp	004fe240	004fe860	guess	
+obj276	src/cglib/KeyNames.cpp	004fe860	00500290	guess	
+obj277	src/cglib/PaletteHandle.cpp	00500290	005004e0	guess	
+obj278	src/cglib/ResourceHandle.cpp	005004e0	00500700	guess	
+obj279	src/cglib/CYDialogStyle.cpp	00500700	00500820	guess	
+obj280	src/cglib/DialogStream.cpp	00500820	00500b80	guess	
+obj281	src/cglib/LayoutTables.cpp	00500b80	00500cf0	likely	
+obj282	src/cglib/LayoutReader.cpp	00500cf0	00501680	guess	
+obj283	src/cglib/LayoutWords.cpp	00501680	005018f0	guess	
+obj284	src/cglib/CYToken.cpp	005018f0	005028d0	guess	
+obj285	src/cglib/DialogHitTest.cpp	005028d0	00502ad0	guess	
+obj286	src/cglib/ByteBuffer.cpp	00502ad0	00502f10	guess	
+obj287	src/cglib/CYLibTranslator.cpp	00502f10	00503780	guess	
+obj288	src/cglib/BReadStream.cpp	00503780	00503e20	guess	
+obj289	src/cglib/WaveFile.cpp	00503e20	005040c0	guess	
+obj290	src/cglib/CYSndManagerDebugOutput.cpp	005040c0	00504360	guess	CYLibDebugWindowEntry 1
+obj291	src/cglib/RandomSeed.cpp	00504360	00504400	guess	
+obj292	src/cglib/CYFontImage.cpp	00504400	00504b10	guess	
+obj293	src/cglib/MapLayers.cpp	00504b10	00505ba0	guess	
+obj294	src/cglib/RecordList.cpp	00505ba0	005062a0	guess	
+obj295	src/cglib/CharString.cpp	005062a0	005069d0	guess	
+obj296	src/cglib/PartialDecode.cpp	005069d0	00507160	guess	
+obj297b	src/cglib/blit16.asm	00507160	00507b60	guess	
+obj297c	src/cglib/BlendRect.cpp	00507b60	00507e20	guess	
+obj298	src/cglib/findchar.asm	00507e20	00507e40	guess	
+obj298b	src/cglib/CYDIBOffport.cpp	00507e40	005086f0	guess	
+obj299	src/cglib/CYDDOffport.cpp	005086f0	0050a010	guess	
+obj300	src/cglib/DirtyRectLists.cpp	0050a010	0050a840	guess	
+obj301	src/cglib/CYPixSprite.cpp	0050a840	0050b930	guess	
+obj302	src/cglib/CpuInfo.cpp	0050b930	0050c000	guess	
+obj303	src/cglib/TimedValue.cpp	0050c000	0050c190	guess	
+obj304	src/cglib/PixelFormat.cpp	0050c190	0050c470	guess	
+obj305	src/cglib/RectFlag.cpp	0050c470	0050c650	guess	
+obj306	src/cglib/LibraryRecords.cpp	0050c650	0050cc40	guess	
+obj307	src/cglib/CYDDTexOffport.cpp	0050cc40	0050d520	guess	
+obj308	src/cglib/CYPaletteArray.cpp	0050d520	0050dbe0	guess	
+obj309	src/cglib/FlicFile.cpp	0050dbe0	0050e6e0	guess	
+obj310	src/cglib/PcxRow.cpp	0050e6e0	0050ee00	guess	
+obj311	src/cglib/LbmFile.cpp	0050ee00	0050ffd0	guess	
+obj312	src/cglib/TgaFile.cpp	0050ffd0	00510740	guess	
+obj313	src/cglib/PictureKind.cpp	00510740	005108a0	guess	
+obj314	src/cglib/RiffPalette.cpp	005108a0	00510ad0	guess	
+obj315	src/cglib/TextParse.cpp	00510ad0	00511dd0	likely	
+obj316	src/cglib/ComStart.cpp	00511dd0	00511ea0	guess	
+obj317	src/cglib/CYDSSndBuffer.cpp	00511ea0	00513250	guess	
+obj318	src/cglib/BlitRows16.cpp	00513250	00513c80	guess	
+obj319	src/cglib/BlitRows8.cpp	00513c80	00514650	guess	
+obj320	src/cglib/spriteshade.asm	00514650	00514740	guess	
+obj320b	src/cglib/AdjustColor.cpp	00514740	00514c70	guess	
+obj321	src/cglib/BlitterTable.cpp	00514c70	00514d30	guess	
+obj322	src/cglib/BlitterUnlock.cpp	00514d30	00514ef0	guess	
+obj323	src/cglib/Vertex3D.cpp	00514ef0	005156c0	guess	
+obj324	src/cglib/Convex.cpp	005156c0	00515c40	guess	
+obj325	src/cglib/Place3DArchive.cpp	00515c40	00515d00	guess	
+obj326	src/cglib/Timers.cpp	00515d00	005166a0	likely	
+obj327	src/cglib/CYSoftwareShader.cpp	005166a0	00521f10	guess	
+obj328	src/cglib/SineTable.cpp	00521f10	00521fd0	guess	
+obj329	src/cglib/CYFontPixelmap.cpp	00521fd0	00522b40	guess	
+obj330	src/cglib/CYFont.cpp	00522b40	00522d10	guess	
+obj331	src/cglib/DialogDraw.cpp	00522d10	005233e0	guess	
+obj332	src/cglib/LayerRows.cpp	005233e0	00523d00	guess	
+obj333	src/cglib/Polygon.cpp	00523d00	00524380	guess	
+obj334	src/cglib/SurfaceStart.cpp	00524380	00524410	guess	
+obj335	src/cglib/CYSndBuffer.cpp	00524410	00524820	guess	
+obj336	src/cglib/SpanLoops1.cpp	00524820	00524f40	guess	
+obj337	src/cglib/SpanLoops2.cpp	00524f40	005259e0	guess	
+obj338	src/cglib/SpanLoops3.cpp	005259e0	00525ac0	guess	
+obj339	src/cglib/MeshVertex.cpp	00525ac0	00525c20	guess	
+obj340	src/cglib/Place3D.cpp	00525c20	00525d70	guess	
+obj341	src/cglib/VectorMath.cpp	00525d70	00527500	guess	
+obj342	src/cglib/LayerCell.cpp	00527500	00527650	guess	
+obj343	src/cglib/FloatPair.cpp	00527650	00527790	guess	
+obj344	src/net/CNEncryptedDataPacket.cpp	00527790	00527c50	guess	
+obj344a	src/net/CNMasterSlaveGame.cpp	00527c50	005299e0	guess	
+obj344b	src/net/CNLibrary.cpp	005299e0	0052a380	guess	
+obj344c	src/net/CNDataPacket.cpp	0052a380	0052bab0	guess	
+obj344d	src/net/CNStart.cpp	0052bab0	0052bad0	guess	
+obj344d2	src/net/CNDirectPlayTransport.cpp	0052bad0	0052ce10	guess	
+obj344e	src/net/CNLobbyMaker.cpp	0052ce10	0052ce80	guess	
+obj344e2	src/net/CNGame.cpp	0052ce80	0052cea0	guess	
+obj344f	src/net/CNSlaveEntity.cpp	0052cea0	0052d3b0	guess	
+obj344g	src/net/CNMasterEntity.cpp	0052d3b0	0052d670	guess	
+obj344h	src/net/CNMessages.cpp	0052d670	0052d690	guess	
+obj344h1	src/net/CNMessagesStart.cpp	0052d690	0052d6e0	guess	
+obj344h2	src/net/CNInterfaces.cpp	0052d6e0	0052d720	guess	
+obj344h3	src/net/CNDirectPlayError.cpp	0052d720	0052d9c0	guess	
+obj344i	src/net/CNDirectPlayService.cpp	0052d9c0	0052ef40	guess	
+obj344j	src/net/CNDirectPlaySession.cpp	0052ef40	00531900	guess	
+obj344k	src/net/CNDirectPlayLobby.cpp	00531900	00531a40	guess	
+obj344l	src/net/CNDirectPlayPlayer.cpp	00531a40	00532c50	guess	
+obj344m	src/net/CNDirectPlayIds.cpp	00532c50	00532c50	guess	
+obj345	src/engine/GE_Interface.cpp	00532d10	00533250	guess	
+obj346	src/engine/EngineData.cpp	00533250	00533bf0	likely	
+obj347	src/engine/CyXmlElement.cpp	00533bf0	00535570	guess	
+obj348	src/engine/CyXmlParser.cpp	00535570	00538970	guess	
+obj349	src/engine/ObjList.cpp	00538970	00539fc0	guess	
+obj350	src/engine/GE_RuntimeData.cpp	00539fc0	0053a2b0	guess	
+obj351	src/engine/NamedColors.cpp	0053a2b0	0053b090	guess	
+obj352	src/engine/GameClock.cpp	0053b090	0053b190	guess	
+obj353	src/engine/GameDescList.cpp	0053b190	0053e120	guess	BLKHeaderEx 6, GameDescSubPart 4, GS_ActionDescList 1, GS_UnitDescList 1
+obj354	src/engine/GE_ActionDescList.cpp	0053e120	0053eb00	guess	GS_ActionDescList 4
+obj355	src/engine/ChunkReaders.cpp	0053eb00	0053f250	guess	
+obj356	src/engine/GE_UnitDescList.cpp	0053f250	0053ff60	guess	BLKHeaderEx 2, GS_UnitDescList 2
+obj357	src/engine/GE_SoundManager.cpp	0053ff60	00540c90	guess	
+obj358	src/engine/GE_LevelUnits.cpp	00540c90	00541570	guess	GS_Level 7
+obj359	src/engine/UnitActions.cpp	00541570	00541910	guess	GSUnit 8
+obj360	src/engine/GenUnit.cpp	00541910	00542400	guess	GSUnit 13
+obj361	src/engine/MessageManager.cpp	00542400	005470b0	guess	Message 13, MessageBundle 9, MessageManager 9, PauseGameMessage 1
+obj362	src/engine/ScriptOperationsEngine.cpp	005470b0	0054b030	guess	GplType 2, Message 1
+obj363	src/engine/OrderAnimate.cpp	0054b030	0054bb90	guess	
+obj364	src/engine/UnitPlace.cpp	0054bb90	0054c6d0	guess	GSUnit 4
+obj365	src/engine/UnitContainer.cpp	0054c6d0	0054e890	guess	
+obj366	src/engine/IdName.cpp	0054e890	0054ecf0	guess	
+obj367	src/engine/PathFinding.cpp	0054ecf0	00550e80	guess	
+obj368	src/engine/IsoMap.cpp	00550e80	00553b40	guess	
+obj369	src/engine/UnitOrders.cpp	00553b40	00553fb0	guess	GSUnit 4, BLKHeaderEx 3
+obj370	src/engine/UnitSound.cpp	00553fb0	00554400	guess	GSUnit 4
+obj371	src/engine/OrderEntry.cpp	00554400	005552a0	guess	GSUnit 15
+obj372	src/engine/UnitFreePlace.cpp	005552a0	00555550	guess	GSUnit 2
+obj373	src/engine/IsoGenUnit.cpp	00555550	005560f0	guess	GSUnit 9
+obj374	src/engine/UnitSpawn.cpp	005560f0	00556810	guess	GSUnit 6
+obj375	src/engine/UnitOrderCalls.cpp	00556810	00556b80	guess	GSUnit 8
+obj376	src/engine/UnitIMG.cpp	00556b80	00557bd0	guess	GSUnit 3
+obj377	src/engine/UnitDefaults.cpp	00557bd0	00557d80	guess	GSUnit 6
+obj378	src/engine/UnitCells.cpp	00557d80	005581d0	guess	GSUnit 5
+obj379	src/engine/UnitFlags.cpp	005581d0	00558670	guess	GSUnit 6
+obj380	src/engine/OrderMove.cpp	00558670	0055ab70	guess	GS_OrderMove 6, GS_OrderMoveMissile 6
+obj381	src/engine/PathGrid.cpp	0055ab70	0055cc60	guess	
+obj382	src/engine/CommonUnitDesc_Engine.cpp	0055cc60	0055d420	guess	GameDescSubPart 1
+obj383	src/engine/GEUnitList.cpp	0055d420	0055db20	guess	
+obj384	src/engine/GE_Level.cpp	0055db20	0055eb40	guess	GS_Level 25
+obj385	src/engine/RequirementText.cpp	0055eb40	005605b0	guess	
+obj386	src/engine/FootprintRectManager.cpp	005605b0	00560e10	guess	
+obj387	src/engine/GE_Player.cpp	00560e10	00561300	guess	GE_Player 9
+obj388	src/engine/GE_GlobalData.cpp	00561300	00561610	guess	
+obj389	src/engine/SharedPalettes.cpp	00561610	00561850	guess	
+obj390	src/engine/UnitDrawing.cpp	00561850	00562310	guess	
+obj391	src/engine/GEPlayerColors.cpp	00562310	00562ae0	guess	
+obj392	src/engine/UnitChunks.cpp	00562ae0	00562e10	guess	BLKHeaderEx 3
+obj393	src/engine/VehicleChunks.cpp	00562e10	00563dd0	guess	BLKHeaderEx 3
+obj394	src/engine/PathGridChunks.cpp	00563dd0	005645f0	guess	BLKHeader 1, BLKHeaderEx 1
+obj395	src/engine/GE_MapIOManager.cpp	005645f0	00564d20	guess	GS_MapIOManager 9
+obj396	src/engine/ChunkFile.cpp	00564d20	005653d0	guess	BLKHeaderEx 6
+obj397	src/engine/GameView.cpp	005653d0	00566700	guess	GSCy3DGameView 16
+obj398	src/engine/Cy3DGameView.cpp	00566700	00566d90	guess	GSCy3DGameView 10
+obj399	src/engine/IsoGameView.cpp	00566d90	0056a560	guess	GSIsoGameView 55
+obj400	src/engine/OverheadGameView.cpp	0056a560	0056c990	guess	GSOverheadGameView 45
+obj401	src/engine/HeightTransitions.cpp	0056c990	0056f310	guess	
+obj402	src/engine/PlayerResourceMessage.cpp	0056f310	0056f560	guess	Message 1, MessageManager 1
+obj403	src/engine/MoveMessage.cpp	0056f560	0056fd60	guess	Message 2, MessageManager 2
+obj404	src/engine/EnterBuildingMessage.cpp	0056fd60	00570210	guess	Message 2, MessageManager 2
+obj405	src/engine/GE_Cursor.cpp	00570210	00571650	guess	GS_Cursor 24
+obj406	src/engine/ActionMessage.cpp	00571650	00571ab0	guess	Message 1, MessageManager 1
+obj407	src/engine/UnitIMGParticleSystem.cpp	00571ab0	00572e70	guess	
+obj408	src/engine/GE_ScoringSystem.cpp	00572e70	0057b650	proven	
+obj409	src/engine/AgentInfo.cpp	0057b650	0057ba50	guess	
+obj410	src/engine/AlterAttributeMessage.cpp	0057ba50	0057c020	guess	Message 1, MessageManager 1
+obj411	src/engine/AlterAttributeDeltaMessage.cpp	0057c020	0057c2b0	guess	Message 1, MessageManager 1
+obj412	src/engine/GS_LevelEnd.cpp	0057c2b0	0057c370	guess	GS_Level 1
+obj413	src/engine/GS_LevelClear.cpp	0057c370	0057c540	guess	GS_Level 3
+obj414	src/engine/GS_LevelTerrain.cpp	0057c540	0057c620	guess	GS_Level 1
+obj415	src/engine/MemSerialBlockFront.cpp	0057c620	0057c990	guess	
+obj416	src/engine/UnitPartAnimate.cpp	0057c990	0057cc10	guess	
+obj417	src/engine/SharedCount.cpp	0057cc10	0057cd50	guess	
+obj418	src/engine/PauseGameMessage.cpp	0057cd50	0057d020	guess	PauseGameMessage 4, MessageManager 1
+obj419	src/engine/AlterPlayerDictionaryMessage.cpp	0057d020	0057da30	guess	Message 1, MessageManager 1
+obj420	src/engine/AllocUnitMessage.cpp	0057da30	0057deb0	guess	MessageManager 2
+obj421	src/engine/CompoundMessage.cpp	0057deb0	005810b0	guess	CompoundMessage 2, Message 1
+obj422	src/engine/Directions.cpp	005810b0	00581640	guess	
+obj423	src/engine/UnitEndHandlers.cpp	00581640	00581910	guess	
+obj424	src/engine/OrderWait.cpp	00581910	00581b40	guess	
+obj425	src/engine/OrderStack.cpp	00581b40	005825b0	guess	GSOrderStack 18
+obj426	src/engine/OrderCounter.cpp	005825b0	00582a70	guess	
+obj427	src/engine/GE_TerrainDescList.cpp	00582a70	00583720	guess	BLKHeaderEx 3
+obj428	src/engine/GEINIFile.cpp	00583720	005843a0	guess	GSINIFile 1
+obj429	src/engine/OrderEnterUnit.cpp	005843a0	005846c0	guess	
+obj430	src/engine/RenderSwitches.cpp	005846c0	00584a20	guess	
+obj431	src/engine/CYSoftwareRenderDevice.cpp	00584a20	00584d10	guess	
+obj432	src/engine/GE_SoundDescList.cpp	00584d10	00585cc0	guess	BLKHeaderEx 1
+obj433	src/engine/GE_FactionDescList.cpp	00585cc0	00585f50	guess	
+obj434	src/engine/GE_LevelManager.cpp	00585f50	00586100	guess	
+obj435	src/engine/GE_SoundPhaseIDDescList.cpp	00586100	00586390	guess	
+obj436	src/engine/GE_SoundGroupDescList.cpp	00586390	00586ad0	guess	BLKHeaderEx 1
+obj437	src/engine/StopWatch.cpp	00586ad0	00586b90	guess	
+obj438	src/engine/GE_MoveDescList.cpp	00586b90	005871a0	guess	BLKHeaderEx 1
+obj439	src/engine/GE_ExplosionDescList.cpp	005871a0	00587670	guess	BLKHeaderEx 1
+obj440	src/engine/GE_WeaponDescList.cpp	00587670	00587c40	guess	BLKHeaderEx 1
+obj441	src/engine/CommandUnitDesc.cpp	00587c40	00587d80	guess	
+obj442	src/engine/ParticleSystemDesc.cpp	00587d80	00589130	guess	BLKHeaderEx 1
+obj443	src/engine/OverlayDesc_Engine.cpp	00589130	00589590	guess	BLKHeaderEx 1
+obj444	src/engine/ProjectileDesc_Engine.cpp	00589590	00589bc0	guess	BLKHeaderEx 2
+obj445	src/engine/OrderFade.cpp	00589bc0	00589f40	guess	
+obj446	src/engine/OrderFollowUnit.cpp	00589f40	0058adc0	guess	
+obj447	src/engine/FreePlaceSearch.cpp	0058adc0	0058bcf0	guess	
+obj448	src/engine/CellBlock.cpp	0058bcf0	0058bf00	guess	
+obj449	src/engine/MissileHandlers.cpp	0058bf00	0058c220	guess	
+obj450	src/engine/OrderTurn.cpp	0058c220	0058cfd0	guess	
+obj451	src/engine/OrderAction.cpp	0058cfd0	0058dde0	guess	
+obj452	src/engine/IsoUnitIMG.cpp	0058dde0	0058f070	guess	
+obj453	src/engine/GE_UnitManager.cpp	0058f070	0058f300	guess	
+obj454	src/engine/Targets.cpp	0058f300	0058f5d0	guess	
+obj455	src/engine/ArrayPool.cpp	0058f5d0	0058fba0	guess	
+obj456	src/engine/PathGridArrayPool.cpp	0058fba0	0058fd00	guess	
+obj457	src/engine/IsoDrawList.cpp	0058fd00	00590e50	guess	
+obj458	src/engine/IsoMapDraw.cpp	00590e50	00591b50	guess	
+obj459	src/engine/LocalOnlyList.cpp	00591b50	00591cb0	guess	
+obj460	src/engine/Camera.cpp	00591cb0	00592070	guess	
+obj461	src/engine/MapReader.cpp	00592070	00592810	guess	BLKHeaderEx 3
+obj462	src/engine/MapChunk.cpp	00592810	00592b10	guess	BLKHeaderEx 1
+obj463	src/engine/LevelChunk.cpp	00592b10	00592db0	guess	BLKHeaderEx 1
+obj464	src/engine/NormalGUIView.cpp	00592db0	00593120	guess	
+obj465	src/engine/CameraView.cpp	00593120	005935b0	guess	
+obj466	src/engine/Scene.cpp	005935b0	00594450	likely	
+obj467	src/engine/SceneTree.cpp	00594450	00594f50	likely	
+obj468	src/engine/CY3D_ParticleSystem.cpp	00594f50	00597e10	likely	
+obj469	src/engine/ParticleGroup.cpp	00597e10	005981b0	guess	
+obj470	src/engine/MemSerialBlock_unserialize_Imp.cpp	005981b0	00599670	guess	
+obj471	src/engine/MemSerialBlock_serialize_Imp.cpp	00599670	0059b460	guess	
+obj472	src/engine/OrderAnimateExtended.cpp	0059b460	0059b710	guess	
+obj473	src/engine/IntStack.cpp	0059b710	0059b880	guess	
+obj474	src/engine/CellFillRange.cpp	0059b880	0059ba00	guess	
+obj475	src/engine/RegionFill.cpp	0059ba00	0059c2f0	guess	
+obj476	src/engine/Map.cpp	0059c2f0	0059c6e0	guess	
+obj477	src/engine/StringMap.cpp	0059c6e0	0059c950	guess	
+obj478	src/engine/GUIView.cpp	0059c950	0059d720	guess	
+obj479	src/engine/VisibleElement.cpp	0059d720	0059d8b0	guess	
+obj480	src/engine/VisibleElementSorter.cpp	0059d8b0	0059d9e0	guess	
+obj481	src/engine/VisibleImage.cpp	0059d9e0	0059eb70	guess	
+obj482	src/engine/PolyVisibleElement.cpp	0059eb70	0059ecb0	guess	
+obj483	src/engine/MemSerialBlock.cpp	0059ecb0	0059ed50	guess	
+obj484	src/engine/SmallBuffer.cpp	0059ed50	0059f340	guess	
+obj485	src/engine/LevelFont.cpp	0059f340	0059f7b0	guess	
+obj486	src/engine/VisibleElementZDepthSorter.cpp	0059f7b0	0059fc60	guess	
+obj487	src/engine/VisibleElementTextureSorter.cpp	0059fc60	005a06f0	guess	
+obj488	src/rgs/RGSRandom.cpp	005a06f0	005a07c0	guess	
+obj489	src/rgs/RGSNodeReader.cpp	005a07c0	005a1400	guess	
+obj490	src/rgs/RGSDistributionPattern.cpp	005a1400	005a28d0	guess	
+obj491	src/rgs/RGSLayoutPattern.cpp	005a28d0	005a4620	guess	
+obj492	src/rgs/RGSDistNode.cpp	005a4620	005a4990	guess	
+obj493	src/rgs/RGSData.cpp	005a4990	005a4ad0	guess	
+obj494	src/rgs/RGSPattern.cpp	005a4ad0	005a4e40	guess	
+obj495	src/rgs/RGSName.cpp	005a4e40	005a5be0	guess	
+obj496	src/rgs/RGSSetOfRegions.cpp	005a5be0	005a76b0	guess	
+obj497	src/rgs/RGSSetOfDistPatterns.cpp	005a76b0	005a9260	guess	
+obj498	src/rgs/RGSSetOfLayoutPatterns.cpp	005a9260	005ab160	guess	
+obj499	src/rgs/RGSPlayer.cpp	005ab160	005abf70	guess	
+obj500	src/rgs/RGSNode.cpp	005abf70	005ac0f0	guess	
+obj501	src/rgs/RGSLayoutNode.cpp	005ac0f0	005ad090	guess	
+obj502	src/rgs/RGSCell.cpp	005ad090	005ad1e0	guess	
+obj503	src/rgs/RGSUnitChart.cpp	005ad1e0	005ad9c0	likely	
+obj504	src/rgs/RGSCellChart.cpp	005ad9c0	005ae020	guess	
+obj505	src/rgs/RGSRandomGrid.cpp	005ae020	005ae450	guess	Array2D<struct LongPoint> 3
+obj506	src/rgs/RGSMobjectChart.cpp	005ae450	005af3a0	guess	Array2D<struct LongPoint> 1
+obj507	src/rgs/RGSSurfaceChart.cpp	005af3a0	005b02f0	guess	Array2D<struct LongPoint> 1
+obj508	src/rgs/RGSFractalChart.cpp	005b02f0	005b12e0	guess	
+obj509	src/rgs/RGSLandscapeChart.cpp	005b12e0	005b1980	guess	Array2D<struct LongPoint> 1
+obj510	src/rgs/RGSTerrainChart.cpp	005b1980	005b1d20	guess	Array2D<struct LongPoint> 1
+obj511	src/rgs/RGSRegionChart.cpp	005b1d20	005b3e40	guess	Array2D<struct LongPoint> 2
+obj512	src/rgs/RGSForceChart.cpp	005b3e40	005b4630	guess	
+obj513	src/rgs/RGSRecords.cpp	005b4630	005b6410	guess	BLKHeaderEx 5
+obj514	src/rgs/RGSRegion.cpp	005b6410	005b6920	guess	
+obj515	src/rgs/RGSChart.cpp	005b6920	005b6a30	guess	
+obj516	src/rgs/RGSRangePair.cpp	005b6a30	005b6e00	guess	
+obj517	src/rgs/RGSRange.cpp	005b6e00	005b7030	guess	
+obj518	src/rgs/RGSFractalSettings.cpp	005b7030	005b7c40	guess	
+obj519	src/rgs/RGSFractal.cpp	005b7c40	005b8bb0	guess	
+obj520	src/rgs/RGSSetOfFractalSettings.cpp	005b8bb0	005ba6f0	guess	
+obj521	src/gpl/GplTapeStoreContainer.cpp	005ba6f0	005bcdc0	guess	
+obj522	src/gpl/GplInterpreter.cpp	005bcdc0	005c20a0	guess	
+obj523	src/gpl/GplAIImplementation.cpp	005c20a0	005c2f70	guess	
+obj524	src/gpl/GplType.cpp	005c2f70	005c48c0	guess	GplType 22
+obj525	src/gpl/GplAgentRef.cpp	005c48c0	005c5230	guess	GplType 1
+obj526	src/gpl/GplAgent.cpp	005c5230	005c70a0	guess	
+obj527	src/gpl/GplAI.cpp	005c70a0	005c7510	guess	
+obj528	src/gpl/GplException.cpp	005c7510	005c79c0	guess	
+obj529	src/gpl/GplDispatcherHandle.cpp	005c79c0	005c7e30	guess	GplType 1
+obj530	src/gpl/GplString.cpp	005c7e30	005c84e0	guess	GplString 11
+obj531	src/gpl/GplValuePool.cpp	005c84e0	005cb010	guess	GplString 1
+obj532	src/gpl/GplFunctionSet.cpp	005cb010	005cc180	guess	GplType 5
+obj533	src/gpl/GplScheduler.cpp	005cc180	005cf0c0	guess	
+obj534	src/gpl/GplCoord.cpp	005cf0c0	005cf540	guess	
+obj535	src/gpl/GTMArgumentVector.cpp	005cf540	005d2760	guess	
+obj536	src/gpl/GplFunction.cpp	005d2760	005d3340	guess	GplType 3
+obj537	src/gpl/GplList.cpp	005d3340	005d4080	guess	GplType 3
+obj538	src/gpl/GplChunks.cpp	005d4080	005d4200	guess	BLKHeaderEx 1
+obj539	src/gpl/GplTapeMachineContainer.cpp	005d4200	005d6570	guess	
+obj540	src/gpl/GplDataSet.cpp	005d6570	005d92e0	guess	
+obj541	src/gpl/GplSymbols.cpp	005d92e0	005dc360	guess	
+obj542	src/gpl/GplTapeStore.cpp	005dc360	005de3e0	guess	
+obj543	src/gpl/ExpressionTypeDecoder.cpp	005de3e0	005df200	guess	
+obj544	src/gpl/GplBoolean.cpp	005df200	005df600	guess	
+obj545	src/gpl/GplFloat.cpp	005df600	005dfdb0	guess	
+obj546	src/gpl/GplInteger.cpp	005dfdb0	005e0680	guess	
+obj547	src/gpl/GplSchedule.cpp	005e0680	005e0740	guess	
+obj548	src/gpl/GplTapeMachine.cpp	005e0740	005e1840	guess	
+obj549	src/gpl/GplOperationNames.cpp	005e1840	005e1930	guess	
+obj550	src/cy3d/LinkedList.cpp	005f87c0	005f8a60	guess	
+obj551	src/cy3d/PackedTable.cpp	005f8a60	005f8ed0	guess	
+obj552	src/cy3d/CyIso3DObj.cpp	005f8ed0	005fa760	guess	
+obj553	src/cy3d/Point2Archive.cpp	005fa760	005fa860	guess	
+obj554	src/cy3d/SurfaceTools.cpp	005fa860	005faa60	guess	
+obj555	src/cy3d/Vec4.cpp	005faa60	005fab70	guess	
+obj556	src/cy3d/Matrix3.cpp	005fab70	005fbcf0	guess	
+obj557	src/cy3d/Matrix4.cpp	005fbcf0	005fe0b0	guess	
+obj558	src/cy3d/Directions3D.cpp	005fe0b0	005fe700	guess	
+obj559	src/cy3d/DdeServer.cpp	005fe700	005fea20	guess	
+obj560	src/cy3d/Cy3DObj.cpp	005fea20	00600480	guess	
+obj561	src/cy3d/Light.cpp	00600480	006005d0	guess	
