@@ -218,6 +218,19 @@ If `binkw32.dll` or `tls7012d.dll` isn't in `game/`, the build takes the names o
 
 `python3 tools/account.py --version 1.0.0.4` (`tools/account9.py` for Visual C++ 2008) then says where every byte of the program comes from.
 
+### Building a changed game
+
+The build above only makes the original program: where the source no longer gives the same bytes, it uses the original's. To build a program with your changes in it, build it once from the unchanged source, then change the source and add `--changed`:
+
+```
+python3 build.py 1.5.1.2
+python3 build.py 1.5.1.2 --changed
+```
+
+The program is written to `build/changed-1.5.1.2`. Functions and tables can become longer or shorter. Nothing is compared with the original, and a file that doesn't compile stops the build. If you add a new source file, put `--add` and its path at the end of the second command. [docs/BUILD.md](docs/BUILD.md#builds-with-changes) says how this works and what it can't do, and which four of the small programs it isn't made for.
+
+### Checking all programs
+
 With all 18 programs in place, `python3 tools/proof.py` builds and checks everything in a fresh clone. It builds each program in a folder that holds no other version. It runs only on a Mac, with the native tools described above.
 
 ## Project structure

@@ -12,112 +12,10 @@
 // The table of 32-bit pixel values the 16-bit blitters read from.
 extern unsigned int *gJ_0064cfc4;
 
-// The places of four tables, as the assembly below writes them.
-#if AUTOMENU_10
-#define TABLE_006972ec 0x45f1f4
-#define TABLE_00697290 0x45f198
-#define TABLE_00676e28 0x48001c
-#define TABLE_00656e24 0x460018
-#endif
-#if AUTOMENU && VERSION >= V1_0_0_26
-#if AUTOMENU_GOLD
-#define TABLE_006972ec 0x46ce8c
-#define TABLE_00697290 0x46cc2c
-#define TABLE_00676e28 0x48e620
-#define TABLE_00656e24 0x46e61c
-#else
-#define TABLE_006972ec 0x469e4c
-#define TABLE_00697290 0x469bec
-#define TABLE_00676e28 0x48b5e0
-#define TABLE_00656e24 0x46b5dc
-#endif
-#endif
-#if !AUTOMENU
-#if VERSION > 8
-#if PROGRAM_OF_9 == 1
-#define TABLE_006972ec 0x4bbb88
-#define TABLE_00697290 0x4bbb48
-#define TABLE_00676e28 0x4bbec8
-#define TABLE_00656e24 0x4dbec8
-#else
-#if BUILD_OF_9 == 1
-#if PROGRAM_OF_9 == 2
-#define TABLE_006972ec 0x620110
-#define TABLE_00697290 0x6200d0
-#define TABLE_00676e28 0x620570
-#define TABLE_00656e24 0x640570
-#else
-#define TABLE_006972ec 0x7ca680
-#define TABLE_00697290 0x7ca640
-#define TABLE_00676e28 0x7cad88
-#define TABLE_00656e24 0x7ead88
-#endif
-#elif BUILD_OF_9 == 2
-#define TABLE_006972ec 0x7e9208
-#define TABLE_00697290 0x7e91c8
-#define TABLE_00676e28 0x7e9910
-#define TABLE_00656e24 0x809910
-#else
-#define TABLE_006972ec 0x7e94a0
-#define TABLE_00697290 0x7e9460
-#define TABLE_00676e28 0x7e9ba8
-#define TABLE_00656e24 0x809ba8
-#endif
-#endif
-#else
-#if VERSION > 7
-#define TABLE_006972ec 0x719bd0
-#define TABLE_00697290 0x71967c
-#define TABLE_00676e28 0x6d8fa4
-#define TABLE_00656e24 0x6f8fa8
-#elif VERSION > V1_1_0_11 && !EXPANSION
-#define TABLE_006972ec 0x6c1468
-#define TABLE_00697290 0x6c1208
-#define TABLE_00676e28 0x6a0c20
-#define TABLE_00656e24 0x680c1c
-#elif VERSION > V1_1_0_11
-#define TABLE_006972ec 0x6ddc30
-#define TABLE_00697290 0x6dd9d0
-#define TABLE_00676e28 0x6bd3e8
-#define TABLE_00656e24 0x69d3e4
-#elif VERSION >= V1_0_0_28 && !EXPANSION
-#define TABLE_006972ec 0x6c03b8
-#define TABLE_00697290 0x6c0158
-#define TABLE_00676e28 0x69fb78
-#define TABLE_00656e24 0x67fb74
-#elif VERSION >= V1_1_0_11
-#define TABLE_006972ec 0x6dc868
-#define TABLE_00697290 0x6dc608
-#define TABLE_00676e28 0x6bc020
-#define TABLE_00656e24 0x69c01c
-#elif VERSION >= V1_1_0_7
-#define TABLE_006972ec 0x6dc868
-#define TABLE_00697290 0x6dc608
-#define TABLE_00676e28 0x6bc028
-#define TABLE_00656e24 0x69c024
-#elif VERSION >= V1_0_0_26
-#define TABLE_006972ec 0x6c03b0
-#define TABLE_00697290 0x6c0150
-#define TABLE_00676e28 0x69fb70
-#define TABLE_00656e24 0x67fb6c
-#else
-#define TABLE_006972ec 0x6972ec
-#define TABLE_00697290 0x697290
-#define TABLE_00676e28 0x676e28
-#define TABLE_00656e24 0x656e24
-#endif
-#if SOUNDEDIT
-#undef TABLE_006972ec
-#undef TABLE_00697290
-#undef TABLE_00676e28
-#undef TABLE_00656e24
-#define TABLE_006972ec 0x4862dc
-#define TABLE_00697290 0x486280
-#define TABLE_00676e28 0x466268
-#define TABLE_00656e24 0x446264
-#endif
-#endif
-#endif
+extern "C" int g_006972ec[];
+extern "C" int gN_00697290[];
+extern unsigned short g_00676e28[];
+extern unsigned short gB_00656e24[];
 
 // FUNCTION 0x00513250
 void __stdcall FUN_00513250(int p1, int p2, int p3, int p4, int p5, int p6, int p7, int p8)
@@ -349,9 +247,9 @@ void __stdcall FUN_00513340(int p1, int p2, int p3, int p4, int p5, int p6, int 
         mov al, byte ptr [esi]
         inc eax
         and eax, 7
-        mov ebx, dword ptr [eax*4 + TABLE_006972ec]
+        mov ebx, dword ptr g_006972ec[eax*4]
         mov ax, word ptr [edi]
-        mov eax, dword ptr [eax*2 + TABLE_00676e28]
+        mov eax, dword ptr g_00676e28[eax*2]
         mov edx, eax
         and eax, 0xffc0
         and edx, 0x3f
@@ -360,7 +258,7 @@ void __stdcall FUN_00513340(int p1, int p2, int p3, int p4, int p5, int p6, int 
         or eax, ebx
         add edi, 2
         add esi, 2
-        mov ax, word ptr [eax*2 + TABLE_00656e24]
+        mov ax, word ptr gB_00656e24[eax*2]
         mov word ptr [edi-2], ax
         sub ecx, 2
         ja L513421
@@ -803,9 +701,9 @@ void __stdcall FUN_005137a0(int p1, int p2, int p3, int p4, int p5, int p6, int 
         mov al, byte ptr [esi]
         inc eax
         and eax, 7
-        mov ebx, dword ptr [eax*4 + TABLE_00697290]
+        mov ebx, dword ptr gN_00697290[eax*4]
         mov ax, word ptr [edi]
-        mov eax, dword ptr [eax*2 + TABLE_00676e28]
+        mov eax, dword ptr g_00676e28[eax*2]
         mov edx, eax
         and eax, 0xffc0
         and edx, 0x3f
@@ -814,7 +712,7 @@ void __stdcall FUN_005137a0(int p1, int p2, int p3, int p4, int p5, int p6, int 
         or eax, ebx
         add edi, 2
         add esi, 2
-        mov ax, word ptr [eax*2 + TABLE_00656e24]
+        mov ax, word ptr gB_00656e24[eax*2]
         mov word ptr [edi-2], ax
         sub ecx, 2
         ja L513881

@@ -9,8 +9,12 @@ Your copy of that one program has to be in game/ (tools/getgame.py puts it there
     --tools windows|crossover|native        how the compilers run (tools/vctools.py). Without it: on Windows as they are, elsewhere
                                             the native programs where they are made, otherwise CrossOver
 
+    --changed                               builds what is in src/ now, with your changes, and compares nothing (tools/changed.py). The result is in
+                                            build/changed-PROGRAM. The ordinary build is not for that: it gives a function that is no longer the
+                                            original's the original's bytes
+
 Other options after the name go to the build itself: tools/build.py for Visual C++ 6.0, tools/build9.py for Visual C++ 2008. The exit status is 0 only
-if the program is identical."""
+if the program is identical, or with --changed if there is one."""
 import os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -40,6 +44,7 @@ def main(argv):
     p = problems(v)
     if p: print('\n'.join('build: ' + x for x in p)); return 2
     tool = 'build9.py' if v in v9.FAMILY else 'build.py'
+    if '--changed' in argv: return subprocess.call([sys.executable, os.path.join(ROOT, 'tools', 'changed.py'), v] + [a for a in argv[1:] if a != '--changed'])
     try: return subprocess.call([sys.executable, os.path.join(ROOT, 'tools', tool), '--version', v] + argv[1:])
     except KeyboardInterrupt: return 130
 

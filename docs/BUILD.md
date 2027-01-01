@@ -7,9 +7,30 @@
 3. It links the compiled files with Microsoft's linker, in the order listed in `config/PROGRAM/objects.tsv`.
 4. It compares the result with your copy. `IDENTICAL` means that every byte is the same.
 
-If a function doesn't match, the build puts the original's bytes in its place, counts them as copied, and says so. In an unchanged repository, none are.
+If a function doesn't match, the build puts the original's bytes in its place, counts them as copied, and says so. In an unchanged repository, none are. To build a program with changes in it, use `--changed`, described below.
 
 `tools/account.py` (Visual C++ 6.0) and `tools/account9.py` (Visual C++ 2008) say where every byte of a finished program comes from. `tools/proof.py` builds and checks all 18 programs in a fresh clone.
+
+## Builds with changes
+
+`python3 build.py PROGRAM --changed` runs `tools/changed.py`. It links every file as it was compiled, and the linker decides where everything goes.
+
+It needs one finished build of the unchanged source to start from, one that says `IDENTICAL` with 0 bytes copied. The files of `src/` don't all use the same name for a function or a variable, and the finished build has worked out which names belong together. The changed build keeps a copy of its objects in `build/changed-PROGRAM/base`, so this is only needed once. It then does the following:
+
+1. It compiles every file. If one doesn't compile, the build stops and there is no program.
+2. It lists the functions that are different, with their old and new sizes, and gives the changed objects the names that the linker needs. If a function that other files call is gone, the build stops and says which files call it.
+3. It links the objects and writes the program, the linker's map and its log to `build/changed-PROGRAM`.
+
+The last line says `CHANGED BUILD`. The exit status is 0 if there is a program. It says nothing about whether the program works.
+
+Some things to know:
+
+- The starting values of variables and tables still come from your copy of the program. To change one, write the values into the source in place of the `#include` line.
+- A new variable or function can have any name. A file that uses one from another file has to declare it in the same way.
+- A new file has to be named with `--add`.
+- A function in a header is compiled into every file that uses it, and the linker keeps one copy. The build names the files whose copies differ.
+- In the five programs that came with copy protection, the bytes that the protection left are not added.
+- `--changed` works for the twelve versions of the game, `gplbcc` and `rgseditor`. It isn't made for `soundedit` and the three `automenu` programs.
 
 ## How the compilers are run
 
